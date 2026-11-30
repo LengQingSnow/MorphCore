@@ -1,0 +1,19 @@
+# MorphCore Agent environment, installed 2026-11-28
+platform=sky130hd
+wsl_distribution=OpenROAD-Ubuntu-22.04
+linux_python=3.10.12
+windows_node=24.21.0
+siliconcrew_commit=4620d795fb1e39abc5dfdf055fd8207e80a7d19e
+siliconcrew_codex_sdk=0.172.0
+siliconcrew_codex_runtime=0.172.0
+siliconcrew_venv=/home/openroad/.local/share/morphcore/siliconcrew-codex-0.172.0
+rtlscout_commit=1fc8afeb887e33294f452766a70056fc2966066a
+spire_hdl_commit=9e0cd85a24632edf588805410ef8d272d419d5a1
+orfs_agent_branch=journal-todaes-handoff
+orfs_agent_commit=c02b5efc2eb702ced77503ca743eb346a52eef63
+orfs_flow_commit=ce8d36a7fef0ab9c47d183bcf078bce0f60f5a54
+orfs_tools_image=openroad/orfs@sha256:0a65aa84a070345024809f883ecf48279af750346f3984307c40b5300c619d90
+rtlscout_base_image=ghcr.io/huawei-csl/rtlscout@sha256:29f2b96ba214e0f3ad5b9e91840047b537f87e7630503bd3d245c3fc073b0759
+rtlscout_runtime_image=morphcore-rtlscout:local
+orfs_agent_runtime_image=morphcore-orfs-agent:local
+orfs_runtime_compatibility=agents/orfs-runtime-patch.py

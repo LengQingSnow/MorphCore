@@ -1,0 +1,9 @@
+Optimize the MorphCore shared multicycle PE. The verified starting point is design.sv at the workspace root. It contains the PE and its four compute_brick instances. The first experiment targets mode decoding on the datapath after input acceptance. Evaluate the baseline before trying a candidate.
+
+Top: reconfigurable_pe_multicycle.
+Inputs: clk, rst_n, in_valid, a[15:0], b[15:0], mode[1:0].
+Outputs: in_ready, out_valid, signed result[31:0].
+Reset is active-low and synchronous. in_ready is low while rst_n is low. At the reset edge cancel any transaction and clear result and out_valid.
+Accept a, b, and mode at E0 when in_valid and in_ready are both high. One transaction may be in flight. Assert out_valid for one cycle with the result, then accept the next request on the following edge. Result retains its last value until replaced or reset.
+Mode 00 interprets both buses as four signed 4-bit lanes, lane 0 lowest, and returns their dot product at E1. Mode 01 multiplies the signed low bytes and returns the full signed result at E1. Mode 10 multiplies both signed 16-bit operands and returns the full signed result at E4. Mode 11 returns zero at E1.
+Preserve the interface, the delivery edges, and the shared four-brick architecture. Keep tb.sv as supplied. The SKY130HD quick score uses ABC area and delay, with final timing evaluated separately on the full array.

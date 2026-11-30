@@ -1,0 +1,16 @@
+# Local agent repositories, runtime dependencies and logs
+/agents/orfs_agent/
+/agents/orfs_flow/
+/agents/rtlscout/
+/agents/siliconcrew/
+/agents/execution_logs/
+
+# Local physical results, waveforms and archived artifacts
+/baselines/
+/experiments/baseline/
+/experiments/rtl_agent/sky130_pe_finish_20261129_123031/
+*.vcd
+*.fst
+__pycache__/
+.env
+.env.*
