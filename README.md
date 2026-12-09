@@ -218,7 +218,7 @@ On the host, the RISC-V toolchain compiles C and startup assembly into an ELF, t
 
 ## OpenROAD layout and heat maps
 
-The floorplan, power grid, wire close-ups, GUI, placement density, and pin density come from the final 80 MHz layout. The routing congestion view comes from the E1 global-routing checkpoint.
+The floorplan, module overlay, power grid, wire close-ups, GUI, placement density, and pin density come from the final 80 MHz layout. The routing congestion view comes from the E1 global-routing checkpoint.
 
 ### Layout and routing close-ups · 01–05
 
@@ -227,6 +227,12 @@ The floorplan, power grid, wire close-ups, GUI, placement density, and pin densi
 ![Floorplan](images/01-floorplan.png)
 
 This view from the final ODB shows thirteen large SRAM footprints around the standard-cell region. Use the blank macro interiors and the corridors between them to orient yourself before zooming in to compare routing.
+
+#### Figure 01A · Floorplan by module
+
+![Floorplan by module](images/01a-floorplan-modules.png)
+
+Each colored mark sits at a physical standard-cell location from the final DEF. Module attribution uses surviving hierarchical names, unambiguous named signal connections, and the logic feeding the Boot ROM output registers. The NPU is concentrated on the left, the Boot ROM forms the orange region in the upper center-right, and Ibex has concentrations above and below the right-side activation SRAM. Solid outlines mark the thirteen SRAM footprints. Gray geometry includes cells with no assigned module and physical-only cells.
 
 #### Figure 02 · Power grid
 
@@ -477,7 +483,7 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 
 ### OpenROAD 版图与热力图
 
-前七张来自最终 80 MHz 交付版图。第八张来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
+图 01 到图 07（含 01A）来自最终 80 MHz 交付版图。图 08 来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
 
 #### 版图和走线细节 · 01–05
 
@@ -486,6 +492,12 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 ![平面布局](images/01-floorplan.png)
 
 这张来自最终 ODB 的全片图可以数出 13 个 SRAM 宏的轮廓，中间是标准单元区。先认清宏之间和宏与核心区之间的通道，再对照后面的细节图看线是从哪里引出来的。
+
+##### 图 01A · 按模块标色的版图
+
+![按模块标色的版图](images/01a-floorplan-modules.png)
+
+每个彩色标记都落在最终 DEF 里一个标准单元的实际位置上。标色使用网表里保留的层级名、归属清楚的信号连接和向 Boot ROM 输出寄存器回溯得到的逻辑。左侧青色主要是 NPU，中间偏右的橙色是 Boot ROM，右侧激活 SRAM 上下两片蓝色是 Ibex CPU。实线框对应 13 颗 SRAM 的实际边界，灰色区域保留归属未确定和只用于物理实现的单元。
 
 ##### 图 02 · 电源网络
 
