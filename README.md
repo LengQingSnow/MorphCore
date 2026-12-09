@@ -594,3 +594,5 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 Reference material / 参考资料 · [OpenROAD Flow Scripts user guide](https://openroad-flow-scripts.readthedocs.io/en/latest/) · [OpenROAD documentation](https://openroad.readthedocs.io/en/latest/) · [Ibex reference manual](https://ibex-core.readthedocs.io/en/latest/) · [SKY130 layer and design rules](https://skywater-pdk.readthedocs.io/en/main/rules.html) · [RTLScout paper](https://arxiv.org/abs/2606.06530).
 
 For pinned revisions, see [`environment.lock`](environment.lock), the [Ibex build notes](experiments/ibex_bringup/README.md), and [SRAM view provenance](physical/soc_sky130hd/evidence/README.md). 模型会话使用 OpenAI 服务，工具、验证脚本和数据来源见上表。
+
+Thank you to the maintainers and contributors of the projects above for openly sharing the tools, hardware designs, and documentation that helped us build and verify MorphCore. / 感谢上述开源项目的维护者和贡献者，把工具、硬件设计和技术资料开放给社区，帮助我们完成了 MorphCore 的设计与验证。
