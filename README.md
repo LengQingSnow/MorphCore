@@ -270,6 +270,12 @@ OpenROAD Clock Tree Viewer export for core_clock in the final routed 80 MHz desi
 
 Screenshot of the OpenROAD desktop window with ordinary signal and power nets hidden. The layout pane shows the placed and routed clock network around the SRAM macros. The Clock Tree Viewer on the right shows the core_clock branching hierarchy against arrival latency in nanoseconds.
 
+#### Figure 05C · Clock routing on the full-chip layout
+
+![Clock routing on the full-chip layout](images/05c-clock-routing-layout.png)
+
+OpenROAD layout-canvas export of the final 80 MHz core clock network. The colored lines show routed clock branches and the gray outlines show SRAM macro locations. This image uses the same 1765 × 1919 framing as Figure 01, so corresponding regions can be compared directly.
+
 ### Density and congestion heat maps · 06–08
 
 #### Figure 06 · Placement density
@@ -495,7 +501,7 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 
 ### OpenROAD 版图与热力图
 
-图 01 到图 07（含 01A、05A 和 05B）来自最终 80 MHz 交付版图。图 08 来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
+图 01 到图 07（含 01A、05A、05B 和 05C）来自最终 80 MHz 交付版图。图 08 来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
 
 #### 版图和走线细节 · 01–05
 
@@ -546,6 +552,12 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 ![OpenROAD 时钟树查看器实截图](images/05b-clock-tree-gui.png)
 
 这是 OpenROAD 桌面窗口的实截图。关闭普通信号网和电源网后，左侧版图只突出显示时钟网的实际走线和 SRAM 宏轮廓，右侧 Clock Tree Viewer 显示 core_clock 的分支和各级到达延迟。
+
+##### 图 05C · 全片版图上的时钟走线
+
+![全片版图上的时钟走线](images/05c-clock-routing-layout.png)
+
+这是 OpenROAD 直接从版图画布导出的最终 80 MHz 时钟走线。彩色线条显示时钟网的实际走向，灰色轮廓标出 SRAM 宏的位置。画面与图 01 同为 1765 × 1919，可直接对照同一位置。
 
 #### 密度与拥塞热力图 · 06–08
 

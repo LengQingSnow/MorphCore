@@ -25,5 +25,6 @@
 | [SRAM 宏边缘走线](03-sram-pin-routing.png) · [标准单元区走线](04-standard-cell-routing.png) · [OpenROAD 窗口](05-openroad-gui.png) | 最终 80 MHz 交付版图 |
 | [core_clock 时钟树](05a-clock-tree.png) | 最终 80 MHz 的 ODB、SDC 和 SPEF，在 OpenROAD Clock Tree Viewer 中导出 |
 | [OpenROAD 时钟树查看器实截图](05b-clock-tree-gui.png) | 最终 80 MHz 版的 GUI 窗口。左侧显示时钟走线，右侧显示 core_clock 的树结构 |
+| [全片时钟走线](05c-clock-routing-layout.png) | 最终 80 MHz 版图画布导出，和图 01 的画面尺寸、视窗范围一致 |
 | [单元布局密度](06-placement-density.png) · [引脚密度](07-pin-density.png) | 最终 80 MHz 交付 ODB |
 | [布线拥塞](08-e1-routing-congestion.png) | E1 全局布线检查点 |
