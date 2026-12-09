@@ -218,7 +218,7 @@ On the host, the RISC-V toolchain compiles C and startup assembly into an ELF, t
 
 ## OpenROAD layout and heat maps
 
-The floorplan, module overlay, power grid, wire close-ups, GUI, placement density, and pin density come from the final 80 MHz layout. The routing congestion view comes from the E1 global-routing checkpoint.
+The floorplan, module overlay, power grid, wire close-ups, GUI, clock tree, placement density, and pin density come from the final 80 MHz layout. The routing congestion view comes from the E1 global-routing checkpoint.
 
 ### Layout and routing close-ups · 01–05
 
@@ -257,6 +257,12 @@ This zoom into the logic region shows dense horizontal and vertical segments on 
 ![OpenROAD GUI](images/05-openroad-gui.png)
 
 Display Control on the left selects visible layers and heat maps. The center is the layout canvas and the Scripting panel below runs Tcl commands. Use Display Control to switch between the same full-chip view and individual wiring or density overlays.
+
+#### Figure 05A · Final core clock tree
+
+![Final core clock tree](images/05a-clock-tree.png)
+
+OpenROAD Clock Tree Viewer export for core_clock in the final routed 80 MHz design, using the archived ODB, SDC and extracted SPEF. Follow the root at the top through the buffer branches to the clock sinks at the bottom. The vertical axis measures clock arrival latency in nanoseconds. The horizontal spacing is used to lay out the tree branches.
 
 ### Density and congestion heat maps · 06–08
 
@@ -483,7 +489,7 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 
 ### OpenROAD 版图与热力图
 
-图 01 到图 07（含 01A）来自最终 80 MHz 交付版图。图 08 来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
+图 01 到图 07（含 01A 和 05A）来自最终 80 MHz 交付版图。图 08 来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
 
 #### 版图和走线细节 · 01–05
 
@@ -522,6 +528,12 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 ![OpenROAD 全屏视图](images/05-openroad-gui.png)
 
 左侧 Display Control 控制金属层和热力图，中间是可缩放的版图窗口，底部 Scripting 可以输入 Tcl。布局密度和引脚密度可以在左栏切换，布线拥塞则打开相应的全局布线检查点查看。
+
+##### 图 05A · 最终 core_clock 时钟树
+
+![最终 core_clock 时钟树](images/05a-clock-tree.png)
+
+这是 OpenROAD Clock Tree Viewer 从最终 80 MHz 版导出的 core_clock 时钟树，加载了归档的 ODB、SDC 和提取后的 SPEF。从顶部的根节点往下看，时钟经过多级缓冲后分到末端。纵轴是时钟到达延迟，单位为 ns；横向间距用于排开树的分支。
 
 #### 密度与拥塞热力图 · 06–08
 

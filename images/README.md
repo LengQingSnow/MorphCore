@@ -23,5 +23,6 @@
 | [整片布局](01-floorplan.png) · [供电网格](02-power-grid.png) | 最终 80 MHz 交付版图 |
 | [按模块标色的版图](01a-floorplan-modules.png) | 原图叠加最终 DEF 的单元坐标和门级网表的归属信息，SRAM 框来自宏尺寸和实际坐标 |
 | [SRAM 宏边缘走线](03-sram-pin-routing.png) · [标准单元区走线](04-standard-cell-routing.png) · [OpenROAD 窗口](05-openroad-gui.png) | 最终 80 MHz 交付版图 |
+| [core_clock 时钟树](05a-clock-tree.png) | 最终 80 MHz 的 ODB、SDC 和 SPEF，在 OpenROAD Clock Tree Viewer 中导出 |
 | [单元布局密度](06-placement-density.png) · [引脚密度](07-pin-density.png) | 最终 80 MHz 交付 ODB |
 | [布线拥塞](08-e1-routing-congestion.png) | E1 全局布线检查点 |
