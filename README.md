@@ -264,12 +264,6 @@ Display Control on the left selects visible layers and heat maps. The center is 
 
 OpenROAD Clock Tree Viewer export for core_clock in the final routed 80 MHz design, using the archived ODB, SDC and extracted SPEF. Follow the root at the top through the buffer branches to the clock sinks at the bottom. The vertical axis measures clock arrival latency in nanoseconds. The horizontal spacing is used to lay out the tree branches.
 
-#### Figure 05B · Clock Tree Viewer in OpenROAD
-
-![Clock Tree Viewer in OpenROAD](images/05b-clock-tree-gui.png)
-
-Screenshot of the OpenROAD desktop window with ordinary signal and power nets hidden. The layout pane shows the placed and routed clock network around the SRAM macros. The Clock Tree Viewer on the right shows the core_clock branching hierarchy against arrival latency in nanoseconds.
-
 #### Figure 05C · Clock routing on the full-chip layout
 
 ![Clock routing on the full-chip layout](images/05c-clock-routing-layout.png)
@@ -501,7 +495,7 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 
 ### OpenROAD 版图与热力图
 
-图 01 到图 07（含 01A、05A、05B 和 05C）来自最终 80 MHz 交付版图。图 08 来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
+图 01 到图 07（含 01A、05A 和 05C）来自最终 80 MHz 交付版图。图 08 来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
 
 #### 版图和走线细节 · 01–05
 
@@ -513,7 +507,7 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 
 ##### 图 01A · 按模块标色的版图
 
-![按模块标色的版图](images/01a-floorplan-modules.png)
+![按模块标色的版图](images/01a-floorplan-modules-zh.png)
 
 每个彩色标记都落在最终 DEF 里一个标准单元的实际位置上。标色使用网表里保留的层级名、归属清楚的信号连接和向 Boot ROM 输出寄存器回溯得到的逻辑。左侧青色主要是 NPU，中间偏右的橙色是 Boot ROM，右侧激活 SRAM 上下两片蓝色是 Ibex CPU。实线框对应 13 颗 SRAM 的实际边界，灰色区域保留归属未确定和只用于物理实现的单元。
 
@@ -546,12 +540,6 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 ![最终 core_clock 时钟树](images/05a-clock-tree.png)
 
 这是 OpenROAD Clock Tree Viewer 从最终 80 MHz 版导出的 core_clock 时钟树，加载了归档的 ODB、SDC 和提取后的 SPEF。从顶部的根节点往下看，时钟经过多级缓冲后分到末端。纵轴是时钟到达延迟，单位为 ns；横向间距用于排开树的分支。
-
-##### 图 05B · OpenROAD 时钟树查看器实截图
-
-![OpenROAD 时钟树查看器实截图](images/05b-clock-tree-gui.png)
-
-这是 OpenROAD 桌面窗口的实截图。关闭普通信号网和电源网后，左侧版图只突出显示时钟网的实际走线和 SRAM 宏轮廓，右侧 Clock Tree Viewer 显示 core_clock 的分支和各级到达延迟。
 
 ##### 图 05C · 全片版图上的时钟走线
 
