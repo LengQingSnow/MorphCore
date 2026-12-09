@@ -1,0 +1,1864 @@
+cp /work/results/sky130hd/morphcore_soc/tt_10ns/3_5_place_dp.odb /work/results/sky130hd/morphcore_soc/tt_10ns/3_place.odb
+cp /work/results/sky130hd/morphcore_soc/tt_10ns/2_floorplan.sdc /work/results/sky130hd/morphcore_soc/tt_10ns/3_place.sdc
+Running cts.tcl, stage 4_1_cts
+clock_tree_synthesis -sink_clustering_enable -balance_levels
+[WARNING CTS-0132] -balance_levels is obsolete.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk_i" found for clock "core_clock".
+[INFO CTS-0011]  Clock net "clk_i" for macros has 14 sinks.
+[INFO CTS-0011]  Clock net "clk_i_regs" for registers has 6008 sinks.
+[INFO CTS-0010]  Clock net "cpu.clk" has 1901 sinks.
+[INFO CTS-0008] TritonCTS found 3 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i.
+[INFO CTS-0028]  Total number of sinks: 14.
+[INFO CTS-0029]  Macro  sinks will be clustered in groups of up to 4 and with maximum cluster diameter of 845.8 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 4 and clustering diameter of 846.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 5.
+[INFO CTS-0024]  Normalized sink region: [(35.3529, 29.851), (117.021, 120.047)].
+[INFO CTS-0025]     Width:  81.6677.
+[INFO CTS-0026]     Height: 90.1961.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 81.6677 X 45.0980
+[INFO CTS-0034]     Segment length (rounded): 22.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 5.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i_regs.
+[INFO CTS-0028]  Total number of sinks: 6008.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 17 and max clustering diameter of 302.
+[INFO CTS-0019]  Total number of sinks after clustering: 562.
+[INFO CTS-0024]  Normalized sink region: [(6.44044, 1.61912), (125.188, 139.477)].
+[INFO CTS-0025]     Width:  118.7476.
+[INFO CTS-0026]     Height: 137.8582.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 281
+    Sub-region size: 118.7476 X 68.9291
+[INFO CTS-0034]     Segment length (rounded): 34.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 141
+    Sub-region size: 59.3738 X 68.9291
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 71
+    Sub-region size: 59.3738 X 34.4645
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 36
+    Sub-region size: 29.6869 X 34.4645
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 18
+    Sub-region size: 29.6869 X 17.2323
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 9
+    Sub-region size: 14.8435 X 17.2323
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 562.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net cpu.clk.
+[INFO CTS-0028]  Total number of sinks: 1901.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 15 and max clustering diameter of 215.
+[INFO CTS-0019]  Total number of sinks after clustering: 204.
+[INFO CTS-0024]  Normalized sink region: [(1.20331, 1.32075), (94.207, 101.6)].
+[INFO CTS-0025]     Width:  93.0037.
+[INFO CTS-0026]     Height: 100.2792.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 102
+    Sub-region size: 93.0037 X 50.1396
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 51
+    Sub-region size: 46.5018 X 50.1396
+[INFO CTS-0034]     Segment length (rounded): 24.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 26
+    Sub-region size: 46.5018 X 25.0698
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 13
+    Sub-region size: 23.2509 X 25.0698
+[INFO CTS-0034]     Segment length (rounded): 12.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 204.
+[INFO CTS-0018]     Created 8 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 8 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:3, 3:3, 4:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 641 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 6.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 6.
+[INFO CTS-0015]     Created 641 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:5, 3:7, 4:10, 5:17, 6:14, 7:23, 8:35, 9:65, 10:95, 11:118, 12:117, 13:68, 14:28, 15:16, 16:4, 17:2, 18:1, 20:1..
+[INFO CTS-0017]     Max level of the clock tree: 6.
+[INFO CTS-0018]     Created 231 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 5.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 5.
+[INFO CTS-0015]     Created 231 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:3, 3:1, 4:3, 5:9, 6:7, 7:20, 8:25, 9:33, 10:49, 11:23, 12:25, 13:10, 14:5, 15:4, 17:1, 18:1, 22:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk_i"
+[INFO CTS-0099]  Sinks 14
+[INFO CTS-0100]  Leaf buffers 5
+[INFO CTS-0101]  Average sink wire length 2904.11 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0207]  Dummy loads inserted 3
+[INFO CTS-0098] Clock net "clk_i_regs"
+[INFO CTS-0099]  Sinks 6556
+[INFO CTS-0100]  Leaf buffers 562
+[INFO CTS-0101]  Average sink wire length 1290.07 um
+[INFO CTS-0102]  Path depth 5 - 6
+[INFO CTS-0207]  Dummy loads inserted 548
+[INFO CTS-0098] Clock net "cpu.clk"
+[INFO CTS-0099]  Sinks 2085
+[INFO CTS-0100]  Leaf buffers 204
+[INFO CTS-0101]  Average sink wire length 1303.07 um
+[INFO CTS-0102]  Path depth 4 - 5
+[INFO CTS-0207]  Dummy loads inserted 184
+[INFO CTS-0033] Balancing latency for clock core_clock
+[INFO CTS-0036]  inserted 15 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 15
+[INFO CTS-0500] Runtime: 3.64s
+[INFO RSZ-0058] Using max wire length 2242um.
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 630676.12 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629483.54 um^2
+[INFO DPL-0009] Utilization: 70.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (2 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 83737 cells
+[INFO DPL-0393]   height 108 row(s): 13 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      23270 |      2572 |     20440
+        1 |      21343 |      2031 |     19219
+        2 |      20767 |      1982 |     18749
+        3 |      19625 |      1878 |     17621
+        4 |      19332 |      1882 |     17338
+        5 |      19474 |      1978 |     17095
+        6 |      19140 |      2032 |     16666
+        7 |      18850 |      2067 |     16391
+        8 |      18883 |      2161 |     16271
+        9 |      18832 |      2275 |     15860
+       10 |      18908 |      2377 |     15813
+       20 |      16478 |      2562 |     13517
+       30 |      14771 |      2644 |     11998
+       40 |      13587 |      2549 |     10986
+       50 |      12676 |      2559 |     10076
+       60 |      11755 |      2462 |      9281
+       70 |      10688 |      2350 |      8335
+       80 |      10227 |      2243 |      7972
+       90 |       9472 |      2099 |      7358
+      100 |       8936 |      2119 |      6814
+      110 |       8474 |      2010 |      6458
+      120 |       8219 |      1969 |      6244
+      130 |       7880 |      1896 |      5984
+      140 |       7461 |      1876 |      5582
+      150 |       7349 |      1792 |      5557
+      160 |       7084 |      1757 |      5321
+      170 |       6720 |      1676 |      5034
+      180 |       6578 |      1616 |      4935
+      190 |       6324 |      1583 |      4741
+      200 |       5910 |      1500 |      4410
+      210 |       6010 |      1467 |      4543
+      220 |       5729 |      1460 |      4269
+      230 |       5396 |      1431 |      3965
+      240 |       5204 |      1376 |      3828
+      250 |       5014 |      1349 |      3665
+      260 |       5304 |      1324 |      3980
+      270 |       5144 |      1301 |      3843
+      280 |       4802 |      1234 |      3568
+      290 |       4724 |      1242 |      3482
+      300 |       4634 |      1230 |      3404
+      310 |       4474 |      1242 |      3232
+      320 |       4535 |      1211 |      3324
+      330 |       4515 |      1191 |      3324
+      340 |       4412 |      1172 |      3240
+      350 |       4348 |      1144 |      3204
+      360 |       4346 |      1158 |      3188
+      370 |       4237 |      1131 |      3106
+      380 |       4163 |      1085 |      3075
+      390 |       4120 |      1042 |      3078
+      399 |       3946 |      1036 |      2910
+Negotiation phase 2: isolation point active, 1000 iterations.
+      400 |       3932 |      1018 |      2914
+      410 |       3921 |       975 |      2946
+      420 |       3900 |       968 |      2932
+      430 |       3838 |       958 |      2880
+      440 |       3822 |       994 |      2828
+      450 |       3739 |       991 |      2748
+      460 |       3689 |       947 |      2742
+      470 |       3770 |      1010 |      2760
+      480 |       3726 |       974 |      2752
+      490 |       3758 |       932 |      2826
+      500 |       3662 |       914 |      2748
+      510 |       3646 |       900 |      2746
+      520 |       3621 |       897 |      2724
+      530 |       3509 |       899 |      2610
+      540 |       3442 |       854 |      2588
+      550 |       3497 |       875 |      2622
+      560 |       3451 |       895 |      2556
+      570 |       3435 |       863 |      2572
+      580 |       3501 |       889 |      2612
+      590 |       3522 |       910 |      2612
+      600 |       3481 |       899 |      2582
+      610 |       3396 |       882 |      2514
+      620 |       3302 |       862 |      2440
+      630 |       3322 |       868 |      2454
+      640 |       3248 |       868 |      2380
+      650 |       3282 |       862 |      2420
+      660 |       3262 |       880 |      2382
+      670 |       3204 |       838 |      2366
+      680 |       3114 |       840 |      2274
+      690 |       3145 |       813 |      2332
+      700 |       3090 |       808 |      2282
+      710 |       3186 |       820 |      2366
+      720 |       2983 |       803 |      2180
+      730 |       2966 |       786 |      2180
+      740 |       3007 |       807 |      2200
+      750 |       2902 |       778 |      2124
+      760 |       2871 |       771 |      2100
+      770 |       2924 |       794 |      2130
+      780 |       2823 |       773 |      2050
+      790 |       2769 |       773 |      1996
+      800 |       2728 |       772 |      1956
+      810 |       2709 |       744 |      1965
+      820 |       2664 |       720 |      1944
+      830 |       2669 |       719 |      1950
+      840 |       2563 |       695 |      1868
+      850 |       2583 |       717 |      1866
+      860 |       2571 |       705 |      1866
+      870 |       2606 |       720 |      1886
+      880 |       2655 |       725 |      1930
+      890 |       2699 |       691 |      2008
+      900 |       2653 |       671 |      1982
+      910 |       2576 |       664 |      1912
+      920 |       2563 |       675 |      1888
+      930 |       2533 |       667 |      1866
+      940 |       2508 |       688 |      1820
+      950 |       2509 |       673 |      1836
+      960 |       2498 |       662 |      1836
+      970 |       2490 |       664 |      1826
+      980 |       2362 |       618 |      1744
+      990 |       2384 |       634 |      1750
+     1000 |       2362 |       622 |      1740
+     1010 |       2357 |       621 |      1736
+     1020 |       2332 |       618 |      1714
+     1030 |       2327 |       617 |      1710
+     1040 |       2345 |       609 |      1736
+     1050 |       2292 |       610 |      1682
+     1060 |       2350 |       634 |      1716
+     1070 |       2383 |       647 |      1736
+     1080 |       2358 |       638 |      1720
+     1090 |       2378 |       632 |      1746
+     1100 |       2316 |       616 |      1700
+     1110 |       2319 |       605 |      1714
+     1120 |       2386 |       624 |      1762
+     1130 |       2387 |       629 |      1758
+     1140 |       2369 |       627 |      1742
+     1150 |       2289 |       603 |      1686
+     1160 |       2286 |       622 |      1664
+     1170 |       2215 |       609 |      1606
+     1180 |       2241 |       631 |      1610
+     1190 |       2230 |       636 |      1594
+     1200 |       2218 |       628 |      1590
+     1210 |       2232 |       602 |      1630
+     1220 |       2172 |       596 |      1576
+     1230 |       2163 |       599 |      1564
+     1240 |       2168 |       570 |      1598
+     1250 |       2201 |       601 |      1600
+     1260 |       2183 |       601 |      1582
+     1270 |       2180 |       584 |      1596
+     1280 |       2188 |       604 |      1584
+     1290 |       2180 |       592 |      1588
+     1300 |       2207 |       589 |      1618
+     1310 |       2214 |       606 |      1608
+     1320 |       2196 |       606 |      1590
+     1330 |       2165 |       597 |      1568
+     1340 |       2159 |       603 |      1556
+     1350 |       2156 |       570 |      1586
+     1360 |       2114 |       554 |      1560
+     1370 |       2093 |       573 |      1520
+     1380 |       2169 |       575 |      1594
+     1390 |       2028 |       560 |      1468
+     1399 |       2091 |       577 |      1514
+[WARNING DPL-0701] NegotiationLegalizer did not fully converge. Violations remain: 577
+[INFO DPL-0500] Runtime: 286.02s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves             1646728
+total displacement     257271.2 u
+average displacement        3.1 u
+max displacement          244.2 u
+original HPWL         5211940.2 u
+legalized HPWL        5388183.3 u
+delta HPWL                    3 %
+
+repair_timing -verbose -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 1681 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 1681 out of 1681 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |  -14.113 |    -7196.6 |   1681 | npu.cmd.u_engine.output_h\[7\]$_SDFFE_PN0P_/D
+      10* |       0 |       7 |        2 |      0 |     1 |    +0.0% |  -12.867 |    -7130.9 |   1681 | npu.cmd.u_engine.output_h\[7\]$_SDFFE_PN0P_/D
+      20* |       0 |      17 |        2 |      0 |     1 |    +0.0% |  -12.005 |    -7086.6 |   1681 | npu.cmd.u_engine.output_h\[7\]$_SDFFE_PN0P_/D
+      30* |       0 |      27 |        2 |      0 |     1 |    +0.0% |  -11.751 |    -7073.7 |   1681 | npu.cmd.u_engine.output_h\[7\]$_SDFFE_PN0P_/D
+      40* |       0 |      32 |        4 |      0 |     4 |    +0.0% |  -11.478 |    -7060.3 |   1681 | npu.cmd.u_engine.output_h\[7\]$_SDFFE_PN0P_/D
+      50* |       0 |      40 |        5 |      0 |     5 |    +0.0% |  -11.040 |    -7042.0 |   1681 | npu.cmd.u_engine.output_h\[7\]$_SDFFE_PN0P_/D
+      60* |       0 |      48 |        6 |      0 |     6 |    +0.0% |  -10.557 |    -7021.3 |   1681 | npu.cmd.u_engine.output_h\[7\]$_SDFFE_PN0P_/D
+      70* |       0 |      55 |        7 |      0 |     8 |    +0.0% |  -10.359 |    -7013.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+      80* |       0 |      60 |        9 |      1 |    10 |    +0.0% |  -10.290 |    -7009.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+      90* |       1 |      66 |       10 |      2 |    11 |    +0.0% |  -10.175 |    -7004.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     100* |       1 |      71 |       13 |      2 |    13 |    +0.0% |   -9.941 |    -6996.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     110* |       1 |      78 |       15 |      2 |    14 |    +0.0% |   -9.812 |    -6990.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     120* |       1 |      86 |       15 |      2 |    16 |    +0.0% |   -9.646 |    -6978.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     130* |       1 |      90 |       17 |      2 |    21 |    +0.0% |   -9.587 |    -6976.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     140* |       1 |      95 |       17 |      2 |    26 |    +0.0% |   -9.498 |    -6971.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     150* |       1 |      99 |       17 |      2 |    32 |    +0.0% |   -9.548 |    -6974.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     160* |       2 |     105 |       17 |      2 |    35 |    +0.0% |   -9.537 |    -6973.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     170* |       2 |     112 |       17 |      2 |    38 |    +0.0% |   -9.459 |    -6970.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     180* |       2 |     118 |       18 |      2 |    41 |    +0.0% |   -9.357 |    -6963.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     190* |       3 |     122 |       18 |      2 |    46 |    +0.0% |   -9.412 |    -6964.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     200* |       3 |     128 |       19 |      2 |    49 |    +0.0% |   -9.322 |    -6958.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     210* |       3 |     135 |       19 |      2 |    52 |    +0.0% |   -9.259 |    -6955.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     220* |       4 |     141 |       19 |      2 |    55 |    +0.0% |   -9.113 |    -6948.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     227* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     228* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     230* |       4 |     148 |       19 |      2 |    56 |    +0.0% |   -9.054 |    -6945.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     231* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     233* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     234* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     235* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     236* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     237* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     238* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     239* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     240* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     240* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     242* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     244* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     246* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     250* |       4 |     149 |       19 |      3 |    56 |    +0.0% |   -9.064 |    -6945.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     252* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     254* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     256* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     258* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     260* |       4 |     147 |       19 |      3 |    56 |    +0.0% |   -9.059 |    -6945.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     264* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     270* |       4 |     150 |       20 |      3 |    56 |    +0.0% |   -9.058 |    -6945.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     270* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     276* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     280* |       4 |     149 |       19 |      3 |    56 |    +0.0% |   -9.064 |    -6945.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     282* |       4 |     147 |       19 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     290* |       5 |     151 |       21 |      2 |    56 |    +0.0% |   -9.052 |    -6945.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     295* |       5 |     150 |       20 |      2 |    56 |    +0.0% |   -9.052 |    -6945.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     300* |       5 |     152 |       22 |      2 |    56 |    +0.0% |   -9.052 |    -6945.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     304* |       5 |     150 |       20 |      2 |    56 |    +0.0% |   -9.052 |    -6945.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     310* |       5 |     152 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     311* |       5 |     152 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     313* |       5 |     152 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     315* |       5 |     152 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     320* |       5 |     155 |       21 |      2 |    59 |    +0.0% |   -9.053 |    -6942.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     320* |       5 |     154 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     326* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     328* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     330* |       5 |     158 |       21 |      2 |    58 |    +0.0% |   -9.053 |    -6942.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     330* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     332* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     334* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     336* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     338* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     340* |       5 |     158 |       21 |      2 |    58 |    +0.0% |   -9.053 |    -6942.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     340* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     342* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     344* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     346* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     348* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     350* |       5 |     158 |       21 |      2 |    58 |    +0.0% |   -9.053 |    -6942.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     350* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     352* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     354* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     356* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     358* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     360* |       5 |     158 |       21 |      2 |    58 |    +0.0% |   -9.053 |    -6942.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     360* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     362* |       5 |     157 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6942.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     370* |       5 |     164 |       21 |      2 |    58 |    +0.0% |   -9.052 |    -6936.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     380* |       5 |     172 |       21 |      2 |    60 |    +0.0% |   -9.052 |    -6928.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     390* |       5 |     179 |       21 |      2 |    63 |    +0.0% |   -9.052 |    -6925.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     400* |       5 |     187 |       21 |      2 |    65 |    +0.0% |   -9.052 |    -6923.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     410* |       5 |     196 |       21 |      2 |    66 |    +0.0% |   -9.052 |    -6919.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     420* |       5 |     201 |       24 |      2 |    69 |    +0.1% |   -9.052 |    -6922.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     430* |       5 |     204 |       24 |      2 |    76 |    +0.1% |   -9.052 |    -6923.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     440* |       5 |     208 |       24 |      2 |    82 |    +0.1% |   -9.052 |    -6923.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     450* |       5 |     213 |       25 |      2 |    86 |    +0.1% |   -9.052 |    -6922.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     460* |       5 |     218 |       26 |      2 |    90 |    +0.1% |   -9.052 |    -6921.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     468* |       5 |     201 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6918.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     470* |       5 |     202 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6918.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     480* |       5 |     209 |       25 |      2 |    69 |    +0.1% |   -9.052 |    -6921.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     490* |       5 |     216 |       27 |      2 |    70 |    +0.1% |   -9.052 |    -6922.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     500* |       5 |     223 |       30 |      2 |    70 |    +0.1% |   -9.052 |    -6922.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     510* |       5 |     229 |       31 |      2 |    73 |    +0.1% |   -9.052 |    -6920.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     520* |       5 |     232 |       31 |      2 |    80 |    +0.1% |   -9.052 |    -6922.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     522* |       5 |     204 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6918.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     530* |       5 |     207 |       27 |      2 |    68 |    +0.1% |   -9.052 |    -6924.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     540* |       5 |     216 |       28 |      2 |    68 |    +0.1% |   -9.052 |    -6922.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     550* |       5 |     225 |       29 |      2 |    68 |    +0.1% |   -9.052 |    -6920.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     560* |       5 |     230 |       29 |      2 |    73 |    +0.1% |   -9.052 |    -6922.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     570* |       5 |     235 |       31 |      2 |    76 |    +0.1% |   -9.052 |    -6925.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     574* |       5 |     205 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6917.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     580* |       5 |     208 |       24 |      2 |    69 |    +0.1% |   -9.052 |    -6921.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     590* |       5 |     215 |       27 |      2 |    69 |    +0.1% |   -9.052 |    -6923.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     600* |       5 |     222 |       29 |      2 |    70 |    +0.1% |   -9.052 |    -6922.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     610* |       5 |     231 |       30 |      2 |    70 |    +0.1% |   -9.052 |    -6921.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     620* |       5 |     238 |       33 |      2 |    71 |    +0.1% |   -9.052 |    -6920.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     627* |       5 |     207 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6917.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     630* |       5 |     208 |       24 |      2 |    68 |    +0.1% |   -9.052 |    -6921.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     640* |       5 |     215 |       27 |      2 |    68 |    +0.1% |   -9.052 |    -6923.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     650* |       5 |     222 |       29 |      2 |    69 |    +0.1% |   -9.052 |    -6922.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     660* |       5 |     231 |       30 |      2 |    69 |    +0.1% |   -9.052 |    -6920.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     670* |       5 |     240 |       31 |      2 |    69 |    +0.1% |   -9.052 |    -6920.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     678* |       5 |     207 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6917.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     680* |       5 |     207 |       24 |      2 |    68 |    +0.1% |   -9.052 |    -6923.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     690* |       5 |     214 |       27 |      2 |    68 |    +0.1% |   -9.052 |    -6923.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     700* |       5 |     222 |       29 |      2 |    68 |    +0.1% |   -9.052 |    -6921.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     710* |       5 |     232 |       29 |      2 |    68 |    +0.1% |   -9.052 |    -6920.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     720* |       5 |     240 |       32 |      2 |    68 |    +0.1% |   -9.052 |    -6922.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     729* |       5 |     207 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6917.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     730* |       5 |     207 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6917.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     740* |       5 |     214 |       26 |      2 |    68 |    +0.1% |   -9.052 |    -6923.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     750* |       5 |     222 |       28 |      2 |    68 |    +0.1% |   -9.052 |    -6921.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     760* |       5 |     232 |       28 |      2 |    68 |    +0.1% |   -9.052 |    -6920.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     770* |       5 |     240 |       31 |      2 |    68 |    +0.1% |   -9.052 |    -6922.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     780* |       5 |     247 |       32 |      2 |    70 |    +0.1% |   -9.052 |    -6921.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     780* |       5 |     207 |       22 |      2 |    68 |    +0.1% |   -9.052 |    -6917.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     790* |       5 |     213 |       23 |      2 |    70 |    +0.1% |   -9.052 |    -6858.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     800* |       5 |     222 |       24 |      2 |    70 |    +0.1% |   -9.052 |    -6724.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     810* |       5 |     227 |       26 |      2 |    73 |    +0.1% |   -9.052 |    -6690.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     820* |       5 |     236 |       26 |      2 |    74 |    +0.1% |   -9.052 |    -6644.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     830* |       5 |     242 |       28 |      2 |    76 |    +0.1% |   -9.052 |    -6510.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     840* |       5 |     250 |       28 |      2 |    78 |    +0.1% |   -9.052 |    -6477.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     850* |       6 |     253 |       30 |      2 |    82 |    +0.1% |   -9.052 |    -6486.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     860* |       6 |     258 |       31 |      2 |    86 |    +0.1% |   -9.052 |    -6465.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     870* |       6 |     263 |       37 |      2 |    88 |    +0.1% |   -9.052 |    -6511.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     880* |       6 |     266 |       38 |      2 |    94 |    +0.1% |   -9.052 |    -6432.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     890* |       6 |     271 |       39 |      2 |    98 |    +0.1% |   -9.052 |    -6472.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     900* |       6 |     277 |       41 |      2 |   100 |    +0.1% |   -9.052 |    -6485.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     910* |       6 |     281 |       43 |      2 |   104 |    +0.1% |   -9.052 |    -6506.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     920* |       6 |     287 |       43 |      2 |   108 |    +0.1% |   -9.052 |    -6533.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     930* |       6 |     292 |       47 |      2 |   109 |    +0.1% |   -9.052 |    -6555.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     940* |       6 |     296 |       50 |      2 |   112 |    +0.1% |   -9.052 |    -6583.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     945* |       6 |     276 |       39 |      2 |    98 |    +0.1% |   -9.052 |    -6455.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     950* |       6 |     280 |       39 |      2 |    98 |    +0.1% |   -9.052 |    -6099.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     960* |       6 |     288 |       40 |      2 |    99 |    +0.1% |   -9.052 |    -6070.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     970* |       6 |     295 |       40 |      3 |   101 |    +0.1% |   -9.052 |    -6055.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     980* |       6 |     303 |       42 |      3 |   101 |    +0.1% |   -9.052 |    -5983.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+     990* |       6 |     313 |       42 |      3 |   101 |    +0.1% |   -9.052 |    -5931.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1000* |       6 |     321 |       43 |      3 |   102 |    +0.1% |   -9.052 |    -5925.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1010* |       6 |     327 |       43 |      3 |   106 |    +0.1% |   -9.052 |    -5954.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1020* |       6 |     335 |       44 |      3 |   107 |    +0.1% |   -9.052 |    -5911.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1030* |       6 |     343 |       45 |      3 |   108 |    +0.1% |   -9.052 |    -5890.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1040* |       6 |     352 |       45 |      3 |   109 |    +0.1% |   -9.052 |    -5848.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1050* |       6 |     358 |       46 |      4 |   111 |    +0.1% |   -9.052 |    -5838.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1060* |       6 |     368 |       46 |      4 |   111 |    +0.1% |   -9.052 |    -5814.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1070* |       6 |     374 |       51 |      5 |   112 |    +0.1% |   -9.052 |    -5846.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1080* |       6 |     382 |       54 |      5 |   113 |    +0.1% |   -9.052 |    -5832.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1090* |       6 |     390 |       59 |      5 |   114 |    +0.1% |   -9.052 |    -5813.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1100* |       7 |     395 |       61 |      5 |   116 |    +0.1% |   -9.052 |    -5801.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1110* |       7 |     404 |       61 |      5 |   117 |    +0.1% |   -9.052 |    -5789.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1120* |       7 |     412 |       63 |      6 |   117 |    +0.1% |   -9.052 |    -5773.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1130* |       7 |     419 |       66 |      6 |   118 |    +0.1% |   -9.052 |    -5798.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1140* |       7 |     425 |       73 |      6 |   120 |    +0.1% |   -9.052 |    -5788.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1150* |       7 |     434 |       75 |      6 |   120 |    +0.1% |   -9.052 |    -5760.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1160* |       7 |     441 |       80 |      6 |   121 |    +0.1% |   -9.052 |    -5747.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1170* |       7 |     450 |       80 |      6 |   122 |    +0.1% |   -9.052 |    -5738.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1180* |       7 |     455 |       82 |      6 |   125 |    +0.1% |   -9.052 |    -5789.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1190* |       7 |     460 |       84 |      6 |   128 |    +0.1% |   -9.052 |    -5747.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1200* |       7 |     469 |       84 |      6 |   129 |    +0.1% |   -9.052 |    -5733.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1210* |       7 |     479 |       84 |      6 |   129 |    +0.1% |   -9.052 |    -5706.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1220* |       7 |     487 |       84 |      6 |   131 |    +0.1% |   -9.052 |    -5706.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1230* |       7 |     491 |       86 |      6 |   135 |    +0.1% |   -9.052 |    -5684.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1240* |       7 |     501 |       86 |      6 |   135 |    +0.1% |   -9.052 |    -5672.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1250* |       8 |     508 |       87 |      6 |   136 |    +0.1% |   -9.052 |    -5663.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1260* |       8 |     516 |       88 |      6 |   137 |    +0.1% |   -9.052 |    -5644.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1270* |       8 |     523 |       90 |      6 |   139 |    +0.1% |   -9.052 |    -5621.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1280* |       8 |     530 |       91 |      6 |   141 |    +0.1% |   -9.052 |    -5620.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1290* |       8 |     532 |       93 |      6 |   147 |    +0.1% |   -9.052 |    -5621.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1300* |       8 |     537 |       97 |      6 |   149 |    +0.1% |   -9.052 |    -5628.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1310* |       8 |     541 |       98 |      6 |   154 |    +0.1% |   -9.052 |    -5615.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1320* |       8 |     547 |       99 |      6 |   157 |    +0.1% |   -9.052 |    -5593.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1330* |       8 |     552 |      100 |      6 |   161 |    +0.1% |   -9.052 |    -5644.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1340* |       8 |     557 |      101 |      6 |   165 |    +0.1% |   -9.052 |    -5636.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1350* |       8 |     565 |      102 |      6 |   166 |    +0.1% |   -9.052 |    -5700.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1360* |       8 |     573 |      104 |      6 |   166 |    +0.2% |   -9.052 |    -5666.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1364* |       8 |     544 |       99 |      6 |   154 |    +0.1% |   -9.052 |    -5599.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1370* |       8 |     547 |      100 |      6 |   155 |    +0.1% |   -9.052 |    -5659.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1380* |       8 |     556 |      100 |      6 |   156 |    +0.1% |   -9.052 |    -5641.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1390* |       8 |     561 |      102 |      6 |   159 |    +0.1% |   -9.052 |    -5619.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1400* |       8 |     570 |      103 |      6 |   159 |    +0.2% |   -9.052 |    -5672.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1400* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1410* |       8 |     572 |      105 |      6 |   161 |    +0.2% |   -9.052 |    -5657.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1420* |       8 |     578 |      106 |      6 |   164 |    +0.2% |   -9.052 |    -5691.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1421* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1430* |       8 |     572 |      105 |      6 |   160 |    +0.2% |   -9.052 |    -5656.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1433* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1440* |       8 |     572 |      103 |      6 |   160 |    +0.2% |   -9.052 |    -5671.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1445* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1450* |       8 |     571 |      103 |      6 |   159 |    +0.2% |   -9.052 |    -5671.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1457* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1460* |       8 |     569 |      103 |      6 |   159 |    +0.2% |   -9.052 |    -5693.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1469* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1470* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1480* |       8 |     573 |      106 |      6 |   160 |    +0.2% |   -9.052 |    -5642.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1481* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1490* |       8 |     572 |      105 |      6 |   160 |    +0.2% |   -9.052 |    -5656.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1493* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1500* |       8 |     572 |      104 |      6 |   159 |    +0.2% |   -9.052 |    -5659.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1505* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1510* |       8 |     571 |      103 |      6 |   159 |    +0.2% |   -9.052 |    -5672.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1517* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1520* |       8 |     569 |      103 |      6 |   159 |    +0.2% |   -9.052 |    -5693.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1529* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1530* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1540* |       8 |     573 |      106 |      6 |   160 |    +0.2% |   -9.052 |    -5642.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1541* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1550* |       8 |     572 |      105 |      6 |   160 |    +0.2% |   -9.052 |    -5656.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1553* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1560* |       8 |     572 |      104 |      6 |   159 |    +0.2% |   -9.052 |    -5659.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1565* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1570* |       8 |     571 |      103 |      6 |   159 |    +0.2% |   -9.052 |    -5671.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1577* |       8 |     568 |      102 |      6 |   159 |    +0.2% |   -9.052 |    -5585.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1580* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1590* |       8 |     574 |      106 |      7 |   160 |    +0.2% |   -9.052 |    -5642.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1591* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1600* |       8 |     573 |      105 |      7 |   160 |    +0.2% |   -9.052 |    -5656.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1603* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1610* |       8 |     573 |      104 |      7 |   159 |    +0.2% |   -9.052 |    -5658.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1615* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1620* |       8 |     572 |      103 |      7 |   159 |    +0.2% |   -9.052 |    -5671.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1627* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1630* |       8 |     570 |      103 |      7 |   159 |    +0.2% |   -9.052 |    -5693.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1639* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1640* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1650* |       8 |     574 |      106 |      7 |   160 |    +0.2% |   -9.052 |    -5642.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1651* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1660* |       8 |     573 |      105 |      7 |   160 |    +0.2% |   -9.052 |    -5656.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1663* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1670* |       8 |     573 |      104 |      7 |   159 |    +0.2% |   -9.052 |    -5658.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1675* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1680* |       8 |     572 |      103 |      7 |   159 |    +0.2% |   -9.052 |    -5671.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1687* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1690* |       8 |     570 |      103 |      7 |   159 |    +0.2% |   -9.052 |    -5693.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1699* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1700* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1710* |       8 |     574 |      106 |      7 |   160 |    +0.2% |   -9.052 |    -5642.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1711* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1720* |       8 |     573 |      105 |      7 |   160 |    +0.2% |   -9.052 |    -5656.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1723* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1730* |       8 |     573 |      104 |      7 |   159 |    +0.2% |   -9.052 |    -5658.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1735* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1740* |       8 |     572 |      103 |      7 |   159 |    +0.2% |   -9.052 |    -5671.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1747* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1750* |       8 |     570 |      103 |      7 |   159 |    +0.2% |   -9.052 |    -5693.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1759* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1760* |       8 |     569 |      102 |      7 |   159 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1770* |       8 |     576 |      103 |      7 |   161 |    +0.2% |   -9.052 |    -5582.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1780* |       8 |     582 |      106 |      7 |   162 |    +0.2% |   -9.052 |    -5589.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1790* |       8 |     588 |      110 |      7 |   162 |    +0.2% |   -9.052 |    -5565.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1800* |       8 |     593 |      113 |      7 |   164 |    +0.2% |   -9.052 |    -5549.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1810* |       8 |     600 |      114 |      7 |   166 |    +0.2% |   -9.052 |    -5549.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1820* |       8 |     604 |      117 |      8 |   168 |    +0.2% |   -9.052 |    -5530.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1824* |       8 |     579 |      103 |      7 |   162 |    +0.2% |   -9.052 |    -5582.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1830* |       8 |     583 |      105 |      7 |   162 |    +0.2% |   -9.052 |    -5585.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1840* |       8 |     590 |      108 |      7 |   162 |    +0.2% |   -9.052 |    -5587.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1850* |       8 |     598 |      110 |      7 |   162 |    +0.2% |   -9.052 |    -5585.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1860* |       8 |     608 |      110 |      7 |   162 |    +0.2% |   -9.052 |    -5584.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1870* |       8 |     615 |      113 |      7 |   163 |    +0.2% |   -9.052 |    -5586.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1880* |       8 |     620 |      115 |      7 |   166 |    +0.2% |   -9.052 |    -5585.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1881* |       8 |     614 |      112 |      7 |   162 |    +0.2% |   -9.052 |    -5583.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1890* |       8 |     618 |      113 |      7 |   165 |    +0.2% |   -9.052 |    -5535.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1900* |       8 |     626 |      113 |      7 |   167 |    +0.2% |   -9.052 |    -5504.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1910* |       8 |     631 |      117 |      7 |   168 |    +0.2% |   -9.052 |    -5503.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1920* |       8 |     638 |      118 |      7 |   170 |    +0.2% |   -9.052 |    -5513.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1930* |       8 |     644 |      121 |      7 |   171 |    +0.2% |   -9.052 |    -5493.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1940* |       8 |     650 |      121 |      7 |   175 |    +0.2% |   -9.052 |    -5478.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1944* |       9 |     652 |      121 |      7 |   175 |    +0.2% |   -9.052 |    -5436.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1947* |       9 |     653 |      121 |      7 |   175 |    +0.2% |   -9.052 |    -5436.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1950* |       9 |     653 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1953* |       9 |     655 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1956* |       9 |     656 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1959* |       9 |     657 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1960* |       9 |     657 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1962* |       9 |     658 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1965* |       9 |     659 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1968* |       9 |     660 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1970* |       9 |     661 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1971* |       9 |     661 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1974* |       9 |     662 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1977* |       9 |     663 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1980* |       9 |     664 |      121 |      9 |   176 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1980* |       9 |     664 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1983* |       9 |     665 |      121 |      9 |   175 |    +0.2% |   -9.052 |    -5437.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1988* |       9 |     666 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1990* |       9 |     667 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1991* |       9 |     667 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1994* |       9 |     668 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    1998* |       9 |     670 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2000* |       9 |     671 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2001* |       9 |     671 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2004* |       9 |     672 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2007* |       9 |     673 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2010* |       9 |     674 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2010* |       9 |     674 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2013* |       9 |     675 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2016* |       9 |     676 |      122 |     10 |   175 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2019* |       9 |     677 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2020* |       9 |     677 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2022* |       9 |     678 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2025* |       9 |     679 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2028* |       9 |     680 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2030* |       9 |     681 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2031* |       9 |     681 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2034* |       9 |     682 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2037* |       9 |     683 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2040* |       9 |     684 |      122 |     10 |   177 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2040* |       9 |     684 |      122 |     10 |   176 |    +0.2% |   -9.052 |    -5437.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2050* |       9 |     692 |      122 |     10 |   177 |    +0.2% |   -9.052 |    -5440.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2060* |       9 |     694 |      126 |     10 |   181 |    +0.2% |   -9.052 |    -5438.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2070* |       9 |     694 |      136 |     10 |   181 |    +0.2% |   -9.052 |    -5438.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2080* |      10 |     697 |      142 |     10 |   181 |    +0.2% |   -9.052 |    -5398.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2090* |      11 |     703 |      147 |     10 |   182 |    +0.2% |   -9.052 |    -5391.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2097* |      11 |     708 |      147 |     10 |   184 |    +0.2% |   -9.052 |    -5378.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2100* |      11 |     710 |      147 |     10 |   184 |    +0.2% |   -9.052 |    -5378.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2110* |      11 |     717 |      147 |     10 |   187 |    +0.2% |   -9.052 |    -5378.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2120* |      11 |     722 |      149 |     10 |   190 |    +0.2% |   -9.052 |    -5381.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2130* |      11 |     729 |      151 |     10 |   191 |    +0.2% |   -9.052 |    -5380.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2140* |      11 |     734 |      154 |     10 |   193 |    +0.2% |   -9.052 |    -5380.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2140* |      11 |     720 |      148 |     10 |   188 |    +0.2% |   -9.052 |    -5378.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2150* |      11 |     724 |      150 |     10 |   191 |    +0.2% |   -9.052 |    -5381.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2160* |      11 |     732 |      152 |     10 |   191 |    +0.2% |   -9.052 |    -5380.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2164* |      11 |     722 |      148 |     10 |   190 |    +0.2% |   -9.052 |    -5378.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2170* |      11 |     725 |      148 |     10 |   192 |    +0.2% |   -9.052 |    -5372.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2180* |      11 |     728 |      148 |     10 |   199 |    +0.2% |   -9.052 |    -5370.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2190* |      12 |     733 |      148 |     10 |   203 |    +0.2% |   -9.052 |    -5369.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2190* |      12 |     730 |      148 |     10 |   199 |    +0.2% |   -9.052 |    -5370.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2200* |      12 |     734 |      151 |     12 |   200 |    +0.2% |   -9.052 |    -5366.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2210* |      14 |     740 |      151 |     12 |   202 |    +0.2% |   -9.052 |    -5360.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2214* |      14 |     741 |      151 |     12 |   202 |    +0.2% |   -9.052 |    -5359.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2219* |      14 |     743 |      151 |     12 |   203 |    +0.2% |   -9.052 |    -5359.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2220* |      14 |     743 |      151 |     12 |   203 |    +0.2% |   -9.052 |    -5359.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2224* |      14 |     745 |      151 |     12 |   204 |    +0.2% |   -9.052 |    -5359.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2229* |      14 |     747 |      151 |     12 |   205 |    +0.2% |   -9.052 |    -5359.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2230* |      14 |     747 |      151 |     12 |   205 |    +0.2% |   -9.052 |    -5359.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2234* |      14 |     749 |      151 |     12 |   206 |    +0.2% |   -9.052 |    -5359.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2239* |      14 |     751 |      151 |     12 |   207 |    +0.2% |   -9.052 |    -5359.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2240* |      14 |     751 |      151 |     12 |   207 |    +0.2% |   -9.052 |    -5359.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2244* |      14 |     753 |      151 |     12 |   207 |    +0.2% |   -9.052 |    -5359.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2249* |      14 |     755 |      151 |     12 |   208 |    +0.2% |   -9.052 |    -5359.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2250* |      14 |     755 |      151 |     12 |   208 |    +0.2% |   -9.052 |    -5359.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2257* |      14 |     760 |      151 |     12 |   209 |    +0.2% |   -9.052 |    -5358.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2260* |      14 |     762 |      151 |     12 |   209 |    +0.2% |   -9.052 |    -5358.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2262* |      14 |     762 |      151 |     12 |   210 |    +0.2% |   -9.052 |    -5358.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2267* |      14 |     764 |      151 |     12 |   211 |    +0.2% |   -9.052 |    -5358.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2270* |      14 |     765 |      151 |     12 |   212 |    +0.2% |   -9.052 |    -5358.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2271* |      14 |     765 |      151 |     12 |   212 |    +0.2% |   -9.052 |    -5358.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2275* |      14 |     766 |      151 |     12 |   213 |    +0.2% |   -9.052 |    -5358.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2279* |      14 |     767 |      151 |     12 |   214 |    +0.2% |   -9.052 |    -5358.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2280* |      14 |     767 |      151 |     12 |   214 |    +0.2% |   -9.052 |    -5358.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2283* |      14 |     768 |      151 |     12 |   215 |    +0.2% |   -9.052 |    -5358.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2287* |      14 |     769 |      151 |     12 |   216 |    +0.2% |   -9.052 |    -5358.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2290* |      14 |     771 |      151 |     12 |   216 |    +0.2% |   -9.052 |    -5357.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2295* |      14 |     773 |      151 |     13 |   217 |    +0.2% |   -9.052 |    -5357.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2299* |      14 |     774 |      151 |     13 |   218 |    +0.2% |   -9.052 |    -5357.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2300* |      14 |     774 |      151 |     13 |   218 |    +0.2% |   -9.052 |    -5357.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2303* |      14 |     775 |      151 |     13 |   219 |    +0.2% |   -9.052 |    -5357.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2307* |      14 |     776 |      151 |     13 |   220 |    +0.2% |   -9.052 |    -5357.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2310* |      14 |     777 |      151 |     13 |   221 |    +0.2% |   -9.052 |    -5357.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2311* |      14 |     777 |      151 |     13 |   221 |    +0.2% |   -9.052 |    -5357.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2315* |      14 |     778 |      151 |     13 |   222 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2319* |      14 |     779 |      151 |     13 |   223 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2320* |      14 |     779 |      151 |     13 |   223 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2323* |      14 |     780 |      151 |     13 |   224 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2327* |      14 |     781 |      151 |     13 |   225 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2330* |      14 |     782 |      151 |     13 |   226 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2331* |      14 |     782 |      151 |     13 |   226 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2335* |      14 |     783 |      151 |     13 |   227 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2339* |      14 |     784 |      151 |     13 |   228 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2340* |      14 |     784 |      151 |     13 |   228 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2343* |      14 |     785 |      151 |     13 |   229 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2347* |      14 |     786 |      151 |     13 |   230 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2350* |      14 |     787 |      151 |     13 |   231 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2351* |      14 |     787 |      151 |     13 |   231 |    +0.2% |   -9.052 |    -5357.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2360* |      14 |     792 |      153 |     14 |   231 |    +0.2% |   -9.052 |    -5360.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2370* |      14 |     796 |      159 |     14 |   232 |    +0.2% |   -9.052 |    -5334.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2379* |      14 |     798 |      159 |     15 |   233 |    +0.2% |   -9.052 |    -5328.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2380* |      14 |     798 |      159 |     15 |   233 |    +0.2% |   -9.052 |    -5328.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2390* |      14 |     806 |      160 |     16 |   233 |    +0.2% |   -9.052 |    -5312.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2400* |      14 |     811 |      163 |     17 |   235 |    +0.2% |   -9.052 |    -5320.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2403* |      14 |     807 |      162 |     17 |   233 |    +0.2% |   -9.052 |    -5311.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2410* |      14 |     811 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5320.3 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2415* |      14 |     809 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5311.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2420* |      14 |     812 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5320.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2425* |      14 |     810 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5311.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2430* |      14 |     813 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5320.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2435* |      14 |     811 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5311.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2440* |      14 |     814 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5320.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2445* |      14 |     812 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5311.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2450* |      14 |     815 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5320.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2455* |      14 |     813 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5310.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2460* |      14 |     815 |      163 |     18 |   234 |    +0.2% |   -9.052 |    -5320.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2463* |      14 |     813 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5310.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2470* |      14 |     817 |      163 |     18 |   234 |    +0.2% |   -9.052 |    -5319.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2473* |      14 |     814 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5310.9 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2480* |      14 |     818 |      163 |     18 |   234 |    +0.2% |   -9.052 |    -5319.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2483* |      14 |     815 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5310.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2490* |      14 |     819 |      163 |     18 |   234 |    +0.2% |   -9.052 |    -5319.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2493* |      14 |     816 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5310.8 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2500* |      14 |     820 |      163 |     18 |   234 |    +0.2% |   -9.052 |    -5319.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2500* |      14 |     817 |      162 |     18 |   233 |    +0.2% |   -9.052 |    -5310.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2510* |      14 |     823 |      164 |     18 |   234 |    +0.2% |   -9.052 |    -5331.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2510* |      14 |     822 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5319.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2516* |      14 |     823 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5319.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2520* |      14 |     825 |      164 |     18 |   233 |    +0.2% |   -9.052 |    -5331.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2522* |      14 |     824 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5319.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2528* |      14 |     825 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5319.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2530* |      14 |     826 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5319.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2534* |      14 |     826 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5319.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2540* |      14 |     829 |      164 |     18 |   234 |    +0.2% |   -9.052 |    -5331.5 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2540* |      14 |     827 |      163 |     18 |   233 |    +0.2% |   -9.052 |    -5319.0 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2550* |      14 |     835 |      163 |     18 |   234 |    +0.2% |   -9.052 |    -5317.7 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2560* |      15 |     841 |      164 |     18 |   236 |    +0.2% |   -9.052 |    -5316.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2570* |      15 |     846 |      168 |     20 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2580* |      15 |     849 |      176 |     20 |   237 |    +0.3% |   -9.052 |    -5319.2 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2590* |      17 |     855 |      178 |     20 |   237 |    +0.3% |   -9.052 |    -5325.4 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2600* |      17 |     861 |      182 |     20 |   237 |    +0.3% |   -9.052 |    -5346.1 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2600* |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2600* |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1681 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2600+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2601+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2602+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2603+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2604+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2605+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2606+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2607+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2608+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2609+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2610+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2610+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2611+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2612+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2613+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2614+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2615+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2616+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2617+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2618+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2619+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2620+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2620+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2621+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2622+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2623+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2624+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2625+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2626+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2627+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2628+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2629+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2630+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2630+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2631+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2632+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2633+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2634+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2635+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2636+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2637+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2638+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2639+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2640+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2640+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2641+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2642+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2643+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2644+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2645+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2646+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2647+ |      15 |     844 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2649+ |      15 |     845 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2650+ |      15 |     845 |      165 |     19 |   237 |    +0.2% |   -9.052 |    -5316.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2652+ |      15 |     846 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5316.5 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2655+ |      15 |     848 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5316.5 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2656+ |      15 |     848 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5316.5 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2658+ |      15 |     849 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5316.4 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2660+ |      15 |     850 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5316.4 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2660+ |      15 |     850 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5316.4 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2670+ |      15 |     859 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5310.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2670+ |      15 |     860 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5310.4 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2671+ |      15 |     860 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5310.4 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2673+ |      15 |     861 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5309.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2677+ |      15 |     864 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5308.1 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2680+ |      15 |     866 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5307.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2681+ |      15 |     867 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5306.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2682+ |      15 |     867 |      165 |     19 |   238 |    +0.2% |   -9.052 |    -5306.6 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2687+ |      15 |     870 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.9 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2689+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2690+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2690+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2691+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2692+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2693+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2694+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2695+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2696+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2697+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2698+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2699+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2700+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2701+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2702+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2703+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2704+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2705+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2706+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2707+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2708+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2709+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2710+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2710+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2711+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2712+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2713+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2714+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2715+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2716+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2717+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2718+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2719+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2720+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2720+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2721+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2722+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2723+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2724+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2725+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2726+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2727+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2728+ |      15 |     871 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2730+ |      15 |     872 |      165 |     19 |   239 |    +0.2% |   -9.052 |    -5304.5 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2733+ |      15 |     873 |      165 |     19 |   241 |    +0.2% |   -9.052 |    -5293.5 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2736+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2737+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2738+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2739+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2740+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2740+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2741+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2742+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2743+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2744+ |      15 |     873 |      165 |     19 |   243 |    +0.2% |   -9.052 |    -5292.8 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2747+ |      15 |     874 |      165 |     19 |   244 |    +0.2% |   -9.052 |    -5291.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2750+ |      15 |     876 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2751+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2752+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2753+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2754+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2755+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2756+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2757+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2758+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2759+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2760+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2760+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2761+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2762+ |      15 |     877 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2764+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2765+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2766+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2767+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2768+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2769+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2770+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2770+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2771+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2772+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2773+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2774+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2775+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2776+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2777+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2778+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2779+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2780+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2780+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2781+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2782+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2783+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2784+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2785+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2786+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2787+ |      15 |     878 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.7 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2790+ |      15 |     880 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2791+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2792+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2793+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2794+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2795+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2796+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2797+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2798+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2799+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    2800+ |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+    final |      15 |     881 |      165 |     19 |   244 |    +0.3% |   -9.052 |    -5290.3 |   1561 | npu.cmd.u_engine.output_w\[0\]$_SDFFE_PN0P_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0059] Removed 15 buffers.
+[INFO RSZ-0040] Inserted 165 buffers.
+[INFO RSZ-0051] Resized 881 instances: 881 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 244 instances.
+[INFO RSZ-0049] Cloned 19 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 63.97s
+[INFO RSZ-0046] Found 1937 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -7.627 | -2597.406 | memory.g_bank[0].u_mem/rstb
+       10 |      11 |      40 |            0 |    +0.0% |  -6.460 | -451.039 | memory.g_bank[9].u_mem/rstb
+       20 |      13 |      45 |            0 |    +0.0% |  -5.579 | -448.971 | memory.g_bank[9].u_mem/rstb
+       30 |      13 |      45 |            0 |    +0.0% |  -5.579 | -448.971 | memory.g_bank[9].u_mem/rstb
+       40 |      13 |      53 |            0 |    +0.0% |  -5.579 | -444.549 | memory.g_bank[9].u_mem/rstb
+       50 |      13 |      59 |            0 |    +0.0% |  -5.579 | -441.209 | memory.g_bank[9].u_mem/rstb
+       60 |      13 |      59 |            0 |    +0.0% |  -5.579 | -441.209 | memory.g_bank[9].u_mem/rstb
+       70 |      13 |      59 |            0 |    +0.0% |  -5.579 | -441.209 | memory.g_bank[9].u_mem/rstb
+       80 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+       90 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      100 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      110 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      120 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      130 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      140 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      150 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      160 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      170 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      180 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      190 |      15 |      67 |            0 |    +0.0% |  -5.579 | -332.965 | memory.g_bank[9].u_mem/rstb
+      200 |      18 |      74 |            0 |    +0.0% |  -5.579 | -209.434 | memory.g_bank[9].u_mem/rstb
+      210 |      18 |      74 |            0 |    +0.0% |  -5.579 | -209.434 | memory.g_bank[9].u_mem/rstb
+      220 |      18 |      74 |            0 |    +0.0% |  -5.579 | -209.434 | memory.g_bank[9].u_mem/rstb
+      230 |      18 |      74 |            0 |    +0.0% |  -5.579 | -209.434 | memory.g_bank[9].u_mem/rstb
+      240 |      18 |      74 |            0 |    +0.0% |  -5.579 | -209.434 | memory.g_bank[9].u_mem/rstb
+      250 |      18 |      74 |            0 |    +0.0% |  -5.579 | -209.434 | memory.g_bank[9].u_mem/rstb
+      260 |      18 |      74 |            0 |    +0.0% |  -5.579 | -209.434 | memory.g_bank[9].u_mem/rstb
+      270 |      18 |      76 |            0 |    +0.0% |  -5.579 | -208.366 | memory.g_bank[9].u_mem/rstb
+      280 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      290 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      300 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      310 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      320 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      330 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      340 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      350 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      360 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      370 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      380 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      390 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      400 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      410 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      420 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      430 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      440 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      450 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      460 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      470 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      480 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      490 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      500 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      510 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      520 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      530 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      540 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      550 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      560 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      570 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      580 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      590 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      600 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      610 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      620 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      630 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      640 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      650 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      660 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      670 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      680 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      690 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      700 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      710 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      720 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      730 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      740 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      750 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      760 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      770 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      780 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      790 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      800 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      810 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      820 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      830 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      840 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      850 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      860 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      870 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      880 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      890 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      900 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      910 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      920 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      930 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      940 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      950 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      960 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      970 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      980 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+      990 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1000 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1010 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1020 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1030 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1040 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1050 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1060 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1070 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1080 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1090 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1100 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1110 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1120 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1130 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1140 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1150 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1160 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1170 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1180 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1190 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1200 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1210 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1220 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1230 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1240 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1250 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1260 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1270 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1280 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1290 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1300 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1310 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1320 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1330 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1340 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1350 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1360 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1370 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1380 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1390 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1400 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1410 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1420 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1430 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1440 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1450 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1460 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1470 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1480 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1490 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1500 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1510 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1520 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1530 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1540 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1550 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1560 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1570 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1580 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1590 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1600 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1610 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1620 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1630 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1640 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1650 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1660 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1670 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1680 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1690 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1700 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1710 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1720 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1730 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1740 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1750 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1760 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1770 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1780 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1790 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1800 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1810 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1820 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1830 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1840 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1850 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1860 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1870 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1880 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1890 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1900 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1910 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1920 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1930 |      18 |      78 |            0 |    +0.0% |  -5.579 | -207.305 | memory.g_bank[9].u_mem/rstb
+     1940 |      20 |      89 |            0 |    +0.1% |  -3.587 | -202.021 | memory.g_bank[9].u_mem/rstb
+     1950 |      20 |      95 |            0 |    +0.1% |  -3.587 | -196.481 | memory.g_bank[9].u_mem/rstb
+     1960 |      20 |      95 |            0 |    +0.1% |  -3.587 | -196.481 | memory.g_bank[9].u_mem/rstb
+     1970 |      20 |      95 |            0 |    +0.1% |  -3.587 | -196.481 | memory.g_bank[9].u_mem/rstb
+     1980 |      20 |      95 |            0 |    +0.1% |  -3.587 | -196.481 | memory.g_bank[9].u_mem/rstb
+     1990 |      20 |      95 |            0 |    +0.1% |  -3.587 | -196.481 | memory.g_bank[9].u_mem/rstb
+     2000 |      21 |     124 |            0 |    +0.1% |  -3.587 | -214.875 | memory.g_bank[9].u_mem/rstb
+     2010 |      23 |     131 |            0 |    +0.1% |  -3.587 | -150.461 | memory.g_bank[9].u_mem/rstb
+     2020 |      23 |     131 |            0 |    +0.1% |  -3.587 | -150.461 | memory.g_bank[9].u_mem/rstb
+     2030 |      23 |     131 |            0 |    +0.1% |  -3.587 | -150.461 | memory.g_bank[9].u_mem/rstb
+     2040 |      23 |     133 |            0 |    +0.1% |  -3.587 | -149.407 | memory.g_bank[9].u_mem/rstb
+     2050 |      23 |     133 |            0 |    +0.1% |  -3.587 | -149.407 | memory.g_bank[9].u_mem/rstb
+     2060 |      23 |     140 |            0 |    +0.1% |  -3.029 | -145.820 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2070 |      23 |     140 |            0 |    +0.1% |  -3.029 | -145.820 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2080 |      23 |     140 |            0 |    +0.1% |  -3.029 | -145.820 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2090 |      23 |     140 |            0 |    +0.1% |  -3.029 | -145.820 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2100 |      23 |     140 |            0 |    +0.1% |  -3.029 | -145.820 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2110 |      24 |     149 |            0 |    +0.1% |  -3.029 | -132.738 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2120 |      24 |     149 |            0 |    +0.1% |  -3.029 | -132.738 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2130 |      24 |     149 |            0 |    +0.1% |  -3.029 | -132.738 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2140 |      25 |     156 |            0 |    +0.1% |  -3.029 | -129.449 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2150 |      25 |     160 |            0 |    +0.1% |  -3.029 | -125.397 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2160 |      25 |     160 |            0 |    +0.1% |  -3.029 | -125.397 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2170 |      25 |     160 |            0 |    +0.1% |  -3.029 | -125.397 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2180 |      25 |     160 |            0 |    +0.1% |  -3.029 | -125.397 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2190 |      25 |     161 |            0 |    +0.1% |  -3.029 | -124.270 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2200 |      25 |     162 |            0 |    +0.1% |  -3.029 | -124.180 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2210 |      25 |     163 |            0 |    +0.1% |  -3.029 | -124.107 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2220 |      25 |     163 |            0 |    +0.1% |  -3.029 | -124.107 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2230 |      26 |     172 |            0 |    +0.1% |  -3.029 | -246.990 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2240 |      26 |     172 |            0 |    +0.1% |  -3.029 | -246.990 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2250 |      26 |     172 |            0 |    +0.1% |  -3.029 | -246.990 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2260 |      28 |     178 |            0 |    +0.1% |  -3.029 | -180.678 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2270 |      28 |     178 |            0 |    +0.1% |  -3.029 | -180.678 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2280 |      28 |     178 |            0 |    +0.1% |  -3.029 | -180.678 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2290 |      28 |     180 |            0 |    +0.1% |  -3.029 | -147.926 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2300 |      28 |     180 |            0 |    +0.1% |  -3.029 | -147.926 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2310 |      28 |     180 |            0 |    +0.1% |  -3.029 | -147.926 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2320 |      28 |     180 |            0 |    +0.1% |  -3.029 | -147.926 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2330 |      28 |     180 |            0 |    +0.1% |  -3.029 | -147.926 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2340 |      28 |     185 |            0 |    +0.1% |  -3.029 | -84.590 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2350 |      28 |     193 |            0 |    +0.1% |  -3.029 | -75.610 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2360 |      28 |     194 |            0 |    +0.1% |  -3.029 | -74.915 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2370 |      28 |     196 |            0 |    +0.1% |  -3.029 | -74.576 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2380 |      28 |     198 |            0 |    +0.1% |  -3.029 | -73.996 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2390 |      28 |     201 |            0 |    +0.1% |  -3.029 | -73.245 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2400 |      28 |     203 |            0 |    +0.1% |  -3.029 | -72.103 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2410 |      28 |     205 |            0 |    +0.1% |  -3.029 | -70.560 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2420 |      28 |     207 |            0 |    +0.1% |  -3.029 | -69.978 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2430 |      28 |     212 |            0 |    +0.1% |  -3.029 | -64.802 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2440 |      28 |     213 |            0 |    +0.1% |  -3.029 | -64.707 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2450 |      28 |     213 |            0 |    +0.1% |  -3.029 | -64.707 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2460 |      28 |     213 |            0 |    +0.1% |  -3.029 | -64.707 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2470 |      28 |     213 |            0 |    +0.1% |  -3.029 | -64.707 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2480 |      28 |     214 |            0 |    +0.1% |  -3.029 | -64.613 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2490 |      28 |     214 |            0 |    +0.1% |  -3.029 | -64.613 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2500 |      28 |     215 |            0 |    +0.1% |  -3.029 | -64.571 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2510 |      28 |     215 |            0 |    +0.1% |  -3.029 | -64.571 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2520 |      28 |     216 |            0 |    +0.1% |  -3.029 | -64.277 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2530 |      28 |     218 |            0 |    +0.1% |  -3.029 | -64.087 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2540 |      28 |     218 |            0 |    +0.1% |  -3.029 | -64.087 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2550 |      28 |     218 |            0 |    +0.1% |  -3.029 | -64.087 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2560 |      28 |     218 |            0 |    +0.1% |  -3.029 | -64.087 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2570 |      28 |     219 |            0 |    +0.1% |  -3.029 | -62.782 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2580 |      28 |     220 |            0 |    +0.1% |  -3.029 | -62.644 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2590 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2600 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2610 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2620 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2630 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2640 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2650 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2660 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2670 |      28 |     221 |            0 |    +0.1% |  -3.029 | -62.563 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2680 |      28 |     222 |            0 |    +0.1% |  -3.029 | -62.470 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2690 |      28 |     222 |            0 |    +0.1% |  -3.029 | -62.470 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2700 |      28 |     222 |            0 |    +0.1% |  -3.029 | -62.470 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2710 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2720 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2730 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2740 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2750 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2760 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2770 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2780 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2790 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2800 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2810 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2820 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2830 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2840 |      28 |     223 |            0 |    +0.1% |  -3.029 | -62.433 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2850 |      28 |     224 |            0 |    +0.1% |  -3.029 | -62.396 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2860 |      28 |     224 |            0 |    +0.1% |  -3.029 | -62.396 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2870 |      28 |     225 |            0 |    +0.1% |  -3.029 | -62.375 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2880 |      29 |     226 |            0 |    +0.1% |  -2.759 | -62.997 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2890 |      29 |     229 |            0 |    +0.1% |  -2.759 | -62.443 | npu.partial_q[3]$_DFFE_PN0P_/RESET_B
+     2900 |      32 |     237 |            0 |    +0.1% |  -0.156 |  -5.665 | npu.multiplicand_q[12]$_DFFE_PN0P_/RESET_B
+     2910 |      32 |     237 |            0 |    +0.1% |  -0.156 |  -5.665 | npu.multiplicand_q[12]$_DFFE_PN0P_/RESET_B
+     2920 |      32 |     238 |            0 |    +0.1% |  -0.115 |  -2.261 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.req_addr_q[5]$_SDFF_PN0_/D
+     2930 |      32 |     241 |            0 |    +0.1% |  -0.099 |  -1.948 | npu.cmd.rsp_rdata[0]$_SDFFE_PN0P_/D
+     2940 |      32 |     241 |            0 |    +0.1% |  -0.099 |  -1.948 | npu.cmd.rsp_rdata[0]$_SDFFE_PN0P_/D
+     2950 |      32 |     242 |            0 |    +0.1% |  -0.076 |  -1.489 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.req_write_q$_DFF_P_/D
+     2960 |      32 |     248 |            0 |    +0.1% |  -0.046 |  -0.211 | npu.cmd.u_engine.u_post.u_gemm.u_scheduler.ctrl_pending_q$_SDFFE_PN0P_/D
+     2970 |      32 |     250 |            0 |    +0.1% |  -0.022 |  -0.022 | fabric.state_q[0]$_DFF_PN1_/D
+     2980 |      32 |     251 |            0 |    +0.1% |   0.001 |   0.000 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.req_addr_q[3]$_SDFF_PN0_/D
+     2990 |      32 |     251 |            0 |    +0.1% |   0.001 |   0.000 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.req_addr_q[3]$_SDFF_PN0_/D
+    final |      32 |     251 |            0 |    +0.1% |   0.001 |   0.000 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.req_addr_q[3]$_SDFF_PN0_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0132] Resized 32 instances.
+[INFO RSZ-0032] Inserted 251 hold buffers.
+[INFO RSZ-0506] Runtime: 4.55s
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 639326.92 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629483.54 um^2
+[INFO DPL-0009] Utilization: 70.3%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (2 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 84157 cells
+[INFO DPL-0393]   height 108 row(s): 13 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      11737 |      2087 |      9360
+        1 |      11851 |      2001 |      9622
+        2 |      13142 |      1896 |     11108
+        3 |      13049 |      1791 |     10931
+        4 |      12777 |      1754 |     10759
+        5 |      12449 |      1726 |     10431
+        6 |      12980 |      1777 |     10816
+        7 |      12712 |      1747 |     10600
+        8 |      12869 |      1803 |     10688
+        9 |      12667 |      1831 |     10521
+       10 |      12807 |      1871 |     10471
+       20 |      11577 |      1986 |      9406
+       30 |      11104 |      1898 |      9048
+       40 |      10416 |      1853 |      8450
+       50 |       9600 |      1833 |      7689
+       60 |       9131 |      1753 |      7360
+       70 |       8836 |      1821 |      6991
+       80 |       8130 |      1804 |      6278
+       90 |       7877 |      1706 |      6169
+      100 |       7166 |      1641 |      5514
+      110 |       7196 |      1630 |      5566
+      120 |       6939 |      1574 |      5347
+      130 |       6448 |      1554 |      4894
+      140 |       6192 |      1505 |      4678
+      150 |       5954 |      1457 |      4495
+      160 |       5657 |      1415 |      4242
+      170 |       5324 |      1350 |      3971
+      180 |       5401 |      1366 |      4035
+      190 |       5424 |      1339 |      4085
+      200 |       5510 |      1346 |      4164
+      210 |       5289 |      1345 |      3944
+      220 |       4956 |      1266 |      3686
+      230 |       4689 |      1220 |      3466
+      240 |       4642 |      1163 |      3479
+      250 |       4661 |      1162 |      3499
+      260 |       4414 |      1111 |      3303
+      270 |       4390 |      1155 |      3235
+      280 |       4061 |      1052 |      3009
+      290 |       4020 |      1048 |      2972
+      300 |       3902 |      1020 |      2882
+      310 |       3884 |       984 |      2900
+      320 |       3802 |       958 |      2844
+      330 |       3748 |       950 |      2798
+      340 |       3674 |       924 |      2750
+      350 |       3501 |       919 |      2582
+      360 |       3438 |       912 |      2526
+      370 |       3457 |       889 |      2568
+      380 |       3423 |       887 |      2536
+      390 |       3585 |       878 |      2707
+      399 |       3188 |       852 |      2336
+Negotiation phase 2: isolation point active, 1000 iterations.
+      400 |       3240 |       840 |      2400
+      410 |       3126 |       864 |      2262
+      420 |       3127 |       871 |      2256
+      430 |       3171 |       871 |      2297
+      440 |       3199 |       901 |      2298
+      450 |       3101 |       871 |      2230
+      460 |       2984 |       852 |      2132
+      470 |       2969 |       801 |      2168
+      480 |       2952 |       830 |      2122
+      490 |       2908 |       790 |      2118
+      500 |       2971 |       825 |      2146
+      510 |       2843 |       783 |      2060
+      520 |       2858 |       764 |      2094
+      530 |       2810 |       756 |      2054
+      540 |       2788 |       692 |      2096
+      550 |       2695 |       723 |      1972
+      560 |       2680 |       734 |      1946
+      570 |       2732 |       745 |      1987
+      580 |       2706 |       680 |      2026
+      590 |       2604 |       676 |      1928
+      600 |       2512 |       668 |      1844
+      610 |       2522 |       668 |      1854
+      620 |       2512 |       656 |      1856
+      630 |       2450 |       624 |      1826
+      640 |       2348 |       634 |      1714
+      650 |       2285 |       633 |      1652
+      660 |       2337 |       603 |      1734
+      670 |       2319 |       599 |      1720
+      680 |       2352 |       608 |      1744
+      690 |       2211 |       599 |      1612
+      700 |       2225 |       651 |      1574
+      710 |       2225 |       607 |      1618
+      720 |       2244 |       588 |      1656
+      730 |       2211 |       579 |      1629
+      740 |       2208 |       560 |      1648
+      750 |       2182 |       548 |      1634
+      760 |       2138 |       568 |      1570
+      770 |       2131 |       529 |      1602
+      780 |       2152 |       568 |      1584
+      790 |       2148 |       574 |      1574
+      800 |       2134 |       564 |      1570
+      810 |       2115 |       581 |      1534
+      820 |       2106 |       568 |      1538
+      830 |       2186 |       562 |      1624
+      840 |       2232 |       580 |      1652
+      850 |       2137 |       579 |      1558
+      860 |       2178 |       558 |      1620
+      870 |       2123 |       523 |      1600
+      880 |       2034 |       546 |      1488
+      890 |       2018 |       532 |      1486
+      900 |       2038 |       556 |      1482
+      910 |       2039 |       545 |      1494
+      920 |       2018 |       522 |      1496
+      930 |       1994 |       520 |      1474
+      940 |       1943 |       517 |      1426
+      950 |       1991 |       537 |      1454
+      960 |       1966 |       542 |      1424
+      970 |       1959 |       547 |      1412
+      980 |       2009 |       525 |      1484
+      990 |       1950 |       520 |      1430
+     1000 |       1883 |       505 |      1378
+     1010 |       1889 |       533 |      1356
+     1020 |       1903 |       523 |      1380
+     1030 |       1887 |       503 |      1384
+     1040 |       1788 |       526 |      1262
+     1050 |       1783 |       517 |      1266
+     1060 |       1779 |       529 |      1250
+     1070 |       1805 |       507 |      1298
+     1080 |       1741 |       497 |      1244
+     1090 |       1786 |       500 |      1286
+     1100 |       1742 |       486 |      1256
+     1110 |       1778 |       484 |      1294
+     1120 |       1851 |       499 |      1352
+     1130 |       1869 |       493 |      1376
+     1140 |       1826 |       498 |      1328
+     1150 |       1732 |       468 |      1264
+     1160 |       1758 |       442 |      1316
+     1170 |       1733 |       481 |      1252
+     1180 |       1680 |       444 |      1236
+     1190 |       1640 |       440 |      1200
+     1200 |       1633 |       439 |      1194
+     1210 |       1613 |       443 |      1170
+     1220 |       1571 |       429 |      1142
+     1230 |       1591 |       439 |      1152
+     1240 |       1570 |       448 |      1122
+     1250 |       1538 |       444 |      1094
+     1260 |       1487 |       417 |      1070
+     1270 |       1511 |       429 |      1082
+     1280 |       1510 |       422 |      1088
+     1290 |       1516 |       438 |      1078
+     1300 |       1483 |       423 |      1060
+     1310 |       1467 |       397 |      1070
+     1320 |       1466 |       398 |      1068
+     1330 |       1511 |       427 |      1084
+     1340 |       1486 |       400 |      1086
+     1350 |       1512 |       404 |      1108
+     1360 |       1530 |       420 |      1110
+     1370 |       1508 |       418 |      1090
+     1380 |       1550 |       416 |      1134
+     1390 |       1494 |       402 |      1092
+     1399 |       1566 |       394 |      1172
+[WARNING DPL-0701] NegotiationLegalizer did not fully converge. Violations remain: 394
+[INFO DPL-0500] Runtime: 223.65s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves             1305949
+total displacement     157901.3 u
+average displacement        1.9 u
+max displacement          174.8 u
+original HPWL         5408516.2 u
+legalized HPWL        5502481.7 u
+delta HPWL                    2 %
+
+[WARNING DPL-0005] Overlap check failed (197).
+ _54433_ (sky130_fd_sc_hd__nand2_1) overlaps _54431_ (sky130_fd_sc_hd__nand2_1)
+ _57943_ (sky130_fd_sc_hd__and2_1) overlaps _54456_ (sky130_fd_sc_hd__inv_1)
+ _60829_ (sky130_fd_sc_hd__inv_1) overlaps _54970_ (sky130_fd_sc_hd__inv_1)
+ _67572_ (sky130_fd_sc_hd__o21ai_0) overlaps _58458_ (sky130_fd_sc_hd__nand2b_1)
+ _68499_ (sky130_fd_sc_hd__nand2_1) overlaps _68443_ (sky130_fd_sc_hd__nor2_1)
+ _68502_ (sky130_fd_sc_hd__o211a_1) overlaps _58615_ (sky130_fd_sc_hd__inv_1)
+ _68503_ (sky130_fd_sc_hd__mux2i_1) overlaps _67457_ (sky130_fd_sc_hd__mux2_2)
+ _68625_ (sky130_fd_sc_hd__o211a_1) overlaps _67663_ (sky130_fd_sc_hd__nor3_1)
+ _68638_ (sky130_fd_sc_hd__mux2i_1) overlaps _68582_ (sky130_fd_sc_hd__nor2_1)
+ _68656_ (sky130_fd_sc_hd__nand3_1) overlaps _54470_ (sky130_fd_sc_hd__inv_1)
+ _68690_ (sky130_fd_sc_hd__a21oi_1) overlaps _68528_ (sky130_fd_sc_hd__or3_1)
+ _68714_ (sky130_fd_sc_hd__nand2_1) overlaps _68633_ (sky130_fd_sc_hd__o21ai_0)
+ _68751_ (sky130_fd_sc_hd__nor2_1) overlaps _68586_ (sky130_fd_sc_hd__nor3_1)
+ _68761_ (sky130_fd_sc_hd__o22ai_1) overlaps _68557_ (sky130_fd_sc_hd__a31oi_1)
+ _68826_ (sky130_fd_sc_hd__nand2_1) overlaps _68675_ (sky130_fd_sc_hd__o21a_1)
+ _68831_ (sky130_fd_sc_hd__mux2i_1) overlaps _68750_ (sky130_fd_sc_hd__mux2i_1)
+ _68840_ (sky130_fd_sc_hd__nand3_1) overlaps _54869_ (sky130_fd_sc_hd__inv_1)
+ _68842_ (sky130_fd_sc_hd__nand2_1) overlaps _54861_ (sky130_fd_sc_hd__inv_1)
+ _68867_ (sky130_fd_sc_hd__nor3_1) overlaps _68834_ (sky130_fd_sc_hd__a221oi_1)
+ _68871_ (sky130_fd_sc_hd__nand2_1) overlaps _68818_ (sky130_fd_sc_hd__a211oi_1)
+ _68975_ (sky130_fd_sc_hd__nand3_1) overlaps _68974_ (sky130_fd_sc_hd__nand2_1)
+ _68977_ (sky130_fd_sc_hd__mux2i_1) overlaps _68521_ (sky130_fd_sc_hd__nand2_1)
+ _69037_ (sky130_fd_sc_hd__o2111ai_1) overlaps _56374_ (sky130_fd_sc_hd__nand2_1)
+ _69041_ (sky130_fd_sc_hd__mux2i_1) overlaps _68962_ (sky130_fd_sc_hd__a221oi_1)
+ _69063_ (sky130_fd_sc_hd__a21oi_1) overlaps _68994_ (sky130_fd_sc_hd__nor3_1)
+ _70826_ (sky130_fd_sc_hd__nor4_2) overlaps _56349_ (sky130_fd_sc_hd__inv_1)
+ _72348_ (sky130_fd_sc_hd__o2111ai_1) overlaps _68514_ (sky130_fd_sc_hd__mux2i_1)
+ _73524_ (sky130_fd_sc_hd__nand2b_1) overlaps _68092_ (sky130_fd_sc_hd__nand4_1)
+ _73529_ (sky130_fd_sc_hd__xnor2_1) overlaps _55941_ (sky130_fd_sc_hd__inv_1)
+ _73538_ (sky130_fd_sc_hd__a31oi_1) overlaps _73532_ (sky130_fd_sc_hd__o221ai_1)
+ _73541_ (sky130_fd_sc_hd__a21oi_1) overlaps _73491_ (sky130_fd_sc_hd__or2_2)
+ _73568_ (sky130_fd_sc_hd__nand2b_1) overlaps _68918_ (sky130_fd_sc_hd__nor2_1)
+ _73595_ (sky130_fd_sc_hd__nand3_1) overlaps _67914_ (sky130_fd_sc_hd__a222oi_1)
+ _73753_ (sky130_fd_sc_hd__mux2_2) overlaps _67838_ (sky130_fd_sc_hd__a222oi_1)
+ _74011_ (sky130_fd_sc_hd__nor2_1) overlaps _64126_ (sky130_fd_sc_hd__inv_1)
+ _74058_ (sky130_fd_sc_hd__nor2_1) overlaps _54435_ (sky130_fd_sc_hd__and2_1)
+ _74061_ (sky130_fd_sc_hd__o21a_1) overlaps _74022_ (sky130_fd_sc_hd__a222oi_1)
+ _74123_ (sky130_fd_sc_hd__a21oi_1) overlaps _58363_ (sky130_fd_sc_hd__nor2_1)
+ _74137_ (sky130_fd_sc_hd__nand2_1) overlaps _74135_ (sky130_fd_sc_hd__nand3_1)
+ _74152_ (sky130_fd_sc_hd__a21oi_1) overlaps _68649_ (sky130_fd_sc_hd__mux2i_1)
+ _74206_ (sky130_fd_sc_hd__a21oi_1) overlaps _74163_ (sky130_fd_sc_hd__nand2_1)
+ _74238_ (sky130_fd_sc_hd__nand2_1) overlaps _74006_ (sky130_fd_sc_hd__a222oi_1)
+ _74245_ (sky130_fd_sc_hd__a21oi_1) overlaps _74194_ (sky130_fd_sc_hd__nand2_1)
+ _74260_ (sky130_fd_sc_hd__nand2_1) overlaps _74211_ (sky130_fd_sc_hd__nand2_1)
+ _74265_ (sky130_fd_sc_hd__a21oi_1) overlaps _67576_ (sky130_fd_sc_hd__o21ai_0)
+ _74299_ (sky130_fd_sc_hd__nor2_1) overlaps _74074_ (sky130_fd_sc_hd__nor2_1)
+ _74305_ (sky130_fd_sc_hd__nand2_1) overlaps _57525_ (sky130_fd_sc_hd__nand2_1)
+ _74332_ (sky130_fd_sc_hd__nand2_1) overlaps _74073_ (sky130_fd_sc_hd__a211oi_1)
+ _74389_ (sky130_fd_sc_hd__nand2_1) overlaps _73992_ (sky130_fd_sc_hd__nor2_1)
+ _74394_ (sky130_fd_sc_hd__nand2_1) overlaps _74310_ (sky130_fd_sc_hd__a21oi_1)
+ _74419_ (sky130_fd_sc_hd__nor2_1) overlaps _57550_ (sky130_fd_sc_hd__nor2b_1)
+ _74446_ (sky130_fd_sc_hd__nor2_1) overlaps _74374_ (sky130_fd_sc_hd__nand2_1)
+ _74451_ (sky130_fd_sc_hd__nor3_1) overlaps _68715_ (sky130_fd_sc_hd__mux2i_1)
+ _74524_ (sky130_fd_sc_hd__a21oi_1) overlaps _68721_ (sky130_fd_sc_hd__mux2i_1)
+ _74527_ (sky130_fd_sc_hd__nor2_1) overlaps _74478_ (sky130_fd_sc_hd__nor2_1)
+ _74542_ (sky130_fd_sc_hd__a21oi_1) overlaps _68516_ (sky130_fd_sc_hd__nand2_1)
+ _74555_ (sky130_fd_sc_hd__nor2_1) overlaps _74502_ (sky130_fd_sc_hd__a21oi_1)
+ _74561_ (sky130_fd_sc_hd__nor2_1) overlaps _68954_ (sky130_fd_sc_hd__nand2_1)
+ _74562_ (sky130_fd_sc_hd__a21oi_1) overlaps _68710_ (sky130_fd_sc_hd__nand3_1)
+ _74563_ (sky130_fd_sc_hd__nor3_1) overlaps _54871_ (sky130_fd_sc_hd__inv_1)
+ _74574_ (sky130_fd_sc_hd__nor2_1) overlaps _54742_ (sky130_fd_sc_hd__nor3_1)
+ _74590_ (sky130_fd_sc_hd__nor2_1) overlaps _74497_ (sky130_fd_sc_hd__nor2_1)
+ _74598_ (sky130_fd_sc_hd__a21oi_1) overlaps _67578_ (sky130_fd_sc_hd__mux2_2)
+ _74600_ (sky130_fd_sc_hd__nor2_1) overlaps _74581_ (sky130_fd_sc_hd__a21oi_1)
+ _74601_ (sky130_fd_sc_hd__a21oi_1) overlaps _54590_ (sky130_fd_sc_hd__nor2_1)
+ _74616_ (sky130_fd_sc_hd__nor2_1) overlaps _74538_ (sky130_fd_sc_hd__a21oi_1)
+ _74617_ (sky130_fd_sc_hd__mux2i_1) overlaps _68491_ (sky130_fd_sc_hd__a211oi_1)
+ _82553_ (sky130_fd_sc_hd__a311o_1) overlaps _82546_ (sky130_fd_sc_hd__nand2b_1)
+ _82657_ (sky130_fd_sc_hd__maj3_1) overlaps _67651_ (sky130_fd_sc_hd__nor3b_1)
+ _88786_ (sky130_fd_sc_hd__inv_1) overlaps _74155_ (sky130_fd_sc_hd__a21oi_1)
+ _91704_ (sky130_fd_sc_hd__a21boi_0) overlaps _54743_ (sky130_fd_sc_hd__nor2_1)
+ _91718_ (sky130_fd_sc_hd__and2_1) overlaps _68770_ (sky130_fd_sc_hd__a22o_1)
+ _91720_ (sky130_fd_sc_hd__and2_1) overlaps _68593_ (sky130_fd_sc_hd__o21ai_0)
+ _91732_ (sky130_fd_sc_hd__and2_1) overlaps _91727_ (sky130_fd_sc_hd__and2_1)
+ _91741_ (sky130_fd_sc_hd__and2_1) overlaps _74498_ (sky130_fd_sc_hd__a21oi_1)
+ _91746_ (sky130_fd_sc_hd__and2_1) overlaps _74012_ (sky130_fd_sc_hd__a222oi_1)
+ _92303_ (sky130_fd_sc_hd__nand2_1) overlaps _68559_ (sky130_fd_sc_hd__and2_1)
+ _92306_ (sky130_fd_sc_hd__a31oi_1) overlaps _72354_ (sky130_fd_sc_hd__nor2b_1)
+ _92316_ (sky130_fd_sc_hd__nand2_1) overlaps _73944_ (sky130_fd_sc_hd__o21ai_0)
+ _92322_ (sky130_fd_sc_hd__a31oi_1) overlaps _67551_ (sky130_fd_sc_hd__nand2_1)
+ _92323_ (sky130_fd_sc_hd__nand2_1) overlaps _68504_ (sky130_fd_sc_hd__o21a_1)
+ _93827_ (sky130_fd_sc_hd__nand2_1) overlaps _74292_ (sky130_fd_sc_hd__nand2_1)
+ _93834_ (sky130_fd_sc_hd__nor3_1) overlaps _93824_ (sky130_fd_sc_hd__o21ai_0)
+ _93840_ (sky130_fd_sc_hd__o21ai_0) overlaps _74355_ (sky130_fd_sc_hd__nor2_1)
+ _96964_ (sky130_fd_sc_hd__ha_1) overlaps _68695_ (sky130_fd_sc_hd__or3_1)
+ _96975_ (sky130_fd_sc_hd__ha_1) overlaps _74505_ (sky130_fd_sc_hd__nor2_1)
+ _97685_ (sky130_fd_sc_hd__ha_1) overlaps _68506_ (sky130_fd_sc_hd__nand2_1)
+ _97689_ (sky130_fd_sc_hd__ha_1) overlaps _68572_ (sky130_fd_sc_hd__a21oi_1)
+ _97708_ (sky130_fd_sc_hd__ha_1) overlaps _68442_ (sky130_fd_sc_hd__mux2i_1)
+ _97709_ (sky130_fd_sc_hd__ha_1) overlaps _54750_ (sky130_fd_sc_hd__nor3_1)
+ _97732_ (sky130_fd_sc_hd__ha_1) overlaps _68813_ (sky130_fd_sc_hd__a21oi_1)
+ _99310_ (sky130_fd_sc_hd__ha_1) overlaps _93174_ (sky130_fd_sc_hd__o221a_2)
+ _99328_ (sky130_fd_sc_hd__ha_1) overlaps _68683_ (sky130_fd_sc_hd__nand2_1)
+ _99368_ (sky130_fd_sc_hd__ha_1) overlaps _54458_ (sky130_fd_sc_hd__inv_1)
+ _99423_ (sky130_fd_sc_hd__ha_1) overlaps _73591_ (sky130_fd_sc_hd__nand2_1)
+ _99500_ (sky130_fd_sc_hd__ha_1) overlaps _67922_ (sky130_fd_sc_hd__a22oi_1)
+ _99506_ (sky130_fd_sc_hd__ha_1) overlaps _99503_ (sky130_fd_sc_hd__ha_1)
+ _99542_ (sky130_fd_sc_hd__ha_1) overlaps _70728_ (sky130_fd_sc_hd__mux2i_1)
+ _99625_ (sky130_fd_sc_hd__ha_1) overlaps _68728_ (sky130_fd_sc_hd__nor2_1)
+ clkbuf_6_9_0_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _73850_ (sky130_fd_sc_hd__nand2_1)
+ clkbuf_leaf_486_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _74088_ (sky130_fd_sc_hd__xor2_1)
+ clkbuf_leaf_498_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _82577_ (sky130_fd_sc_hd__nor4_2)
+ clkbuf_leaf_501_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _68973_ (sky130_fd_sc_hd__a211oi_1)
+ clkbuf_leaf_506_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _68782_ (sky130_fd_sc_hd__nor3_1)
+ clkbuf_leaf_514_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _68673_ (sky130_fd_sc_hd__o211a_1)
+ clkbuf_leaf_517_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _68475_ (sky130_fd_sc_hd__mux2i_1)
+ clkbuf_leaf_518_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _54850_ (sky130_fd_sc_hd__inv_1)
+ clkbuf_leaf_550_clk_i_regs (sky130_fd_sc_hd__clkbuf_16) overlaps _70916_ (sky130_fd_sc_hd__o221a_2)
+ clkload100 (sky130_fd_sc_hd__clkinv_1) overlaps _96978_ (sky130_fd_sc_hd__ha_1)
+ clkload91 (sky130_fd_sc_hd__clkinv_4) overlaps _69020_ (sky130_fd_sc_hd__mux2i_1)
+ clkload96 (sky130_fd_sc_hd__clkinv_1) overlaps _96953_ (sky130_fd_sc_hd__ha_1)
+ cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.stored_addr_q\[23\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _62205_ (sky130_fd_sc_hd__o31a_1)
+ fabric.d_addr_o\[22\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1) overlaps _70916_ (sky130_fd_sc_hd__o221a_2)
+ io.dma_dst_o\[16\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1) overlaps _67950_ (sky130_fd_sc_hd__nand2_1)
+ io.dma_src_o\[19\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1) overlaps _67843_ (sky130_fd_sc_hd__a21oi_1)
+ io.dma_words_o\[24\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1) overlaps _73760_ (sky130_fd_sc_hd__mux2_2)
+ io.timer_compare\[16\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1) overlaps _82489_ (sky130_fd_sc_hd__nor2_1)
+ io.timer_compare\[22\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1) overlaps _73811_ (sky130_fd_sc_hd__mux2_2)
+ io.uart_div\[2\]$_DFFE_PN1P_ (sky130_fd_sc_hd__dfstp_2) overlaps _91500_ (sky130_fd_sc_hd__a211oi_1)
+ memory.wdata_q\[13\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _91621_ (sky130_fd_sc_hd__nand3b_1)
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[11\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _96958_ (sky130_fd_sc_hd__ha_1)
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[14\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _57551_ (sky130_fd_sc_hd__nor4_1)
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[17\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _74164_ (sky130_fd_sc_hd__nand2_1)
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[23\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _74055_ (sky130_fd_sc_hd__nand2_1)
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[25\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _58623_ (sky130_fd_sc_hd__nor3_1)
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[30\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68850_ (sky130_fd_sc_hd__a211o_1)
+ npu.cmd.u_engine.u_post.u_requant.product_q\[0\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _92227_ (sky130_fd_sc_hd__nor2_1)
+ npu.cmd.u_engine.u_post.u_requant.product_q\[17\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps npu.cmd.u_engine.u_post.u_requant.magnitude_q\[27\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+ npu.cmd.u_engine.u_post.u_requant.product_q\[30\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _54842_ (sky130_fd_sc_hd__inv_1)
+ npu.cmd.u_engine.u_post.u_requant.product_q\[32\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68662_ (sky130_fd_sc_hd__nor2b_1)
+ npu.cmd.u_engine.u_post.u_requant.product_q\[41\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps clkload94 (sky130_fd_sc_hd__inv_6)
+ npu.cmd.u_engine.u_post.u_requant.product_q\[43\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _99584_ (sky130_fd_sc_hd__ha_1)
+ npu.cmd.u_engine.u_post.u_requant.product_q\[54\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68924_ (sky130_fd_sc_hd__o22ai_1)
+ npu.cmd.u_engine.u_post.u_requant.product_q\[59\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _97729_ (sky130_fd_sc_hd__ha_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[28\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _60855_ (sky130_fd_sc_hd__inv_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[35\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68700_ (sky130_fd_sc_hd__a21oi_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[36\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps npu.cmd.u_engine.u_post.u_requant.product_q\[29\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[42\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _91739_ (sky130_fd_sc_hd__and2_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[46\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps clkload83 (sky130_fd_sc_hd__clkinv_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[4\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68915_ (sky130_fd_sc_hd__nor2_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[50\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68766_ (sky130_fd_sc_hd__nor2_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[54\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _54443_ (sky130_fd_sc_hd__nand2_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[60\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68465_ (sky130_fd_sc_hd__nand2_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[62\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68816_ (sky130_fd_sc_hd__mux2i_1)
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[6\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1) overlaps _69026_ (sky130_fd_sc_hd__nand3_1)
+ npu.dot.accumulator_q\[12\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _68708_ (sky130_fd_sc_hd__a221oi_1)
+ npu.dot.accumulator_q\[25\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _57541_ (sky130_fd_sc_hd__xor2_1)
+ npu.dot.accumulator_q\[27\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _58624_ (sky130_fd_sc_hd__nor2_1)
+ npu.dot.accumulator_q\[30\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps clkbuf_leaf_502_clk_i_regs (sky130_fd_sc_hd__clkbuf_16)
+ npu.dot.accumulator_q\[39\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps npu.cmd.u_engine.u_post.u_requant.product_q\[25\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1)
+ npu.dot.accumulator_q\[44\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _74016_ (sky130_fd_sc_hd__nor2_1)
+ npu.dot.accumulator_q\[56\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _74082_ (sky130_fd_sc_hd__a211oi_1)
+ npu.dot.accumulator_q\[6\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _99326_ (sky130_fd_sc_hd__ha_1)
+ npu.dot.accumulator_q\[7\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _74420_ (sky130_fd_sc_hd__o21ai_0)
+ npu.dot.accumulator_q\[9\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _97893_ (sky130_fd_sc_hd__ha_1)
+ npu.dot.rdata_o\[11\]$_SDFF_PP0_ (sky130_fd_sc_hd__dfxtp_1) overlaps _89965_ (sky130_fd_sc_hd__a222oi_1)
+ npu.dot.rdata_o\[12\]$_SDFF_PP0_ (sky130_fd_sc_hd__dfxtp_1) overlaps _68904_ (sky130_fd_sc_hd__nor3_1)
+ npu.dot.terms_q\[17\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _67592_ (sky130_fd_sc_hd__a21oi_1)
+ npu.dot.terms_q\[21\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _69789_ (sky130_fd_sc_hd__inv_1)
+ npu.dot.terms_q\[30\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _89965_ (sky130_fd_sc_hd__a222oi_1)
+ npu.dot.u_pe.b_q\[11\]$_DFFE_PN_ (sky130_fd_sc_hd__edfxtp_1) overlaps _68687_ (sky130_fd_sc_hd__a21oi_1)
+ npu.dot.u_pe.b_q\[5\]$_DFFE_PN_ (sky130_fd_sc_hd__edfxtp_1) overlaps npu.cmd.u_engine.u_post.u_requant.shifted_q\[21\]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+ npu.dot.u_pe.low_q\[0\]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _68746_ (sky130_fd_sc_hd__nor3_1)
+ npu.dot.u_pe.result\[25\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _68457_ (sky130_fd_sc_hd__mux2i_1)
+ npu.dot.u_pe.result\[5\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps _72340_ (sky130_fd_sc_hd__nand4_1)
+ npu.dot.u_pe.result\[6\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps npu.cmd.u_engine.u_post.u_requant.product_q\[31\]$_SDFFCE_PN0P_ (sky130_fd_sc_hd__edfxtp_1)
+ npu.dot.u_pe.result\[8\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1) overlaps npu.cmd.u_engine.u_post.u_requant.shifted_q\[52\]$_SDFFCE_PP0P_ (sky130_fd_sc_hd__edfxtp_1)
+ place10288 (sky130_fd_sc_hd__buf_4) overlaps _93734_ (sky130_fd_sc_hd__nand2_1)
+ place11442 (sky130_fd_sc_hd__buf_4) overlaps _99679_ (sky130_fd_sc_hd__ha_1)
+ place11808 (sky130_fd_sc_hd__buf_4) overlaps io.rx_count\[0\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1)
+ place12105 (sky130_fd_sc_hd__buf_4) overlaps place11959 (sky130_fd_sc_hd__buf_4)
+ place12238 (sky130_fd_sc_hd__buf_12) overlaps _89642_ (sky130_fd_sc_hd__nor2_1)
+ place12281 (sky130_fd_sc_hd__buf_4) overlaps _73692_ (sky130_fd_sc_hd__mux2_2)
+ place12284 (sky130_fd_sc_hd__buf_4) overlaps _92216_ (sky130_fd_sc_hd__o22ai_1)
+ place12330 (sky130_fd_sc_hd__buf_12) overlaps _57544_ (sky130_fd_sc_hd__mux2i_1)
+ place12344 (sky130_fd_sc_hd__buf_12) overlaps io.timer_compare\[22\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1)
+ place13196 (sky130_fd_sc_hd__buf_4) overlaps _82498_ (sky130_fd_sc_hd__o21ai_0)
+ place14343 (sky130_fd_sc_hd__buf_4) overlaps _68831_ (sky130_fd_sc_hd__mux2i_1)
+ place14525 (sky130_fd_sc_hd__buf_12) overlaps _74192_ (sky130_fd_sc_hd__a21oi_1)
+ place15031 (sky130_fd_sc_hd__buf_4) overlaps _68812_ (sky130_fd_sc_hd__nor2_1)
+ place15240 (sky130_fd_sc_hd__buf_4) overlaps _68539_ (sky130_fd_sc_hd__nand2_1)
+ place17020 (sky130_fd_sc_hd__buf_4) overlaps _91747_ (sky130_fd_sc_hd__and2_1)
+ place17179 (sky130_fd_sc_hd__buf_4) overlaps _73999_ (sky130_fd_sc_hd__nor2_1)
+ place17837 (sky130_fd_sc_hd__buf_4) overlaps npu.dot.u_pe.b_q\[4\]$_DFFE_PN_ (sky130_fd_sc_hd__edfxtp_1)
+ place17883 (sky130_fd_sc_hd__buf_12) overlaps _99958_ (sky130_fd_sc_hd__ha_1)
+ place18038 (sky130_fd_sc_hd__buf_12) overlaps place15360 (sky130_fd_sc_hd__buf_4)
+ place18135 (sky130_fd_sc_hd__buf_4) overlaps _74453_ (sky130_fd_sc_hd__a2bb2oi_1)
+ place18145 (sky130_fd_sc_hd__buf_4) overlaps _74185_ (sky130_fd_sc_hd__a21oi_1)
+ place18161 (sky130_fd_sc_hd__buf_4) overlaps io.tx_left\[3\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1)
+ place18168 (sky130_fd_sc_hd__buf_4) overlaps _67545_ (sky130_fd_sc_hd__nand2_1)
+ place18175 (sky130_fd_sc_hd__buf_4) overlaps npu.dot.u_pe.b_q\[2\]$_DFFE_PN_ (sky130_fd_sc_hd__edfxtp_1)
+ place18190 (sky130_fd_sc_hd__buf_4) overlaps _56582_ (sky130_fd_sc_hd__or3_1)
+ place18387 (sky130_fd_sc_hd__buf_4) overlaps _73535_ (sky130_fd_sc_hd__xnor2_1)
+ wire18755 (sky130_fd_sc_hd__buf_8) overlaps _67558_ (sky130_fd_sc_hd__nand2_1)
+ wire18787 (sky130_fd_sc_hd__buf_16) overlaps dma_host.dma.remaining_q\[29\]$_SDFFE_PN0P_ (sky130_fd_sc_hd__dfxtp_1)
+ wire18827 (sky130_fd_sc_hd__buf_8) overlaps npu.dot.u_pe.b_q\[3\]$_DFFE_PN_ (sky130_fd_sc_hd__edfxtp_1)
+ wire18830 (sky130_fd_sc_hd__buf_8) overlaps io.dma_src_o\[23\]$_DFFE_PN0P_ (sky130_fd_sc_hd__dfrtp_1)
+[WARNING DPL-0011] Padding check failed (197).
+ _54433_
+ _57943_
+ _60829_
+ _67572_
+ _68499_
+ _68502_
+ _68503_
+ _68625_
+ _68638_
+ _68656_
+ _68690_
+ _68714_
+ _68751_
+ _68761_
+ _68826_
+ _68831_
+ _68840_
+ _68842_
+ _68867_
+ _68871_
+ _68975_
+ _68977_
+ _69037_
+ _69041_
+ _69063_
+ _70826_
+ _72348_
+ _73524_
+ _73529_
+ _73538_
+ _73541_
+ _73568_
+ _73595_
+ _73753_
+ _74011_
+ _74058_
+ _74061_
+ _74123_
+ _74137_
+ _74152_
+ _74206_
+ _74238_
+ _74245_
+ _74260_
+ _74265_
+ _74299_
+ _74305_
+ _74332_
+ _74389_
+ _74394_
+ _74419_
+ _74446_
+ _74451_
+ _74524_
+ _74527_
+ _74542_
+ _74555_
+ _74561_
+ _74562_
+ _74563_
+ _74574_
+ _74590_
+ _74598_
+ _74600_
+ _74601_
+ _74616_
+ _74617_
+ _82553_
+ _82657_
+ _88786_
+ _91704_
+ _91718_
+ _91720_
+ _91732_
+ _91741_
+ _91746_
+ _92303_
+ _92306_
+ _92316_
+ _92322_
+ _92323_
+ _93827_
+ _93834_
+ _93840_
+ _96964_
+ _96975_
+ _97685_
+ _97689_
+ _97708_
+ _97709_
+ _97732_
+ _99310_
+ _99328_
+ _99368_
+ _99423_
+ _99500_
+ _99506_
+ _99542_
+ _99625_
+ clkbuf_6_9_0_clk_i_regs
+ clkbuf_leaf_486_clk_i_regs
+ clkbuf_leaf_498_clk_i_regs
+ clkbuf_leaf_501_clk_i_regs
+ clkbuf_leaf_506_clk_i_regs
+ clkbuf_leaf_514_clk_i_regs
+ clkbuf_leaf_517_clk_i_regs
+ clkbuf_leaf_518_clk_i_regs
+ clkbuf_leaf_550_clk_i_regs
+ clkload100
+ clkload91
+ clkload96
+ cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.stored_addr_q\[23\]$_DFFE_PP_
+ fabric.d_addr_o\[22\]$_DFFE_PN0P_
+ io.dma_dst_o\[16\]$_DFFE_PN0P_
+ io.dma_src_o\[19\]$_DFFE_PN0P_
+ io.dma_words_o\[24\]$_DFFE_PN0P_
+ io.timer_compare\[16\]$_DFFE_PN0P_
+ io.timer_compare\[22\]$_DFFE_PN0P_
+ io.uart_div\[2\]$_DFFE_PN1P_
+ memory.wdata_q\[13\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[11\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[14\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[17\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[23\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[25\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.magnitude_q\[30\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.product_q\[0\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.product_q\[17\]$_SDFFCE_PN0P_
+ npu.cmd.u_engine.u_post.u_requant.product_q\[30\]$_SDFFCE_PN0P_
+ npu.cmd.u_engine.u_post.u_requant.product_q\[32\]$_SDFFCE_PN0P_
+ npu.cmd.u_engine.u_post.u_requant.product_q\[41\]$_SDFFCE_PN0P_
+ npu.cmd.u_engine.u_post.u_requant.product_q\[43\]$_SDFFCE_PN0P_
+ npu.cmd.u_engine.u_post.u_requant.product_q\[54\]$_SDFFCE_PN0P_
+ npu.cmd.u_engine.u_post.u_requant.product_q\[59\]$_SDFFCE_PN0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[28\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[35\]$_SDFFCE_PP0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[36\]$_SDFFCE_PP0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[42\]$_SDFFCE_PP0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[46\]$_SDFFCE_PP0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[4\]$_DFFE_PP_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[50\]$_SDFFCE_PP0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[54\]$_SDFFCE_PP0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[60\]$_SDFFCE_PP0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[62\]$_SDFFCE_PP0P_
+ npu.cmd.u_engine.u_post.u_requant.shifted_q\[6\]$_DFFE_PP_
+ npu.dot.accumulator_q\[12\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[25\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[27\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[30\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[39\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[44\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[56\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[6\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[7\]$_SDFFE_PN0P_
+ npu.dot.accumulator_q\[9\]$_SDFFE_PN0P_
+ npu.dot.rdata_o\[11\]$_SDFF_PP0_
+ npu.dot.rdata_o\[12\]$_SDFF_PP0_
+ npu.dot.terms_q\[17\]$_SDFFE_PN0P_
+ npu.dot.terms_q\[21\]$_SDFFE_PN0P_
+ npu.dot.terms_q\[30\]$_SDFFE_PN0P_
+ npu.dot.u_pe.b_q\[11\]$_DFFE_PN_
+ npu.dot.u_pe.b_q\[5\]$_DFFE_PN_
+ npu.dot.u_pe.low_q\[0\]$_DFF_P_
+ npu.dot.u_pe.result\[25\]$_SDFFE_PN0P_
+ npu.dot.u_pe.result\[5\]$_SDFFE_PN0P_
+ npu.dot.u_pe.result\[6\]$_SDFFE_PN0P_
+ npu.dot.u_pe.result\[8\]$_SDFFE_PN0P_
+ place10288
+ place11442
+ place11808
+ place12105
+ place12238
+ place12281
+ place12284
+ place12330
+ place12344
+ place13196
+ place14343
+ place14525
+ place15031
+ place15240
+ place17020
+ place17179
+ place17837
+ place17883
+ place18038
+ place18135
+ place18145
+ place18161
+ place18168
+ place18175
+ place18190
+ place18387
+ wire18755
+ wire18787
+ wire18827
+ wire18830
+[ERROR DPL-0033] detailed placement checks failed during check placement.
+DPL-0033
+    while executing
+"dpl::check_placement_cmd $verbose $file_name $check_fixed $check_placeable"
+    (procedure "check_placement" line 23)
+    invoked from within
+"check_placement -verbose"
+    invoked from within
+"if {![env_var_equals SKIP_CTS_REPAIR_TIMING 1]} {
+  if {$::env(EQUIVALENCE_CHECK)} {
+      write_eqy_verilog 4_before_rsz.v
+  }
+
+  repair_timing_helpe..."
+    (file "/orfs-flow/flow/scripts/cts.tcl" line 66)
+Command exited with non-zero status 1
+Elapsed time: 9:48.98[h:]min:sec. CPU time: user 587.17 sys 0.56 (99%). Peak memory: 789220KB.
+make[1]: *** [Makefile:749: do-4_1_cts] Error 1
+make: *** [Makefile:747: /work/results/sky130hd/morphcore_soc/tt_10ns/4_1_cts.odb] Error 2

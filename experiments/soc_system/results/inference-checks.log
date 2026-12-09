@@ -1,0 +1,13 @@
+int4_0    PASS: 32 hidden, 10 scores, class 7; 15123660 measured cycles
+int4_1    PASS: 32 hidden, 10 scores, class 2; 15123545 measured cycles
+int4_2    PASS: 32 hidden, 10 scores, class 1; 15124144 measured cycles
+int8_0    PASS: 32 hidden, 10 scores, class 7; 14759758 measured cycles
+int8_1    PASS: 32 hidden, 10 scores, class 2; 14759758 measured cycles
+int8_2    PASS: 32 hidden, 10 scores, class 1; 14759758 measured cycles
+int16_0   PASS: 32 hidden, 10 scores, class 7; 29028498 measured cycles
+int16_1   PASS: 32 hidden, 10 scores, class 2; 29028244 measured cycles
+int16_2   PASS: 32 hidden, 10 scores, class 1; 29028879 measured cycles
+mixed_0   PASS: 32 hidden, 10 scores, class 7; 14726085 measured cycles
+mixed_1   PASS: 32 hidden, 10 scores, class 2; 14726085 measured cycles
+mixed_2   PASS: 32 hidden, 10 scores, class 1; 14726085 measured cycles
+PASS 12 independent RTL/golden comparisons, 504 integer values, 12 classes

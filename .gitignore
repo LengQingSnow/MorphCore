@@ -14,3 +14,78 @@
 __pycache__/
 .env
 .env.*
+
+
+# Generated files for local OpenROAD runs
+/physical/soc_sky130hd/artifacts/
+/physical/soc_sky130hd/tools/eqy-src/
+*.odb
+*.odb.gz
+*.dmp
+*.dmp.gz
+*.vcd.gz
+*.fst.gz
+/physical/soc_sky130hd/evidence/**/*.def
+/physical/soc_sky130hd/evidence/**/*.def.gz
+/physical/soc_sky130hd/evidence/**/*.gds
+/physical/soc_sky130hd/evidence/**/*.gds.gz
+/physical/soc_sky130hd/evidence/**/*.spef
+/physical/soc_sky130hd/evidence/**/*.spef.gz
+/physical/soc_sky130hd/evidence/**/*.guide
+/physical/soc_sky130hd/evidence/**/*.guide.gz
+/physical/soc_sky130hd/evidence/**/proof/
+/physical/soc_sky130hd/evidence/**/tool-diagnostics/
+/physical/soc_sky130hd/evidence/**/*.tar.gz
+/physical/soc_sky130hd/evidence/e1_round53_80mhz/**/raw-*.tsv*
+
+# Keep the final 80 MHz acceptance package eligible for version control
+!/physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/*.odb.gz
+!/physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.def.gz
+!/physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.gds.gz
+!/physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.spef.gz
+!/physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/raw-*.tsv.gz
+
+# Private runtime files and editor caches
+/studio/runs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+auth.json
+credentials.json
+*.pem
+*.key
+
+
+# Local PDK checkouts and replay data from earlier physical experiments
+/physical/soc_sky130hd/tools/open_pdks/
+/physical/soc_sky130hd/tools/sky130_klayout_pdk/
+/physical/soc_sky130hd/evidence/**/lec/**/combined.il
+/physical/soc_sky130hd/evidence/**/lec/**/gate*.il
+/physical/soc_sky130hd/evidence/**/lec/**/*.ids
+/physical/soc_sky130hd/evidence/**/lec/**/partition.log
+/physical/soc_sky130hd/evidence/**/*.drc.rpt-[0-9]*.rpt
+/physical/soc_sky130hd/evidence/**/routesegs/
+/physical/soc_sky130hd/evidence/**/*.segments
+/physical/soc_sky130hd/evidence/**/*.lvsdb
+!/physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/*.lvsdb
+
+
+# Keep full-size diagnostic dumps from historical runs local
+/physical/soc_sky130hd/evidence/**/physical-pins.tsv
+/physical/soc_sky130hd/evidence/**/intended-pins.tsv
+/physical/soc_sky130hd/evidence/**/*-setup-paths.json
+/physical/soc_sky130hd/evidence/**/*-hold-paths.json
+/physical/soc_sky130hd/evidence/**/segments.txt
+/physical/soc_sky130hd/evidence/**/proof.log
+/physical/soc_sky130hd/evidence/**/synthesis-audit-*/mapped.v
+/physical/soc_sky130hd/evidence/**/synthesis-audit-*/reference.v
+
+# The Stage III notes cite this compact PE comparison report
+!/experiments/rtl_agent/sky130_pe_finish_20261129_123031/
+/experiments/rtl_agent/sky130_pe_finish_20261129_123031/*
+!/experiments/rtl_agent/sky130_pe_finish_20261129_123031/comparison.csv
+
+# Keep separately delivered teaching materials local
+/output/

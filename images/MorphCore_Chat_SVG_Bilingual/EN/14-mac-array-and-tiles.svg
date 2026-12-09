@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="450" viewBox="0 0 550 450" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="550" height="450" fill="#FAF9F5" rx="6"/>
+<rect x="112" y="13" width="422" height="42" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="323" y="30" font-size="13" fill="#3D3929" text-anchor="middle" font-weight="bold">Weight Buffer · B</text>
+<text x="323" y="44" font-size="10" fill="#73726C" text-anchor="middle">Column broadcast</text>
+<rect x="12" y="100" width="38" height="274" fill="#E2E8ED" stroke="#8399B1" rx="5"/>
+<text x="31" y="237" font-size="13" fill="#3D3929" text-anchor="middle" font-weight="bold" transform="rotate(-90 31 237)">Activation Buffer · A</text>
+<text x="156" y="77" font-size="12" fill="#64977D" text-anchor="middle" font-weight="bold">B[k,0]</text>
+<path d="M117 85 V364" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<text x="59" y="120" font-size="11" fill="#61788F" text-anchor="start" font-weight="bold">A[0,k]</text>
+<path d="M51 135 H524" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<text x="259" y="77" font-size="12" fill="#64977D" text-anchor="middle" font-weight="bold">B[k,1]</text>
+<path d="M220 85 V364" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<text x="59" y="192" font-size="11" fill="#61788F" text-anchor="start" font-weight="bold">A[1,k]</text>
+<path d="M51 207 H524" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<text x="362" y="77" font-size="12" fill="#64977D" text-anchor="middle" font-weight="bold">B[k,2]</text>
+<path d="M323 85 V364" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<text x="59" y="264" font-size="11" fill="#61788F" text-anchor="start" font-weight="bold">A[2,k]</text>
+<path d="M51 279 H524" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<text x="465" y="77" font-size="12" fill="#64977D" text-anchor="middle" font-weight="bold">B[k,3]</text>
+<path d="M426 85 V364" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<text x="59" y="336" font-size="11" fill="#61788F" text-anchor="start" font-weight="bold">A[3,k]</text>
+<path d="M51 351 H524" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="129" y="100" width="76" height="58" fill="#F2E2D8" stroke="#D97757" rx="4" stroke-width="2"/>
+<text x="167" y="117" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 0,0</text>
+<rect x="137" y="125" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="167" y="140" font-size="10" fill="#A45339" text-anchor="middle">C[0,0]</text>
+<path d="M117 118 H129 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M167 163 V158 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="232" y="100" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="270" y="117" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 0,1</text>
+<rect x="240" y="125" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="270" y="140" font-size="10" fill="#A45339" text-anchor="middle">C[0,1]</text>
+<path d="M220 118 H232 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M270 163 V158 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="335" y="100" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="373" y="117" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 0,2</text>
+<rect x="343" y="125" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="373" y="140" font-size="10" fill="#A45339" text-anchor="middle">C[0,2]</text>
+<path d="M323 118 H335 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M373 163 V158 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="438" y="100" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="476" y="117" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 0,3</text>
+<rect x="446" y="125" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="476" y="140" font-size="10" fill="#A45339" text-anchor="middle">C[0,3]</text>
+<path d="M426 118 H438 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M476 163 V158 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="129" y="172" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="167" y="189" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 1,0</text>
+<rect x="137" y="197" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="167" y="212" font-size="10" fill="#A45339" text-anchor="middle">C[1,0]</text>
+<path d="M117 190 H129 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M167 235 V230 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="232" y="172" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="270" y="189" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 1,1</text>
+<rect x="240" y="197" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="270" y="212" font-size="10" fill="#A45339" text-anchor="middle">C[1,1]</text>
+<path d="M220 190 H232 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M270 235 V230 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="335" y="172" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="373" y="189" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 1,2</text>
+<rect x="343" y="197" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="373" y="212" font-size="10" fill="#A45339" text-anchor="middle">C[1,2]</text>
+<path d="M323 190 H335 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M373 235 V230 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="438" y="172" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="476" y="189" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 1,3</text>
+<rect x="446" y="197" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="476" y="212" font-size="10" fill="#A45339" text-anchor="middle">C[1,3]</text>
+<path d="M426 190 H438 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M476 235 V230 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="129" y="244" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="167" y="261" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 2,0</text>
+<rect x="137" y="269" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="167" y="284" font-size="10" fill="#A45339" text-anchor="middle">C[2,0]</text>
+<path d="M117 262 H129 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M167 307 V302 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="232" y="244" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="270" y="261" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 2,1</text>
+<rect x="240" y="269" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="270" y="284" font-size="10" fill="#A45339" text-anchor="middle">C[2,1]</text>
+<path d="M220 262 H232 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M270 307 V302 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="335" y="244" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="373" y="261" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 2,2</text>
+<rect x="343" y="269" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="373" y="284" font-size="10" fill="#A45339" text-anchor="middle">C[2,2]</text>
+<path d="M323 262 H335 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M373 307 V302 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="438" y="244" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="476" y="261" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 2,3</text>
+<rect x="446" y="269" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="476" y="284" font-size="10" fill="#A45339" text-anchor="middle">C[2,3]</text>
+<path d="M426 262 H438 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M476 307 V302 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="129" y="316" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="167" y="333" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 3,0</text>
+<rect x="137" y="341" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="167" y="356" font-size="10" fill="#A45339" text-anchor="middle">C[3,0]</text>
+<path d="M117 334 H129 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M167 379 V374 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="232" y="316" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="270" y="333" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 3,1</text>
+<rect x="240" y="341" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="270" y="356" font-size="10" fill="#A45339" text-anchor="middle">C[3,1]</text>
+<path d="M220 334 H232 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M270 379 V374 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="335" y="316" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="373" y="333" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 3,2</text>
+<rect x="343" y="341" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="373" y="356" font-size="10" fill="#A45339" text-anchor="middle">C[3,2]</text>
+<path d="M323 334 H335 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M373 379 V374 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="438" y="316" width="76" height="58" fill="#F2E2D8" stroke="#CBB7A8" rx="4" stroke-width="1"/>
+<text x="476" y="333" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">MAC 3,3</text>
+<rect x="446" y="341" width="60" height="24" fill="#FAF9F5" stroke="#CBB7A8" rx="3"/>
+<text x="476" y="356" font-size="10" fill="#A45339" text-anchor="middle">C[3,3]</text>
+<path d="M426 334 H438 m-5 -3 l5 3 -5 3" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<path d="M476 379 V374 m-3 5 l3 -5 3 5" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="112" y="393" width="422" height="43" fill="#E8E5DC" stroke="#C8C4B8" rx="5"/>
+<text x="323" y="410" font-size="13" fill="#3D3929" text-anchor="middle" font-weight="bold">Tile Output · 16 × 36-bit</text>
+<text x="323" y="426" font-size="11" fill="#73726C" text-anchor="middle">48-bit accumulation across K tiles</text>
+<path d="M167 374 V393 m-4 -5 l4 5 4 -5" stroke="#73726C" stroke-width="1.2" fill="none"/>
+<path d="M270 374 V393 m-4 -5 l4 5 4 -5" stroke="#73726C" stroke-width="1.2" fill="none"/>
+<path d="M373 374 V393 m-4 -5 l4 5 4 -5" stroke="#73726C" stroke-width="1.2" fill="none"/>
+<path d="M476 374 V393 m-4 -5 l4 5 4 -5" stroke="#73726C" stroke-width="1.2" fill="none"/>
+</svg>

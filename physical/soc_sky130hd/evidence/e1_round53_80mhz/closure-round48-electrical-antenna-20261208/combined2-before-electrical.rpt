@@ -1,0 +1,55 @@
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+memory.g_bank[5].u_mem/we               0.351000    2.163890   -1.812890 (VIOLATED)
+memory.g_bank[7].u_mem/addr[7]          0.351000    1.942511   -1.591511 (VIOLATED)
+memory.g_bank[5].u_mem/addr[0]          0.351000    1.848592   -1.497592 (VIOLATED)
+place13054/A                            1.500000    2.708454   -1.208454 (VIOLATED)
+place13053/A                            1.500000    2.707767   -1.207767 (VIOLATED)
+load_slew163/A                          1.500000    2.707004   -1.207004 (VIOLATED)
+wire164/X                               1.506455    2.699261   -1.192806 (VIOLATED)
+memory.g_bank[9].u_mem/addr[2]          0.351000    1.542071   -1.191071 (VIOLATED)
+memory.g_bank[11].u_mem/we              0.351000    1.467737   -1.116737 (VIOLATED)
+memory.g_bank[8].u_mem/addr[2]          0.351000    1.010545   -0.659545 (VIOLATED)
+memory.g_bank[7].u_mem/addr[2]          0.351000    1.010108   -0.659108 (VIOLATED)
+memory.g_bank[1].u_mem/wmask[1]         0.351000    0.965564   -0.614564 (VIOLATED)
+memory.g_bank[5].u_mem/addr[3]          0.351000    0.869481   -0.518481 (VIOLATED)
+memory.g_bank[6].u_mem/din[9]           0.351000    0.639267   -0.288267 (VIOLATED)
+memory.g_bank[7].u_mem/wmask[0]         0.351000    0.608899   -0.257899 (VIOLATED)
+memory.wdata_q[19]$_DFFE_PP_/Q          1.503154    1.676680   -0.173526 (VIOLATED)
+memory.g_bank[0].u_mem/addr[1]          0.351000    0.521531   -0.170531 (VIOLATED)
+memory.g_bank[6].u_mem/din[15]          0.351000    0.514179   -0.163179 (VIOLATED)
+npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/wmask[2]    0.351000    0.476941   -0.125941 (VIOLATED)
+wire166/X                               1.506455    1.622670   -0.116215 (VIOLATED)
+memory.g_bank[6].u_mem/din[24]          0.351000    0.461688   -0.110688 (VIOLATED)
+npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/wmask[1]    0.351000    0.459619   -0.108619 (VIOLATED)
+npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/addr[7]    0.351000    0.455480   -0.104480 (VIOLATED)
+memory.g_bank[5].u_mem/din[17]          0.351000    0.450417   -0.099417 (VIOLATED)
+memory.g_bank[7].u_mem/wmask[2]         0.351000    0.445168   -0.094168 (VIOLATED)
+memory.g_bank[8].u_mem/din[2]           0.351000    0.443078   -0.092078 (VIOLATED)
+memory.g_bank[9].u_mem/addr[3]          0.351000    0.437047   -0.086047 (VIOLATED)
+memory.g_bank[3].u_mem/din[1]           0.351000    0.427283   -0.076283 (VIOLATED)
+memory.g_bank[8].u_mem/din[3]           0.351000    0.426268   -0.075268 (VIOLATED)
+memory.g_bank[8].u_mem/din[6]           0.351000    0.425448   -0.074448 (VIOLATED)
+memory.g_bank[5].u_mem/addr[1]          0.351000    0.415811   -0.064811 (VIOLATED)
+memory.g_bank[11].u_mem/din[8]          0.351000    0.397232   -0.046232 (VIOLATED)
+memory.g_bank[8].u_mem/din[7]           0.351000    0.392250   -0.041250 (VIOLATED)
+memory.g_bank[9].u_mem/din[2]           0.351000    0.386471   -0.035471 (VIOLATED)
+memory.g_bank[8].u_mem/din[4]           0.351000    0.384059   -0.033059 (VIOLATED)
+memory.g_bank[6].u_mem/din[13]          0.351000    0.381622   -0.030622 (VIOLATED)
+memory.g_bank[9].u_mem/din[7]           0.351000    0.381293   -0.030293 (VIOLATED)
+memory.g_bank[8].u_mem/din[5]           0.351000    0.377198   -0.026198 (VIOLATED)
+memory.g_bank[3].u_mem/addr[5]          0.351000    0.355863   -0.004863 (VIOLATED)
+memory.g_bank[6].u_mem/dout[4]          0.351000    0.355652   -0.004652 (VIOLATED)
+
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+wire164/X                               0.130015    0.235003   -0.104988 (VIOLATED)
+
+memory.wdata_q[19]$_DFFE_PP_/Q          0.171214    0.192063   -0.020849 (VIOLATED)
+
+wire166/X                               0.130015    0.141853   -0.011838 (VIOLATED)
+

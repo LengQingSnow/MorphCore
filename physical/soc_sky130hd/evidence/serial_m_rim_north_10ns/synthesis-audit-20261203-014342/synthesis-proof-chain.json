@@ -1,0 +1,26 @@
+{
+  "stage": "production RTL replay, generic ABC combinational map, technology-mapped sampled next-state cones",
+  "source_rtl_sha256": "ed187047daf34701099e1d033d683a9f09d7ba119608857de77bd4454e599ef5",
+  "physical_synthesis_sha256": "d93096c8c8f720bfa3679258e58ea61cd0376f141dee61f95272486473639086",
+  "generic_reference_sha256": "278a570662e3602d470181a345360d955cab4e13ead6f676a7babb2a856a15d9",
+  "technology_mapped_sha256": "a50b8ba319b0cfd720aab285d9062bdebc38324b4c93e925ebec3ffb2d510a5d",
+  "generic_abc_equivalent": true,
+  "technology_mapping_equivalent": true,
+  "matched_storage": {
+    "sky130_fd_sc_hd__dfxtp_1": 2771,
+    "sky130_fd_sc_hd__edfxtp_1": 3269,
+    "sky130_fd_sc_hd__dfrtp_1": 2314,
+    "sky130_fd_sc_hd__dlxtn_1": 1,
+    "sky130_fd_sc_hd__dfstp_2": 26,
+    "sram22_256x32m4w8": 13
+  },
+  "boolean_inputs": 8808,
+  "boolean_outputs": 23004,
+  "enable_gated_d_pins": 3269,
+  "scope": "The generic reference uses Yosys RTL elaboration, state encoding and sequential mapping. The comparison observes all other real storage inputs and masks D only when the verified edfxtp_1 enable is low.",
+  "inputs": {
+    "replay": "/mnt/e/Workspace/OpenROAD/2_MorphCore/physical/soc_sky130hd/evidence/serial_m_rim_north_10ns/synthesis-audit-20261203-014342",
+    "boolean_proof": "/mnt/e/Workspace/OpenROAD/2_MorphCore/physical/soc_sky130hd/evidence/serial_m_rim_north_10ns/synthesis-audit-20261203-013314/cec-20261203-014511",
+    "physical_netlist": "/mnt/e/Workspace/OpenROAD/2_MorphCore/physical/soc_sky130hd/artifacts/results/sky130hd/morphcore_soc/serial_m_rim_north_eco_10ns/1_synth.v"
+  }
+}

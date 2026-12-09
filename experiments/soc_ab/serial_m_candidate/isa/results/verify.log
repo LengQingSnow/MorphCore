@@ -1,0 +1,3 @@
+PASS 48 archived raw binaries, SHA256 manifest and the actual hex consumed by the simulator
+PASS 39 UI + 8 UM + 1 UC; 15 unchanged stage-3.8 binaries; negative exit 93
+PASS rv32uc/rvc contains 32-bit ADDI at 0x2ffe crossing into 0x3000

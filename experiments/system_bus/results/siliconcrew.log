@@ -1,0 +1,18 @@
+=== COMPILE ===
+$ iverilog -g2012 -gsupported-assertions -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/system_bus/tb -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/soc -s tb_bus -o /tmp/tmpi0ibu2li/tb_bus.out -f /tmp/tmpi0ibu2li/iverilog_xha7dm8d.f
+--- stdout ---
+
+--- stderr ---
+
+
+=== RUN ===
+$ vvp /tmp/tmpi0ibu2li/tb_bus.out
+--- stdout ---
+PASS 18 contested grants in order IF/data/DMA, masked writes and stable payload
+PASS same-cycle device error and delayed ROM success
+PASS unmapped, ROM write, instruction IO, unaligned address and instruction write rejected locally
+PASS reset before and after device grant, followed by fresh DMA request
+MORPHCORE_BUS_UNIT_PASS 26 completed transactions
+
+--- stderr ---
+

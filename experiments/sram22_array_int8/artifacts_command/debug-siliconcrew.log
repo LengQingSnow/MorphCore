@@ -1,0 +1,34 @@
+=== COMPILE ===
+$ iverilog -g2012 -gsupported-assertions -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_1k_finish -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_1k_finish/macro -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_array_int8 -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/pe_array -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/processing_element -s tb_morphcore_npu_command -o /tmp/tmp.6V8hmvN7Y1/tb_morphcore_npu_command.out -f /tmp/tmp.6V8hmvN7Y1/iverilog_6itzgj4s.f
+--- stdout ---
+
+--- stderr ---
+
+
+=== RUN ===
+$ vvp /tmp/tmp.6V8hmvN7Y1/tb_morphcore_npu_command.out
+--- stdout ---
+MMIO_BUSY_START_REJECTED
+CMD_CASE 0 00050002 00000000 12
+CMD_WORD 0 0 0cf3f0ed
+CMD_WORD 0 1 0000000f
+CMD_WORD 0 2 04ffe4c9
+CMD_WORD 0 3 0000001f
+CFG addr=0000000c wr=1 data=00001000 idx=1 access=1 raw6=00000000 signal=xxxxxxxx busy=0
+CFG addr=00000010 wr=1 data=00002000 idx=2 access=1 raw6=00000000 signal=xxxxxxxx busy=0
+CFG addr=00000008 wr=1 data=00000f21 idx=0 access=1 raw6=00000000 signal=xxxxxxxx busy=0
+CFG addr=0000001c wr=1 data=00040003 idx=5 access=1 raw6=00000000 signal=xxxxxxxx busy=0
+CFG addr=00000020 wr=1 data=00030002 idx=6 access=1 raw6=00000000 signal=xxxxxxxx busy=0
+CFG addr=00000020 wr=0 data=00000000 idx=6 access=1 raw6=00030002 signal=xxxxxxxx busy=0
+CFG addr=00000024 wr=1 data=00020003 idx=7 access=1 raw6=00030002 signal=xxxxxxxx busy=0
+CFG addr=000007fc wr=1 data=fffffffd idx=5 access=0 raw6=00030002 signal=xxxxxxxx busy=0
+CFG addr=000007f8 wr=1 data=00000002 idx=4 access=0 raw6=00030002 signal=xxxxxxxx busy=0
+CFG addr=000007f4 wr=1 data=00000007 idx=3 access=0 raw6=00030002 signal=xxxxxxxx busy=0
+CFG addr=00000420 wr=1 data=deadbeef idx=6 access=0 raw6=00030002 signal=xxxxxxxx busy=0
+CFG addr=00000000 wr=1 data=00000001 idx=6 access=0 raw6=00030002 signal=xxxxxxxx busy=0
+CFG addr=00000004 wr=0 data=00000000 idx=7 access=0 raw6=00030002 signal=xxxxxxxx busy=0
+FATAL: /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_array_int8/tb_morphcore_npu_command.sv:115: Read 00000004 returned 00000004 expected 00000001
+       Time: 12190 Scope: tb_morphcore_npu_command.read_eq
+
+--- stderr ---
+

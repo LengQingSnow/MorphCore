@@ -1,0 +1,184 @@
+[
+  {
+    "bank": "memory.g_bank\\[0\\].u_mem",
+    "expected": 2097,
+    "matched": {
+      "via2": 2097,
+      "via3": 2097,
+      "via4": 2097
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[10\\].u_mem",
+    "expected": 2300,
+    "matched": {
+      "via2": 2300,
+      "via3": 2300,
+      "via4": 2300
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[11\\].u_mem",
+    "expected": 2030,
+    "matched": {
+      "via2": 2030,
+      "via3": 2030,
+      "via4": 2030
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[1\\].u_mem",
+    "expected": 2097,
+    "matched": {
+      "via2": 2097,
+      "via3": 2097,
+      "via4": 2097
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[2\\].u_mem",
+    "expected": 2097,
+    "matched": {
+      "via2": 2097,
+      "via3": 2097,
+      "via4": 2097
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[3\\].u_mem",
+    "expected": 2097,
+    "matched": {
+      "via2": 2097,
+      "via3": 2097,
+      "via4": 2097
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[4\\].u_mem",
+    "expected": 2097,
+    "matched": {
+      "via2": 2097,
+      "via3": 2097,
+      "via4": 2097
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[5\\].u_mem",
+    "expected": 2226,
+    "matched": {
+      "via2": 2226,
+      "via3": 2226,
+      "via4": 2226
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[6\\].u_mem",
+    "expected": 2300,
+    "matched": {
+      "via2": 2300,
+      "via3": 2300,
+      "via4": 2300
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[7\\].u_mem",
+    "expected": 2300,
+    "matched": {
+      "via2": 2300,
+      "via3": 2300,
+      "via4": 2300
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[8\\].u_mem",
+    "expected": 2300,
+    "matched": {
+      "via2": 2300,
+      "via3": 2300,
+      "via4": 2300
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "memory.g_bank\\[9\\].u_mem",
+    "expected": 2300,
+    "matched": {
+      "via2": 2300,
+      "via3": 2300,
+      "via4": 2300
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  },
+  {
+    "bank": "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem",
+    "expected": 2221,
+    "matched": {
+      "via2": 2221,
+      "via3": 2221,
+      "via4": 2221
+    },
+    "missing": {
+      "via2": [],
+      "via3": [],
+      "via4": []
+    }
+  }
+]

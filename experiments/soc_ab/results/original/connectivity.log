@@ -1,0 +1,24 @@
+
+-- Running command `read_liberty -lib -ignore_miss_dir -ignore_miss_func /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib; read_liberty -lib -ignore_miss_dir -ignore_miss_func /project/experiments/sram22_1k_finish/macro/sram22_256x32m4w8_tt_025C_1v80.lib; read_verilog /input/mapped.v; hierarchy -check -top morphcore_soc; write_json /input/mapped.json' --
+
+1. Executing Liberty frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Liberty frontend: /project/experiments/sram22_1k_finish/macro/sram22_256x32m4w8_tt_025C_1v80.lib
+Imported 1 cell types from liberty file.
+
+3. Executing Verilog-2005 frontend: /input/mapped.v
+Parsing Verilog input from `/input/mapped.v' to AST representation.
+Generating RTLIL representation for module `\morphcore_soc'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \morphcore_soc
+
+4.2. Analyzing design hierarchy..
+Top module:  \morphcore_soc
+Removed 0 unused modules.
+
+5. Executing JSON backend.

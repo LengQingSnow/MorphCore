@@ -1,0 +1,44 @@
+{
+  "control": {
+    "_032020_": {
+      "per_layer_um": {
+        "met3": 158.7,
+        "met2": 172.5,
+        "met4": 144.9,
+        "met1": 255.3
+      },
+      "total_um": 731.4,
+      "layer_change_segments": 27
+    },
+    "_047259_": {
+      "per_layer_um": {
+        "met4": 427.8,
+        "met2": 20.7,
+        "met1": 6.9,
+        "met3": 62.1
+      },
+      "total_um": 517.5,
+      "layer_change_segments": 12
+    }
+  },
+  "reserve20": {
+    "_032020_": {
+      "per_layer_um": {
+        "met3": 634.8,
+        "met4": 255.3,
+        "met2": 13.8,
+        "met1": 82.8
+      },
+      "total_um": 986.7,
+      "layer_change_segments": 32
+    },
+    "_047259_": {
+      "per_layer_um": {
+        "met4": 448.5,
+        "met3": 289.8
+      },
+      "total_um": 738.3,
+      "layer_change_segments": 10
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "passed": false,
+  "checks": {
+    "router DRC": {
+      "status": "pass",
+      "value": 0
+    },
+    "router connectivity": {
+      "status": "pass",
+      "value": 1
+    },
+    "independent full DRC": {
+      "status": "pass",
+      "value": 0
+    },
+    "setup WNS, ns": {
+      "status": "pass",
+      "value": 1.590904
+    },
+    "setup TNS, ns": {
+      "status": "pass",
+      "value": 0.0
+    },
+    "hold WNS, ns": {
+      "status": "pass",
+      "value": 0.085254
+    },
+    "hold TNS, ns": {
+      "status": "pass",
+      "value": 0.0
+    },
+    "power rail VDD": {
+      "status": "pass",
+      "value": 1
+    },
+    "power rail VSS": {
+      "status": "pass",
+      "value": 1
+    },
+    "antenna affected nets": {
+      "status": "fail",
+      "value": 166
+    },
+    "slew/cap violations": {
+      "status": "fail",
+      "value": 36
+    },
+    "unconstrained setup diagnostics": {
+      "status": "pass",
+      "value": 0
+    },
+    "routed CEC": {
+      "status": "pass",
+      "value": true
+    },
+    "hierarchical top connectivity": {
+      "status": "pending",
+      "value": null
+    },
+    "qualified physical cell libraries": {
+      "status": "pass",
+      "value": 210
+    }
+  }
+}

@@ -1,0 +1,13 @@
+op=0 minimum=2 maximum=33
+op=1 minimum=33 maximum=33
+op=2 minimum=33 maximum=33
+op=3 minimum=33 maximum=33
+op=4 minimum=2 maximum=37
+op=5 minimum=2 maximum=37
+op=6 minimum=2 maximum=37
+op=7 minimum=2 maximum=37
+PASS 1024 vectors, each with two stalled result cycles, two mid-operation resets
+- /test/ex-check.sv:77: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.040 2025-08-30
+- Verilator: $finish at 360ns; walltime 0.031 s; speed 12.847 us/s
+- Verilator: cpu 0.028 s on 1 threads; alloced 62 MB

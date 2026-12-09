@@ -1,0 +1,33 @@
+echo + read_blif "_tmp_yosys-abc-1mZAPu/input.blif";
+read_blif "_tmp_yosys-abc-1mZAPu/input.blif";
+echo + read_library /audit/tmp/yosys-abc-WZVNbR/stdcells.genlib;
+read_library /audit/tmp/yosys-abc-WZVNbR/stdcells.genlib;
+echo + strash;
+strash;
+echo + &get -n;
+&get -n;
+echo + &fraig -x;
+&fraig -x;
+echo + &put;
+&put;
+echo + scorr;
+scorr;
+echo + dc2;
+dc2;
+echo + dretime;
+dretime;
+echo + strash;
+strash;
+echo + &get -n;
+&get -n;
+echo + &dch -f;
+&dch -f;
+echo + &nf ;
+&nf ;
+echo + &put;
+&put;
+echo + write_blif _tmp_yosys-abc-1mZAPu/output.blif;
+write_blif _tmp_yosys-abc-1mZAPu/output.blif;
+echo;
+echo "YOSYS_ABC_DONE"
+

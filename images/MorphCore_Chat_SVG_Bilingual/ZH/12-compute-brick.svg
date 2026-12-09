@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="320" viewBox="0 0 560 320" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="320" fill="#FAF9F5" rx="6"/>
+<defs><marker id="a12" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#73726C"/></marker></defs>
+<text x="135" y="20" font-size="14" fill="#3D3929" text-anchor="middle" font-weight="bold">A[3:0]</text>
+<rect x="40" y="30" width="44" height="31" fill="#F2E2D8" stroke="#D97757" rx="3"/>
+<text x="62" y="50" font-size="13" fill="#3D3929" text-anchor="middle">3</text>
+<rect x="88" y="30" width="44" height="31" fill="#E5E8E0" stroke="#A0AA98" rx="3"/>
+<text x="110" y="50" font-size="13" fill="#3D3929" text-anchor="middle">2</text>
+<rect x="136" y="30" width="44" height="31" fill="#E5E8E0" stroke="#A0AA98" rx="3"/>
+<text x="158" y="50" font-size="13" fill="#3D3929" text-anchor="middle">1</text>
+<rect x="184" y="30" width="44" height="31" fill="#E5E8E0" stroke="#A0AA98" rx="3"/>
+<text x="206" y="50" font-size="13" fill="#3D3929" text-anchor="middle">0</text>
+<text x="62" y="76" font-size="10" fill="#A45339" text-anchor="middle">最高位</text>
+<text x="425" y="20" font-size="14" fill="#3D3929" text-anchor="middle" font-weight="bold">B[3:0]</text>
+<rect x="330" y="30" width="44" height="31" fill="#F2E2D8" stroke="#D97757" rx="3"/>
+<text x="352" y="50" font-size="13" fill="#3D3929" text-anchor="middle">3</text>
+<rect x="378" y="30" width="44" height="31" fill="#E5E8E0" stroke="#A0AA98" rx="3"/>
+<text x="400" y="50" font-size="13" fill="#3D3929" text-anchor="middle">2</text>
+<rect x="426" y="30" width="44" height="31" fill="#E5E8E0" stroke="#A0AA98" rx="3"/>
+<text x="448" y="50" font-size="13" fill="#3D3929" text-anchor="middle">1</text>
+<rect x="474" y="30" width="44" height="31" fill="#E5E8E0" stroke="#A0AA98" rx="3"/>
+<text x="496" y="50" font-size="13" fill="#3D3929" text-anchor="middle">0</text>
+<text x="352" y="76" font-size="10" fill="#A45339" text-anchor="middle">最高位</text>
+<path d="M135 61 V88 H225 V103 M425 61 V88 H335 V103" stroke="#73726C" stroke-width="1.5" fill="none" marker-end="url(#a12)"/>
+<rect x="188" y="103" width="184" height="65" fill="#F2E2D8" stroke="#D97757" rx="6"/>
+<text x="280" y="129" font-size="24" fill="#A45339" text-anchor="middle">4 × 4</text>
+<text x="280" y="150" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">无符号乘法器</text>
+<rect x="12" y="103" width="118" height="65" fill="#E8E5DC" stroke="#C8C4B8" rx="5"/>
+<text x="71" y="128" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">A 符号</text>
+<text x="71" y="147" font-size="13" fill="#73726C" text-anchor="middle">nA</text>
+<rect x="430" y="103" width="118" height="65" fill="#E8E5DC" stroke="#C8C4B8" rx="5"/>
+<text x="489" y="128" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">B 符号</text>
+<text x="489" y="147" font-size="13" fill="#73726C" text-anchor="middle">nB</text>
+<path d="M62 61 V88 H71 V103 M352 61 V88 H489 V103" stroke="#D97757" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M280 168 V193 M71 168 V180 H110 V193 M489 168 V180 H450 V193" stroke="#73726C" stroke-width="1.5" fill="none" marker-end="url(#a12)"/>
+<rect x="65" y="193" width="430" height="59" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="280" y="212" font-size="13" fill="#3D3929" text-anchor="middle" font-weight="bold">符号补偿</text>
+<text x="280" y="235" font-size="16" fill="#3D3929" text-anchor="middle">AB − 16nA·B − 16nB·A + 256nA·nB</text>
+<path d="M280 252 V269" stroke="#73726C" stroke-width="1.5" fill="none" marker-end="url(#a12)"/>
+<rect x="155" y="269" width="250" height="36" fill="#3D3929" rx="4"/>
+<text x="280" y="291" font-size="13" fill="#FAF9F5" text-anchor="middle" font-weight="bold">9 位有符号部分积</text>
+</svg>

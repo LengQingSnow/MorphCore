@@ -1,0 +1,153 @@
+violation type: Metal Spacing
+	srcs: net:clknet_0_clk_i inst:clkbuf_0_clk_i
+	bbox = (969.2050, 936.2450) - (969.5050, 936.4450) on Layer li1
+violation type: Metal Spacing
+	srcs: inst:_071780_ net:clknet_0_clk_i
+	bbox = (969.5350, 936.4450) - (970.0000, 936.5850) on Layer li1
+violation type: Metal Spacing
+	srcs: net:clknet_0_clk_i net:net13246
+	bbox = (969.5350, 936.5850) - (970.0000, 936.7550) on Layer li1
+violation type: Metal Spacing
+	srcs: net:clknet_0_clk_i net:net13246
+	bbox = (969.5350, 936.6150) - (970.0000, 936.7550) on Layer li1
+violation type: Metal Spacing
+	srcs: net:clknet_leaf_3_clk_i inst:clkbuf_leaf_3_clk_i
+	bbox = (1596.6750, 629.1500) - (1596.9450, 629.4250) on Layer li1
+violation type: Metal Spacing
+	srcs: net:_046030_ net:clknet_2_1_0_clk_i_regs
+	bbox = (385.8550, 599.3200) - (386.0250, 599.4450) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_046030_ net:clknet_2_1_0_clk_i_regs
+	bbox = (385.8550, 599.3200) - (386.0250, 599.5200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_046030_ net:clknet_2_1_0_clk_i_regs
+	bbox = (385.8550, 599.3650) - (386.0250, 599.4450) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_046030_ net:clknet_2_1_0_clk_i_regs
+	bbox = (385.8550, 599.3650) - (386.0250, 599.5200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_1_0_0_clk_i_regs net:net80
+	bbox = (446.9600, 811.6350) - (447.1900, 811.8800) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_1_0_0_clk_i_regs net:net80
+	bbox = (447.0350, 811.6350) - (447.1900, 811.8650) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_020937_ net:clknet_2_3_0_clk_i_regs
+	bbox = (675.1950, 1173.7350) - (675.3650, 1173.9650) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_020937_ net:clknet_2_3_0_clk_i_regs
+	bbox = (675.1950, 1173.7800) - (675.3650, 1173.9200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_2_3_0_clk_i_regs net:npu.cmd.u_engine.input_base_q\[3\]
+	bbox = (677.0500, 1173.9200) - (677.2800, 1174.1200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_2_3_0_clk_i_regs net:npu.cmd.u_engine.input_base_q\[3\]
+	bbox = (677.0500, 1173.9800) - (677.2800, 1174.1200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_2_3_0_clk_i_regs net:npu.partial_q\[13\]
+	bbox = (805.8350, 1306.6750) - (806.0050, 1306.9050) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_2_3_0_clk_i_regs net:npu.partial_q\[13\]
+	bbox = (805.8350, 1306.7200) - (806.0050, 1306.8600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_2_0_0_clk_i_regs net:npu.cmd.u_engine.u_post.u_requant.magnitude_q\[26\]
+	bbox = (838.9550, 626.6750) - (839.1100, 626.9050) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_2_0_0_clk_i_regs net:npu.cmd.u_engine.u_post.u_requant.magnitude_q\[26\]
+	bbox = (838.9550, 626.7200) - (839.1100, 626.8600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VSS net:clk_i_regs
+	bbox = (863.0300, 723.7600) - (863.3500, 723.9000) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VSS net:delaynet_10_core_clock
+	bbox = (908.5700, 1099.1200) - (908.8900, 1099.2600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VSS net:delaynet_10_core_clock
+	bbox = (908.5700, 1099.1200) - (910.2550, 1099.3200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VSS net:delaynet_10_core_clock
+	bbox = (909.9650, 1099.1200) - (910.2550, 1099.2750) on Layer met1
+violation type: Metal Spacing
+	srcs: net:delaynet_10_core_clock net:net22
+	bbox = (910.2550, 1099.4600) - (910.5000, 1099.6600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:delaynet_10_core_clock net:net22
+	bbox = (910.2550, 1099.5050) - (910.5000, 1099.6600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VDD net:delaynet_9_core_clock
+	bbox = (925.5900, 1046.7600) - (926.8150, 1046.9600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VDD net:delaynet_9_core_clock
+	bbox = (925.5900, 1046.8200) - (925.9100, 1046.9600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_036525_ net:delaynet_8_core_clock
+	bbox = (926.0500, 1045.8000) - (926.3700, 1045.9400) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VDD net:delaynet_9_core_clock
+	bbox = (926.5250, 1046.8050) - (926.8150, 1046.9600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_1_1_0_clk_i_regs net:net13180
+	bbox = (945.5550, 887.7950) - (945.8450, 887.9800) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_1_1_0_clk_i_regs net:net13180
+	bbox = (945.5550, 887.7950) - (945.8450, 888.0250) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_1_1_0_clk_i_regs net:net13180
+	bbox = (945.5550, 887.8400) - (945.8450, 887.9800) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_1_1_0_clk_i_regs net:net13180
+	bbox = (945.6650, 887.8400) - (945.8450, 887.9800) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clk_i net:net13175
+	bbox = (959.4900, 936.2600) - (959.6450, 936.4000) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clk_i net:net13175
+	bbox = (959.4900, 936.3050) - (959.6450, 936.4000) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VSS net:clk_i
+	bbox = (959.6450, 935.9200) - (959.9350, 936.0750) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VSS net:clk_i
+	bbox = (959.6450, 935.9200) - (960.7800, 936.1200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clk_i
+	bbox = (960.5650, 936.2600) - (960.7800, 936.4150) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clk_i
+	bbox = (960.5650, 936.2600) - (960.7800, 936.4600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:VSS net:clk_i
+	bbox = (960.6400, 935.9200) - (960.7800, 936.1200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clknet_0_clk_i net:net12073
+	bbox = (969.2900, 936.2600) - (969.6100, 936.4000) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clk_i net:net13316
+	bbox = (1505.7400, 469.0700) - (1505.8800, 469.3000) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clk_i net:net13316
+	bbox = (1505.7400, 469.0700) - (1505.9550, 469.3000) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clk_i net:net13316
+	bbox = (1505.7400, 469.1450) - (1505.8800, 469.3000) on Layer met1
+violation type: Metal Spacing
+	srcs: net:clk_i net:net13316
+	bbox = (1505.7400, 469.1450) - (1505.9550, 469.3000) on Layer met1
+violation type: Metal Spacing
+	srcs: net:cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.imd_val_q_i\[10\] net:delaynet_3_core_clock
+	bbox = (1689.4200, 928.9350) - (1689.6650, 929.1650) on Layer met1
+violation type: Metal Spacing
+	srcs: net:cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.imd_val_q_i\[10\] net:delaynet_3_core_clock
+	bbox = (1689.4200, 929.0100) - (1689.6650, 929.1200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.imd_val_q_i\[10\] net:delaynet_3_core_clock
+	bbox = (1689.4200, 929.0100) - (1689.6650, 929.1500) on Layer met1
+violation type: Metal Spacing
+	srcs: net:cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.imd_val_q_i\[10\] net:delaynet_3_core_clock
+	bbox = (1689.4950, 928.9350) - (1689.6650, 929.1650) on Layer met1
+violation type: Metal Spacing
+	srcs: net:cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.imd_val_q_i\[10\] net:delaynet_3_core_clock
+	bbox = (1689.4950, 929.0100) - (1689.6650, 929.1200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.imd_val_q_i\[10\] net:delaynet_3_core_clock
+	bbox = (1689.4950, 929.0100) - (1689.6650, 929.1500) on Layer met1

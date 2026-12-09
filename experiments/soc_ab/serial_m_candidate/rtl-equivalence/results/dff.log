@@ -1,0 +1,41 @@
+$_DFFE_PN0P_ sky130_fd_sc_hd__dfrtp_1 2209
+$_DFFE_PN1P_ sky130_fd_sc_hd__dfstp_2 21
+$_DFFE_PN_ sky130_fd_sc_hd__edfxtp_1 260
+$_DFFE_PP_ sky130_fd_sc_hd__edfxtp_1 2511
+$_DFF_N_ sky130_fd_sc_hd__dfxtp_1 1
+$_DFF_PN0_ sky130_fd_sc_hd__dfrtp_1 105
+$_DFF_PN1_ sky130_fd_sc_hd__dfstp_2 5
+$_DFF_P_ sky130_fd_sc_hd__dfxtp_1 388
+$_DLATCH_N_ sky130_fd_sc_hd__dlxtn_1 1
+$_SDFFCE_PN0P_ sky130_fd_sc_hd__edfxtp_1 334
+$_SDFFCE_PN1P_ sky130_fd_sc_hd__edfxtp_1 5
+$_SDFFCE_PP0P_ sky130_fd_sc_hd__edfxtp_1 155
+$_SDFFCE_PP1P_ sky130_fd_sc_hd__edfxtp_1 4
+$_SDFFE_PN0P_ sky130_fd_sc_hd__dfxtp_1 1695
+$_SDFFE_PP0P_ sky130_fd_sc_hd__dfxtp_1 454
+$_SDFF_PN0_ sky130_fd_sc_hd__dfxtp_1 114
+$_SDFF_PP0_ sky130_fd_sc_hd__dfxtp_1 116
+$_SDFF_PP1_ sky130_fd_sc_hd__dfxtp_1 3
+{
+  "top": "morphcore_soc",
+  "gold_json_gz_sha256": "a3f052ea2f642ef41890eda0d25d69ed92415a466e1404f06e3f51c09eaa4d03",
+  "gate_json_gz_sha256": "99a2fde45c74f97557391ecc6676f53cba7a4bc3b8ef71e8b339fd4c5a114dbc",
+  "enable_gated_d_pins": 0,
+  "ports": 114,
+  "input_bits": 8808,
+  "output_bits": 25776,
+  "equivalent": true,
+  "aig_cells": [
+    {
+      "$_NOT_": 116214,
+      "$_AND_": 108846
+    },
+    {
+      "$_AND_": 107762,
+      "$_NOT_": 114024
+    }
+  ],
+  "counterexample_outputs": []
+}
+
+PASS 8381 matched storage instances, all current states and external inputs, clock/edge/between-edge relations, all 13 SRAM interfaces and SoC outputs

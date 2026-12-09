@@ -1,0 +1,23 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+L met1 140 140 340
+L met2 140 140 460
+L met3 300 300 680
+L met4 300 300 920
+L met5 1600 1600 3400
+V M1M2_PR via -75 -75 75 75
+V M1M2_PR met1 -160 -130 160 130
+V M1M2_PR met2 -130 -160 130 160
+V M2M3_PR via2 -100 -100 100 100
+V M2M3_PR met2 -140 -185 140 185
+V M2M3_PR met3 -165 -165 165 165
+V M3M4_PR via3 -100 -100 100 100
+V M3M4_PR met3 -190 -160 190 160
+V M3M4_PR met4 -165 -165 165 165
+V M4M5_PR via4 -400 -400 400 400
+V M4M5_PR met4 -590 -590 590 590
+V M4M5_PR met5 -710 -710 710 710
+GEOMETRY_COMPLETE

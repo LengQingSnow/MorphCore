@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="330" fill="#FAF9F5" rx="6"/>
+<rect x="13" y="13" width="534" height="69" fill="#3D3929" rx="6"/>
+<text x="28" y="37" font-size="11" fill="#D5D2C7" text-anchor="start">MORPHCORE SoC / FINAL IMPLEMENTATION</text>
+<text x="28" y="66" font-size="25" fill="#FAF9F5" text-anchor="start" font-weight="bold">80 MHz</text>
+<text x="178" y="66" font-size="14" fill="#D5D2C7" text-anchor="start">12.5 ns</text>
+<text x="530" y="43" font-size="23" fill="#FAF9F5" text-anchor="end" font-weight="bold">15 / 15</text>
+<text x="530" y="64" font-size="11" fill="#D5D2C7" text-anchor="end">Acceptance Checks Passed</text>
+<rect x="13" y="96" width="260" height="63" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="26" y="115" font-size="12" fill="#3D3929" text-anchor="start" font-weight="bold">Setup WNS</text>
+<text x="26" y="141" font-size="22" font-weight="bold" fill="#3D3929">+1.573018<tspan font-size="11"> ns</tspan></text>
+<text x="260" y="149" font-size="10" fill="#73726C" text-anchor="end">TNS = 0</text>
+<rect x="287" y="96" width="260" height="63" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="300" y="115" font-size="12" fill="#3D3929" text-anchor="start" font-weight="bold">Hold WNS</text>
+<text x="300" y="141" font-size="22" font-weight="bold" fill="#3D3929">+0.114935<tspan font-size="11"> ns</tspan></text>
+<text x="534" y="149" font-size="10" fill="#73726C" text-anchor="end">TNS = 0</text>
+<rect x="13" y="176" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="23" y="191" font-size="11" fill="#3D3929" text-anchor="start">Router DRC</text>
+<text x="173" y="207" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
+<circle cx="30" cy="204" r="5" fill="#64977D"/>
+<path d="M27 204 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<rect x="193" y="176" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="203" y="191" font-size="11" fill="#3D3929" text-anchor="start">Independent DRC</text>
+<text x="353" y="207" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
+<circle cx="210" cy="204" r="5" fill="#64977D"/>
+<path d="M207 204 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<rect x="373" y="176" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="383" y="191" font-size="11" fill="#3D3929" text-anchor="start">Antenna</text>
+<text x="533" y="207" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
+<circle cx="390" cy="204" r="5" fill="#64977D"/>
+<path d="M387 204 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<rect x="13" y="223" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="23" y="238" font-size="11" fill="#3D3929" text-anchor="start">Max Slew</text>
+<text x="173" y="254" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
+<circle cx="30" cy="251" r="5" fill="#64977D"/>
+<path d="M27 251 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<rect x="193" y="223" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="203" y="238" font-size="11" fill="#3D3929" text-anchor="start">Max Capacitance</text>
+<text x="353" y="254" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
+<circle cx="210" cy="251" r="5" fill="#64977D"/>
+<path d="M207 251 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<rect x="373" y="223" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="383" y="238" font-size="11" fill="#3D3929" text-anchor="start">LVS</text>
+<text x="533" y="254" font-size="12" fill="#64977D" text-anchor="end" font-weight="bold">PASS</text>
+<circle cx="390" cy="251" r="5" fill="#64977D"/>
+<path d="M387 251 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<rect x="13" y="270" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="23" y="285" font-size="11" fill="#3D3929" text-anchor="start">CEC</text>
+<text x="173" y="301" font-size="12" fill="#64977D" text-anchor="end" font-weight="bold">PASS</text>
+<circle cx="30" cy="298" r="5" fill="#64977D"/>
+<path d="M27 298 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<rect x="193" y="270" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="203" y="285" font-size="11" fill="#3D3929" text-anchor="start">VDD / VSS</text>
+<text x="353" y="301" font-size="12" fill="#64977D" text-anchor="end" font-weight="bold">PASS</text>
+<circle cx="210" cy="298" r="5" fill="#64977D"/>
+<path d="M207 298 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<rect x="373" y="270" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="383" y="285" font-size="11" fill="#3D3929" text-anchor="start">Connectivity</text>
+<text x="533" y="301" font-size="12" fill="#64977D" text-anchor="end" font-weight="bold">PASS</text>
+<circle cx="390" cy="298" r="5" fill="#64977D"/>
+<path d="M387 298 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
+<text x="280" y="325" font-size="10" fill="#73726C" text-anchor="middle">SKY130HD · 4×4 Array · 13 SRAM Macros · Extracted SPEF</text>
+</svg>

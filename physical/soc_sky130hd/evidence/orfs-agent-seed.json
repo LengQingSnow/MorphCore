@@ -1,0 +1,31 @@
+{
+  "tool": "ORFS-Agent optimize.OptimizationWorkflow.generate_initial_parameters",
+  "source": "sky130hd/ibex",
+  "mode": "local deterministic seed, no LLM",
+  "target": "morphcore_soc",
+  "goal": "ECP",
+  "seed": {
+    "core_util": 45,
+    "cell_pad_global": 0,
+    "cell_pad_detail": 0,
+    "synth_flatten": 1,
+    "pin_layer": 0.35,
+    "above_layer": 0.35,
+    "tns": 100,
+    "lb_addon": 0.2,
+    "cts_size": 20,
+    "cts_diameter": 100,
+    "enable_dpo": 0,
+    "clk_period": 10.0
+  },
+  "exports": [
+    "export CELL_PAD_IN_SITES_GLOBAL_PLACEMENT = 0",
+    "export CELL_PAD_IN_SITES_DETAIL_PLACEMENT = 0",
+    "export TNS_END_PERCENT = 100",
+    "export PLACE_DENSITY_LB_ADDON = 0.2",
+    "export CTS_CLUSTER_SIZE = 20",
+    "export CTS_CLUSTER_DIAMETER = 100",
+    "export ENABLE_DPO = 0"
+  ],
+  "optimize_py_sha256": "6b3e393a4035ebdd428855d031325014adfac31c910512fdc14ae94beb9bffd6"
+}

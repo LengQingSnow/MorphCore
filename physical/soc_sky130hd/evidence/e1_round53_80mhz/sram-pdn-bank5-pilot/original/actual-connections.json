@@ -1,0 +1,337 @@
+{
+  "scope": "GDS metal2\u2013metal5 connectivity with actual SRAM geometry at sampled landings",
+  "distinct_power_clusters": {
+    "VDD": 1455,
+    "VSS": 1628
+  },
+  "points": [
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1390.4,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1391.76,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1393.12,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1394.48,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1395.84,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1390.4,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1391.76,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1393.12,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1394.48,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VDD",
+      "x_um": 1395.84,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VSS",
+      "x_um": 1391.08,
+      "y_um": 976.48,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VSS",
+      "x_um": 1392.44,
+      "y_um": 976.48,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VSS",
+      "x_um": 1393.8,
+      "y_um": 976.48,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VSS",
+      "x_um": 1395.16,
+      "y_um": 976.48,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VSS",
+      "x_um": 1391.08,
+      "y_um": 1003.68,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VSS",
+      "x_um": 1392.44,
+      "y_um": 1003.68,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VSS",
+      "x_um": 1393.8,
+      "y_um": 1003.68,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "original_location",
+      "rail": "VSS",
+      "x_um": 1395.16,
+      "y_um": 1003.68,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1390.4,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1391.76,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1393.12,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1394.48,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1395.84,
+      "y_um": 962.88,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1390.4,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1391.76,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1393.12,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1394.48,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VDD",
+      "x_um": 1395.84,
+      "y_um": 990.08,
+      "reference_cluster": 1455,
+      "recovered_cluster": 1455,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VSS",
+      "x_um": 1391.08,
+      "y_um": 976.48,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VSS",
+      "x_um": 1392.44,
+      "y_um": 976.48,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VSS",
+      "x_um": 1393.8,
+      "y_um": 976.48,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VSS",
+      "x_um": 1395.16,
+      "y_um": 976.48,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VSS",
+      "x_um": 1391.08,
+      "y_um": 1003.68,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VSS",
+      "x_um": 1392.44,
+      "y_um": 1003.68,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VSS",
+      "x_um": 1393.8,
+      "y_um": 1003.68,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    },
+    {
+      "scope": "active_contact",
+      "rail": "VSS",
+      "x_um": 1395.16,
+      "y_um": 1003.68,
+      "reference_cluster": 1628,
+      "recovered_cluster": 1628,
+      "connected_to_correct_supply": true
+    }
+  ],
+  "original_locations_ok": 18,
+  "original_locations": 18,
+  "active_contacts_ok": 18,
+  "active_contacts": 18
+}

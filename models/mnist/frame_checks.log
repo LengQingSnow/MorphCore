@@ -1,0 +1,12 @@
+PASS int4_0.bin: hidden 32/32, logits 10/10, digit 7, expected label 7
+PASS int4_1.bin: hidden 32/32, logits 10/10, digit 2, expected label 2
+PASS int4_2.bin: hidden 32/32, logits 10/10, digit 1, expected label 1
+PASS int8_0.bin: hidden 32/32, logits 10/10, digit 7, expected label 7
+PASS int8_1.bin: hidden 32/32, logits 10/10, digit 2, expected label 2
+PASS int8_2.bin: hidden 32/32, logits 10/10, digit 1, expected label 1
+PASS int16_0.bin: hidden 32/32, logits 10/10, digit 7, expected label 7
+PASS int16_1.bin: hidden 32/32, logits 10/10, digit 2, expected label 2
+PASS int16_2.bin: hidden 32/32, logits 10/10, digit 1, expected label 1
+PASS mixed_0.bin: hidden 32/32, logits 10/10, digit 7, expected label 7
+PASS mixed_1.bin: hidden 32/32, logits 10/10, digit 2, expected label 2
+PASS mixed_2.bin: hidden 32/32, logits 10/10, digit 1, expected label 1

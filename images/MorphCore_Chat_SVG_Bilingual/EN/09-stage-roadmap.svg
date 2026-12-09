@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="390" viewBox="0 0 560 390" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="390" fill="#FAF9F5" rx="6"/>
+<rect x="12" y="15" width="536" height="79" fill="#F2E2D8" stroke="#D97757" rx="5"/>
+<text x="25" y="37" font-size="13" fill="#3D3929" text-anchor="start" font-weight="bold">01 / Compute</text>
+<text x="535" y="37" font-size="11" fill="#73726C" text-anchor="end">Reconfigurable compute core</text>
+<rect x="12" y="105" width="536" height="79" fill="#E5E8E0" stroke="#87977F" rx="5"/>
+<text x="25" y="127" font-size="13" fill="#3D3929" text-anchor="start" font-weight="bold">02 / Integration</text>
+<text x="535" y="127" font-size="11" fill="#73726C" text-anchor="end">Heterogeneous SoC</text>
+<rect x="12" y="195" width="536" height="79" fill="#E2E8ED" stroke="#8399B1" rx="5"/>
+<text x="25" y="217" font-size="13" fill="#3D3929" text-anchor="start" font-weight="bold">03 / Application</text>
+<text x="535" y="217" font-size="11" fill="#73726C" text-anchor="end">Neural network inference</text>
+<rect x="12" y="285" width="536" height="79" fill="#E8E5DC" stroke="#A9A18F" rx="5"/>
+<text x="25" y="307" font-size="13" fill="#3D3929" text-anchor="start" font-weight="bold">04 / Implementation</text>
+<text x="535" y="307" font-size="11" fill="#73726C" text-anchor="end">Physical design and delivery</text>
+<rect x="25" y="48" width="118" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="84" y="68" font-size="11.5" fill="#3D3929" text-anchor="middle">3.2 Arithmetic</text>
+<path d="M143 64 h10" stroke="#73726C" stroke-width="1.4" fill="none"/>
+<rect x="153" y="48" width="118" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="212" y="68" font-size="11.5" fill="#3D3929" text-anchor="middle">3.3 MAC Array</text>
+<path d="M271 64 h10" stroke="#73726C" stroke-width="1.4" fill="none"/>
+<rect x="281" y="48" width="118" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="340" y="68" font-size="11.5" fill="#3D3929" text-anchor="middle">3.4 Baseline</text>
+<path d="M399 64 h10" stroke="#73726C" stroke-width="1.4" fill="none"/>
+<rect x="409" y="48" width="118" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="468" y="68" font-size="11.5" fill="#3D3929" text-anchor="middle">3.5 Precision</text>
+<rect x="25" y="138" width="118" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="84" y="158" font-size="11.5" fill="#3D3929" text-anchor="middle">3.6 SRAM / DMA</text>
+<path d="M143 154 h10" stroke="#73726C" stroke-width="1.4" fill="none"/>
+<rect x="153" y="138" width="118" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="212" y="158" font-size="11.5" fill="#3D3929" text-anchor="middle">3.7 NPU</text>
+<path d="M271 154 h10" stroke="#73726C" stroke-width="1.4" fill="none"/>
+<rect x="281" y="138" width="118" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="340" y="158" font-size="11.5" fill="#3D3929" text-anchor="middle">3.8 RISC-V</text>
+<path d="M399 154 h10" stroke="#73726C" stroke-width="1.4" fill="none"/>
+<rect x="409" y="138" width="118" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="468" y="158" font-size="11.5" fill="#3D3929" text-anchor="middle">3.9 SoC</text>
+<rect x="25" y="228" width="120" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="84" y="248" font-size="11.5" fill="#3D3929" text-anchor="middle">3.10 MNIST</text>
+<path d="M143 244 h10" stroke="#73726C" stroke-width="1.4" fill="none"/>
+<rect x="153" y="228" width="120" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="212" y="248" font-size="11.5" fill="#3D3929" text-anchor="middle">3.11 PPA</text>
+<rect x="25" y="318" width="120" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="84" y="338" font-size="11.5" fill="#3D3929" text-anchor="middle">3.12 Signoff</text>
+<path d="M143 334 h10" stroke="#73726C" stroke-width="1.4" fill="none"/>
+<rect x="153" y="318" width="120" height="32" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<text x="212" y="338" font-size="11.5" fill="#3D3929" text-anchor="middle">3.13 Release</text>
+<path d="M280 94 v11 m-4 -4 l4 4 4 -4" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<path d="M280 184 v11 m-4 -4 l4 4 4 -4" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<path d="M280 274 v11 m-4 -4 l4 4 4 -4" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="291" y="228" width="244" height="32" fill="#FAF9F5" stroke="#8399B1" rx="4"/>
+<text x="413" y="248" font-size="12" fill="#3D3929" text-anchor="middle">RTL · Firmware · Software</text>
+<rect x="291" y="318" width="244" height="32" fill="#3D3929" rx="4"/>
+<text x="413" y="338" font-size="12" fill="#FAF9F5" text-anchor="middle">80 MHz · GDSII · Signoff</text>
+</svg>

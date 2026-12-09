@@ -1,0 +1,21 @@
+
+Stream-out rules
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:230:  export GDS_FILES += $(BLOCK_GDS)
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:316:	GDSOAS_FILES = $(GDS_FILES)
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:321:	GDSOAS_FILES = $(OAS_FILES)
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:406:$(OBJECTS_DIR)/klayout.lyt: $(KLAYOUT_TECH_FILE) $(OBJECTS_DIR)/klayout_tech.lef
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:414:	sed 's,<lef-files>.*</lef-files>,<lef-files>'"$$SC_LEF_RELATIVE_PATH"'</lef-files>'"$$OTHER_LEFS_RELATIVE_PATHS"',g' $(KLAYOUT_TECH_FILE) > $(OBJECTS_DIR)/klayout.lyt
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:416:	sed 's,<lef-files>.*</lef-files>,$(foreach file, $(OBJECTS_DIR)/klayout_tech.lef $(SC_LEF) $(ADDITIONAL_LEFS),<lef-files>$(shell realpath --relative-to=$(RESULTS_DIR) $(file))</lef-files>),g' $(KLAYOUT_TECH_FILE) > $(OBJECTS_DIR)/klayout.lyt
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:420:$(OBJECTS_DIR)/klayout_wrap.lyt: $(KLAYOUT_TECH_FILE) $(OBJECTS_DIR)/klayout_tech.lef
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:425:	sed 's,<lef-files>.*</lef-files>,$(foreach file, $(OBJECTS_DIR)/klayout_tech.lef $(WRAP_LEFS),<lef-files>$(shell realpath --relative-to=$(OBJECTS_DIR)/def $(file))</lef-files>),g' $(KLAYOUT_TECH_FILE) > $(OBJECTS_DIR)/klayout_wrap.lyt
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:897:	        -r $(UTILS_DIR)/def2stream.py) 2>&1 | tee $(LOG_DIR)/6_merge_$(basename $(notdir $@)).log
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:902:$(GDS_MERGED_FILE): $(RESULTS_DIR)/6_final.def $(OBJECTS_DIR)/klayout.lyt $(GDSOAS_FILES) $(WRAPPED_GDSOAS) $(SEAL_GDSOAS)
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:910:	        -rd in_files="$(GDSOAS_FILES) $(WRAPPED_GDSOAS)" \
+/home/openroad/.local/share/morphcore/orfs_flow/flow/Makefile:915:	        -r $(UTILS_DIR)/def2stream.py) 2>&1 | tee $(LOG_DIR)/6_1_merge.log
+/home/openroad/.local/share/morphcore/orfs_flow/flow/platforms/sky130hd/config.mk:12:export GDS_FILES = $(wildcard $(PLATFORM_DIR)/gds/*.gds) \
+/home/openroad/.local/share/morphcore/orfs_flow/flow/platforms/sky130hd/config.mk:119:export KLAYOUT_TECH_FILE = $(PLATFORM_DIR)/$(PLATFORM).lyt
+/home/openroad/.local/share/morphcore/orfs_flow/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds
+/home/openroad/.local/share/morphcore/orfs_flow/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+/home/openroad/.local/share/morphcore/orfs_flow/flow/platforms/sky130hd/lef/sky130io_fill.lef
+/home/openroad/.local/share/morphcore/orfs_flow/flow/platforms/sky130hd/sky130hd.lyt
+sha256:0cfbfb77d13dc430b7212390488871dbddd15a333d1d019ee88459b8dd09c3c9

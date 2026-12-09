@@ -1,0 +1,12 @@
+$encoder newPath [$tech findLayer li1] ROUTED
+$encoder addPoint 1247290 721650
+add_via $tech $block $encoder L1M1_PR_MR
+$encoder newPath [$tech findLayer li1] ROUTED
+$encoder addPoint 1246830 721990
+add_via $tech $block $encoder L1M1_PR_MR
+$encoder newPath [$tech findLayer met1] ROUTED
+$encoder addPoint 1247290 721650
+$encoder addPoint 1247290 721990
+$encoder newPath [$tech findLayer met1] ROUTED
+$encoder addPoint 1246830 721990
+$encoder addPoint 1247290 721990

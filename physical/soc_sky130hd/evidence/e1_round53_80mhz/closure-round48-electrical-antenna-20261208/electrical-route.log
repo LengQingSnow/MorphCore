@@ -1,0 +1,1737 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+CLOSURE_ROUTE_INPUT electrical retained=68917 unrouted=275
+CLOSURE_STAGE electrical_detail
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     442
+Number of vias:       122
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   morphcore_soc
+Die area:                 ( 0 0 ) ( 1720000 1920000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     90953
+Number of terminals:      22
+Number of snets:          2
+Number of nets:           69192
+
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[10]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[27]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[6]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[7] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[16]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[23]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[24] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/wmask[2]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[11]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[28]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[7]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[24]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[10]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[27]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[6]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[7] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[16]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[23]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[24] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/wmask[2]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[10]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[27]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[6]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[7] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[16]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[23]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[24] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/wmask[2]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[10]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[27]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[6]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[7] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[16]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[23]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[24] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/wmask[2]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[7] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[14]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[15]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[24] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[31]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[3] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[11]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[20] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[28]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/wmask[1]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/wmask[2] has no pins on routing grid
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 418.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 1987731.
+[INFO DRT-0033] mcon shape region query size = 1114016.
+[INFO DRT-0033] met1 shape region query size = 313547.
+[INFO DRT-0033] via shape region query size = 106695.
+[INFO DRT-0033] met2 shape region query size = 110590.
+[INFO DRT-0033] via2 shape region query size = 221635.
+[INFO DRT-0033] met3 shape region query size = 149415.
+[INFO DRT-0033] via3 shape region query size = 221613.
+[INFO DRT-0033] met4 shape region query size = 110402.
+[INFO DRT-0033] via4 shape region query size = 32722.
+[INFO DRT-0033] met5 shape region query size = 33157.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0076]   Complete 3000 pins.
+[INFO DRT-0076]   Complete 4000 pins.
+[INFO DRT-0078]   Complete 4254 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0079]   Complete 400 unique inst patterns.
+[INFO DRT-0081]   Complete 406 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0084]   Complete 45992 groups.
+#scanned instances     = 90953
+#unique  instances     = 418
+#stdCellGenAp          = 12907
+#stdCellValidPlanarAp  = 126
+#stdCellValidViaAp     = 9511
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 239577
+#instTermValidViaApCnt = 0
+#macroGenAp            = 3560
+#macroValidPlanarAp    = 3056
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:09:23, elapsed time = 00:02:21, memory = 877.94 (MB), peak = 877.44 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+
+[INFO DRT-0157] Number of guides:     573530
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 249 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 278 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0026]   Complete 300000 origin guides.
+[INFO DRT-0026]   Complete 400000 origin guides.
+[INFO DRT-0026]   Complete 500000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 194550.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 173300.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 90010.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 8541.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 4434.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 307.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1078.77 (MB), peak = 1078.07 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 288994 vertical wires in 5 frboxes and 182148 horizontal wires in 6 frboxes.
+[INFO DRT-0186] Done with 54515 vertical wires in 5 frboxes and 79178 horizontal wires in 6 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:30, elapsed time = 00:00:11, memory = 1558.50 (MB), peak = 1868.01 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1559.59 (MB), peak = 1868.01 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:05, memory = 2252.01 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:17, memory = 3690.55 (MB).
+    Completing 30% with 2561 violations.
+    elapsed time = 00:00:26, memory = 2554.39 (MB).
+    Completing 40% with 2561 violations.
+    elapsed time = 00:00:36, memory = 3281.57 (MB).
+    Completing 50% with 2561 violations.
+    elapsed time = 00:00:45, memory = 4262.75 (MB).
+    Completing 60% with 4912 violations.
+    elapsed time = 00:00:53, memory = 2685.82 (MB).
+    Completing 70% with 4912 violations.
+    elapsed time = 00:01:03, memory = 3750.52 (MB).
+    Completing 80% with 7711 violations.
+    elapsed time = 00:01:13, memory = 2674.29 (MB).
+    Completing 90% with 7711 violations.
+    elapsed time = 00:01:21, memory = 3153.21 (MB).
+    Completing 100% with 9970 violations.
+    elapsed time = 00:01:36, memory = 2738.66 (MB).
+[INFO DRT-0199]   Number of violations = 10635.
+Viol/Layer         li1   mcon   met1    via   met2   via2   met3   met4
+Cut Spacing          0      0      0      0      0      1      0      0
+Metal Spacing        2      0    472      0    783      0     25     35
+Min Hole             0      0      1      0      0      0      0      0
+Recheck              1      0    289      0    319      0     22     34
+Short                0      1   3734      5   4692      1    110    108
+[INFO DRT-0267] cpu time = 00:06:06, elapsed time = 00:01:36, memory = 2516.68 (MB), peak = 4315.92 (MB)
+Total wire length = 4512815 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1420411 um.
+Total wire length on LAYER met2 = 1729689 um.
+Total wire length on LAYER met3 = 782711 um.
+Total wire length on LAYER met4 = 577615 um.
+Total wire length on LAYER met5 = 2387 um.
+Total number of vias = 628296.
+Up-via summary (total 628296):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240231
+           met1    310489
+           met2     59902
+           met3     17412
+           met4       262
+-------------------------
+               628296
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 10635 violations.
+    elapsed time = 00:00:05, memory = 2518.79 (MB).
+    Completing 20% with 10635 violations.
+    elapsed time = 00:00:16, memory = 3797.63 (MB).
+    Completing 30% with 9224 violations.
+    elapsed time = 00:00:24, memory = 2606.68 (MB).
+    Completing 40% with 9224 violations.
+    elapsed time = 00:00:33, memory = 3197.38 (MB).
+    Completing 50% with 9224 violations.
+    elapsed time = 00:00:40, memory = 4094.73 (MB).
+    Completing 60% with 7814 violations.
+    elapsed time = 00:00:47, memory = 2626.28 (MB).
+    Completing 70% with 7814 violations.
+    elapsed time = 00:00:56, memory = 3732.67 (MB).
+    Completing 80% with 6340 violations.
+    elapsed time = 00:01:03, memory = 2748.62 (MB).
+    Completing 90% with 6340 violations.
+    elapsed time = 00:01:10, memory = 3044.55 (MB).
+    Completing 100% with 4906 violations.
+    elapsed time = 00:01:20, memory = 2843.52 (MB).
+[INFO DRT-0199]   Number of violations = 4906.
+Viol/Layer         li1   met1    via   met2   met3   met4
+Cut Spacing          0      0      1      0      0      0
+Metal Spacing        2    321      0    559      7      7
+Short                0   2183      0   1796     18     12
+[INFO DRT-0267] cpu time = 00:05:05, elapsed time = 00:01:20, memory = 2609.84 (MB), peak = 4315.92 (MB)
+Total wire length = 4510983 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1419015 um.
+Total wire length on LAYER met2 = 1726550 um.
+Total wire length on LAYER met3 = 783140 um.
+Total wire length on LAYER met4 = 579884 um.
+Total wire length on LAYER met5 = 2391 um.
+Total number of vias = 627858.
+Up-via summary (total 627858):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240238
+           met1    310115
+           met2     59855
+           met3     17388
+           met4       262
+-------------------------
+               627858
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 4906 violations.
+    elapsed time = 00:00:02, memory = 2621.10 (MB).
+    Completing 20% with 4906 violations.
+    elapsed time = 00:00:08, memory = 2620.64 (MB).
+    Completing 30% with 4726 violations.
+    elapsed time = 00:00:11, memory = 2648.00 (MB).
+    Completing 40% with 4726 violations.
+    elapsed time = 00:00:16, memory = 2667.12 (MB).
+    Completing 50% with 4726 violations.
+    elapsed time = 00:00:22, memory = 2828.45 (MB).
+    Completing 60% with 4594 violations.
+    elapsed time = 00:00:25, memory = 2671.46 (MB).
+    Completing 70% with 4594 violations.
+    elapsed time = 00:00:28, memory = 2660.48 (MB).
+    Completing 80% with 4468 violations.
+    elapsed time = 00:00:33, memory = 2646.48 (MB).
+    Completing 90% with 4468 violations.
+    elapsed time = 00:00:38, memory = 2641.09 (MB).
+    Completing 100% with 4271 violations.
+    elapsed time = 00:00:43, memory = 2651.32 (MB).
+[INFO DRT-0199]   Number of violations = 4271.
+Viol/Layer         li1   met1   met2   met3   met4
+Metal Spacing        2    294    441      2      5
+Short                0   1827   1667     12     21
+[INFO DRT-0267] cpu time = 00:02:45, elapsed time = 00:00:44, memory = 2595.70 (MB), peak = 4315.92 (MB)
+Total wire length = 4510425 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1418340 um.
+Total wire length on LAYER met2 = 1725604 um.
+Total wire length on LAYER met3 = 783344 um.
+Total wire length on LAYER met4 = 580744 um.
+Total wire length on LAYER met5 = 2391 um.
+Total number of vias = 627628.
+Up-via summary (total 627628):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240238
+           met1    309990
+           met2     59792
+           met3     17346
+           met4       262
+-------------------------
+               627628
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 4271 violations.
+    elapsed time = 00:00:03, memory = 2614.14 (MB).
+    Completing 20% with 4271 violations.
+    elapsed time = 00:00:27, memory = 2666.54 (MB).
+    Completing 30% with 3677 violations.
+    elapsed time = 00:00:41, memory = 2692.19 (MB).
+    Completing 40% with 3677 violations.
+    elapsed time = 00:00:47, memory = 2718.41 (MB).
+    Completing 50% with 3677 violations.
+    elapsed time = 00:01:27, memory = 2747.80 (MB).
+    Completing 60% with 3016 violations.
+    elapsed time = 00:01:31, memory = 2728.20 (MB).
+    Completing 70% with 3016 violations.
+    elapsed time = 00:01:54, memory = 2728.02 (MB).
+    Completing 80% with 2212 violations.
+    elapsed time = 00:02:09, memory = 2799.60 (MB).
+    Completing 90% with 2212 violations.
+    elapsed time = 00:02:22, memory = 2828.82 (MB).
+    Completing 100% with 1587 violations.
+    elapsed time = 00:02:48, memory = 2739.88 (MB).
+[INFO DRT-0199]   Number of violations = 1587.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing          1      0      0      0      0      0
+Metal Spacing        0    103      0    169      2      5
+Short                0    625      1    663     11      7
+[INFO DRT-0267] cpu time = 00:09:31, elapsed time = 00:02:48, memory = 2693.88 (MB), peak = 4315.92 (MB)
+Total wire length = 4511233 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1413086 um.
+Total wire length on LAYER met2 = 1721960 um.
+Total wire length on LAYER met3 = 789348 um.
+Total wire length on LAYER met4 = 584446 um.
+Total wire length on LAYER met5 = 2391 um.
+Total number of vias = 628951.
+Up-via summary (total 628951):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240231
+           met1    310268
+           met2     60531
+           met3     17659
+           met4       262
+-------------------------
+               628951
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+    Completing 10% with 1587 violations.
+    elapsed time = 00:00:00, memory = 2693.88 (MB).
+    Completing 20% with 1587 violations.
+    elapsed time = 00:00:09, memory = 2698.67 (MB).
+    Completing 30% with 1363 violations.
+    elapsed time = 00:00:19, memory = 2660.67 (MB).
+    Completing 40% with 1363 violations.
+    elapsed time = 00:00:20, memory = 2685.21 (MB).
+    Completing 50% with 1363 violations.
+    elapsed time = 00:00:33, memory = 2654.59 (MB).
+    Completing 60% with 1135 violations.
+    elapsed time = 00:00:34, memory = 2638.59 (MB).
+    Completing 70% with 1135 violations.
+    elapsed time = 00:00:38, memory = 2666.82 (MB).
+    Completing 80% with 1006 violations.
+    elapsed time = 00:00:55, memory = 2624.22 (MB).
+    Completing 90% with 1006 violations.
+    elapsed time = 00:00:56, memory = 2624.22 (MB).
+    Completing 100% with 806 violations.
+    elapsed time = 00:01:19, memory = 2612.36 (MB).
+[INFO DRT-0199]   Number of violations = 806.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          1      0      0      0      0
+Metal Spacing        0     56     94      5      0
+Short                0    347    293      8      2
+[INFO DRT-0267] cpu time = 00:04:27, elapsed time = 00:01:20, memory = 2610.36 (MB), peak = 4315.92 (MB)
+Total wire length = 4511202 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1412219 um.
+Total wire length on LAYER met2 = 1721293 um.
+Total wire length on LAYER met3 = 790248 um.
+Total wire length on LAYER met4 = 585036 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629184.
+Up-via summary (total 629184):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240234
+           met1    310300
+           met2     60680
+           met3     17708
+           met4       262
+-------------------------
+               629184
+
+
+[INFO DRT-0195] Start 5th optimization iteration.
+    Completing 10% with 806 violations.
+    elapsed time = 00:00:00, memory = 2610.36 (MB).
+    Completing 20% with 806 violations.
+    elapsed time = 00:00:07, memory = 2634.88 (MB).
+    Completing 30% with 722 violations.
+    elapsed time = 00:00:15, memory = 2618.22 (MB).
+    Completing 40% with 722 violations.
+    elapsed time = 00:00:15, memory = 2618.22 (MB).
+    Completing 50% with 722 violations.
+    elapsed time = 00:00:25, memory = 2618.22 (MB).
+    Completing 60% with 654 violations.
+    elapsed time = 00:00:25, memory = 2614.22 (MB).
+    Completing 70% with 654 violations.
+    elapsed time = 00:00:26, memory = 2635.74 (MB).
+    Completing 80% with 601 violations.
+    elapsed time = 00:00:43, memory = 2603.64 (MB).
+    Completing 90% with 601 violations.
+    elapsed time = 00:00:43, memory = 2603.64 (MB).
+    Completing 100% with 526 violations.
+    elapsed time = 00:00:53, memory = 2602.88 (MB).
+[INFO DRT-0199]   Number of violations = 526.
+Viol/Layer        mcon   met1   met2   met3
+Cut Spacing          1      0      0      0
+Metal Spacing        0     24     67      0
+Short                0    238    192      4
+[INFO DRT-0267] cpu time = 00:02:35, elapsed time = 00:00:53, memory = 2602.88 (MB), peak = 4315.92 (MB)
+Total wire length = 4511252 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1412008 um.
+Total wire length on LAYER met2 = 1721130 um.
+Total wire length on LAYER met3 = 790554 um.
+Total wire length on LAYER met4 = 585154 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629272.
+Up-via summary (total 629272):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240237
+           met1    310351
+           met2     60717
+           met3     17705
+           met4       262
+-------------------------
+               629272
+
+
+[INFO DRT-0195] Start 6th optimization iteration.
+    Completing 10% with 526 violations.
+    elapsed time = 00:00:00, memory = 2602.88 (MB).
+    Completing 20% with 526 violations.
+    elapsed time = 00:00:05, memory = 2628.09 (MB).
+    Completing 30% with 470 violations.
+    elapsed time = 00:00:16, memory = 2599.94 (MB).
+    Completing 40% with 470 violations.
+    elapsed time = 00:00:16, memory = 2599.94 (MB).
+    Completing 50% with 470 violations.
+    elapsed time = 00:00:36, memory = 2593.37 (MB).
+    Completing 60% with 451 violations.
+    elapsed time = 00:00:36, memory = 2593.37 (MB).
+    Completing 70% with 451 violations.
+    elapsed time = 00:00:36, memory = 2593.37 (MB).
+    Completing 80% with 417 violations.
+    elapsed time = 00:00:54, memory = 2588.61 (MB).
+    Completing 90% with 417 violations.
+    elapsed time = 00:00:54, memory = 2588.61 (MB).
+    Completing 100% with 368 violations.
+    elapsed time = 00:01:05, memory = 2592.22 (MB).
+[INFO DRT-0199]   Number of violations = 368.
+Viol/Layer        met1   met2
+Metal Spacing       22     44
+Short              184    118
+[INFO DRT-0267] cpu time = 00:02:45, elapsed time = 00:01:05, memory = 2592.22 (MB), peak = 4315.92 (MB)
+Total wire length = 4511363 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1412006 um.
+Total wire length on LAYER met2 = 1721102 um.
+Total wire length on LAYER met3 = 790662 um.
+Total wire length on LAYER met4 = 585187 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629350.
+Up-via summary (total 629350):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240239
+           met1    310406
+           met2     60737
+           met3     17706
+           met4       262
+-------------------------
+               629350
+
+
+[INFO DRT-0195] Start 7th optimization iteration.
+    Completing 10% with 368 violations.
+    elapsed time = 00:00:00, memory = 2592.22 (MB).
+    Completing 20% with 368 violations.
+    elapsed time = 00:00:04, memory = 2606.53 (MB).
+    Completing 30% with 349 violations.
+    elapsed time = 00:00:14, memory = 2584.52 (MB).
+    Completing 40% with 349 violations.
+    elapsed time = 00:00:14, memory = 2584.52 (MB).
+    Completing 50% with 349 violations.
+    elapsed time = 00:00:16, memory = 2600.02 (MB).
+    Completing 60% with 293 violations.
+    elapsed time = 00:00:26, memory = 2586.34 (MB).
+    Completing 70% with 293 violations.
+    elapsed time = 00:00:26, memory = 2586.34 (MB).
+    Completing 80% with 275 violations.
+    elapsed time = 00:00:40, memory = 2582.78 (MB).
+    Completing 90% with 275 violations.
+    elapsed time = 00:00:40, memory = 2582.78 (MB).
+    Completing 100% with 253 violations.
+    elapsed time = 00:00:57, memory = 2582.69 (MB).
+[INFO DRT-0199]   Number of violations = 253.
+Viol/Layer        met1   met2
+Metal Spacing       11     38
+Short              115     89
+[INFO DRT-0267] cpu time = 00:01:58, elapsed time = 00:00:57, memory = 2582.69 (MB), peak = 4315.92 (MB)
+Total wire length = 4511372 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411768 um.
+Total wire length on LAYER met2 = 1721083 um.
+Total wire length on LAYER met3 = 790890 um.
+Total wire length on LAYER met4 = 585224 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629410.
+Up-via summary (total 629410):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240236
+           met1    310422
+           met2     60777
+           met3     17713
+           met4       262
+-------------------------
+               629410
+
+
+[INFO DRT-0195] Start 8th optimization iteration.
+    Completing 10% with 253 violations.
+    elapsed time = 00:00:00, memory = 2582.69 (MB).
+    Completing 20% with 253 violations.
+    elapsed time = 00:00:01, memory = 2643.40 (MB).
+    Completing 30% with 244 violations.
+    elapsed time = 00:00:21, memory = 2621.15 (MB).
+    Completing 40% with 244 violations.
+    elapsed time = 00:00:21, memory = 2621.15 (MB).
+    Completing 50% with 244 violations.
+    elapsed time = 00:00:22, memory = 2621.15 (MB).
+    Completing 60% with 244 violations.
+    elapsed time = 00:00:45, memory = 2613.07 (MB).
+    Completing 70% with 244 violations.
+    elapsed time = 00:00:45, memory = 2613.07 (MB).
+    Completing 80% with 240 violations.
+    elapsed time = 00:00:55, memory = 2619.68 (MB).
+    Completing 90% with 240 violations.
+    elapsed time = 00:00:55, memory = 2619.68 (MB).
+    Completing 100% with 209 violations.
+    elapsed time = 00:01:36, memory = 2609.71 (MB).
+[INFO DRT-0199]   Number of violations = 209.
+Viol/Layer        met1   met2
+Metal Spacing        6     37
+Short               82     84
+[INFO DRT-0267] cpu time = 00:02:38, elapsed time = 00:01:36, memory = 2609.71 (MB), peak = 4315.92 (MB)
+Total wire length = 4511388 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411726 um.
+Total wire length on LAYER met2 = 1721068 um.
+Total wire length on LAYER met3 = 790949 um.
+Total wire length on LAYER met4 = 585240 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629422.
+Up-via summary (total 629422):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240236
+           met1    310443
+           met2     60771
+           met3     17710
+           met4       262
+-------------------------
+               629422
+
+
+[INFO DRT-0195] Start 9th optimization iteration.
+    Completing 10% with 209 violations.
+    elapsed time = 00:00:00, memory = 2609.71 (MB).
+    Completing 20% with 209 violations.
+    elapsed time = 00:00:00, memory = 2609.71 (MB).
+    Completing 30% with 185 violations.
+    elapsed time = 00:00:36, memory = 2690.05 (MB).
+    Completing 40% with 185 violations.
+    elapsed time = 00:00:36, memory = 2690.05 (MB).
+    Completing 50% with 185 violations.
+    elapsed time = 00:01:09, memory = 2688.41 (MB).
+    Completing 60% with 184 violations.
+    elapsed time = 00:01:09, memory = 2688.41 (MB).
+    Completing 70% with 184 violations.
+    elapsed time = 00:01:09, memory = 2688.41 (MB).
+    Completing 80% with 165 violations.
+    elapsed time = 00:01:10, memory = 2688.41 (MB).
+    Completing 90% with 165 violations.
+    elapsed time = 00:01:10, memory = 2688.41 (MB).
+    Completing 100% with 142 violations.
+    elapsed time = 00:01:13, memory = 2694.77 (MB).
+[INFO DRT-0199]   Number of violations = 142.
+Viol/Layer        met1   met2
+Metal Spacing        4     28
+Short               53     57
+[INFO DRT-0267] cpu time = 00:02:18, elapsed time = 00:01:13, memory = 2694.77 (MB), peak = 4315.92 (MB)
+Total wire length = 4511382 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411680 um.
+Total wire length on LAYER met2 = 1721066 um.
+Total wire length on LAYER met3 = 790995 um.
+Total wire length on LAYER met4 = 585235 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629404.
+Up-via summary (total 629404):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240236
+           met1    310424
+           met2     60773
+           met3     17709
+           met4       262
+-------------------------
+               629404
+
+
+[INFO DRT-0195] Start 10th optimization iteration.
+    Completing 10% with 142 violations.
+    elapsed time = 00:00:00, memory = 2694.77 (MB).
+    Completing 20% with 142 violations.
+    elapsed time = 00:00:00, memory = 2694.77 (MB).
+    Completing 30% with 142 violations.
+    elapsed time = 00:00:00, memory = 2694.77 (MB).
+    Completing 40% with 142 violations.
+    elapsed time = 00:00:00, memory = 2694.77 (MB).
+    Completing 50% with 142 violations.
+    elapsed time = 00:00:00, memory = 2694.77 (MB).
+    Completing 60% with 142 violations.
+    elapsed time = 00:00:00, memory = 2694.77 (MB).
+    Completing 70% with 142 violations.
+    elapsed time = 00:00:00, memory = 2694.77 (MB).
+    Completing 80% with 142 violations.
+    elapsed time = 00:00:17, memory = 2744.33 (MB).
+    Completing 90% with 142 violations.
+    elapsed time = 00:00:17, memory = 2744.33 (MB).
+    Completing 100% with 105 violations.
+    elapsed time = 00:00:38, memory = 2741.98 (MB).
+[INFO DRT-0199]   Number of violations = 105.
+Viol/Layer        met1   met2
+Metal Spacing        5     23
+Short               38     39
+[INFO DRT-0267] cpu time = 00:00:49, elapsed time = 00:00:38, memory = 2741.98 (MB), peak = 4315.92 (MB)
+Total wire length = 4511440 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411686 um.
+Total wire length on LAYER met2 = 1721047 um.
+Total wire length on LAYER met3 = 791067 um.
+Total wire length on LAYER met4 = 585235 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629413.
+Up-via summary (total 629413):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240236
+           met1    310434
+           met2     60774
+           met3     17707
+           met4       262
+-------------------------
+               629413
+
+
+[INFO DRT-0195] Start 11th optimization iteration.
+    Completing 10% with 105 violations.
+    elapsed time = 00:00:00, memory = 2741.98 (MB).
+    Completing 20% with 105 violations.
+    elapsed time = 00:00:00, memory = 2741.98 (MB).
+    Completing 30% with 49 violations.
+    elapsed time = 00:00:12, memory = 2754.02 (MB).
+    Completing 40% with 49 violations.
+    elapsed time = 00:00:12, memory = 2754.02 (MB).
+    Completing 50% with 49 violations.
+    elapsed time = 00:00:12, memory = 2754.02 (MB).
+    Completing 60% with 49 violations.
+    elapsed time = 00:00:12, memory = 2754.02 (MB).
+    Completing 70% with 49 violations.
+    elapsed time = 00:00:12, memory = 2754.02 (MB).
+    Completing 80% with 49 violations.
+    elapsed time = 00:00:25, memory = 2770.64 (MB).
+    Completing 90% with 49 violations.
+    elapsed time = 00:00:25, memory = 2770.64 (MB).
+    Completing 100% with 27 violations.
+    elapsed time = 00:00:55, memory = 2911.21 (MB).
+[INFO DRT-0199]   Number of violations = 27.
+Viol/Layer        met1   met2
+Metal Spacing        0      3
+Short               10     14
+[INFO DRT-0267] cpu time = 00:01:10, elapsed time = 00:00:55, memory = 2911.21 (MB), peak = 4315.92 (MB)
+Total wire length = 4511472 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411637 um.
+Total wire length on LAYER met2 = 1721014 um.
+Total wire length on LAYER met3 = 791160 um.
+Total wire length on LAYER met4 = 585254 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629433.
+Up-via summary (total 629433):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240235
+           met1    310429
+           met2     60794
+           met3     17713
+           met4       262
+-------------------------
+               629433
+
+
+[INFO DRT-0195] Start 12th guides tiles iteration.
+    Completing 10% with 27 violations.
+    elapsed time = 00:00:00, memory = 2911.21 (MB).
+    Completing 20% with 27 violations.
+    elapsed time = 00:00:00, memory = 2911.21 (MB).
+    Completing 30% with 27 violations.
+    elapsed time = 00:00:00, memory = 2911.21 (MB).
+    Completing 40% with 27 violations.
+    elapsed time = 00:00:00, memory = 2911.21 (MB).
+    Completing 50% with 27 violations.
+    elapsed time = 00:00:00, memory = 2921.53 (MB).
+    Completing 60% with 27 violations.
+    elapsed time = 00:00:06, memory = 2921.53 (MB).
+    Completing 70% with 27 violations.
+    elapsed time = 00:00:06, memory = 2919.53 (MB).
+    Completing 80% with 27 violations.
+    elapsed time = 00:00:06, memory = 2919.53 (MB).
+    Completing 90% with 27 violations.
+    elapsed time = 00:00:06, memory = 2921.59 (MB).
+    Completing 100% with 27 violations.
+    elapsed time = 00:00:09, memory = 2921.59 (MB).
+[INFO DRT-0199]   Number of violations = 27.
+Viol/Layer        met1   met2
+Metal Spacing        0      4
+Short                9     14
+[INFO DRT-0267] cpu time = 00:00:11, elapsed time = 00:00:09, memory = 2921.59 (MB), peak = 4315.92 (MB)
+Total wire length = 4511483 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411648 um.
+Total wire length on LAYER met2 = 1721015 um.
+Total wire length on LAYER met3 = 791160 um.
+Total wire length on LAYER met4 = 585254 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629435.
+Up-via summary (total 629435):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240235
+           met1    310431
+           met2     60794
+           met3     17713
+           met4       262
+-------------------------
+               629435
+
+
+[INFO DRT-0195] Start 13th stubborn tiles iteration.
+    Completing 10% with 27 violations.
+    elapsed time = 00:00:02, memory = 2934.45 (MB).
+    Completing 20% with 27 violations.
+    elapsed time = 00:00:07, memory = 2938.29 (MB).
+    Completing 30% with 27 violations.
+    elapsed time = 00:00:12, memory = 3282.50 (MB).
+    Completing 40% with 27 violations.
+    elapsed time = 00:00:17, memory = 3690.27 (MB).
+    Completing 50% with 27 violations.
+    elapsed time = 00:00:31, memory = 4046.41 (MB).
+    Completing 60% with 27 violations.
+    elapsed time = 00:01:32, memory = 4427.87 (MB).
+    Completing 70% with 22 violations.
+    elapsed time = 00:02:16, memory = 3883.35 (MB).
+    Completing 80% with 22 violations.
+    elapsed time = 00:02:23, memory = 3887.79 (MB).
+    Completing 90% with 22 violations.
+    elapsed time = 00:02:39, memory = 3880.23 (MB).
+    Completing 100% with 1 violations.
+    elapsed time = 00:03:18, memory = 3649.01 (MB).
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer        met1
+Short                1
+[INFO DRT-0267] cpu time = 00:12:29, elapsed time = 00:03:18, memory = 3589.01 (MB), peak = 4607.80 (MB)
+Total wire length = 4511628 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411754 um.
+Total wire length on LAYER met2 = 1720965 um.
+Total wire length on LAYER met3 = 791183 um.
+Total wire length on LAYER met4 = 585320 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629461.
+Up-via summary (total 629461):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240235
+           met1    310450
+           met2     60796
+           met3     17718
+           met4       262
+-------------------------
+               629461
+
+
+[INFO DRT-0195] Start 14th guides tiles iteration.
+    Completing 100% with 1 violations.
+    elapsed time = 00:00:00, memory = 3575.01 (MB).
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer        met2
+Metal Spacing        1
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3575.01 (MB), peak = 4607.80 (MB)
+Total wire length = 4511632 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411758 um.
+Total wire length on LAYER met2 = 1720966 um.
+Total wire length on LAYER met3 = 791183 um.
+Total wire length on LAYER met4 = 585320 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629463.
+Up-via summary (total 629463):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240235
+           met1    310452
+           met2     60796
+           met3     17718
+           met4       262
+-------------------------
+               629463
+
+
+[INFO DRT-0195] Start 15th guides tiles iteration.
+    Completing 100% with 1 violations.
+    elapsed time = 00:00:00, memory = 3531.01 (MB).
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer        met2
+Metal Spacing        1
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3531.01 (MB), peak = 4607.80 (MB)
+Total wire length = 4511632 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411758 um.
+Total wire length on LAYER met2 = 1720966 um.
+Total wire length on LAYER met3 = 791183 um.
+Total wire length on LAYER met4 = 585320 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629463.
+Up-via summary (total 629463):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240235
+           met1    310452
+           met2     60796
+           met3     17718
+           met4       262
+-------------------------
+               629463
+
+
+[INFO DRT-0195] Start 16th stubborn tiles iteration.
+    Completing 10% with 1 violations.
+    elapsed time = 00:00:06, memory = 3561.46 (MB).
+    Completing 20% with 1 violations.
+    elapsed time = 00:00:07, memory = 3562.23 (MB).
+    Completing 30% with 1 violations.
+    elapsed time = 00:00:08, memory = 3562.42 (MB).
+    Completing 40% with 1 violations.
+    elapsed time = 00:00:09, memory = 3562.73 (MB).
+    Completing 50% with 1 violations.
+    elapsed time = 00:00:19, memory = 3558.31 (MB).
+    Completing 60% with 1 violations.
+    elapsed time = 00:00:21, memory = 3555.52 (MB).
+    Completing 70% with 1 violations.
+    elapsed time = 00:00:33, memory = 3564.09 (MB).
+    Completing 80% with 1 violations.
+    elapsed time = 00:00:34, memory = 3548.09 (MB).
+    Completing 90% with 1 violations.
+    elapsed time = 00:00:38, memory = 3570.24 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:01:06, memory = 3489.70 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:03:39, elapsed time = 00:01:06, memory = 3489.70 (MB), peak = 4607.80 (MB)
+Total wire length = 4511636 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411751 um.
+Total wire length on LAYER met2 = 1720968 um.
+Total wire length on LAYER met3 = 791191 um.
+Total wire length on LAYER met4 = 585320 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629459.
+Up-via summary (total 629459):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240235
+           met1    310448
+           met2     60796
+           met3     17718
+           met4       262
+-------------------------
+               629459
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 4511636 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1411751 um.
+Total wire length on LAYER met2 = 1720968 um.
+Total wire length on LAYER met3 = 791191 um.
+Total wire length on LAYER met4 = 585320 um.
+Total wire length on LAYER met5 = 2404 um.
+Total number of vias = 629459.
+Up-via summary (total 629459):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    240235
+           met1    310448
+           met2     60796
+           met3     17718
+           met4       262
+-------------------------
+               629459
+
+
+[INFO DRT-0267] cpu time = 00:58:33, elapsed time = 00:19:47, memory = 3489.70 (MB), peak = 4607.80 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 1344.11s
+CLOSURE_ROUTE_RESULT electrical DRC=0 CONNECTED=1
+CLOSURE_STAGE electrical_extract
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file /orfs-flow/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation morphcore_soc (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 331913 rc segments
+[INFO RCX-0439] Coupling Cap extraction morphcore_soc ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 24% of 836816 wires extracted
+[INFO RCX-0442] 45% of 836816 wires extracted
+[INFO RCX-0442] 59% of 836816 wires extracted
+[INFO RCX-0442] 74% of 836816 wires extracted
+[INFO RCX-0442] 100% of 836816 wires extracted
+[INFO RCX-0045] Extract 69192 nets, 401099 rsegs, 401099 caps, 955352 ccs
+[INFO RCX-0443] 69192 nets finished
+worst slack max 1.642330
+tns max 0.000000
+worst slack min 0.086921
+tns min 0.000000
+[INFO ANT-0002] Found 638 net violations.
+[INFO ANT-0001] Found 771 pin violations.
+[INFO PSM-0040] All shapes on net VDD are connected.
+CLOSURE_POWER VDD 1
+[INFO PSM-0040] All shapes on net VSS are connected.
+CLOSURE_POWER VSS 1
+CLOSURE_STAGE electrical_measured

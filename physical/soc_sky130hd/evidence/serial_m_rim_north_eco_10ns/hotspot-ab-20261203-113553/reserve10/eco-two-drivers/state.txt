@@ -1,0 +1,19 @@
+paused paused=true 33746 sha256:0cfbfb77d13dc430b7212390488871dbddd15a333d1d019ee88459b8dd09c3c9
+PID                 TIME                COMMAND
+33746               00:00:00            bash
+33759               00:00:00            make
+33868               00:00:00            make
+33975               00:00:00            bash
+33976               00:00:00            bash
+33989               00:00:00            time
+33990               00:00:00            tee
+33991               17:24:12            openroad
+MemAvailable:    1866400 kB
+SwapFree:        1903296 kB
+/morphcore-10pct-two-drivers-probe status=exited exit=0 oom=false
+/morphcore-10pct-two-drivers-trial1 status=exited exit=137 oom=false
+/morphcore-10pct-two-drivers-trial2 status=exited exit=0 oom=false
+/sys/fs/cgroup/docker/025933ef296335edfa8866fbb515f40b28d1c5b0c0930155735926458a562ba4/cgroup.events
+populated 1
+frozen 1
+detail_router_cpu_ticks 6265260

@@ -1,0 +1,67 @@
+{
+  "control": "E:\\Workspace\\OpenROAD\\2_MorphCore\\physical\\soc_sky130hd\\evidence\\serial_m_rim_north_eco_10ns\\hotspot-ab-20261203-113553\\control\\route.guide",
+  "candidate": "E:\\Workspace\\OpenROAD\\2_MorphCore\\physical\\soc_sky130hd\\evidence\\serial_m_rim_north_eco_10ns\\hotspot-ab-20261203-113553\\reserve20\\route.guide",
+  "common_nets": 69188,
+  "changed_guide_geometry": 5598,
+  "only_control": 0,
+  "only_candidate": 0,
+  "region_um": [
+    1000,
+    500,
+    1200,
+    700
+  ],
+  "by_layer_control": {
+    "li1": {
+      "nets": 1825,
+      "sum_per_net_union_area_um2": 202182.97
+    },
+    "met1": {
+      "nets": 1895,
+      "sum_per_net_union_area_um2": 726430.85
+    },
+    "met2": {
+      "nets": 1270,
+      "sum_per_net_union_area_um2": 494890.38
+    },
+    "met3": {
+      "nets": 407,
+      "sum_per_net_union_area_um2": 255051.57
+    },
+    "met4": {
+      "nets": 261,
+      "sum_per_net_union_area_um2": 175211.68
+    },
+    "met5": {
+      "nets": 5,
+      "sum_per_net_union_area_um2": 6234.15
+    }
+  },
+  "by_layer_candidate": {
+    "li1": {
+      "nets": 1825,
+      "sum_per_net_union_area_um2": 202182.97
+    },
+    "met1": {
+      "nets": 1867,
+      "sum_per_net_union_area_um2": 578192.55
+    },
+    "met2": {
+      "nets": 1262,
+      "sum_per_net_union_area_um2": 406377.72
+    },
+    "met3": {
+      "nets": 615,
+      "sum_per_net_union_area_um2": 342710.02
+    },
+    "met4": {
+      "nets": 359,
+      "sum_per_net_union_area_um2": 167810.61
+    },
+    "met5": {
+      "nets": 59,
+      "sum_per_net_union_area_um2": 53943.37
+    }
+  },
+  "metric": "Sum of 2D guide coverage per net clipped to the region, with overlaps within one net/layer counted once. It is not wirelength or DRC."
+}

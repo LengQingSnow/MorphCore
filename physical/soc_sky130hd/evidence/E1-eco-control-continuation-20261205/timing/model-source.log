@@ -1,0 +1,50 @@
+
+/home/openroad/.local/share/morphcore/orfs_flow/flow/scripts/global_route.tcl
+7:  load_design 4_cts.odb 4_cts.sdc
+45:  set_propagated_clock [all_clocks]
+46:  estimate_parasitics -global_routing
+54:      report_metrics 5 "global route pre repair design"
+61:      report_metrics 5 "global route post repair design"
+73:    estimate_parasitics -global_routing
+78:      report_metrics 5 "global route post repair timing"
+99:  estimate_parasitics -global_routing
+101:  report_metrics 5 "global route"
+
+/home/openroad/.local/share/morphcore/orfs_flow/flow/scripts/detail_route.tcl
+9:load_design 5_1_grt.odb 4_cts.sdc
+10:set_propagated_clock [all_clocks]
+
+/home/openroad/.local/share/morphcore/orfs_flow/flow/scripts/final_report.tcl
+3:load_design 6_1_fill.odb 6_1_fill.sdc
+5:set_propagated_clock [all_clocks]
+20:if {[env_var_exists_and_non_empty RCX_RULES]} {
+30:  extract_parasitics -ext_model_file $::env(RCX_RULES)
+37:  read_spef $::env(RESULTS_DIR)/6_final.spef
+65:report_metrics 6 "finish"
+
+/home/openroad/.local/share/morphcore/orfs_flow/flow/scripts/load.tcl
+3:source $::env(SCRIPTS_DIR)/report_metrics.tcl
+8:proc load_design {design_file sdc_file} {
+37:  source $::env(PLATFORM_DIR)/setRC.tcl
+
+/home/openroad/.local/share/morphcore/orfs_flow/flow/scripts/util.tcl
+2bc1d2994242220012d2dc49c4d958c0416ae49762bdc146c66e07c689adaf95  /home/openroad/.local/share/morphcore/orfs_flow/flow/platforms/sky130hd/setRC.tcl
+d5bd9b1077ceac9929416abca272a6d52e51cd9a575453a31d129817bb286476  /home/openroad/.local/share/morphcore/orfs_flow/flow/platforms/sky130hd/rcx_patterns.rules
+# correlateRC.py gcd,ibex,aes,jpeg,chameleon,riscv32i,chameleon_hier
+# cap units pf/um
+set_layer_rc -layer li1 -capacitance 1.499e-04 -resistance 7.176e-02
+set_layer_rc -layer met1 -capacitance 1.72375E-04 -resistance 8.929e-04
+set_layer_rc -layer met2 -capacitance 1.36233E-04 -resistance 8.929e-04
+set_layer_rc -layer met3 -capacitance 2.14962E-04 -resistance 1.567e-04
+set_layer_rc -layer met4 -capacitance 1.48128E-04 -resistance 1.567e-04
+set_layer_rc -layer met5 -capacitance 1.54087E-04 -resistance 1.781e-05
+# end correlate
+
+set_layer_rc -via mcon -resistance 9.249146E-3
+set_layer_rc -via via -resistance 4.5E-3
+set_layer_rc -via via2 -resistance 3.368786E-3
+set_layer_rc -via via3 -resistance 0.376635E-3
+set_layer_rc -via via4 -resistance 0.00580E-3
+
+set_wire_rc -signal -layer met1
+set_wire_rc -clock -layer met3

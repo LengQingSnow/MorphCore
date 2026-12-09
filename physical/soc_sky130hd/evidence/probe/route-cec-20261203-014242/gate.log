@@ -1,0 +1,1923 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+
+-- Executing script file `gate.ys' --
+
+1. Executing Verilog-2005 frontend: /macro.v
+Parsing Verilog input from `/macro.v' to AST representation.
+Generating RTLIL representation for module `\sram22_256x32m4w8'.
+Successfully finished Verilog frontend.
+
+2. Executing Liberty frontend: /flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Ignoring cell sky130_fd_sc_hd__dlclkp_1 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__dlclkp_2 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__dlclkp_4 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_1 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_2 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_4 with missing function on output GCLK.
+Imported 422 cell types from liberty file.
+<suppressed ~12 debug messages>
+
+3. Executing Verilog-2005 frontend: /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v
+Parsing SystemVerilog input from `/flow/platforms/sky130hd/work_around_yosys/formal_pdk.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fakediode_2'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_dff$NSR'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_dff$P'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_dff$PR'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_dff$PS'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_dlatch$lP'.
+Note: Assuming pure combinatorial block at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:99.1-100.20 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_dlatch$P'.
+Note: Assuming pure combinatorial block at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:107.1-108.20 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_dlatch$PR'.
+Note: Assuming pure combinatorial block at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:118.1-119.19 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_mux_2to1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_mux_2to1_N'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_mux_4to2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_pwrgood$l_pp$G'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_pwrgood_pp$G'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_pwrgood_pp$P'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2bb2o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:222.18-246.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2bb2o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:247.18-271.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2bb2o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:272.18-296.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2bb2oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:320.18-344.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2bb2oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:345.18-369.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2bb2oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:370.18-394.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21bo_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:415.18-437.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21bo_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:438.18-460.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21bo_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:461.18-483.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21boi_0' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:506.18-528.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21boi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:529.18-551.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21boi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:552.18-574.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21boi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:575.18-597.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:618.18-640.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:641.18-663.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:664.18-686.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:707.18-729.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:730.18-752.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a21oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:753.18-775.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a22o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:799.18-823.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a22o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:824.18-848.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a22o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:849.18-873.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a22oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:897.18-921.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a22oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:922.18-946.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a22oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:947.18-971.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a31o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:993.18-1017.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a31o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1018.18-1042.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a31o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1043.18-1067.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a31oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1089.18-1113.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a31oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1114.18-1138.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a31oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1139.18-1163.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a32o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1188.18-1214.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a32o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1215.18-1241.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a32o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1242.18-1268.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a32oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1293.18-1319.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a32oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1320.18-1346.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a32oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1347.18-1373.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a41o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1396.18-1422.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a41o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1423.18-1449.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a41o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1450.18-1476.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a41oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1499.18-1525.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a41oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1526.18-1552.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a41oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1553.18-1579.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a211o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1601.18-1625.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a211o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1626.18-1650.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a211o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1651.18-1675.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a211oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1697.18-1721.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a211oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1722.18-1746.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a211oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1747.18-1771.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a221o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1796.18-1822.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a221o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1823.18-1849.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a221o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1850.18-1876.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a221oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1901.18-1927.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a221oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1928.18-1954.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a221oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:1955.18-1981.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a222oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a222oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2009.18-2037.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a311o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2060.18-2086.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a311o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2087.18-2113.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a311o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2114.18-2140.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a311oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2163.18-2189.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a311oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2190.18-2216.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a311oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2217.18-2243.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2111o_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2266.18-2292.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2111o_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2293.18-2319.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2111o_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2320.18-2346.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2111oi_0' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2369.18-2395.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2111oi_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2396.18-2422.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2111oi_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2423.18-2449.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__a2111oi_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2450.18-2476.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and2_0' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2494.18-2514.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and2_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2515.18-2535.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and2_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2536.18-2556.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and2_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2557.18-2577.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and2b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2597.18-2617.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and2b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2618.18-2638.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and2b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2639.18-2659.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and3_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2678.18-2700.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and3_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2701.18-2723.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and3_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2724.18-2746.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and3b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2767.18-2789.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and3b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2790.18-2812.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and3b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2813.18-2835.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2855.18-2879.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2880.18-2904.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2905.18-2929.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2951.18-2975.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:2976.18-3000.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3001.18-3025.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4bb_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3047.18-3071.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4bb_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3072.18-3096.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__and4bb_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3097.18-3121.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__buf_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3138.18-3156.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__buf_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3157.18-3175.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__buf_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3176.18-3194.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__buf_6' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3195.18-3213.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__buf_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3214.18-3232.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__buf_12' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3233.18-3251.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__buf_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3252.18-3270.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__bufbuf_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3287.18-3305.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__bufbuf_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3306.18-3324.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__bufinv_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3341.18-3359.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__bufinv_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3360.18-3378.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkbuf_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3395.18-3413.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkbuf_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3414.18-3432.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkbuf_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3433.18-3451.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkbuf_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3452.18-3470.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkbuf_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3471.18-3489.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkdlybuf4s15_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3506.18-3524.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkdlybuf4s15_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3525.18-3543.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkdlybuf4s18_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3560.18-3578.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkdlybuf4s18_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3579.18-3597.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkdlybuf4s25_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3614.18-3632.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkdlybuf4s25_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3633.18-3651.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkdlybuf4s50_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3668.18-3686.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkdlybuf4s50_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3687.18-3705.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkinv_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3722.18-3740.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkinv_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3741.18-3759.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkinv_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3760.18-3778.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkinv_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3779.18-3797.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkinv_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3798.18-3816.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkinvlp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3833.18-3851.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__clkinvlp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3852.18-3870.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__conb'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__conb_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3884.18-3902.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__decap_3' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3908.18-3919.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__decap_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3920.18-3931.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__decap_6' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3932.18-3943.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__decap_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3944.18-3955.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__decap_12' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3956.18-3967.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfbbn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:3995.18-4021.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfbbn_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4022.18-4048.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfbbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4074.18-4100.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfrbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4123.18-4147.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfrbp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4148.18-4172.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfrtn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4195.18-4217.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfrtp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4238.18-4260.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfrtp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4261.18-4283.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfrtp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4284.18-4306.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfsbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4329.18-4353.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfsbp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4354.18-4378.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfstp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4399.18-4421.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfstp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4422.18-4444.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfstp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4445.18-4467.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfxbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4487.18-4509.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfxbp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4510.18-4532.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfxtp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4550.18-4570.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfxtp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4571.18-4591.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dfxtp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4592.18-4612.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__diode'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__diode_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4621.18-4637.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrbn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4744.18-4768.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrbn_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4769.18-4793.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4816.18-4840.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrbp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4841.18-4865.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrtn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4888.18-4910.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrtn_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4911.18-4933.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrtn_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4934.18-4956.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrtp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:4977.18-4999.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrtp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5000.18-5022.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlrtp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5023.18-5045.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlxbn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5067.18-5089.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlxbn_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5090.18-5112.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlxbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5132.18-5154.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlxtn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5174.18-5194.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlxtn_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5195.18-5215.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlxtn_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5216.18-5236.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlxtp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5254.18-5274.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd1'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlygate4sd1_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5291.18-5309.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd2'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlygate4sd2_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5326.18-5344.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd3'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlygate4sd3_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5361.18-5379.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s2s'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlymetal6s2s_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5396.18-5414.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s4s'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlymetal6s4s_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5431.18-5449.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s6s'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__dlymetal6s6s_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5466.18-5484.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__ebufn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5498.18-5518.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__ebufn_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5519.18-5539.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__ebufn_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5540.18-5560.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__ebufn_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5561.18-5581.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__edfxbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5604.18-5628.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxtp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__edfxtp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5649.18-5671.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvn_0' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5685.18-5705.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5706.18-5726.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvn_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5727.18-5747.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvn_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5748.18-5768.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvn_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5769.18-5789.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5803.18-5823.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5824.18-5844.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5845.18-5865.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__einvp_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5866.18-5886.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__fa_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5921.18-5945.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__fa_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5946.18-5970.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__fa_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:5971.18-5995.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fah'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__fah_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6024.18-6048.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcin'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__fahcin_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6079.18-6103.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcon'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__fahcon_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6132.18-6156.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__ha_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6237.18-6259.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__ha_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6260.18-6282.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__ha_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6283.18-6305.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__inv_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6322.18-6340.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__inv_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6341.18-6359.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__inv_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6360.18-6378.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__inv_6' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6379.18-6397.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__inv_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6398.18-6416.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__inv_12' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6417.18-6435.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__inv_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6436.18-6454.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_bleeder'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_bleeder_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6462.18-6478.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6495.18-6514.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6515.18-6534.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6535.18-6554.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6555.18-6574.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6575.18-6594.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6611.18-6630.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6631.18-6650.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6651.18-6670.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6671.18-6690.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6691.18-6710.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_decapkapwr_3' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6716.18-6728.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_decapkapwr_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6729.18-6741.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_decapkapwr_6' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6742.18-6754.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_decapkapwr_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6755.18-6767.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_decapkapwr_12' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6768.18-6780.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0n'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_inputiso0n_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6794.18-6814.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0p'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_inputiso0p_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6832.18-6852.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1n'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_inputiso1n_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6870.18-6890.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1p'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_inputiso1p_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6904.18-6924.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputisolatch'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_inputisolatch_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6942.18-6962.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_isobufsrc_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:6982.18-7002.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_isobufsrc_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7003.18-7023.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_isobufsrc_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7024.18-7044.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_isobufsrc_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7045.18-7065.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_isobufsrc_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7066.18-7086.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7106.18-7127.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7140.18-7158.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7159.18-7177.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7178.18-7196.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7209.18-7228.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7241.18-7259.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7260.18-7278.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7279.18-7297.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__macro_sparecell' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7298.18-7325.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__maj3_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7350.18-7372.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__maj3_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7373.18-7395.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__maj3_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7396.18-7418.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux2_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7437.18-7459.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux2_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7460.18-7482.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux2_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7483.18-7505.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux2_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7506.18-7528.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux2i_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7547.18-7569.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux2i_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7570.18-7592.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux2i_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7593.18-7615.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux4_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7637.18-7665.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux4_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7666.18-7694.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__mux4_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7695.18-7723.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand2_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7741.18-7761.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand2_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7762.18-7782.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand2_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7783.18-7803.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand2_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7804.18-7824.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand2b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7844.18-7864.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand2b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7865.18-7885.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand2b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7886.18-7906.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand3_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7925.18-7947.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand3_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7948.18-7970.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand3_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:7971.18-7993.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand3b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8014.18-8036.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand3b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8037.18-8059.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand3b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8060.18-8082.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8102.18-8126.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8127.18-8151.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8152.18-8176.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8198.18-8222.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8223.18-8247.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8248.18-8272.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4bb_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8294.18-8318.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4bb_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8319.18-8343.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nand4bb_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8344.18-8368.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor2_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8386.18-8406.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor2_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8407.18-8427.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor2_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8428.18-8448.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor2_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8449.18-8469.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor2b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8489.18-8509.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor2b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8510.18-8530.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor2b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8531.18-8551.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor3_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8570.18-8592.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor3_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8593.18-8615.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor3_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8616.18-8638.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor3b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8659.18-8681.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor3b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8682.18-8704.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor3b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8705.18-8727.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8747.18-8771.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8772.18-8796.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8797.18-8821.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8843.18-8867.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8868.18-8892.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8893.18-8917.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4bb_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8939.18-8963.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4bb_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8964.18-8988.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__nor4bb_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:8989.18-9013.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2bb2a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9037.18-9061.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2bb2a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9062.18-9086.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2bb2a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9087.18-9111.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2bb2ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9135.18-9159.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2bb2ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9160.18-9184.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2bb2ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9185.18-9209.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9230.18-9252.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9253.18-9275.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9276.18-9298.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21ai_0' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9319.18-9341.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9342.18-9364.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9365.18-9387.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9388.18-9410.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21ba_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9431.18-9453.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21ba_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9454.18-9476.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21ba_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9477.18-9499.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21bai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9522.18-9544.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21bai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9545.18-9567.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o21bai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9568.18-9590.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o22a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9614.18-9638.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o22a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9639.18-9663.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o22a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9664.18-9688.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o22ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9712.18-9736.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o22ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9737.18-9761.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o22ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9762.18-9786.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o31a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9808.18-9832.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o31a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9833.18-9857.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o31a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9858.18-9882.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o31ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9904.18-9928.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o31ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9929.18-9953.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o31ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:9954.18-9978.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o32a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10003.18-10029.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o32a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10030.18-10056.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o32a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10057.18-10083.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o32ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10108.18-10134.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o32ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10135.18-10161.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o32ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10162.18-10188.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o41a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10211.18-10237.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o41a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10238.18-10264.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o41a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10265.18-10291.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o41ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10314.18-10340.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o41ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10341.18-10367.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o41ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10368.18-10394.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o211a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10416.18-10440.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o211a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10441.18-10465.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o211a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10466.18-10490.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o211ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10512.18-10536.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o211ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10537.18-10561.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o211ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10562.18-10586.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o221a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10611.18-10637.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o221a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10638.18-10664.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o221a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10665.18-10691.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o221ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10716.18-10742.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o221ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10743.18-10769.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o221ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10770.18-10796.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o311a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10819.18-10845.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o311a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10846.18-10872.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o311a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10873.18-10899.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o311ai_0' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10922.18-10948.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o311ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10949.18-10975.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o311ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:10976.18-11002.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o311ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11003.18-11029.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2111a_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11052.18-11078.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2111a_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11079.18-11105.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2111a_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11106.18-11132.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2111ai_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11155.18-11181.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2111ai_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11182.18-11208.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__o2111ai_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11209.18-11235.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or2_0' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11253.18-11273.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or2_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11274.18-11294.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or2_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11295.18-11315.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or2_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11316.18-11336.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or2b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11356.18-11376.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or2b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11377.18-11397.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or2b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11398.18-11418.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or3_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11437.18-11459.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or3_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11460.18-11482.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or3_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11483.18-11505.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or3b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11526.18-11548.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or3b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11549.18-11571.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or3b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11572.18-11594.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11614.18-11638.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11639.18-11663.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11664.18-11688.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4b_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11710.18-11734.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4b_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11735.18-11759.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4b_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11760.18-11784.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4bb_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11806.18-11830.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4bb_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11831.18-11855.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__or4bb_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11856.18-11880.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probe_p'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__probe_p_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11897.18-11915.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probec_p'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__probec_p_8' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11932.18-11950.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfbbn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:11982.18-12012.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfbbn_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12013.18-12043.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfbbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12073.18-12103.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfrbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12130.18-12158.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfrbp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12159.18-12187.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtn'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfrtn_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12214.18-12240.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfrtp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12265.18-12291.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfrtp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12292.18-12318.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfrtp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12319.18-12345.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfsbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12372.18-12400.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfsbp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12401.18-12429.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfstp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12454.18-12480.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfstp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12481.18-12507.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfstp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12508.18-12534.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfxbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12558.18-12584.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfxbp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12585.18-12611.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfxtp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12633.18-12657.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfxtp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12658.18-12682.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sdfxtp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12683.18-12707.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sedfxbp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12827.18-12855.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sedfxbp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12856.18-12884.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sedfxtp_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12909.18-12935.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sedfxtp_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12936.18-12962.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__sedfxtp_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:12963.18-12989.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xnor2_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13087.18-13107.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xnor2_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13108.18-13128.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xnor2_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13129.18-13149.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xnor3_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13168.18-13190.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xnor3_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13191.18-13213.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xnor3_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13214.18-13236.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xor2_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13254.18-13274.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xor2_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13275.18-13295.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xor2_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13296.18-13316.10.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3'.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xor3_1' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13335.18-13357.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xor3_2' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13358.18-13380.10.
+Ignoring re-definition of module `\sky130_fd_sc_hd__xor3_4' at /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:13381.18-13403.10.
+Generating RTLIL representation for module `\mod_pullup'.
+Generating RTLIL representation for module `\mod_pulldown'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /out/control.v
+Parsing SystemVerilog input from `/out/control.v' to AST representation.
+Generating RTLIL representation for module `\sram22_probe'.
+Successfully finished Verilog frontend.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1. Analyzing design hierarchy..
+Top module:  \sram22_probe
+Used module:     \sky130_fd_sc_hd__buf_16
+Used module:     \sky130_fd_sc_hd__clkbuf_4
+Used module:     \sky130_fd_sc_hd__buf_2
+Used module:     \sky130_fd_sc_hd__buf_4
+Used module:     \sky130_fd_sc_hd__dfxtp_1
+Used module:     \sky130_fd_sc_hd__edfxtp_1
+Used module:     \sky130_fd_sc_hd__clkdlybuf4s50_1
+Used module:     \sky130_fd_sc_hd__dlygate4sd3_1
+Used module:     \sky130_fd_sc_hd__clkbuf_16
+Used module:     \sky130_fd_sc_hd__clkinvlp_4
+Used module:     \sky130_fd_sc_hd__inv_6
+Used module:     \sky130_fd_sc_hd__bufinv_16
+Used module:     \sky130_fd_sc_hd__inv_8
+Used module:     \sky130_fd_sc_hd__and2_1
+Used module:     \sky130_fd_sc_hd__and3b_1
+Used module:     \sky130_fd_sc_hd__tapvpwrvgnd_1
+Used module:         \sky130_fd_sc_hd__tapvpwrvgnd
+Used module:     \sky130_fd_sc_hd__fill_8
+Used module:         \sky130_fd_sc_hd__fill
+Used module:     \sky130_fd_sc_hd__fill_1
+Used module:     \sky130_fd_sc_hd__fill_2
+Used module:     \sky130_fd_sc_hd__fill_4
+Used module:     \sky130_fd_sc_hd__diode_2
+
+5.2. Analyzing design hierarchy..
+Top module:  \sram22_probe
+Used module:     \sky130_fd_sc_hd__buf_16
+Used module:     \sky130_fd_sc_hd__clkbuf_4
+Used module:     \sky130_fd_sc_hd__buf_2
+Used module:     \sky130_fd_sc_hd__buf_4
+Used module:     \sky130_fd_sc_hd__dfxtp_1
+Used module:     \sky130_fd_sc_hd__edfxtp_1
+Used module:     \sky130_fd_sc_hd__clkdlybuf4s50_1
+Used module:     \sky130_fd_sc_hd__dlygate4sd3_1
+Used module:     \sky130_fd_sc_hd__clkbuf_16
+Used module:     \sky130_fd_sc_hd__clkinvlp_4
+Used module:     \sky130_fd_sc_hd__inv_6
+Used module:     \sky130_fd_sc_hd__bufinv_16
+Used module:     \sky130_fd_sc_hd__inv_8
+Used module:     \sky130_fd_sc_hd__and2_1
+Used module:     \sky130_fd_sc_hd__and3b_1
+Used module:     \sky130_fd_sc_hd__tapvpwrvgnd_1
+Used module:         \sky130_fd_sc_hd__tapvpwrvgnd
+Used module:     \sky130_fd_sc_hd__fill_8
+Used module:         \sky130_fd_sc_hd__fill
+Used module:     \sky130_fd_sc_hd__fill_1
+Used module:     \sky130_fd_sc_hd__fill_2
+Used module:     \sky130_fd_sc_hd__fill_4
+Used module:     \sky130_fd_sc_hd__diode_2
+Removing unused module `\mod_pulldown'.
+Removing unused module `\mod_pullup'.
+Removing unused module `\sky130_fd_sc_hd__xor3'.
+Removing unused module `\sky130_fd_sc_hd__xor2'.
+Removing unused module `\sky130_fd_sc_hd__xnor3'.
+Removing unused module `\sky130_fd_sc_hd__xnor2'.
+Removing unused module `\sky130_fd_sc_hd__tapvgnd_1'.
+Removing unused module `\sky130_fd_sc_hd__tapvgnd'.
+Removing unused module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Removing unused module `\sky130_fd_sc_hd__tapvgnd2'.
+Removing unused module `\sky130_fd_sc_hd__tap_2'.
+Removing unused module `\sky130_fd_sc_hd__tap_1'.
+Removing unused module `\sky130_fd_sc_hd__tap'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp'.
+Removing unused module `\sky130_fd_sc_hd__sedfxbp'.
+Removing unused module `\sky130_fd_sc_hd__sdlclkp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdlclkp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdlclkp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdlclkp'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp'.
+Removing unused module `\sky130_fd_sc_hd__sdfxbp'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp'.
+Removing unused module `\sky130_fd_sc_hd__sdfsbp'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtn'.
+Removing unused module `\sky130_fd_sc_hd__sdfrbp'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbp'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbn'.
+Removing unused module `\sky130_fd_sc_hd__probec_p'.
+Removing unused module `\sky130_fd_sc_hd__probe_p'.
+Removing unused module `\sky130_fd_sc_hd__or4bb'.
+Removing unused module `\sky130_fd_sc_hd__or4b'.
+Removing unused module `\sky130_fd_sc_hd__or4'.
+Removing unused module `\sky130_fd_sc_hd__or3b'.
+Removing unused module `\sky130_fd_sc_hd__or3'.
+Removing unused module `\sky130_fd_sc_hd__or2b'.
+Removing unused module `\sky130_fd_sc_hd__or2'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai'.
+Removing unused module `\sky130_fd_sc_hd__o2111a'.
+Removing unused module `\sky130_fd_sc_hd__o311ai'.
+Removing unused module `\sky130_fd_sc_hd__o311a'.
+Removing unused module `\sky130_fd_sc_hd__o221ai'.
+Removing unused module `\sky130_fd_sc_hd__o221a'.
+Removing unused module `\sky130_fd_sc_hd__o211ai'.
+Removing unused module `\sky130_fd_sc_hd__o211a'.
+Removing unused module `\sky130_fd_sc_hd__o41ai'.
+Removing unused module `\sky130_fd_sc_hd__o41a'.
+Removing unused module `\sky130_fd_sc_hd__o32ai'.
+Removing unused module `\sky130_fd_sc_hd__o32a'.
+Removing unused module `\sky130_fd_sc_hd__o31ai'.
+Removing unused module `\sky130_fd_sc_hd__o31a'.
+Removing unused module `\sky130_fd_sc_hd__o22ai'.
+Removing unused module `\sky130_fd_sc_hd__o22a'.
+Removing unused module `\sky130_fd_sc_hd__o21bai'.
+Removing unused module `\sky130_fd_sc_hd__o21ba'.
+Removing unused module `\sky130_fd_sc_hd__o21ai'.
+Removing unused module `\sky130_fd_sc_hd__o21a'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb'.
+Removing unused module `\sky130_fd_sc_hd__nor4b'.
+Removing unused module `\sky130_fd_sc_hd__nor4'.
+Removing unused module `\sky130_fd_sc_hd__nor3b'.
+Removing unused module `\sky130_fd_sc_hd__nor3'.
+Removing unused module `\sky130_fd_sc_hd__nor2b'.
+Removing unused module `\sky130_fd_sc_hd__nor2'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb'.
+Removing unused module `\sky130_fd_sc_hd__nand4b'.
+Removing unused module `\sky130_fd_sc_hd__nand4'.
+Removing unused module `\sky130_fd_sc_hd__nand3b'.
+Removing unused module `\sky130_fd_sc_hd__nand3'.
+Removing unused module `\sky130_fd_sc_hd__nand2b'.
+Removing unused module `\sky130_fd_sc_hd__nand2'.
+Removing unused module `\sky130_fd_sc_hd__mux4'.
+Removing unused module `\sky130_fd_sc_hd__mux2i'.
+Removing unused module `\sky130_fd_sc_hd__mux2'.
+Removing unused module `\sky130_fd_sc_hd__maj3'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputisolatch'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso1p'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso1n'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso0p'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso0n'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_bleeder'.
+Removing unused module `\sky130_fd_sc_hd__inv'.
+Removing unused module `\sky130_fd_sc_hd__ha'.
+Removing unused module `\sky130_fd_sc_hd__fahcon'.
+Removing unused module `\sky130_fd_sc_hd__fahcin'.
+Removing unused module `\sky130_fd_sc_hd__fah'.
+Removing unused module `\sky130_fd_sc_hd__fa'.
+Removing unused module `\sky130_fd_sc_hd__einvp'.
+Removing unused module `\sky130_fd_sc_hd__einvn'.
+Removing unused module `\sky130_fd_sc_hd__edfxtp'.
+Removing unused module `\sky130_fd_sc_hd__edfxbp'.
+Removing unused module `\sky130_fd_sc_hd__ebufn'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s6s'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s4s'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s2s'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd3'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd2'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtp'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn'.
+Removing unused module `\sky130_fd_sc_hd__dlxbp'.
+Removing unused module `\sky130_fd_sc_hd__dlxbn'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn'.
+Removing unused module `\sky130_fd_sc_hd__dlrbp'.
+Removing unused module `\sky130_fd_sc_hd__dlrbn'.
+Removing unused module `\sky130_fd_sc_hd__dlclkp_4'.
+Removing unused module `\sky130_fd_sc_hd__dlclkp_2'.
+Removing unused module `\sky130_fd_sc_hd__dlclkp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlclkp'.
+Removing unused module `\sky130_fd_sc_hd__diode'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp'.
+Removing unused module `\sky130_fd_sc_hd__dfstp'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp'.
+Removing unused module `\sky130_fd_sc_hd__dfrtn'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp'.
+Removing unused module `\sky130_fd_sc_hd__dfbbp'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn'.
+Removing unused module `\sky130_fd_sc_hd__decap'.
+Removing unused module `\sky130_fd_sc_hd__conb'.
+Removing unused module `\sky130_fd_sc_hd__clkinvlp'.
+Removing unused module `\sky130_fd_sc_hd__clkinv'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s50'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s25'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s18'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s15'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf'.
+Removing unused module `\sky130_fd_sc_hd__bufinv'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf'.
+Removing unused module `\sky130_fd_sc_hd__buf'.
+Removing unused module `\sky130_fd_sc_hd__and4bb'.
+Removing unused module `\sky130_fd_sc_hd__and4b'.
+Removing unused module `\sky130_fd_sc_hd__and4'.
+Removing unused module `\sky130_fd_sc_hd__and3b'.
+Removing unused module `\sky130_fd_sc_hd__and3'.
+Removing unused module `\sky130_fd_sc_hd__and2b'.
+Removing unused module `\sky130_fd_sc_hd__and2'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi'.
+Removing unused module `\sky130_fd_sc_hd__a2111o'.
+Removing unused module `\sky130_fd_sc_hd__a311oi'.
+Removing unused module `\sky130_fd_sc_hd__a311o'.
+Removing unused module `\sky130_fd_sc_hd__a222oi'.
+Removing unused module `\sky130_fd_sc_hd__a221oi'.
+Removing unused module `\sky130_fd_sc_hd__a221o'.
+Removing unused module `\sky130_fd_sc_hd__a211oi'.
+Removing unused module `\sky130_fd_sc_hd__a211o'.
+Removing unused module `\sky130_fd_sc_hd__a41oi'.
+Removing unused module `\sky130_fd_sc_hd__a41o'.
+Removing unused module `\sky130_fd_sc_hd__a32oi'.
+Removing unused module `\sky130_fd_sc_hd__a32o'.
+Removing unused module `\sky130_fd_sc_hd__a31oi'.
+Removing unused module `\sky130_fd_sc_hd__a31o'.
+Removing unused module `\sky130_fd_sc_hd__a22oi'.
+Removing unused module `\sky130_fd_sc_hd__a22o'.
+Removing unused module `\sky130_fd_sc_hd__a21oi'.
+Removing unused module `\sky130_fd_sc_hd__a21o'.
+Removing unused module `\sky130_fd_sc_hd__a21boi'.
+Removing unused module `\sky130_fd_sc_hd__a21bo'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o'.
+Removing unused module `\sky130_fd_sc_hd__udp_pwrgood_pp$P'.
+Removing unused module `\sky130_fd_sc_hd__udp_pwrgood_pp$G'.
+Removing unused module `\sky130_fd_sc_hd__udp_pwrgood$l_pp$G'.
+Removing unused module `\sky130_fd_sc_hd__udp_mux_4to2'.
+Removing unused module `\sky130_fd_sc_hd__udp_mux_2to1_N'.
+Removing unused module `\sky130_fd_sc_hd__udp_mux_2to1'.
+Removing unused module `\sky130_fd_sc_hd__udp_dlatch$PR'.
+Removing unused module `\sky130_fd_sc_hd__udp_dlatch$P'.
+Removing unused module `\sky130_fd_sc_hd__udp_dlatch$lP'.
+Removing unused module `\sky130_fd_sc_hd__udp_dff$PS'.
+Removing unused module `\sky130_fd_sc_hd__udp_dff$PR'.
+Removing unused module `\sky130_fd_sc_hd__udp_dff$P'.
+Removing unused module `\sky130_fd_sc_hd__udp_dff$NSR'.
+Removing unused module `\sky130_ef_sc_hd__fill_12'.
+Removing unused module `\sky130_ef_sc_hd__fill_8'.
+Removing unused module `\sky130_ef_sc_hd__fakediode_2'.
+Removing unused module `\sky130_ef_sc_hd__decap_12'.
+Removing unused module `\sky130_fd_sc_hd__xor3_4'.
+Removing unused module `\sky130_fd_sc_hd__xor3_2'.
+Removing unused module `\sky130_fd_sc_hd__xor3_1'.
+Removing unused module `\sky130_fd_sc_hd__xor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xor2_2'.
+Removing unused module `\sky130_fd_sc_hd__xor2_1'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_4'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_2'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_1'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_2'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_1'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sedfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sedfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfsbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfsbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbn_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbn_1'.
+Removing unused module `\sky130_fd_sc_hd__probec_p_8'.
+Removing unused module `\sky130_fd_sc_hd__probe_p_8'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__or4b_4'.
+Removing unused module `\sky130_fd_sc_hd__or4b_2'.
+Removing unused module `\sky130_fd_sc_hd__or4b_1'.
+Removing unused module `\sky130_fd_sc_hd__or4_4'.
+Removing unused module `\sky130_fd_sc_hd__or4_2'.
+Removing unused module `\sky130_fd_sc_hd__or4_1'.
+Removing unused module `\sky130_fd_sc_hd__or3b_4'.
+Removing unused module `\sky130_fd_sc_hd__or3b_2'.
+Removing unused module `\sky130_fd_sc_hd__or3b_1'.
+Removing unused module `\sky130_fd_sc_hd__or3_4'.
+Removing unused module `\sky130_fd_sc_hd__or3_2'.
+Removing unused module `\sky130_fd_sc_hd__or3_1'.
+Removing unused module `\sky130_fd_sc_hd__or2b_4'.
+Removing unused module `\sky130_fd_sc_hd__or2b_2'.
+Removing unused module `\sky130_fd_sc_hd__or2b_1'.
+Removing unused module `\sky130_fd_sc_hd__or2_4'.
+Removing unused module `\sky130_fd_sc_hd__or2_2'.
+Removing unused module `\sky130_fd_sc_hd__or2_1'.
+Removing unused module `\sky130_fd_sc_hd__or2_0'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o41a_4'.
+Removing unused module `\sky130_fd_sc_hd__o41a_2'.
+Removing unused module `\sky130_fd_sc_hd__o41a_1'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o32a_4'.
+Removing unused module `\sky130_fd_sc_hd__o32a_2'.
+Removing unused module `\sky130_fd_sc_hd__o32a_1'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o31a_4'.
+Removing unused module `\sky130_fd_sc_hd__o31a_2'.
+Removing unused module `\sky130_fd_sc_hd__o31a_1'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_0'.
+Removing unused module `\sky130_fd_sc_hd__o311a_4'.
+Removing unused module `\sky130_fd_sc_hd__o311a_2'.
+Removing unused module `\sky130_fd_sc_hd__o311a_1'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_1'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o22a_4'.
+Removing unused module `\sky130_fd_sc_hd__o22a_2'.
+Removing unused module `\sky130_fd_sc_hd__o22a_1'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o221a_4'.
+Removing unused module `\sky130_fd_sc_hd__o221a_2'.
+Removing unused module `\sky130_fd_sc_hd__o221a_1'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_2'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_2'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_0'.
+Removing unused module `\sky130_fd_sc_hd__o21a_4'.
+Removing unused module `\sky130_fd_sc_hd__o21a_2'.
+Removing unused module `\sky130_fd_sc_hd__o21a_1'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o211a_4'.
+Removing unused module `\sky130_fd_sc_hd__o211a_2'.
+Removing unused module `\sky130_fd_sc_hd__o211a_1'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_2'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4_1'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor3_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3_1'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor2_8'.
+Removing unused module `\sky130_fd_sc_hd__nor2_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4_1'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_1'.
+Removing unused module `\sky130_fd_sc_hd__nand3_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3_1'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_1'.
+Removing unused module `\sky130_fd_sc_hd__nand2_8'.
+Removing unused module `\sky130_fd_sc_hd__nand2_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2_2'.
+Removing unused module `\sky130_fd_sc_hd__nand2_1'.
+Removing unused module `\sky130_fd_sc_hd__mux4_4'.
+Removing unused module `\sky130_fd_sc_hd__mux4_2'.
+Removing unused module `\sky130_fd_sc_hd__mux4_1'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_4'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_2'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_1'.
+Removing unused module `\sky130_fd_sc_hd__mux2_8'.
+Removing unused module `\sky130_fd_sc_hd__mux2_4'.
+Removing unused module `\sky130_fd_sc_hd__mux2_2'.
+Removing unused module `\sky130_fd_sc_hd__mux2_1'.
+Removing unused module `\sky130_fd_sc_hd__maj3_4'.
+Removing unused module `\sky130_fd_sc_hd__maj3_2'.
+Removing unused module `\sky130_fd_sc_hd__maj3_1'.
+Removing unused module `\sky130_fd_sc_hd__macro_sparecell'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Removing unused module `\sky130_fd_sc_hd__inv_4'.
+Removing unused module `\sky130_fd_sc_hd__inv_2'.
+Removing unused module `\sky130_fd_sc_hd__inv_16'.
+Removing unused module `\sky130_fd_sc_hd__inv_12'.
+Removing unused module `\sky130_fd_sc_hd__inv_1'.
+Removing unused module `\sky130_fd_sc_hd__ha_4'.
+Removing unused module `\sky130_fd_sc_hd__ha_2'.
+Removing unused module `\sky130_fd_sc_hd__ha_1'.
+Removing unused module `\sky130_fd_sc_hd__fahcon_1'.
+Removing unused module `\sky130_fd_sc_hd__fahcin_1'.
+Removing unused module `\sky130_fd_sc_hd__fah_1'.
+Removing unused module `\sky130_fd_sc_hd__fa_4'.
+Removing unused module `\sky130_fd_sc_hd__fa_2'.
+Removing unused module `\sky130_fd_sc_hd__fa_1'.
+Removing unused module `\sky130_fd_sc_hd__einvp_8'.
+Removing unused module `\sky130_fd_sc_hd__einvp_4'.
+Removing unused module `\sky130_fd_sc_hd__einvp_2'.
+Removing unused module `\sky130_fd_sc_hd__einvp_1'.
+Removing unused module `\sky130_fd_sc_hd__einvn_8'.
+Removing unused module `\sky130_fd_sc_hd__einvn_4'.
+Removing unused module `\sky130_fd_sc_hd__einvn_2'.
+Removing unused module `\sky130_fd_sc_hd__einvn_1'.
+Removing unused module `\sky130_fd_sc_hd__einvn_0'.
+Removing unused module `\sky130_fd_sc_hd__edfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_8'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_4'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_2'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_4'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxbn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_4'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrbn_1'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfbbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn_1'.
+Removing unused module `\sky130_fd_sc_hd__decap_8'.
+Removing unused module `\sky130_fd_sc_hd__decap_6'.
+Removing unused module `\sky130_fd_sc_hd__decap_4'.
+Removing unused module `\sky130_fd_sc_hd__decap_3'.
+Removing unused module `\sky130_fd_sc_hd__decap_12'.
+Removing unused module `\sky130_fd_sc_hd__conb_1'.
+Removing unused module `\sky130_fd_sc_hd__clkinvlp_2'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_8'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_4'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_2'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_16'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_8'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_2'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_1'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_8'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_8'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_16'.
+Removing unused module `\sky130_fd_sc_hd__buf_8'.
+Removing unused module `\sky130_fd_sc_hd__buf_6'.
+Removing unused module `\sky130_fd_sc_hd__buf_12'.
+Removing unused module `\sky130_fd_sc_hd__buf_1'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__and4b_4'.
+Removing unused module `\sky130_fd_sc_hd__and4b_2'.
+Removing unused module `\sky130_fd_sc_hd__and4b_1'.
+Removing unused module `\sky130_fd_sc_hd__and4_4'.
+Removing unused module `\sky130_fd_sc_hd__and4_2'.
+Removing unused module `\sky130_fd_sc_hd__and4_1'.
+Removing unused module `\sky130_fd_sc_hd__and3b_4'.
+Removing unused module `\sky130_fd_sc_hd__and3b_2'.
+Removing unused module `\sky130_fd_sc_hd__and3_4'.
+Removing unused module `\sky130_fd_sc_hd__and3_2'.
+Removing unused module `\sky130_fd_sc_hd__and3_1'.
+Removing unused module `\sky130_fd_sc_hd__and2b_4'.
+Removing unused module `\sky130_fd_sc_hd__and2b_2'.
+Removing unused module `\sky130_fd_sc_hd__and2b_1'.
+Removing unused module `\sky130_fd_sc_hd__and2_4'.
+Removing unused module `\sky130_fd_sc_hd__and2_2'.
+Removing unused module `\sky130_fd_sc_hd__and2_0'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a41o_4'.
+Removing unused module `\sky130_fd_sc_hd__a41o_2'.
+Removing unused module `\sky130_fd_sc_hd__a41o_1'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a32o_4'.
+Removing unused module `\sky130_fd_sc_hd__a32o_2'.
+Removing unused module `\sky130_fd_sc_hd__a32o_1'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a31o_4'.
+Removing unused module `\sky130_fd_sc_hd__a31o_2'.
+Removing unused module `\sky130_fd_sc_hd__a31o_1'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a311o_4'.
+Removing unused module `\sky130_fd_sc_hd__a311o_2'.
+Removing unused module `\sky130_fd_sc_hd__a311o_1'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_1'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a22o_4'.
+Removing unused module `\sky130_fd_sc_hd__a22o_2'.
+Removing unused module `\sky130_fd_sc_hd__a22o_1'.
+Removing unused module `\sky130_fd_sc_hd__a222oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a221o_4'.
+Removing unused module `\sky130_fd_sc_hd__a221o_2'.
+Removing unused module `\sky130_fd_sc_hd__a221o_1'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a21o_4'.
+Removing unused module `\sky130_fd_sc_hd__a21o_2'.
+Removing unused module `\sky130_fd_sc_hd__a21o_1'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_2'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_1'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_0'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_4'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_2'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_1'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a211o_4'.
+Removing unused module `\sky130_fd_sc_hd__a211o_2'.
+Removing unused module `\sky130_fd_sc_hd__a211o_1'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_0'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_1'.
+Removed 595 unused modules.
+
+6. Executing EXPOSE pass (exposing internal signals as outputs).
+New module port: sram22_probe/u_mem.dout (sram22_256x32m4w8)
+New module port: sram22_probe/u_mem.din (sram22_256x32m4w8)
+New module port: sram22_probe/u_mem.addr (sram22_256x32m4w8)
+New module port: sram22_probe/u_mem.wmask (sram22_256x32m4w8)
+New module port: sram22_probe/u_mem.we (sram22_256x32m4w8)
+New module port: sram22_probe/u_mem.ce (sram22_256x32m4w8)
+New module port: sram22_probe/u_mem.rstb (sram22_256x32m4w8)
+New module port: sram22_probe/u_mem.clk (sram22_256x32m4w8)
+New module port: sram22_probe/rsp_valid$_SDFF_PN0_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/rsp_valid$_SDFF_PN0_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/rsp_valid$_SDFF_PN0_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/rsp_data[9]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[9]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[9]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[9]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[8]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[8]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[8]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[8]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[7]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[7]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[7]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[7]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[6]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[6]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[6]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[6]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[5]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[5]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[5]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[5]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[4]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[4]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[4]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[4]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[3]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[3]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[3]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[3]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[31]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[31]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[31]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[31]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[30]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[30]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[30]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[30]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[2]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[2]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[2]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[2]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[29]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[29]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[29]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[29]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[28]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[28]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[28]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[28]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[27]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[27]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[27]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[27]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[26]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[26]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[26]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[26]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[25]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[25]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[25]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[25]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[24]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[24]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[24]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[24]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[23]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[23]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[23]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[23]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[22]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[22]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[22]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[22]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[21]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[21]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[21]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[21]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[20]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[20]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[20]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[20]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[1]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[1]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[1]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[1]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[19]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[19]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[19]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[19]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[18]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[18]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[18]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[18]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[17]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[17]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[17]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[17]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[16]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[16]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[16]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[16]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[15]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[15]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[15]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[15]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[14]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[14]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[14]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[14]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[13]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[13]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[13]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[13]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[12]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[12]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[12]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[12]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[11]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[11]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[11]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[11]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[10]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[10]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[10]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[10]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[0]$_DFFE_PP_.Q (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[0]$_DFFE_PP_.DE (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[0]$_DFFE_PP_.D (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/rsp_data[0]$_DFFE_PP_.CLK (sky130_fd_sc_hd__edfxtp_1)
+New module port: sram22_probe/req_write_q$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_write_q$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_write_q$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[3]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[3]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[3]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[2]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[2]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[2]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[1]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[1]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[1]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[0]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[0]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_wmask_q[0]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_valid_q$_SDFF_PN0_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_valid_q$_SDFF_PN0_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_valid_q$_SDFF_PN0_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[9]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[9]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[9]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[8]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[8]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[8]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[7]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[7]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[7]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[6]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[6]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[6]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[5]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[5]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[5]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[4]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[4]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[4]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[3]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[3]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[3]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[31]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[31]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[31]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[30]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[30]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[30]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[2]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[2]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[2]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[29]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[29]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[29]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[28]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[28]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[28]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[27]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[27]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[27]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[26]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[26]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[26]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[25]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[25]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[25]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[24]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[24]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[24]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[23]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[23]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[23]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[22]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[22]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[22]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[21]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[21]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[21]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[20]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[20]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[20]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[1]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[1]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[1]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[19]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[19]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[19]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[18]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[18]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[18]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[17]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[17]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[17]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[16]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[16]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[16]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[15]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[15]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[15]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[14]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[14]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[14]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[13]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[13]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[13]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[12]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[12]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[12]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[11]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[11]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[11]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[10]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[10]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[10]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[0]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[0]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_data_q[0]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[7]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[7]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[7]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[6]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[6]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[6]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[5]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[5]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[5]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[4]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[4]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[4]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[3]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[3]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[3]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[2]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[2]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[2]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[1]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[1]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[1]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[0]$_DFF_P_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[0]$_DFF_P_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/req_addr_q[0]$_DFF_P_.CLK (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/read_pending$_SDFF_PN0_.Q (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/read_pending$_SDFF_PN0_.D (sky130_fd_sc_hd__dfxtp_1)
+New module port: sram22_probe/read_pending$_SDFF_PN0_.CLK (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/u_mem (sram22_256x32m4w8)
+Removing cell: sram22_probe/rsp_valid$_SDFF_PN0_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/rsp_data[9]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[8]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[7]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[6]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[5]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[4]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[3]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[31]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[30]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[2]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[29]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[28]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[27]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[26]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[25]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[24]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[23]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[22]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[21]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[20]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[1]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[19]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[18]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[17]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[16]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[15]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[14]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[13]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[12]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[11]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[10]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/rsp_data[0]$_DFFE_PP_ (sky130_fd_sc_hd__edfxtp_1)
+Removing cell: sram22_probe/req_write_q$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_wmask_q[3]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_wmask_q[2]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_wmask_q[1]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_wmask_q[0]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_valid_q$_SDFF_PN0_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[9]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[8]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[7]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[6]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[5]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[4]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[3]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[31]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[30]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[2]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[29]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[28]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[27]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[26]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[25]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[24]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[23]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[22]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[21]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[20]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[1]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[19]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[18]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[17]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[16]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[15]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[14]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[13]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[12]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[11]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[10]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_data_q[0]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_addr_q[7]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_addr_q[6]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_addr_q[5]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_addr_q[4]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_addr_q[3]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_addr_q[2]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_addr_q[1]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/req_addr_q[0]$_DFF_P_ (sky130_fd_sc_hd__dfxtp_1)
+Removing cell: sram22_probe/read_pending$_SDFF_PN0_ (sky130_fd_sc_hd__dfxtp_1)
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \sram22_probe
+Used module:     \sky130_fd_sc_hd__buf_2
+Used module:     \sky130_fd_sc_hd__buf_16
+Used module:     \sky130_fd_sc_hd__clkbuf_4
+Used module:     \sky130_fd_sc_hd__buf_4
+Used module:     \sky130_fd_sc_hd__clkdlybuf4s50_1
+Used module:     \sky130_fd_sc_hd__dlygate4sd3_1
+Used module:     \sky130_fd_sc_hd__clkbuf_16
+Used module:     \sky130_fd_sc_hd__clkinvlp_4
+Used module:     \sky130_fd_sc_hd__inv_6
+Used module:     \sky130_fd_sc_hd__bufinv_16
+Used module:     \sky130_fd_sc_hd__inv_8
+Used module:     \sky130_fd_sc_hd__and2_1
+Used module:     \sky130_fd_sc_hd__and3b_1
+Used module:     \sky130_fd_sc_hd__tapvpwrvgnd_1
+Used module:         \sky130_fd_sc_hd__tapvpwrvgnd
+Used module:     \sky130_fd_sc_hd__fill_8
+Used module:         \sky130_fd_sc_hd__fill
+Used module:     \sky130_fd_sc_hd__fill_1
+Used module:     \sky130_fd_sc_hd__fill_2
+Used module:     \sky130_fd_sc_hd__fill_4
+Used module:     \sky130_fd_sc_hd__diode_2
+
+7.2. Analyzing design hierarchy..
+Top module:  \sram22_probe
+Used module:     \sky130_fd_sc_hd__buf_2
+Used module:     \sky130_fd_sc_hd__buf_16
+Used module:     \sky130_fd_sc_hd__clkbuf_4
+Used module:     \sky130_fd_sc_hd__buf_4
+Used module:     \sky130_fd_sc_hd__clkdlybuf4s50_1
+Used module:     \sky130_fd_sc_hd__dlygate4sd3_1
+Used module:     \sky130_fd_sc_hd__clkbuf_16
+Used module:     \sky130_fd_sc_hd__clkinvlp_4
+Used module:     \sky130_fd_sc_hd__inv_6
+Used module:     \sky130_fd_sc_hd__bufinv_16
+Used module:     \sky130_fd_sc_hd__inv_8
+Used module:     \sky130_fd_sc_hd__and2_1
+Used module:     \sky130_fd_sc_hd__and3b_1
+Used module:     \sky130_fd_sc_hd__tapvpwrvgnd_1
+Used module:         \sky130_fd_sc_hd__tapvpwrvgnd
+Used module:     \sky130_fd_sc_hd__fill_8
+Used module:         \sky130_fd_sc_hd__fill
+Used module:     \sky130_fd_sc_hd__fill_1
+Used module:     \sky130_fd_sc_hd__fill_2
+Used module:     \sky130_fd_sc_hd__fill_4
+Used module:     \sky130_fd_sc_hd__diode_2
+Removing unused module `\sky130_fd_sc_hd__edfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_1'.
+Removed 2 unused modules.
+
+8. Executing PROC pass (convert processes to netlists).
+
+8.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+8.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+8.4. Executing PROC_INIT pass (extract init attributes).
+
+8.5. Executing PROC_ARST pass (detect async resets in processes).
+
+8.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+8.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+8.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+8.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+8.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+8.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sky130_fd_sc_hd__buf_16.
+Optimizing module sky130_fd_sc_hd__inv_6.
+Optimizing module sky130_fd_sc_hd__clkdlybuf4s50_1.
+Optimizing module sky130_fd_sc_hd__fill_4.
+Optimizing module sky130_fd_sc_hd__dlygate4sd3_1.
+Optimizing module sky130_fd_sc_hd__fill_2.
+Optimizing module sky130_fd_sc_hd__fill_1.
+Optimizing module sky130_fd_sc_hd__buf_2.
+Optimizing module sky130_fd_sc_hd__fill.
+Optimizing module sram22_probe.
+Optimizing module sky130_fd_sc_hd__clkbuf_4.
+Optimizing module sky130_fd_sc_hd__clkinvlp_4.
+Optimizing module sky130_fd_sc_hd__clkbuf_16.
+Optimizing module sky130_fd_sc_hd__tapvpwrvgnd_1.
+Optimizing module sky130_fd_sc_hd__and3b_1.
+Optimizing module sky130_fd_sc_hd__tapvpwrvgnd.
+Optimizing module sky130_fd_sc_hd__bufinv_16.
+Optimizing module sky130_fd_sc_hd__diode_2.
+Optimizing module sky130_fd_sc_hd__fill_8.
+Optimizing module sky130_fd_sc_hd__inv_8.
+Optimizing module sky130_fd_sc_hd__and2_1.
+Optimizing module sky130_fd_sc_hd__buf_4.
+
+9. Executing FLATTEN pass (flatten design).
+Deleting now unused module sky130_fd_sc_hd__buf_16.
+Deleting now unused module sky130_fd_sc_hd__inv_6.
+Deleting now unused module sky130_fd_sc_hd__clkdlybuf4s50_1.
+Deleting now unused module sky130_fd_sc_hd__fill_4.
+Deleting now unused module sky130_fd_sc_hd__dlygate4sd3_1.
+Deleting now unused module sky130_fd_sc_hd__fill_2.
+Deleting now unused module sky130_fd_sc_hd__fill_1.
+Deleting now unused module sky130_fd_sc_hd__buf_2.
+Deleting now unused module sky130_fd_sc_hd__fill.
+Deleting now unused module sky130_fd_sc_hd__clkbuf_4.
+Deleting now unused module sky130_fd_sc_hd__clkinvlp_4.
+Deleting now unused module sky130_fd_sc_hd__clkbuf_16.
+Deleting now unused module sky130_fd_sc_hd__tapvpwrvgnd_1.
+Deleting now unused module sky130_fd_sc_hd__and3b_1.
+Deleting now unused module sky130_fd_sc_hd__tapvpwrvgnd.
+Deleting now unused module sky130_fd_sc_hd__bufinv_16.
+Deleting now unused module sky130_fd_sc_hd__diode_2.
+Deleting now unused module sky130_fd_sc_hd__fill_8.
+Deleting now unused module sky130_fd_sc_hd__inv_8.
+Deleting now unused module sky130_fd_sc_hd__and2_1.
+Deleting now unused module sky130_fd_sc_hd__buf_4.
+<suppressed ~7396 debug messages>
+
+10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sram22_probe..
+Removed 7 unused cells and 55430 unused wires.
+<suppressed ~8 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sram22_probe.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sram22_probe'.
+Computing hashes of 6 cells of `\sram22_probe'.
+Finding duplicate cells in `\sram22_probe'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sram22_probe..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sram22_probe.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sram22_probe'.
+Computing hashes of 6 cells of `\sram22_probe'.
+Finding duplicate cells in `\sram22_probe'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_SHARE pass.
+
+11.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sram22_probe..
+
+11.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sram22_probe.
+
+11.10. Finished fast OPT passes. (There is nothing left to do.)
+
+12. Executing TECHMAP pass (map to technology primitives).
+
+12.1. Executing Verilog-2005 frontend: /OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+12.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+No more expansions possible.
+<suppressed ~78 debug messages>
+
+13. Executing OPT pass (performing simple optimizations).
+
+13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sram22_probe.
+
+13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sram22_probe'.
+Computing hashes of 6 cells of `\sram22_probe'.
+Finding duplicate cells in `\sram22_probe'.
+Removed a total of 0 cells.
+
+13.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sram22_probe..
+
+13.5. Finished fast OPT passes.
+
+14. Executing AIGMAP pass (map logic to AIG).
+Module sram22_probe: replaced 0 cells with 0 new cells, skipped 6 cells.
+  not replaced 2 cell types:
+       4 $_AND_
+       2 $_NOT_
+
+15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sram22_probe..
+
+16. Executing CHECK pass (checking for obvious problems).
+Checking module sram22_probe...
+Found and reported 0 problems.
+
+17. Executing JSON backend.
+
+18. Executing BLIF backend.
+
+End of script. Logfile hash: bef122a81f, time: 0.63s, user: 0.42s, system: 0.06s, MEM: 87.48 MB peak
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+Time spent: 32% 1x flatten (0 sec), 28% 7x read_verilog (0 sec), ...

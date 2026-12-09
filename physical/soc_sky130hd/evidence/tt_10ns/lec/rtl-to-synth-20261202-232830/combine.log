@@ -1,0 +1,58 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+
+-- Executing script file `/logs/rtl-to-synth-20261202-232830/combine.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: /logs/rtl-to-synth-20261202-232830/gold.il
+
+2. Executing UNIQUIFY pass (creating unique copies of modules).
+Created 0 unique modules.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `morphcore_soc'. Setting top module to morphcore_soc.
+
+3.1. Analyzing design hierarchy..
+Top module:  \morphcore_soc
+
+3.2. Analyzing design hierarchy..
+Top module:  \morphcore_soc
+Removed 0 unused modules.
+
+4. Executing RTLIL frontend.
+Input filename: /logs/rtl-to-synth-20261202-232830/gate_recoded.il
+
+5. Executing UNIQUIFY pass (creating unique copies of modules).
+Created 0 unique modules.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `morphcore_soc'. Setting top module to morphcore_soc.
+
+6.1. Analyzing design hierarchy..
+Top module:  \morphcore_soc
+
+6.2. Analyzing design hierarchy..
+Top module:  \morphcore_soc
+Removed 0 unused modules.
+Warning: Ignoring boxed module sram22_256x32m4w8.
+Warning: Ignoring boxed module sram22_256x32m4w8.
+Warning: Ignoring boxed module sram22_256x32m4w8.
+Warning: Ignoring boxed module sram22_256x32m4w8.
+Warning: Ignoring boxed module sram22_256x32m4w8.
+Warning: Ignoring boxed module sram22_256x32m4w8.
+
+7. Executing MITER pass (creating miter circuit).
+Creating miter cell "miter" with gold cell "gold.morphcore_soc" and gate cell "gate.morphcore_soc".
+
+8. Executing RTLIL backend.
+Output filename: /logs/rtl-to-synth-20261202-232830/combined.il
+
+Warnings: 1 unique messages, 6 total
+End of script. Logfile hash: 9ccf6e8a46, time: 163.70s, user: 18.87s, system: 14.49s, MEM: 1807.45 MB peak
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+Time spent: 53% 2x write_rtlil (14 sec), 20% 4x read_rtlil (5 sec), ...

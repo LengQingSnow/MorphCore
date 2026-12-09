@@ -1,0 +1,34 @@
+Time ns. Counts refer only to this sample, max 500 distinct endpoints per group.
+core_clock: 500 paths, 500 negative, worst -20.040 ns
+asynchronous: 500 paths, 500 negative, worst -4.166 ns
+gated clock: 1 paths, 0 negative, worst 4.638 ns
+
+launch -> capture | count | worst (ns) | worst launch pin -> capture pin
+npu.command_engine -> npu.command_engine | 47 | -20.040 | npu.cmd.u_engine.op_q[2]$_DFFE_PP_/Q -> npu.cmd.u_engine.positions_q[9]$_DFFE_PP_/DE
+cpu.u_ibex_core.if_stage_i -> cpu.wrapper | 118 | -19.210 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[20]$_DFFE_PP_/Q -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[8].rf_reg_q[24]$_DFFE_PN0P_/D
+rst_ni -> npu.array_and_scratch | 272 | -19.140 | rst_ni -> npu.cmd.u_engine.u_post.u_gemm.u_npu.result_q[299]$_DFFE_PP_/DE
+cpu.u_ibex_core.if_stage_i -> cpu.u_ibex_core.cs_registers_i | 63 | -18.230 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[20]$_DFFE_PP_/Q -> cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q[42]$_DFFE_PN0P_/D
+
+Worst register pairs (bit suffixes grouped), ns
+ -20.040 | n= 11 | npu.cmd.u_engine.op_q -> npu.cmd.u_engine.positions_q
+ -20.040 | n= 10 | npu.cmd.u_engine.op_q -> npu.cmd.u_engine.terms_q
+ -20.020 | n= 11 | npu.cmd.u_engine.op_q -> npu.cmd.u_engine.output_h
+ -20.020 | n= 11 | npu.cmd.u_engine.op_q -> npu.cmd.u_engine.output_w
+ -19.680 | n=  3 | npu.cmd.u_engine.op_q -> npu.cmd.u_engine.state_q
+ -19.620 | n=  1 | npu.cmd.u_engine.op_q -> npu.cmd.u_engine.job_error
+ -19.210 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[8].rf_reg_q
+ -19.170 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[13].rf_reg_q
+ -19.170 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[12].rf_reg_q
+ -19.160 | n=  3 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[11].rf_reg_q
+ -19.160 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[5].rf_reg_q
+ -19.160 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[1].rf_reg_q
+ -19.150 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[16].rf_reg_q
+ -19.150 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[14].rf_reg_q
+ -19.140 | n=272 | rst_ni -> npu.cmd.u_engine.u_post.u_gemm.u_npu.result_q
+ -19.140 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[6].rf_reg_q
+ -19.140 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[4].rf_reg_q
+ -19.140 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[27].rf_reg_q
+ -19.140 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[2].rf_reg_q
+ -19.130 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[26].rf_reg_q
+ -19.130 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[31].rf_reg_q
+ -19.120 | n=  4 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[30].rf_reg_q

@@ -1,0 +1,26 @@
+CAPI=2:
+name: morphcore:sim:system_bus:1.0
+filesets:
+  rtl:
+    depend: [lowrisc:ibex:ibex_top_tracing]
+    files:
+      - morphcore_dma.sv
+      - morphcore_dma_bus_host.sv
+      - morphcore_system_bus.sv
+      - morphcore_bus_sim.sv
+    file_type: systemVerilogSource
+  driver:
+    files: [sim_main.cc]
+    file_type: cppSource
+targets:
+  sim:
+    default_tool: verilator
+    filesets: [rtl, driver]
+    toplevel: morphcore_bus_sim
+    parameters: [RVFI]
+    tools:
+      verilator:
+        mode: cc
+        verilator_options: ["--unroll-count 72", "-Wno-UNOPTFLAT"]
+parameters:
+  RVFI: {datatype: bool, paramtype: vlogdefine, default: true}

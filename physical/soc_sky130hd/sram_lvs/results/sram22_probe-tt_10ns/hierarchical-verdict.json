@@ -1,0 +1,43 @@
+{
+  "verdict": "PASS, hierarchical GDS versus routed implementation netlist",
+  "top": "sram22_probe",
+  "gds_sha256": "29cb08d5404dc27398e59c7162a5f245c7b183fc32ae44e277489a81605c945e",
+  "odb_sha256": "0996f7a0607f53dc2ecdf46538dfbfa3e006d4b36ecb338e4836a474c0484867",
+  "sram_instances": 1,
+  "sram_gds_sha256": "fdce2603a8750c3ac24d950c67255d58fde1647e98bb45255376a55f94e440ed",
+  "positions": 7474,
+  "external_ports": 81,
+  "routed_nets": 346,
+  "assigned_terminals": 29324,
+  "expected_unconnected": 7,
+  "bulk_coordinate_probes": 6509,
+  "standard_cell_results": {
+    "transistors and parameters match": 18,
+    "port-only physical cell": 5
+  },
+  "upper_level_opens": 0,
+  "upper_level_shorts": 0,
+  "bridge_shorts": {
+    "8127": [
+      "VSS",
+      "net173",
+      "net184",
+      "sram_dout\\[0\\]"
+    ]
+  },
+  "oracle_wrong_pin": [
+    "u_mem/din[0]",
+    "net184",
+    "net173"
+  ],
+  "sha256": {
+    "embedded-master.json": "6d676eb32730d4958bb1e1976c57f6f2fcc41734e169fe5aca91c5a61f747f2e",
+    "wire-partition.json": "d2c410e79311f60170c9b3b51a47e2a50acc3e6ef42cc233ba1d36308715947b",
+    "bridge-net-partition.json": "47ef26660b04c8dd78ded1be7a6292f3a7b4745405f8a5d551888ecd2d0ba661",
+    "pin-swap-control.json": "b4c285d3142459c666620b89f8606d6042dfa6b6d26706a40237dea5a6ffdbee",
+    "hd-leaves/leaf-verdicts.json": "546b1401ae99f4a63a86e621cd5d5e26f9427115bb2faca166f0d38f51624bb4",
+    "intended-pins.tsv": "9f30b1817106f9d606e020682b78d5b7594c682d0d9073af038140faf94263a4",
+    "physical-pins.tsv": "fab4f3ffe9dc1edf557401540262fc3b3de9d860351c3ff3c2bcae8a9cdc10ef",
+    "boundaries.lylvs": "ccb159fdea21b5e50fc3336e609751d395a717c974f74020fc79f3f69e4c8f9f"
+  }
+}

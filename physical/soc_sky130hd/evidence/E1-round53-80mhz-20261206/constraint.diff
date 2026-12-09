@@ -1,0 +1,11 @@
+--- /mnt/e/Workspace/OpenROAD/2_MorphCore/physical/soc_sky130hd/evidence/E1-round53-DRC0-20261205/clock.sdc	2026-12-05 03:37:36.766403200 +0800
++++ /mnt/e/Workspace/OpenROAD/2_MorphCore/physical/soc_sky130hd/evidence/E1-round53-80mhz-20261206/clock-80mhz.sdc	2026-12-06 11:26:23.332536500 +0800
+@@ -5,7 +5,7 @@
+ ###############################################################################
+ # Timing Constraints
+ ###############################################################################
+-create_clock -name core_clock -period 10.0000 [get_ports {clk_i}]
++create_clock -name core_clock -period 12.5000 [get_ports {clk_i}]
+ set_propagated_clock [get_clocks {core_clock}]
+ set_input_delay 0.0000 -clock [get_clocks {core_clock}] -min -add_delay [get_ports {gpio_i[0]}]
+ set_input_delay 2.0000 -clock [get_clocks {core_clock}] -max -add_delay [get_ports {gpio_i[0]}]

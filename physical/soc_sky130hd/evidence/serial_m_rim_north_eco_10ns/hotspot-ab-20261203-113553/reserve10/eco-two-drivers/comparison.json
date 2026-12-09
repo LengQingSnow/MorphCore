@@ -1,0 +1,119 @@
+{
+  "baseline_sha256": "bbe927b85928ecf067d792190583db409ed89d34df5668ebad00c2d7d7aa75fb",
+  "violations": {
+    "max slew": {
+      "before": 65,
+      "after": 57,
+      "cleared": [
+        "_084954_/Y",
+        "_084958_/B1",
+        "_087293_/A2",
+        "_089580_/B",
+        "_090599_/B",
+        "_090985_/A2",
+        "_101881_/Y",
+        "_101882_/B1"
+      ],
+      "new": [],
+      "worst_before": [
+        "_101881_/Y",
+        {
+          "limit": 1.494479,
+          "actual": 2.337184,
+          "slack": -0.842705
+        }
+      ],
+      "worst_after": [
+        "_111902_/A2",
+        {
+          "limit": 1.5,
+          "actual": 2.077935,
+          "slack": -0.577936
+        }
+      ]
+    },
+    "max capacitance": {
+      "before": 17,
+      "after": 15,
+      "cleared": [
+        "_084954_/Y",
+        "_101881_/Y"
+      ],
+      "new": [],
+      "worst_before": [
+        "_084954_/Y",
+        {
+          "limit": 0.141917,
+          "actual": 0.199472,
+          "slack": -0.057555
+        }
+      ],
+      "worst_after": [
+        "_111694_/Y",
+        {
+          "limit": 0.128184,
+          "actual": 0.178749,
+          "slack": -0.050565
+        }
+      ]
+    }
+  },
+  "timing_before": {
+    "worst slack_max_ns": 0.07225,
+    "worst slack_min_ns": 0.050392,
+    "tns_max_ns": 0,
+    "tns_min_ns": 0
+  },
+  "timing_after": {
+    "worst slack_max_ns": 0.07225,
+    "worst slack_min_ns": 0.050392,
+    "tns_max_ns": 0,
+    "tns_min_ns": 0
+  },
+  "net_count": 69188,
+  "changed_segment_nets": [
+    "_047259_"
+  ],
+  "net_lengths_before": {
+    "_032020_": {
+      "length_um": 972.9,
+      "by_layer_um": {
+        "met1": 151.8,
+        "met2": 41.4,
+        "met3": 558.9,
+        "met4": 220.8
+      },
+      "in_hotspot_um": 306.45
+    },
+    "_047259_": {
+      "length_um": 821.1,
+      "by_layer_um": {
+        "met1": 186.3,
+        "met2": 393.3,
+        "met3": 186.3,
+        "met4": 55.2
+      },
+      "in_hotspot_um": 0
+    }
+  },
+  "net_lengths_after": {
+    "_032020_": {
+      "length_um": 972.9,
+      "by_layer_um": {
+        "met1": 151.8,
+        "met2": 41.4,
+        "met3": 558.9,
+        "met4": 220.8
+      },
+      "in_hotspot_um": 306.45
+    },
+    "_047259_": {
+      "length_um": 469.2,
+      "by_layer_um": {
+        "met3": 20.7,
+        "met4": 448.5
+      },
+      "in_hotspot_um": 0
+    }
+  }
+}

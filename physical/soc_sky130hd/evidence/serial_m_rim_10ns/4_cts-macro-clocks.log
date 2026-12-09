@@ -1,0 +1,18 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+{memory.g_bank\[0\].u_mem} clknet_leaf_4_clk_i n_iterms 4 driver {{clkbuf_leaf_4_clk_i sky130_fd_sc_hd__clkbuf_16 {332120 465120}}} macro_xy {45000 40000}
+{memory.g_bank\[10\].u_mem} clknet_leaf_0_clk_i n_iterms 4 driver {{clkbuf_leaf_0_clk_i sky130_fd_sc_hd__clkbuf_16 {448040 1447040}}} macro_xy {45000 1455000}
+{memory.g_bank\[11\].u_mem} clknet_leaf_0_clk_i n_iterms 4 driver {{clkbuf_leaf_0_clk_i sky130_fd_sc_hd__clkbuf_16 {448040 1447040}}} macro_xy {45000 975000}
+{memory.g_bank\[1\].u_mem} clknet_leaf_3_clk_i n_iterms 5 driver {{clkbuf_leaf_3_clk_i sky130_fd_sc_hd__clkbuf_16 {1008780 228480}}} macro_xy {380000 40000}
+{memory.g_bank\[2\].u_mem} clknet_leaf_3_clk_i n_iterms 5 driver {{clkbuf_leaf_3_clk_i sky130_fd_sc_hd__clkbuf_16 {1008780 228480}}} macro_xy {715000 40000}
+{memory.g_bank\[3\].u_mem} clknet_leaf_3_clk_i n_iterms 5 driver {{clkbuf_leaf_3_clk_i sky130_fd_sc_hd__clkbuf_16 {1008780 228480}}} macro_xy {1050000 40000}
+{memory.g_bank\[4\].u_mem} clknet_leaf_2_clk_i n_iterms 4 driver {{clkbuf_leaf_2_clk_i sky130_fd_sc_hd__clkbuf_16 {1675780 584800}}} macro_xy {1385000 40000}
+{memory.g_bank\[5\].u_mem} clknet_leaf_2_clk_i n_iterms 4 driver {{clkbuf_leaf_2_clk_i sky130_fd_sc_hd__clkbuf_16 {1675780 584800}}} macro_xy {1385000 740000}
+{memory.g_bank\[6\].u_mem} delaynet_3_core_clock n_iterms 4 driver {{delaybuf_3_core_clock sky130_fd_sc_hd__clkbuf_16 {1343660 1626560}}} macro_xy {1385000 1455000}
+{memory.g_bank\[7\].u_mem} delaynet_3_core_clock n_iterms 4 driver {{delaybuf_3_core_clock sky130_fd_sc_hd__clkbuf_16 {1343660 1626560}}} macro_xy {1050000 1455000}
+{memory.g_bank\[8\].u_mem} delaynet_3_core_clock n_iterms 4 driver {{delaybuf_3_core_clock sky130_fd_sc_hd__clkbuf_16 {1343660 1626560}}} macro_xy {715000 1455000}
+{memory.g_bank\[9\].u_mem} clknet_leaf_0_clk_i n_iterms 4 driver {{clkbuf_leaf_0_clk_i sky130_fd_sc_hd__clkbuf_16 {448040 1447040}}} macro_xy {380000 1455000}
+npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem clknet_leaf_4_clk_i n_iterms 4 driver {{clkbuf_leaf_4_clk_i sky130_fd_sc_hd__clkbuf_16 {332120 465120}}} macro_xy {45000 515000}

@@ -1,0 +1,184 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+OLD_GUIDES_REMOVED 565508
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 13
+[INFO GRT-0004] Blockages: 149518
+[INFO GRT-0019] Found 605 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 51
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     558360        556729          0.29%
+met2       Vertical       451457        449072          0.53%
+met3       Horizontal     657599        657599          0.00%
+met4       Vertical       438344        438344          0.00%
+met5       Horizontal      98317         98317          0.00%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/120
+[INFO GRT-0102] Start extra iteration 2/120
+[INFO GRT-0102] Start extra iteration 3/120
+[INFO GRT-0102] Start extra iteration 4/120
+[INFO GRT-0102] Start extra iteration 5/120
+[INFO GRT-0102] Start extra iteration 6/120
+[INFO GRT-0102] Start extra iteration 7/120
+[INFO GRT-0102] Start extra iteration 8/120
+[INFO GRT-0102] Start extra iteration 9/120
+[INFO GRT-0102] Start extra iteration 10/120
+[INFO GRT-0102] Start extra iteration 11/120
+[INFO GRT-0102] Start extra iteration 12/120
+[INFO GRT-0197] Via related to pin nodes: 398302
+[INFO GRT-0198] Via related Steiner nodes: 11818
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 517497
+[INFO GRT-0112] Final usage 3D: 2166074
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1            556729        217651           39.09%             0 /  0 /  0
+met2            449072        240941           53.65%             0 /  0 /  0
+met3            657599         81449           12.39%             0 /  0 /  0
+met4            438344         69994           15.97%             0 /  0 /  0
+met5             98317          3548            3.61%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total          2200061        613583           27.89%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 5495587 um
+[INFO GRT-0014] Routed nets: 69188
+[INFO GRT-0303] Global routing runtime = 00:00:26
+FROZEN_INSTANCE_CHECK 90037 unchanged
+STAGE before
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+DRIVER _101881_ sky130_fd_sc_hd__nor2_1 _047259_ 529920 32640
+AVAILABLE _101881_ sky130_fd_sc_hd__nor2_1 sky130_fd_sc_hd__nor2_2 sky130_fd_sc_hd__nor2_4 sky130_fd_sc_hd__nor2_8
+DRIVER _084954_ sky130_fd_sc_hd__nor2_2 _032020_ 1236480 677280
+AVAILABLE _084954_ sky130_fd_sc_hd__nor2_1 sky130_fd_sc_hd__nor2_2 sky130_fd_sc_hd__nor2_4 sky130_fd_sc_hd__nor2_8
+worst slack max 0.072250
+worst slack min 0.050392
+tns max 0.000000
+tns min 0.000000
+report_net [-scene scene] [-digits digits] net_path [> filename] [>> filename] 
+  Report the connections and capacitance of a net.
+  -scene  Restrict the command to one scene.
+  -digits  Number of digits to print after the decimal point.
+report_check_types [-scenes scenes] [-violators] [-verbose]
+   [-format slack_only|end] [-max_delay] [-min_delay] [-recovery] [-removal]
+   [-clock_gating_setup] [-clock_gating_hold] [-max_slew] [-min_slew]
+   [-max_fanout] [-min_fanout] [-max_capacitance] [-min_capacitance]
+   [-min_pulse_width] [-min_period] [-max_skew] [-net net]
+   [-max_count max_count] [-digits digits] [-no_line_splits] [> filename]
+   [>> filename] 
+  The report_check_types command reports the slack for each type of timing and
+  design rule constraint. The keyword options allow a subset of the constraint
+  types to be reported.
+  -scenes  Report checks for some scenes. The default value is all scenes.
+  -violators  Report all violated timing and design rule constraints.
+  -verbose  Use a verbose output format.
+  -format  slack_only: Report the minimum slack for each timing check. end:
+    Report the endpoint for each check.
+  -max_delay  Report setup and max delay path delay constraints.
+  -min_delay  Report hold and min delay path delay constraints.
+  -recovery  Report asynchronous recovery checks.
+  -removal  Report asynchronous removal checks.
+  -clock_gating_setup  Report gated clock enable setup checks.
+  -clock_gating_hold  Report gated clock hold setup checks.
+  -max_slew  Report max transition design rule checks.
+  -min_slew  Report min slew design rule checks.
+  -max_fanout  Report max fanout design rule checks.
+  -min_fanout  Report min fanout design rule checks.
+  -max_capacitance  Report max capacitance design rule checks.
+  -min_capacitance  Report min capacitance design rule checks.
+  -min_pulse_width  Report min pulse width design rule checks.
+  -min_period  Report min period design rule checks.
+  -max_skew  Report max skew design rule checks.
+  -net  Report checks on this net.
+  -max_count  Maximum number of checks to report.
+  -digits  Number of digits to print after the decimal point.
+  -no_line_splits  Do not split long lines into multiple lines.
+replace_cell instance lib_cell 
+  The replace_cell command changes the cell of an instance. The replacement
+  cell must have the same port list (number, name, and order) as the instance's
+  existing cell for the replacement to be successful.
+detailed_placement [-max_displacement disp|{disp_x disp_y}]
+   [-disallow_one_site_gaps] [-incremental] [-report_file_name file_name]
+   [-use_diamond_legalizer] [-site_search_window sites]
+   [-row_search_window rows] [-drc_penalty penalty] [-disable_window_extension]
+   [-quiet] 
+  -quiet  Do not report an error if no objects match.
+global_route [-guide_file out_file] [-congestion_iterations iterations]
+   [-congestion_report_file file_name] [-congestion_report_iter_step steps]
+   [-grid_origin origin] [-critical_nets_percentage percent]
+   [-res_aware_nets_percentage percent] [-skip_large_fanout_nets fanout]
+   [-allow_congestion] [-snapshot_batched_width width] [-verbose]
+   [-start_incremental] [-end_incremental] [-use_cugr] [-resistance_aware]
+   [-infinite_cap] 
+
+read_global_route_segments file_name  
+BASELINE_READY
+LOCAL_SITE _101881_ from=529920 32640 to=529920,29920 orient=MX dbu_distance=2720
+LOCAL_SITE _084954_ from=1236480 677280 to=1234640,677280 orient=R180 dbu_distance=1840
+ROW_SCAN scanned=90024 mismatches=0 apply=0
+INSTANCE_DIFF 2
+[INFO GRT-0009] rerouting 1 nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 2
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1            556729        217624           39.09%             0 /  0 /  0
+met2            449072        240884           53.64%             0 /  0 /  0
+met3            657599         81425           12.38%             0 /  0 /  0
+met4            438344         70051           15.98%             0 /  0 /  0
+met5             98317          3548            3.61%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total          2200061        613532           27.89%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 5495235 um
+[INFO GRT-0014] Routed nets: 69188
+STAGE after
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+DRIVER _101881_ sky130_fd_sc_hd__nor2_2 _047259_ 529920 29920
+AVAILABLE _101881_ sky130_fd_sc_hd__nor2_1 sky130_fd_sc_hd__nor2_2 sky130_fd_sc_hd__nor2_4 sky130_fd_sc_hd__nor2_8
+DRIVER _084954_ sky130_fd_sc_hd__nor2_4 _032020_ 1234640 677280
+AVAILABLE _084954_ sky130_fd_sc_hd__nor2_1 sky130_fd_sc_hd__nor2_2 sky130_fd_sc_hd__nor2_4 sky130_fd_sc_hd__nor2_8
+worst slack max 0.072250
+worst slack min 0.050392
+tns max 0.000000
+tns min 0.000000
+GRID_WRITTEN 1000
+AB_MEASUREMENTS_FINISHED
+LOCAL_ECO_COMPLETE

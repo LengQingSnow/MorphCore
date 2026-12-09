@@ -1,0 +1,22 @@
+EQY 16:15:13 [proof] read_gold: starting process "yosys -ql proof/gold.log proof/gold.ys"
+EQY 16:15:13 [proof] read_gold: Warning: Replacing memory \fill_data_q with list of registers. See /project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:1276
+EQY 16:15:13 [proof] read_gold: Warning: Replacing memory \fill_way_q with list of registers. See /project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:1252
+EQY 16:15:13 [proof] read_gold: Warning: Replacing memory \fill_addr_q with list of registers. See /project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:1248
+EQY 16:15:13 [proof] read_gate: starting process "yosys -ql proof/gate.log proof/gate.ys"
+EQY 16:15:16 [proof] read_gold: Warning: Replacing memory \pmp_addr_rdata with list of registers. See /project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:7610
+EQY 16:15:16 [proof] read_gold: Warning: Replacing memory \mhpmevent with list of registers. See /project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:7675
+EQY 16:15:17 [proof] read_gold: Warning: Replacing memory \g_plain_rf.mem with list of registers. See /project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:16292, /project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:16263
+EQY 16:15:18 [proof] read_gold: Warning: Latch inferred for signal `$paramod$840cf584830df31e91be2cb539934e49234d4a00\morphcore_system_bus.\decode_target$func$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:22363$18443.sv2v_autoblock_1.i [3:0]' from process `$paramod$840cf584830df31e91be2cb539934e49234d4a00\morphcore_system_bus.$proc$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:22363$18527': $auto$proc_dlatch.cc:547:proc_dlatch$38541
+EQY 16:15:18 [proof] read_gold: Warning: Latch inferred for signal `$paramod$840cf584830df31e91be2cb539934e49234d4a00\morphcore_system_bus.\decode_target$func$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:22363$18443.sv2v_autoblock_1.i [31:4]' from process `$paramod$840cf584830df31e91be2cb539934e49234d4a00\morphcore_system_bus.$proc$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:22363$18527': $auto$proc_dlatch.cc:543:proc_dlatch$38874
+EQY 16:15:18 [proof] read_gold: Warning: Latch inferred for signal `$paramod$840cf584830df31e91be2cb539934e49234d4a00\morphcore_system_bus.\decode_target$func$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:22363$18443.sv2v_autoblock_1.sv2v_autoblock_2._sv2v_value_on_break [3:0]' from process `$paramod$840cf584830df31e91be2cb539934e49234d4a00\morphcore_system_bus.$proc$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:22363$18527': $auto$proc_dlatch.cc:547:proc_dlatch$39027
+EQY 16:15:18 [proof] read_gold: Warning: Latch inferred for signal `$paramod$840cf584830df31e91be2cb539934e49234d4a00\morphcore_system_bus.\decode_target$func$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:22363$18443.sv2v_autoblock_1.sv2v_autoblock_2._sv2v_value_on_break [31:4]' from process `$paramod$840cf584830df31e91be2cb539934e49234d4a00\morphcore_system_bus.$proc$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:22363$18527': $auto$proc_dlatch.cc:543:proc_dlatch$39066
+EQY 16:15:18 [proof] read_gold: Warning: Latch inferred for signal `\prim_clock_gating.\en_latch' from process `\prim_clock_gating.$proc$/project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v:26$72': $auto$proc_dlatch.cc:547:proc_dlatch$39077
+EQY 16:15:18 [proof] read_gate: Warning: Latch inferred for signal `\sky130_fd_sc_hd__udp_dlatch$P.\Q' from process `\sky130_fd_sc_hd__udp_dlatch$P.$proc$/flow/platforms/sky130hd/work_around_yosys/formal_pdk.v:107$11': $auto$proc_dlatch.cc:547:proc_dlatch$449
+EQY 16:16:10 [proof] read_gold: finished (returncode=0)
+EQY 16:16:50 [proof] read_gate: finished (returncode=0)
+EQY 16:16:53 [proof] combine: starting process "yosys -ql proof/combine.log proof/combine.ys"
+EQY 16:17:01 [proof] combine: Warning: Ignoring boxed module sram22_256x32m4w8.
+EQY 16:17:26 [proof] combine: finished (returncode=0)
+EQY 16:17:29 [proof] partition: starting process "cd proof; yosys -ql partition.log partition.ys"
+EQY 16:18:43 [proof] partition: finished (returncode=-9)
+ERROR: Failed to partition design. For details see 'proof/partition.log'.

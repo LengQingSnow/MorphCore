@@ -1,0 +1,47 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+[INFO ODB-0227] LEF file: /orfs-flow/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /orfs-flow/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[INFO ODB-0227] LEF file: /morphcore/experiments/sram22_1k_finish/macro/sram22_256x32m4w8.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /trial/soc-pdn.def
+[INFO ODB-0128] Design: morphcore_soc
+[INFO ODB-0130]     Created 22 pins.
+[INFO ODB-0131]     Created 89852 components and 558316 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 317652 connections.
+[INFO ODB-0133]     Created 69020 nets and 240273 connections.
+[INFO ODB-0134] Finished DEF file: /trial/soc-pdn.def
+SRAM_RAIL_OK memory.g_bank\[0\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[0\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[10\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[10\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[11\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[11\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[1\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[1\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[2\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[2\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[3\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[3\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[4\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[4\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[5\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[5\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[6\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[6\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[7\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[7\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[8\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[8\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[9\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[9\].u_mem vss VSS
+SRAM_RAIL_OK npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem vdd VDD
+SRAM_RAIL_OK npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem vss VSS
+SRAM_RAIL_RESULT instances=13 bad=0
+SIGNAL_CONNECTIVITY 1
+[INFO PSM-0040] All shapes on net VDD are connected.
+POWER_RESULT VDD code=0 value=1
+[INFO PSM-0040] All shapes on net VSS are connected.
+POWER_RESULT VSS code=0 value=1

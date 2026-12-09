@@ -1,0 +1,68 @@
+fatal: detected dubious ownership in repository at '/stage/eqy-src'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /stage/eqy-src
+yosys-config --build src/eqy_combine.so  src/eqy_combine.cc 
+src/eqy_combine.cc: In member function 'void {anonymous}::EqyCombinePass::co_flatten_worker(Yosys::RTLIL::Selection&, Yosys::RTLIL::Design*, Yosys::RTLIL::Design*, Yosys::RTLIL::Module*)':
+src/eqy_combine.cc:57:69: error: 'struct Yosys::RTLIL::Design' has no member named 'twines'
+   57 |                         Module *other_submod = other->module(other->twines().find_from(work->twines(), cell->type));
+      |                                                                     ^~~~~~
+src/eqy_combine.cc:57:94: error: 'struct Yosys::RTLIL::Design' has no member named 'twines'
+   57 |                         Module *other_submod = other->module(other->twines().find_from(work->twines(), cell->type));
+      |                                                                                              ^~~~~~
+src/eqy_combine.cc: In member function 'void {anonymous}::EqyCombinePass::print_ids(FILE*, Yosys::RTLIL::Module*)':
+src/eqy_combine.cc:89:66: error: 'struct Yosys::RTLIL::Module' has no member named 'twines'; did you mean 'wires'?
+   89 |                                 fprintf(file, " A:%s=\"%s\"", m->twines().unescaped_str(a.first).c_str(), a.second.decode_string().c_str());
+      |                                                                  ^~~~~~
+      |                                                                  wires
+src/eqy_combine.cc:91:62: error: 'struct Yosys::RTLIL::Module' has no member named 'twines'; did you mean 'wires'?
+   91 |                                 fprintf(file, " A:%s=%d", m->twines().unescaped_str(a.first).c_str(), a.second.as_int());
+      |                                                              ^~~~~~
+      |                                                              wires
+src/eqy_combine.cc:106:82: error: 'struct Yosys::RTLIL::Module' has no member named 'twines'; did you mean 'wires'?
+  106 |                                                 fprintf(file, " A:%s=\"%s\"", m->twines().unescaped_str(a.first).c_str(), a.second.decode_string().c_str());
+      |                                                                                  ^~~~~~
+      |                                                                                  wires
+src/eqy_combine.cc:108:78: error: 'struct Yosys::RTLIL::Module' has no member named 'twines'; did you mean 'wires'?
+  108 |                                                 fprintf(file, " A:%s=%d", m->twines().unescaped_str(a.first).c_str(), a.second.as_int());
+      |                                                                              ^~~~~~
+      |                                                                              wires
+src/eqy_combine.cc:124:82: error: 'struct Yosys::RTLIL::Module' has no member named 'twines'; did you mean 'wires'?
+  124 |                                                 fprintf(file, " A:%s=\"%s\"", m->twines().unescaped_str(a.first).c_str(), a.second.decode_string().c_str());
+      |                                                                                  ^~~~~~
+      |                                                                                  wires
+src/eqy_combine.cc:126:78: error: 'struct Yosys::RTLIL::Module' has no member named 'twines'; did you mean 'wires'?
+  126 |                                                 fprintf(file, " A:%s=%d", m->twines().unescaped_str(a.first).c_str(), a.second.as_int());
+      |                                                                              ^~~~~~
+      |                                                                              wires
+src/eqy_combine.cc: In member function 'virtual void {anonymous}::EqyCombinePass::execute(std::vector<std::__cxx11::basic_string<char> >, Yosys::RTLIL::Design*)':
+src/eqy_combine.cc:167:64: error: request for member 'get' in 'Yosys::saved_designs.std::map<std::__cxx11::basic_string<char>, Yosys::RTLIL::Design*>::at(std::__cxx11::basic_string<char>(((const char*)"gold"), std::allocator<char>()))', which is of pointer type 'std::map<std::__cxx11::basic_string<char>, Yosys::RTLIL::Design*>::mapped_type' {aka 'Yosys::RTLIL::Design*'} (maybe you meant to use '->' ?)
+  167 |                 Design *gold_design = saved_designs.at("gold").get();
+      |                                                                ^~~
+src/eqy_combine.cc:168:64: error: request for member 'get' in 'Yosys::saved_designs.std::map<std::__cxx11::basic_string<char>, Yosys::RTLIL::Design*>::at(std::__cxx11::basic_string<char>(((const char*)"gate"), std::allocator<char>()))', which is of pointer type 'std::map<std::__cxx11::basic_string<char>, Yosys::RTLIL::Design*>::mapped_type' {aka 'Yosys::RTLIL::Design*'} (maybe you meant to use '->' ?)
+  168 |                 Design *gate_design = saved_designs.at("gate").get();
+      |                                                                ^~~
+src/eqy_combine.cc:193:67: error: 'struct Yosys::RTLIL::Design' has no member named 'twines'
+  193 |                         Module *gold_m = m->clone(design, design->twines().add("\\gold." + m->name.unescape()));
+      |                                                                   ^~~~~~
+src/eqy_combine.cc:195:77: error: 'struct Yosys::RTLIL::Design' has no member named 'twines'
+  195 |                         Module *gate_src = gate_design->module(gate_design->twines().find_from(m->twines(), m->name));
+      |                                                                             ^~~~~~
+src/eqy_combine.cc:195:99: error: 'struct Yosys::RTLIL::Module' has no member named 'twines'; did you mean 'wires'?
+  195 |                         Module *gate_src = gate_design->module(gate_design->twines().find_from(m->twines(), m->name));
+      |                                                                                                   ^~~~~~
+      |                                                                                                   wires
+src/eqy_combine.cc:198:74: error: 'struct Yosys::RTLIL::Design' has no member named 'twines'
+  198 |                         Module *gate_m = gate_src->clone(design, design->twines().add("\\gate." + m->name.unescape()));
+      |                                                                          ^~~~~~
+src/eqy_combine.cc:205:63: error: 'struct Yosys::RTLIL::Design' has no member named 'twines'
+  205 |                         if (!gold_design->module(gold_design->twines().find_from(m->twines(), m->name)))
+      |                                                               ^~~~~~
+src/eqy_combine.cc:205:85: error: 'struct Yosys::RTLIL::Module' has no member named 'twines'; did you mean 'wires'?
+  205 |                         if (!gold_design->module(gold_design->twines().find_from(m->twines(), m->name)))
+      |                                                                                     ^~~~~~
+      |                                                                                     wires
+src/eqy_combine.cc:218:61: error: 'struct Yosys::RTLIL::Design' has no member named 'twines'
+  218 |                                 IdString new_type = design->twines().add(mod->name.substr(0, 6) + cell->type.unescape()); //no comment
+      |                                                             ^~~~~~
+make: *** [Makefile:34: src/eqy_combine.so] Error 1

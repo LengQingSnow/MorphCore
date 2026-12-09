@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="347" viewBox="0 0 560 347" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="347" fill="#FAF9F5" rx="6"/>
+<defs><marker id="a18" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#8399B1"/></marker></defs>
+<rect x="14" y="14" width="134" height="80" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="81" y="36" font-size="15" fill="#3D3929" text-anchor="middle" font-weight="bold">Ibex CPU</text>
+<text x="81" y="54" font-size="11" fill="#73726C" text-anchor="middle">Configure transfer</text>
+<text x="81" y="73" font-size="10" fill="#73726C" text-anchor="middle">SRC · DST · WORDS</text>
+<rect x="185" y="14" width="361" height="204" fill="#E2E8ED" stroke="#8399B1" rx="6"/>
+<text x="199" y="36" font-size="15" fill="#3D3929" text-anchor="start" font-weight="bold">DMA Controller</text>
+<rect x="199" y="48" width="333" height="32" fill="#FAF9F5" stroke="#8399B1" rx="4"/>
+<text x="365.5" y="68" font-size="12" fill="#3D3929" text-anchor="middle">Descriptor / START / Status</text>
+<path d="M148 64 H199" stroke="#8399B1" stroke-width="1.6" fill="none" marker-end="url(#a18)"/>
+<rect x="199" y="96" width="157" height="33" fill="#FAF9F5" stroke="#8399B1" rx="4"/>
+<text x="277.5" y="117" font-size="11.5" fill="#3D3929" text-anchor="middle" font-weight="bold">READ_REQ</text>
+<rect x="375" y="96" width="157" height="33" fill="#FAF9F5" stroke="#8399B1" rx="4"/>
+<text x="453.5" y="117" font-size="11.5" fill="#3D3929" text-anchor="middle" font-weight="bold">READ_RSP</text>
+<rect x="375" y="151" width="157" height="33" fill="#FAF9F5" stroke="#8399B1" rx="4"/>
+<text x="453.5" y="172" font-size="11.5" fill="#3D3929" text-anchor="middle" font-weight="bold">WRITE_REQ</text>
+<rect x="199" y="151" width="157" height="33" fill="#FAF9F5" stroke="#8399B1" rx="4"/>
+<text x="277.5" y="172" font-size="11.5" fill="#3D3929" text-anchor="middle" font-weight="bold">WRITE_RSP</text>
+<path d="M356 112 H375 M453 129 V151 M375 167 H356 M277 151 V129" stroke="#8399B1" stroke-width="1.7" fill="none" marker-end="url(#a18)"/>
+<text x="365" y="203" font-size="10" fill="#61788F" text-anchor="middle">Advance addresses and count after each 32-bit word</text>
+<rect x="14" y="135" width="134" height="50" fill="#F2E2D8" stroke="#D97757" rx="5"/>
+<text x="81" y="156" font-size="12" fill="#A45339" text-anchor="middle" font-weight="bold">IRQ Controller</text>
+<text x="81" y="172" font-size="10" fill="#73726C" text-anchor="middle">DONE Event</text>
+<path d="M199 168 H148 M81 135 V94 m-4 5 l4 -5 4 5" stroke="#D97757" stroke-width="1.7" fill="none" stroke-dasharray="5 3"/>
+<path d="M365 218 V236" stroke="#8399B1" stroke-width="1.6" fill="none"/>
+<rect x="14" y="236" width="532" height="27" fill="#3D3929" rx="4"/>
+<text x="280" y="254" font-size="12" fill="#FAF9F5" text-anchor="middle" font-weight="bold">Shared System Bus</text>
+<rect x="14" y="284" width="160" height="49" fill="#E5E8E0" stroke="#A0AA98" rx="4"/>
+<text x="94" y="302" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">System SRAM</text>
+<rect x="26" y="311" width="30" height="13" fill="#8399B1" rx="1"/>
+<rect x="61" y="311" width="30" height="13" fill="#8399B1" rx="1"/>
+<rect x="96" y="311" width="30" height="13" fill="#8399B1" rx="1"/>
+<rect x="131" y="311" width="30" height="13" fill="#8399B1" rx="1"/>
+<path d="M94 263 V284" stroke="#8399B1" stroke-width="1.5" fill="none"/>
+<rect x="386" y="284" width="160" height="49" fill="#E5E8E0" stroke="#A0AA98" rx="4"/>
+<text x="466" y="302" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">ACT / WEIGHT</text>
+<rect x="398" y="311" width="30" height="13" fill="#64977D" rx="1"/>
+<rect x="433" y="311" width="30" height="13" fill="#64977D" rx="1"/>
+<rect x="468" y="311" width="30" height="13" fill="#64977D" rx="1"/>
+<rect x="503" y="311" width="30" height="13" fill="#64977D" rx="1"/>
+<path d="M466 263 V284" stroke="#8399B1" stroke-width="1.5" fill="none"/>
+<path d="M184 308 H376 m-6 -5 l6 5 -6 5" stroke="#64977D" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+<text x="280" y="299" font-size="11" fill="#64977D" text-anchor="middle">Logical transfer direction</text>
+</svg>

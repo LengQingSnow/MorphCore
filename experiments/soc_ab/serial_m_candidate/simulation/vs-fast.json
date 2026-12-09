@@ -1,0 +1,182 @@
+[
+  {
+    "case": "int4_0",
+    "fast_cycles": 15285964,
+    "slow_cycles": 15285915,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "int4_1",
+    "fast_cycles": 15285849,
+    "slow_cycles": 15285800,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "int4_2",
+    "fast_cycles": 15286451,
+    "slow_cycles": 15286402,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "int8_0",
+    "fast_cycles": 14921866,
+    "slow_cycles": 14921817,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "int8_1",
+    "fast_cycles": 14921869,
+    "slow_cycles": 14921820,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "int8_2",
+    "fast_cycles": 14921872,
+    "slow_cycles": 14921823,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "int16_0",
+    "fast_cycles": 29112223,
+    "slow_cycles": 29112174,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "int16_1",
+    "fast_cycles": 29111972,
+    "slow_cycles": 29111923,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "int16_2",
+    "fast_cycles": 29112610,
+    "slow_cycles": 29112561,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "mixed_0",
+    "fast_cycles": 14888235,
+    "slow_cycles": 14888186,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "mixed_1",
+    "fast_cycles": 14888238,
+    "slow_cycles": 14888189,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  },
+  {
+    "case": "mixed_2",
+    "fast_cycles": 14888241,
+    "slow_cycles": 14888192,
+    "delta_cycles": -49,
+    "counter_delta": {
+      "total_cycles": 0,
+      "command_busy_cycles": 0,
+      "command_memory_wait_cycles": 0,
+      "gemm_retired_macs": 0,
+      "dma_payload_bytes": 0,
+      "system_bus_wait_cycles": 0
+    },
+    "uart_bytes_equal": true
+  }
+]

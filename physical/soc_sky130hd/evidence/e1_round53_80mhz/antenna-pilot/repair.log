@@ -1,0 +1,19 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+PILOT_BEFORE instances=89852 connectivity=1
+repair_antennas diode_cell [-iterations iterations] [-ratio_margin ratio_margin]
+   [-jumper_only] [-diode_only] [-allow_congestion] 
+[INFO GRT-0012] Found 886 antenna violations.
+[WARNING GRT-0243] Unable to repair antennas on net with diodes.
+[INFO DPL-0501] Legalized with 2059 moves: displacement total 44407.4 u, max 187.9 u; HPWL 3669699.3 -> 3677038.5 u (+0.2 %).
+[INFO DPL-0500] Runtime: 1.11s
+[INFO GRT-0015] Inserted 2310 diodes.
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_2_0_clk_i_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clk_i
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: delaynet_12_core_clock
+PILOT_REPAIR_RESULT 2310
+PILOT_AFTER instances=92162 connectivity=0
+PILOT_NO_DRT_OUTPUT_COMPLETE

@@ -1,0 +1,86 @@
+{
+  "branch": "E1",
+  "rounds": [
+    {
+      "branch": "E1",
+      "round": 1,
+      "drc": 20273,
+      "hotspot_drc": 37,
+      "worst_tile": "(400, 1200)",
+      "worst_tile_drc": 712,
+      "layers": {
+        "mcon": 234,
+        "via": 16,
+        "met1": 20020,
+        "met2": 3
+      },
+      "report_sha256": "7b96c446aeba031935758c38272bafe77c6f5ddd1d04b64b5262dd81b9a1f156",
+      "elapsed_s": 2090,
+      "timing_state": "extracted",
+      "connectivity": [
+        "1"
+      ],
+      "worst_slack_ns": [
+        "-0.685118",
+        "0.157118"
+      ],
+      "tns_ns": [
+        "-95.858315",
+        "0.000000"
+      ],
+      "detailed_wire_length_line": []
+    },
+    {
+      "branch": "E1",
+      "round": 5,
+      "drc": 4156,
+      "hotspot_drc": 0,
+      "worst_tile": "(1200, 1000)",
+      "worst_tile_drc": 902,
+      "layers": {
+        "mcon": 5,
+        "met1": 3033,
+        "met2": 1060,
+        "met3": 49,
+        "met4": 9
+      },
+      "report_sha256": "829eeb90cad8c56e08fe114cde03d82103dfaf2d81a268319c28682ee5792246",
+      "elapsed_s": 4464,
+      "timing_state": "extracted",
+      "connectivity": [
+        "1"
+      ],
+      "worst_slack_ns": [
+        "-0.728274",
+        "0.129578"
+      ],
+      "tns_ns": [
+        "-102.359695",
+        "0.000000"
+      ],
+      "detailed_wire_length_line": []
+    }
+  ],
+  "status": "DRT completed",
+  "initial_density": [
+    "0.5424999898672104"
+  ],
+  "exit_code": 0,
+  "route_elapsed_s": 4464,
+  "final": {
+    "drc": 4156,
+    "timing_state": "extracted",
+    "connectivity": [
+      "1"
+    ],
+    "worst_slack_ns": [
+      "-0.728274",
+      "0.129578"
+    ],
+    "tns_ns": [
+      "-102.359695",
+      "0.000000"
+    ],
+    "detailed_wire_length_line": []
+  }
+}

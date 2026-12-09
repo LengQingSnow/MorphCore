@@ -1,0 +1,3 @@
+PASS frozen RTL -> real generic post-ABC boot ROM, 1066 explicit words, zero default on 3030 further word addresses.
+All 4096 12-bit word addresses x 32 data bits = 131072 cases; 6671 unique combinational gate outputs evaluated from their actual pins.
+All 32 outputs use clk_i rising edge; dreq[0]=0 holds every possible previous word by the physical enable/priority wiring. dreq[0]=1 returns the specified word including zero default for high addresses.

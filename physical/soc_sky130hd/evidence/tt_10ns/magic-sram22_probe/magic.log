@@ -1,0 +1,322 @@
+
+Magic 8.3 revision 709 - Compiled on Wed Dec  2 23:27:08 HKT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=10240]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "/mnt/e/Workspace/OpenROAD/2_MorphCore/physical/soc_sky130hd/sram_lvs/extract.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "sky130_fd_sc_hd__diode_2".
+Reading "sky130_fd_sc_hd__fill_8".
+Reading "sky130_fd_sc_hd__fill_4".
+Reading "sky130_fd_sc_hd__fill_1".
+Reading "sky130_fd_sc_hd__fill_2".
+Reading "sky130_fd_sc_hd__tapvpwrvgnd_1".
+Reading "sky130_fd_sc_hd__and3b_1".
+Reading "sky130_fd_sc_hd__and2_1".
+Reading "sky130_fd_sc_hd__clkbuf_16".
+Reading "sky130_fd_sc_hd__inv_6".
+Reading "sky130_fd_sc_hd__inv_8".
+Reading "sky130_fd_sc_hd__bufinv_16".
+Reading "sky130_fd_sc_hd__clkinvlp_4".
+Reading "sky130_fd_sc_hd__buf_16".
+Reading "sky130_fd_sc_hd__dlygate4sd3_1".
+Reading "sky130_fd_sc_hd__clkdlybuf4s50_1".
+Reading "sky130_fd_sc_hd__buf_4".
+Reading "sky130_fd_sc_hd__dfxtp_1".
+Reading "sky130_fd_sc_hd__edfxtp_1".
+Reading "sky130_fd_sc_hd__clkinv_4".
+Reading "sky130_fd_sc_hd__clkinv_16".
+Reading "sram22_256x32m4w8".
+CIF file read warning: CIF style sky130(): units rescaled by factor of 5 / 1
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Error while reading cell "sram22_256x32m4w8" (byte position 117911424): Warning:  Cell sram22_256x32m4w8 boundary was redefined.
+Reading "sky130_fd_sc_hd__buf_2".
+Reading "sky130_fd_sc_hd__clkbuf_4".
+Reading "VIA_via5_6_1360_1600_1_1_1600_1600".
+Reading "VIA_via4_5_1360_1600_4_3_400_400".
+Reading "VIA_via3_4_1360_1600_4_3_400_400".
+Reading "VIA_via5_6_320_1600_1_1_1600_1600".
+Reading "VIA_via4_5_320_1600_4_1_400_400".
+Reading "VIA_via3_4_320_1600_4_1_400_400".
+Reading "VIA_via5_6_1800_1600_1_1_1600_1600".
+Reading "VIA_via4_5_1800_1600_4_4_400_400".
+Reading "VIA_via3_4_1800_1600_4_4_400_400".
+Reading "VIA_via5_6_1370_1600_1_1_1600_1600".
+Reading "VIA_via4_5_1370_1600_4_3_400_400".
+Reading "VIA_via3_4_1370_1600_4_3_400_400".
+Reading "VIA_via5_6_1740_1600_1_1_1600_1600".
+Reading "VIA_via4_5_1740_1600_4_4_400_400".
+Reading "VIA_via3_4_1740_1600_4_4_400_400".
+Reading "VIA_via5_6_1570_1600_1_1_1600_1600".
+Reading "VIA_via4_5_1570_1600_4_3_400_400".
+Reading "VIA_via3_4_1570_1600_4_4_400_400".
+Reading "VIA_via5_6_800_1600_1_1_1600_1600".
+Reading "VIA_via4_5_800_1600_4_2_400_400".
+Reading "VIA_via3_4_800_1600_4_2_400_400".
+Reading "VIA_via5_6_2090_1600_1_1_1600_1600".
+Reading "VIA_via4_5_2090_1600_4_5_400_400".
+Reading "VIA_via3_4_2090_1600_4_5_400_400".
+Reading "VIA_via5_6_920_1600_1_1_1600_1600".
+Reading "VIA_via4_5_480_1600_4_1_400_400".
+Reading "VIA_via3_4_290_1600_4_1_400_400".
+Reading "VIA_via5_6_44000_1600_1_27_1600_1600".
+Reading "VIA_via4_5_44000_1600_4_110_400_400".
+Reading "VIA_via3_4_44000_1600_4_110_400_400".
+Reading "VIA_via5_6_2600_1600_1_1_1600_1600".
+Reading "VIA_via4_5_2600_1600_4_6_400_400".
+Reading "VIA_via3_4_2600_1600_4_6_400_400".
+Reading "VIA_via5_6_1690_1600_1_1_1600_1600".
+Reading "VIA_via4_5_1690_1600_4_4_400_400".
+Reading "VIA_via3_4_1690_1600_4_4_400_400".
+Reading "VIA_via5_6_12480_1600_1_7_1600_1600".
+Reading "VIA_via4_5_12480_1600_4_31_400_400".
+Reading "VIA_via3_4_12480_1600_4_31_400_400".
+Reading "VIA_via5_6_1600_1600_1_1_1600_1600".
+Reading "VIA_via4_5_1600_480_1_4_400_400".
+Reading "VIA_via3_4_1600_480_1_4_400_400".
+Reading "VIA_via2_3_1600_480_1_5_320_320".
+Reading "VIA_via5_6_1405_1600_1_1_1600_1600".
+Reading "VIA_via4_5_1405_1600_4_3_400_400".
+Reading "VIA_via3_4_1405_1600_4_3_400_400".
+Reading "VIA_via5_6_370_1600_1_1_1600_1600".
+Reading "VIA_via4_5_370_1600_4_1_400_400".
+Reading "VIA_via3_4_370_1600_4_1_400_400".
+Reading "VIA_via5_6_890_1600_1_1_1600_1600".
+Reading "VIA_via4_5_890_1600_4_2_400_400".
+Reading "VIA_via3_4_890_1600_4_2_400_400".
+Reading "VIA_L1M1_PR_MR".
+Reading "VIA_M1M2_PR".
+Reading "VIA_M3M4_PR".
+Reading "VIA_M2M3_PR".
+Reading "sram22_probe".
+    5000 uses
+    10000 uses
+    15000 uses
+Warning:  Extract option "do unique" disabled because "extract unique" was run.
+Processing sky130_fd_sc_hd__fill_8
+Processing sky130_fd_sc_hd__fill_4
+Processing VIA_via3_4_1600_480_1_4_400_400
+Processing VIA_via2_3_1600_480_1_5_320_320
+Processing VIA_via4_5_1600_480_1_4_400_400
+Processing sky130_fd_sc_hd__fill_2
+Processing sky130_fd_sc_hd__tapvpwrvgnd_1
+Processing sky130_fd_sc_hd__fill_1
+Processing sky130_fd_sc_hd__buf_2
+Processing VIA_M1M2_PR
+Processing VIA_L1M1_PR_MR
+Processing sky130_fd_sc_hd__dfxtp_1
+Processing sky130_fd_sc_hd__clkbuf_16
+Processing sky130_fd_sc_hd__clkdlybuf4s50_1
+Processing VIA_M3M4_PR
+Processing sky130_fd_sc_hd__buf_16
+Processing VIA_M2M3_PR
+Processing VIA_via5_6_1600_1600_1_1_1600_1600
+Processing sky130_fd_sc_hd__clkbuf_4
+Processing sky130_fd_sc_hd__edfxtp_1
+Processing sky130_fd_sc_hd__dlygate4sd3_1
+Processing sky130_fd_sc_hd__and2_1
+Processing sky130_fd_sc_hd__and3b_1
+Processing sky130_fd_sc_hd__buf_4
+Processing sky130_fd_sc_hd__inv_6
+Processing sky130_fd_sc_hd__inv_8
+Processing VIA_via4_5_320_1600_4_1_400_400
+Processing VIA_via5_6_1360_1600_1_1_1600_1600
+Processing VIA_via3_4_1360_1600_4_3_400_400
+Processing VIA_via4_5_1360_1600_4_3_400_400
+Processing VIA_via5_6_320_1600_1_1_1600_1600
+Processing VIA_via3_4_320_1600_4_1_400_400
+Processing VIA_via5_6_890_1600_1_1_1600_1600
+Processing VIA_via3_4_890_1600_4_2_400_400
+Processing VIA_via4_5_890_1600_4_2_400_400
+Processing VIA_via5_6_370_1600_1_1_1600_1600
+Processing VIA_via4_5_370_1600_4_1_400_400
+Processing VIA_via3_4_370_1600_4_1_400_400
+Processing VIA_via5_6_1690_1600_1_1_1600_1600
+Processing VIA_via4_5_1690_1600_4_4_400_400
+Processing VIA_via3_4_1690_1600_4_4_400_400
+Processing VIA_via3_4_12480_1600_4_31_400_400
+Processing VIA_via4_5_12480_1600_4_31_400_400
+Processing VIA_via5_6_12480_1600_1_7_1600_1600
+Processing VIA_via3_4_44000_1600_4_110_400_400
+Processing VIA_via4_5_44000_1600_4_110_400_400
+Processing VIA_via5_6_44000_1600_1_27_1600_1600
+Processing sky130_fd_sc_hd__clkinv_16
+Processing sky130_fd_sc_hd__clkinv_4
+Processing VIA_via5_6_2600_1600_1_1_1600_1600
+Processing VIA_via4_5_2600_1600_4_6_400_400
+Processing VIA_via3_4_2600_1600_4_6_400_400
+Processing VIA_via5_6_1800_1600_1_1_1600_1600
+Processing VIA_via4_5_1800_1600_4_4_400_400
+Processing VIA_via3_4_1800_1600_4_4_400_400
+Processing VIA_via3_4_290_1600_4_1_400_400
+Processing VIA_via5_6_920_1600_1_1_1600_1600
+Processing VIA_via4_5_480_1600_4_1_400_400
+Processing VIA_via3_4_2090_1600_4_5_400_400
+Processing VIA_via5_6_2090_1600_1_1_1600_1600
+Processing VIA_via4_5_2090_1600_4_5_400_400
+Processing VIA_via3_4_800_1600_4_2_400_400
+Processing VIA_via4_5_800_1600_4_2_400_400
+Processing VIA_via5_6_800_1600_1_1_1600_1600
+Processing VIA_via5_6_1570_1600_1_1_1600_1600
+Processing VIA_via4_5_1570_1600_4_3_400_400
+Processing VIA_via3_4_1570_1600_4_4_400_400
+Processing VIA_via5_6_1740_1600_1_1_1600_1600
+Processing VIA_via4_5_1740_1600_4_4_400_400
+Processing VIA_via3_4_1740_1600_4_4_400_400
+Processing VIA_via5_6_1370_1600_1_1_1600_1600
+Processing VIA_via4_5_1370_1600_4_3_400_400
+Processing VIA_via3_4_1370_1600_4_3_400_400
+Processing VIA_via3_4_1405_1600_4_3_400_400
+Processing VIA_via4_5_1405_1600_4_3_400_400
+Processing VIA_via5_6_1405_1600_1_1_1600_1600
+Processing sky130_fd_sc_hd__diode_2
+Processing sky130_fd_sc_hd__clkinvlp_4
+Processing sky130_fd_sc_hd__bufinv_16
+Processing sram22_256x32m4w8
+Processing sram22_probe
+Extracting sky130_fd_sc_hd__fill_8 into sky130_fd_sc_hd__fill_8.ext:
+Extracting sky130_fd_sc_hd__fill_4 into sky130_fd_sc_hd__fill_4.ext:
+Extracting VIA_via3_4_1600_480_1_4_400_400 into VIA_via3_4_1600_480_1_4_400_400.ext:
+Extracting VIA_via2_3_1600_480_1_5_320_320 into VIA_via2_3_1600_480_1_5_320_320.ext:
+Extracting VIA_via4_5_1600_480_1_4_400_400 into VIA_via4_5_1600_480_1_4_400_400.ext:
+Extracting sky130_fd_sc_hd__fill_2 into sky130_fd_sc_hd__fill_2.ext:
+Extracting sky130_fd_sc_hd__tapvpwrvgnd_1 into sky130_fd_sc_hd__tapvpwrvgnd_1.ext:
+Extracting sky130_fd_sc_hd__fill_1 into sky130_fd_sc_hd__fill_1.ext:
+Extracting sky130_fd_sc_hd__buf_2 into sky130_fd_sc_hd__buf_2.ext:
+Extracting VIA_M1M2_PR into VIA_M1M2_PR.ext:
+Extracting VIA_L1M1_PR_MR into VIA_L1M1_PR_MR.ext:
+Extracting sky130_fd_sc_hd__dfxtp_1 into sky130_fd_sc_hd__dfxtp_1.ext:
+Extracting sky130_fd_sc_hd__clkbuf_16 into sky130_fd_sc_hd__clkbuf_16.ext:
+Extracting sky130_fd_sc_hd__clkdlybuf4s50_1 into sky130_fd_sc_hd__clkdlybuf4s50_1.ext:
+Extracting VIA_M3M4_PR into VIA_M3M4_PR.ext:
+Extracting sky130_fd_sc_hd__buf_16 into sky130_fd_sc_hd__buf_16.ext:
+Extracting VIA_M2M3_PR into VIA_M2M3_PR.ext:
+Extracting VIA_via5_6_1600_1600_1_1_1600_1600 into VIA_via5_6_1600_1600_1_1_1600_1600.ext:
+Extracting sky130_fd_sc_hd__clkbuf_4 into sky130_fd_sc_hd__clkbuf_4.ext:
+Extracting sky130_fd_sc_hd__edfxtp_1 into sky130_fd_sc_hd__edfxtp_1.ext:
+Extracting sky130_fd_sc_hd__dlygate4sd3_1 into sky130_fd_sc_hd__dlygate4sd3_1.ext:
+Extracting sky130_fd_sc_hd__and2_1 into sky130_fd_sc_hd__and2_1.ext:
+Extracting sky130_fd_sc_hd__and3b_1 into sky130_fd_sc_hd__and3b_1.ext:
+Extracting sky130_fd_sc_hd__buf_4 into sky130_fd_sc_hd__buf_4.ext:
+Extracting sky130_fd_sc_hd__inv_6 into sky130_fd_sc_hd__inv_6.ext:
+Extracting sky130_fd_sc_hd__inv_8 into sky130_fd_sc_hd__inv_8.ext:
+Extracting VIA_via4_5_320_1600_4_1_400_400 into VIA_via4_5_320_1600_4_1_400_400.ext:
+Extracting VIA_via5_6_1360_1600_1_1_1600_1600 into VIA_via5_6_1360_1600_1_1_1600_1600.ext:
+Extracting VIA_via3_4_1360_1600_4_3_400_400 into VIA_via3_4_1360_1600_4_3_400_400.ext:
+Extracting VIA_via4_5_1360_1600_4_3_400_400 into VIA_via4_5_1360_1600_4_3_400_400.ext:
+Extracting VIA_via5_6_320_1600_1_1_1600_1600 into VIA_via5_6_320_1600_1_1_1600_1600.ext:
+Extracting VIA_via3_4_320_1600_4_1_400_400 into VIA_via3_4_320_1600_4_1_400_400.ext:
+Extracting VIA_via5_6_890_1600_1_1_1600_1600 into VIA_via5_6_890_1600_1_1_1600_1600.ext:
+Extracting VIA_via3_4_890_1600_4_2_400_400 into VIA_via3_4_890_1600_4_2_400_400.ext:
+Extracting VIA_via4_5_890_1600_4_2_400_400 into VIA_via4_5_890_1600_4_2_400_400.ext:
+Extracting VIA_via5_6_370_1600_1_1_1600_1600 into VIA_via5_6_370_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_370_1600_4_1_400_400 into VIA_via4_5_370_1600_4_1_400_400.ext:
+Extracting VIA_via3_4_370_1600_4_1_400_400 into VIA_via3_4_370_1600_4_1_400_400.ext:
+Extracting VIA_via5_6_1690_1600_1_1_1600_1600 into VIA_via5_6_1690_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_1690_1600_4_4_400_400 into VIA_via4_5_1690_1600_4_4_400_400.ext:
+Extracting VIA_via3_4_1690_1600_4_4_400_400 into VIA_via3_4_1690_1600_4_4_400_400.ext:
+Extracting VIA_via3_4_12480_1600_4_31_400_400 into VIA_via3_4_12480_1600_4_31_400_400.ext:
+Extracting VIA_via4_5_12480_1600_4_31_400_400 into VIA_via4_5_12480_1600_4_31_400_400.ext:
+Extracting VIA_via5_6_12480_1600_1_7_1600_1600 into VIA_via5_6_12480_1600_1_7_1600_1600.ext:
+Extracting VIA_via3_4_44000_1600_4_110_400_400 into VIA_via3_4_44000_1600_4_110_400_400.ext:
+Extracting VIA_via4_5_44000_1600_4_110_400_400 into VIA_via4_5_44000_1600_4_110_400_400.ext:
+Extracting VIA_via5_6_44000_1600_1_27_1600_1600 into VIA_via5_6_44000_1600_1_27_1600_1600.ext:
+Extracting sky130_fd_sc_hd__clkinv_16 into sky130_fd_sc_hd__clkinv_16.ext:
+Extracting sky130_fd_sc_hd__clkinv_4 into sky130_fd_sc_hd__clkinv_4.ext:
+Extracting VIA_via5_6_2600_1600_1_1_1600_1600 into VIA_via5_6_2600_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_2600_1600_4_6_400_400 into VIA_via4_5_2600_1600_4_6_400_400.ext:
+Extracting VIA_via3_4_2600_1600_4_6_400_400 into VIA_via3_4_2600_1600_4_6_400_400.ext:
+Extracting VIA_via5_6_1800_1600_1_1_1600_1600 into VIA_via5_6_1800_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_1800_1600_4_4_400_400 into VIA_via4_5_1800_1600_4_4_400_400.ext:
+Extracting VIA_via3_4_1800_1600_4_4_400_400 into VIA_via3_4_1800_1600_4_4_400_400.ext:
+Extracting VIA_via3_4_290_1600_4_1_400_400 into VIA_via3_4_290_1600_4_1_400_400.ext:
+Extracting VIA_via5_6_920_1600_1_1_1600_1600 into VIA_via5_6_920_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_480_1600_4_1_400_400 into VIA_via4_5_480_1600_4_1_400_400.ext:
+Extracting VIA_via3_4_2090_1600_4_5_400_400 into VIA_via3_4_2090_1600_4_5_400_400.ext:
+Extracting VIA_via5_6_2090_1600_1_1_1600_1600 into VIA_via5_6_2090_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_2090_1600_4_5_400_400 into VIA_via4_5_2090_1600_4_5_400_400.ext:
+Extracting VIA_via3_4_800_1600_4_2_400_400 into VIA_via3_4_800_1600_4_2_400_400.ext:
+Extracting VIA_via4_5_800_1600_4_2_400_400 into VIA_via4_5_800_1600_4_2_400_400.ext:
+Extracting VIA_via5_6_800_1600_1_1_1600_1600 into VIA_via5_6_800_1600_1_1_1600_1600.ext:
+Extracting VIA_via5_6_1570_1600_1_1_1600_1600 into VIA_via5_6_1570_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_1570_1600_4_3_400_400 into VIA_via4_5_1570_1600_4_3_400_400.ext:
+Extracting VIA_via3_4_1570_1600_4_4_400_400 into VIA_via3_4_1570_1600_4_4_400_400.ext:
+Extracting VIA_via5_6_1740_1600_1_1_1600_1600 into VIA_via5_6_1740_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_1740_1600_4_4_400_400 into VIA_via4_5_1740_1600_4_4_400_400.ext:
+Extracting VIA_via3_4_1740_1600_4_4_400_400 into VIA_via3_4_1740_1600_4_4_400_400.ext:
+Extracting VIA_via5_6_1370_1600_1_1_1600_1600 into VIA_via5_6_1370_1600_1_1_1600_1600.ext:
+Extracting VIA_via4_5_1370_1600_4_3_400_400 into VIA_via4_5_1370_1600_4_3_400_400.ext:
+Extracting VIA_via3_4_1370_1600_4_3_400_400 into VIA_via3_4_1370_1600_4_3_400_400.ext:
+Extracting VIA_via3_4_1405_1600_4_3_400_400 into VIA_via3_4_1405_1600_4_3_400_400.ext:
+Extracting VIA_via4_5_1405_1600_4_3_400_400 into VIA_via4_5_1405_1600_4_3_400_400.ext:
+Extracting VIA_via5_6_1405_1600_1_1_1600_1600 into VIA_via5_6_1405_1600_1_1_1600_1600.ext:
+Extracting sky130_fd_sc_hd__diode_2 into sky130_fd_sc_hd__diode_2.ext:
+sky130_fd_sc_hd__diode_2: 1 warning
+Extracting sky130_fd_sc_hd__clkinvlp_4 into sky130_fd_sc_hd__clkinvlp_4.ext:
+Extracting sky130_fd_sc_hd__bufinv_16 into sky130_fd_sc_hd__bufinv_16.ext:
+Extracting sram22_256x32m4w8 into sram22_256x32m4w8.ext:
+sram22_256x32m4w8: 22514 warnings
+Extracting sram22_probe into sram22_probe.ext:

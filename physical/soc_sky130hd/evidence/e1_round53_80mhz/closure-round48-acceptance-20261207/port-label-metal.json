@@ -1,0 +1,122 @@
+{
+  "clk_i": [
+    {
+      "net": "clk_i",
+      "bbox": [
+        1719350,
+        273550,
+        1719850,
+        273850
+      ],
+      "contains": true,
+      "interior": true
+    },
+    {
+      "net": "clk_i",
+      "bbox": [
+        1718870,
+        273550,
+        1719600,
+        273850
+      ],
+      "contains": true,
+      "interior": false
+    }
+  ],
+  "gpio_i[2]": [
+    {
+      "net": "gpio_i[2]",
+      "bbox": [
+        460,
+        976670,
+        7280,
+        976970
+      ],
+      "contains": false,
+      "interior": false
+    },
+    {
+      "net": "gpio_i[2]",
+      "bbox": [
+        50,
+        976670,
+        700,
+        976970
+      ],
+      "contains": true,
+      "interior": true
+    }
+  ],
+  "gpio_i[4]": [
+    {
+      "net": "gpio_i[4]",
+      "bbox": [
+        888880,
+        340,
+        889020,
+        12480
+      ],
+      "contains": false,
+      "interior": false
+    },
+    {
+      "net": "gpio_i[4]",
+      "bbox": [
+        888880,
+        50,
+        889020,
+        540
+      ],
+      "contains": true,
+      "interior": true
+    }
+  ],
+  "uart_rx_i": [
+    {
+      "net": "uart_rx_i",
+      "bbox": [
+        460,
+        877390,
+        1300,
+        877690
+      ],
+      "contains": false,
+      "interior": false
+    },
+    {
+      "net": "uart_rx_i",
+      "bbox": [
+        50,
+        877390,
+        700,
+        877690
+      ],
+      "contains": true,
+      "interior": true
+    }
+  ],
+  "uart_tx_o": [
+    {
+      "net": "uart_tx_o",
+      "bbox": [
+        887960,
+        340,
+        888100,
+        11460
+      ],
+      "contains": false,
+      "interior": false
+    },
+    {
+      "net": "uart_tx_o",
+      "bbox": [
+        887960,
+        50,
+        888100,
+        540
+      ],
+      "contains": true,
+      "interior": true
+    }
+  ]
+}

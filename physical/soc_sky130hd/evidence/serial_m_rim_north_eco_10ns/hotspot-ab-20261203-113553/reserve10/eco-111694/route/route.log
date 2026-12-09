@@ -1,0 +1,38 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+STAGE before
+NET _055288_ pins={_111694_ Y} {_111698_ A2} {_111902_ A2} master=sky130_fd_sc_hd__a21oi_2
+worst slack max 0.072250
+worst slack min 0.050392
+tns max 0.000000
+tns min 0.000000
+VERIFIED_PARENT_REPORTS
+[INFO GRT-0009] rerouting 0 nets.
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1            556729             0            0.00%             0 /  0 /  0
+met2            449072             0            0.00%             0 /  0 /  0
+met3            657599             0            0.00%             0 /  0 /  0
+met4            438344             0            0.00%             0 /  0 /  0
+met5             98317             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total          2200061             0            0.00%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 5495235 um
+[INFO GRT-0014] Routed nets: 69188
+STAGE after
+NET _055288_ pins={_111694_ Y} {_111698_ A2} {_111902_ A2} master=sky130_fd_sc_hd__a21oi_2
+worst slack max 0.072250
+worst slack min 0.050392
+tns max 0.000000
+tns min 0.000000
+CHANGED_INSTANCES 0 
+GRID_WRITTEN 1000
+AB_MEASUREMENTS_FINISHED
+LOCAL_ECO_COMPLETE

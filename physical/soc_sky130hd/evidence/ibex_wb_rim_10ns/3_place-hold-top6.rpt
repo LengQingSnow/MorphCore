@@ -1,0 +1,382 @@
+Startpoint: cpu.core_clock_gate_i.en_latch$_DLATCH_N_
+            (negative level-sensitive latch clocked by core_clock)
+Endpoint: _073342_ (rising clock gating-check end-point clocked by core_clock)
+Path Group: gated clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   5.00    5.00   clock core_clock (fall edge)
+   0.00    5.00   clock network delay (ideal)
+   0.00    5.00 v cpu.core_clock_gate_i.en_latch$_DLATCH_N_/GATE_N (sky130_fd_sc_hd__dlxtn_1)
+   0.23    5.23 v cpu.core_clock_gate_i.en_latch$_DLATCH_N_/Q (sky130_fd_sc_hd__dlxtn_1)
+   0.00    5.23 v _073342_/A (sky130_fd_sc_hd__and2_1)
+           5.23   data arrival time
+
+   5.00    5.00   clock core_clock (fall edge)
+   0.00    5.00   clock network delay (ideal)
+   0.00    5.00   clock reconvergence pessimism
+           5.00 v _073342_/B (sky130_fd_sc_hd__and2_1)
+   0.00    5.00   clock gating hold time
+           5.00   data required time
+---------------------------------------------------------
+           5.00   data required time
+          -5.23   data arrival time
+---------------------------------------------------------
+           0.23   slack (MET)
+
+
+Startpoint: npu.dot.u_pe.low_q[5]$_DFF_P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: npu.dot.u_pe.low_q[1]$_DFF_P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ npu.dot.u_pe.low_q[5]$_DFF_P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.30    0.30 ^ npu.dot.u_pe.low_q[5]$_DFF_P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.00    0.30 ^ npu.dot.u_pe.low_q[1]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)
+           0.30   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ npu.dot.u_pe.low_q[1]$_DFF_P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.04   -0.04   library hold time
+          -0.04   data required time
+---------------------------------------------------------
+          -0.04   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+           0.34   slack (MET)
+
+
+Startpoint: npu.dot.u_pe.low_q[11]$_DFF_P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: npu.dot.u_pe.low_q[7]$_DFF_P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ npu.dot.u_pe.low_q[11]$_DFF_P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.30    0.30 ^ npu.dot.u_pe.low_q[11]$_DFF_P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.00    0.30 ^ npu.dot.u_pe.low_q[7]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)
+           0.30   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ npu.dot.u_pe.low_q[7]$_DFF_P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.04   -0.04   library hold time
+          -0.04   data required time
+---------------------------------------------------------
+          -0.04   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+           0.34   slack (MET)
+
+
+Startpoint: io.gpio_meta[0]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: io.gpio_sync[0]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ io.gpio_meta[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.30    0.30 ^ io.gpio_meta[0]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.00    0.30 ^ io.gpio_sync[0]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+           0.30   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ io.gpio_sync[0]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.04   -0.04   library hold time
+          -0.04   data required time
+---------------------------------------------------------
+          -0.04   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+           0.34   slack (MET)
+
+
+Startpoint: io.rx_meta$_DFF_PN1_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: io.rx_sync$_DFF_PN1_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ io.rx_meta$_DFF_PN1_/CLK (sky130_fd_sc_hd__dfstp_2)
+   0.34    0.34 v io.rx_meta$_DFF_PN1_/Q (sky130_fd_sc_hd__dfstp_2)
+   0.00    0.34 v io.rx_sync$_DFF_PN1_/D (sky130_fd_sc_hd__dfstp_2)
+           0.34   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ io.rx_sync$_DFF_PN1_/CLK (sky130_fd_sc_hd__dfstp_2)
+  -0.01   -0.01   library hold time
+          -0.01   data required time
+---------------------------------------------------------
+          -0.01   data required time
+          -0.34   data arrival time
+---------------------------------------------------------
+           0.35   slack (MET)
+
+
+Startpoint: io.gpio_meta[1]$_DFF_PN0_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: io.gpio_sync[1]$_DFF_PN0_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ io.gpio_meta[1]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.31    0.31 ^ io.gpio_meta[1]$_DFF_PN0_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.00    0.31 ^ io.gpio_sync[1]$_DFF_PN0_/D (sky130_fd_sc_hd__dfrtp_1)
+           0.31   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ io.gpio_sync[1]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.04   -0.04   library hold time
+          -0.04   data required time
+---------------------------------------------------------
+          -0.04   data required time
+          -0.31   data arrival time
+---------------------------------------------------------
+           0.35   slack (MET)
+
+
+Startpoint: npu.dot.u_pe.low_q[8]$_DFF_P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: npu.dot.u_pe.low_q[4]$_DFF_P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ npu.dot.u_pe.low_q[8]$_DFF_P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.31    0.31 ^ npu.dot.u_pe.low_q[8]$_DFF_P_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.00    0.31 ^ npu.dot.u_pe.low_q[4]$_DFF_P_/D (sky130_fd_sc_hd__dfxtp_1)
+           0.31   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ npu.dot.u_pe.low_q[4]$_DFF_P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.04   -0.04   library hold time
+          -0.04   data required time
+---------------------------------------------------------
+          -0.04   data required time
+          -0.31   data arrival time
+---------------------------------------------------------
+           0.35   slack (MET)
+
+
+Startpoint: rst_ni (input port clocked by core_clock)
+Endpoint: fabric.owner_q[1]$_DFFE_PN0P_
+          (removal check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ rst_ni (in)
+   0.28    0.28 ^ fanout2717/X (sky130_fd_sc_hd__buf_6)
+   0.51    0.79 ^ place16984/X (sky130_fd_sc_hd__buf_4)
+   0.01    0.80 ^ fabric.owner_q[1]$_DFFE_PN0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           0.80   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ fabric.owner_q[1]$_DFFE_PN0P_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.40    0.40   library removal time
+           0.40   data required time
+---------------------------------------------------------
+           0.40   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+           0.40   slack (MET)
+
+
+Startpoint: rst_ni (input port clocked by core_clock)
+Endpoint: fabric.d_be_o[0]$_DFFE_PN0P_
+          (removal check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ rst_ni (in)
+   0.28    0.28 ^ fanout2717/X (sky130_fd_sc_hd__buf_6)
+   0.51    0.79 ^ place16984/X (sky130_fd_sc_hd__buf_4)
+   0.01    0.80 ^ fabric.d_be_o[0]$_DFFE_PN0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           0.80   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ fabric.d_be_o[0]$_DFFE_PN0P_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.40    0.40   library removal time
+           0.40   data required time
+---------------------------------------------------------
+           0.40   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+           0.40   slack (MET)
+
+
+Startpoint: rst_ni (input port clocked by core_clock)
+Endpoint: io.gpio_meta[2]$_DFF_PN0_
+          (removal check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ rst_ni (in)
+   0.28    0.28 ^ fanout2717/X (sky130_fd_sc_hd__buf_6)
+   0.51    0.79 ^ place16984/X (sky130_fd_sc_hd__buf_4)
+   0.02    0.80 ^ io.gpio_meta[2]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           0.80   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ io.gpio_meta[2]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.40    0.40   library removal time
+           0.40   data required time
+---------------------------------------------------------
+           0.40   data required time
+          -0.80   data arrival time
+---------------------------------------------------------
+           0.40   slack (MET)
+
+
+Startpoint: rst_ni (input port clocked by core_clock)
+Endpoint: io.gpio_meta[4]$_DFF_PN0_
+          (removal check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ rst_ni (in)
+   0.28    0.28 ^ fanout2717/X (sky130_fd_sc_hd__buf_6)
+   0.51    0.79 ^ place16984/X (sky130_fd_sc_hd__buf_4)
+   0.02    0.81 ^ io.gpio_meta[4]$_DFF_PN0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           0.81   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ io.gpio_meta[4]$_DFF_PN0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.40    0.40   library removal time
+           0.40   data required time
+---------------------------------------------------------
+           0.40   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+           0.40   slack (MET)
+
+
+Startpoint: rst_ni (input port clocked by core_clock)
+Endpoint: io.dma_words_o[22]$_DFFE_PN0P_
+          (removal check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ rst_ni (in)
+   0.28    0.28 ^ fanout2717/X (sky130_fd_sc_hd__buf_6)
+   0.51    0.79 ^ place16984/X (sky130_fd_sc_hd__buf_4)
+   0.02    0.81 ^ io.dma_words_o[22]$_DFFE_PN0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           0.81   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ io.dma_words_o[22]$_DFFE_PN0P_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.40    0.40   library removal time
+           0.40   data required time
+---------------------------------------------------------
+           0.40   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+           0.40   slack (MET)
+
+
+Startpoint: rst_ni (input port clocked by core_clock)
+Endpoint: io.dma_words_o[23]$_DFFE_PN0P_
+          (removal check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ rst_ni (in)
+   0.28    0.28 ^ fanout2717/X (sky130_fd_sc_hd__buf_6)
+   0.51    0.79 ^ place16984/X (sky130_fd_sc_hd__buf_4)
+   0.02    0.81 ^ io.dma_words_o[23]$_DFFE_PN0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           0.81   data arrival time
+
+   0.00    0.00   clock core_clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ io.dma_words_o[23]$_DFFE_PN0P_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.40    0.40   library removal time
+           0.40   data required time
+---------------------------------------------------------
+           0.40   data required time
+          -0.81   data arrival time
+---------------------------------------------------------
+           0.40   slack (MET)
+
+

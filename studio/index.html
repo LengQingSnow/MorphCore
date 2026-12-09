@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MorphCore Studio · 手写数字推理</title>
+<link rel="stylesheet" href="/ui.css">
+<script defer src="/ui.js"></script>
+</head>
+<body>
+<header><div class="brand"><span class="chip" aria-hidden="true">▦</span>MorphCore <strong>Studio</strong></div><span class="backend">Ibex RV32 · Verilator RTL</span></header>
+<main>
+<div class="intro"><h1>手写数字推理</h1><p>选择一张 MNIST 图像或直接书写，观察 Ibex 调用 NPU 后返回的数字与周期。</p></div>
+<div class="workspace">
+<section class="panel input"><div class="title"><h2>输入图像</h2><small>28 × 28</small></div>
+<div class="draw-wrap"><canvas width="28" height="28" id="draw" aria-label="手写数字画板"></canvas></div>
+<div class="input-actions"><span id="source">载入测试集…</span><button id="clear" type="button">清空画板</button></div>
+<div id="samples" class="samples" aria-label="选择测试集样本"></div>
+<fieldset><legend>计算精度</legend><div class="modes">
+<button data-mode="int4">INT4</button><button data-mode="int8" class="on" aria-pressed="true">INT8</button><button data-mode="int16">INT16</button><button data-mode="mixed">Mixed</button>
+</div></fieldset>
+<p id="modeHelp" class="hint"></p>
+<button id="go" class="go" disabled>运行 SoC 推理 <span>→</span></button>
+</section>
+<div class="right">
+<section class="panel result"><div class="title"><h2>推理结果</h2><span class="pill" id="status" role="status">等待运行</span></div>
+<div class="resultgrid"><div class="pred"><small>RTL 预测</small><b id="digit">—</b><span id="gold">等待 UART 输出</span></div>
+<div class="scores"><small>类别得分 <span>有符号整数</span></small><div id="bars"></div></div></div>
+<div class="match" id="match">黄金模型逐项核对隐藏层、类别得分和预测数字。</div></section>
+<section class="panel monitor"><div class="title"><h2>系统监视器</h2><small>本次推理</small></div><div id="metrics" class="metricgrid"></div>
+<p class="footnote" id="scope">利用率按主阵列 MAC 数 ÷（16 × 整段周期）计算。100 MHz 用于折算预计用时。</p></section>
+</div></div>
+<section class="terminal"><div class="title"><h2>UART 输出</h2><div><a href="/?example=drawn-mixed" style="color:#b9dccb;font-size:12px">查看已保存的演示</a>　<small id="runid">尚未运行</small></div></div><pre id="uart" tabindex="0">等待固件通过 UART 返回结果。</pre></section>
+</main>
+</body>
+</html>

@@ -1,0 +1,274 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+                              /tmp/ccpiBt1M.o (__lshrdi3)
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+                              /tmp/ccpiBt1M.o (__ashldi3)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/ccvdf9s9.o
+ .data          0x00000000        0x0 /tmp/ccvdf9s9.o
+ .bss           0x00000000        0x0 /tmp/ccvdf9s9.o
+ .text          0x00000000        0x0 /tmp/ccmhT0ho.o
+ .data          0x00000000        0x0 /tmp/ccmhT0ho.o
+ .bss           0x00000000        0x0 /tmp/ccmhT0ho.o
+ .text.mc_uart_status
+                0x00000000        0x8 /tmp/ccmhT0ho.o
+ .text.mc_uart_read
+                0x00000000       0x34 /tmp/ccmhT0ho.o
+ .text.mc_uart_clear_errors
+                0x00000000        0xa /tmp/ccmhT0ho.o
+ .text.mc_timer_count
+                0x00000000        0x8 /tmp/ccmhT0ho.o
+ .text.mc_dma_status
+                0x00000000        0x8 /tmp/ccmhT0ho.o
+ .text          0x00000000        0x0 /tmp/cc8Z5Sfg.o
+ .data          0x00000000        0x0 /tmp/cc8Z5Sfg.o
+ .bss           0x00000000        0x0 /tmp/cc8Z5Sfg.o
+ .text.mc_npu_reg_read
+                0x00000000        0xa /tmp/cc8Z5Sfg.o
+ .text.mc_npu_reg_write
+                0x00000000        0xa /tmp/cc8Z5Sfg.o
+ .text.mc_npu_set_bias
+                0x00000000       0x2e /tmp/cc8Z5Sfg.o
+ .text          0x00000000        0x0 /tmp/cc9f5iMU.o
+ .data          0x00000000        0x0 /tmp/cc9f5iMU.o
+ .bss           0x00000000        0x0 /tmp/cc9f5iMU.o
+ .text          0x00000000        0x0 /tmp/ccpiBt1M.o
+ .data          0x00000000        0x0 /tmp/ccpiBt1M.o
+ .bss           0x00000000        0x0 /tmp/ccpiBt1M.o
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+ROM              0x00000000         0x00004000         xr
+RAM              0x10000000         0x00001000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccvdf9s9.o
+LOAD /tmp/ccmhT0ho.o
+LOAD /tmp/cc8Z5Sfg.o
+LOAD /tmp/cc9f5iMU.o
+LOAD /tmp/ccpiBt1M.o
+LOAD /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a
+
+.vectors        0x00000000       0x80
+ *(.vectors)
+ .vectors       0x00000000       0x80 /tmp/ccvdf9s9.o
+
+.text           0x00000080      0xf68
+ *(.start)
+ .start         0x00000080       0x70 /tmp/ccvdf9s9.o
+                0x00000080                _start
+ *(.text .text.*)
+ .text.mc_uart_set_divisor
+                0x000000f0       0x28 /tmp/ccmhT0ho.o
+                0x000000f0                mc_uart_set_divisor
+ .text.mc_uart_write
+                0x00000118       0x1e /tmp/ccmhT0ho.o
+                0x00000118                mc_uart_write
+ .text.mc_gpio_write
+                0x00000136        0x8 /tmp/ccmhT0ho.o
+                0x00000136                mc_gpio_write
+ .text.mc_gpio_read
+                0x0000013e        0xc /tmp/ccmhT0ho.o
+                0x0000013e                mc_gpio_read
+ .text.mc_timer_arm
+                0x0000014a       0x20 /tmp/ccmhT0ho.o
+                0x0000014a                mc_timer_arm
+ .text.mc_timer_stop
+                0x0000016a        0xa /tmp/ccmhT0ho.o
+                0x0000016a                mc_timer_stop
+ .text.mc_timer_ack
+                0x00000174        0xa /tmp/ccmhT0ho.o
+                0x00000174                mc_timer_ack
+ .text.mc_irq_pending
+                0x0000017e        0x8 /tmp/ccmhT0ho.o
+                0x0000017e                mc_irq_pending
+ .text.mc_irq_enable
+                0x00000186        0xa /tmp/ccmhT0ho.o
+                0x00000186                mc_irq_enable
+ .text.mc_irq_clear
+                0x00000190        0xa /tmp/ccmhT0ho.o
+                0x00000190                mc_irq_clear
+ .text.mc_dma_start
+                0x0000019a       0x56 /tmp/ccmhT0ho.o
+                0x0000019a                mc_dma_start
+ .text.mc_dma_wait
+                0x000001f0       0x22 /tmp/ccmhT0ho.o
+                0x000001f0                mc_dma_wait
+ .text.mc_npu_start_gemm
+                0x00000212       0xb4 /tmp/cc8Z5Sfg.o
+                0x00000212                mc_npu_start_gemm
+ .text.mc_npu_wait
+                0x000002c6       0x22 /tmp/cc8Z5Sfg.o
+                0x000002c6                mc_npu_wait
+ .text.mc_npu_result_word
+                0x000002e8        0xc /tmp/cc8Z5Sfg.o
+                0x000002e8                mc_npu_result_word
+ .text.mc_npu_counter
+                0x000002f4        0xa /tmp/cc8Z5Sfg.o
+                0x000002f4                mc_npu_counter
+ .text.put_byte
+                0x000002fe       0x2a /tmp/cc9f5iMU.o
+                0x000002fe                put_byte
+ .text.put_text
+                0x00000328       0x22 /tmp/cc9f5iMU.o
+                0x00000328                put_text
+ .text.put_hex  0x0000034a       0x42 /tmp/cc9f5iMU.o
+                0x0000034a                put_hex
+ .text.fail     0x0000038c       0x3a /tmp/cc9f5iMU.o
+                0x0000038c                fail
+ .text.bad_load
+                0x000003c6       0x26 /tmp/cc9f5iMU.o
+ .text.dot_check
+                0x000003ec       0x62 /tmp/cc9f5iMU.o
+ .text.copy_words
+                0x0000044e       0x32 /tmp/cc9f5iMU.o
+                0x0000044e                copy_words
+ .text.machine_trap
+                0x00000480       0xdc /tmp/cc9f5iMU.o
+                0x00000480                machine_trap
+ .text.startup.main
+                0x0000055c      0x35a /tmp/cc9f5iMU.o
+                0x0000055c                main
+ .text.stream_byte
+                0x000008b6       0xa2 /tmp/ccpiBt1M.o
+ .text.dot_layer
+                0x00000958      0x1ce /tmp/ccpiBt1M.o
+ .text.print_values
+                0x00000b26       0x48 /tmp/ccpiBt1M.o
+ .text.array_layer
+                0x00000b6e      0x16a /tmp/ccpiBt1M.o
+ .text.inference
+                0x00000cd8      0x2a0 /tmp/ccpiBt1M.o
+                0x00000cd8                inference
+ .text          0x00000f78       0x38 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+                0x00000f78                __lshrdi3
+ .text          0x00000fb0       0x38 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+                0x00000fb0                __ashldi3
+
+.rodata         0x00000fe8       0xd4
+ *(.rodata .rodata.*)
+ .rodata.fail.str1.4
+                0x00000fe8       0x53 /tmp/cc9f5iMU.o
+                                  0x6 (size before relaxing)
+ .rodata.main.str1.4
+                0x0000103b       0x19 /tmp/cc9f5iMU.o
+ *fill*         0x0000103b        0x1 
+ .rodata.bv.0   0x0000103c       0x3c /tmp/cc9f5iMU.o
+ .rodata.av.1   0x00001078       0x18 /tmp/cc9f5iMU.o
+ .rodata.hex.4  0x00001090       0x11 /tmp/cc9f5iMU.o
+ .rodata.inference.str1.4
+                0x000010a1       0x2f /tmp/ccpiBt1M.o
+ *fill*         0x000010a1        0x3 
+ .rodata.offsets.0
+                0x000010a4       0x18 /tmp/ccpiBt1M.o
+                0x000010bc                        . = ALIGN (0x4)
+
+.rela.dyn       0x000010bc        0x0
+ .rela.start    0x000010bc        0x0 /tmp/ccvdf9s9.o
+
+.data           0x10000000        0x4 load address 0x000010bc
+                0x10000000                        __data_start = .
+ *(.data .data.* .sdata .sdata.*)
+ .data.pos      0x10000000        0x4 /tmp/ccpiBt1M.o
+                0x10000004                        . = ALIGN (0x4)
+                0x10000004                        __data_end = .
+                0x000010bc                        __data_load = LOADADDR (.data)
+
+.bss            0x10000004      0xcc4 load address 0x000010c0
+                0x10000004                        __bss_start = .
+ *(.bss .bss.* .sbss .sbss.* COMMON)
+ .bss.fault_count
+                0x10000004        0x4 /tmp/cc9f5iMU.o
+ .bss.expected_cause
+                0x10000008        0x4 /tmp/cc9f5iMU.o
+ .bss.irq_seen  0x1000000c        0x4 /tmp/cc9f5iMU.o
+ .bss.timer_seen
+                0x10000010        0x4 /tmp/cc9f5iMU.o
+ .bss.staging   0x10000014      0xc40 /tmp/cc9f5iMU.o
+                0x10000014                staging
+ .bss.scores    0x10000c54       0x14 /tmp/ccpiBt1M.o
+ .bss.hidden    0x10000c68       0x40 /tmp/ccpiBt1M.o
+ .bss.block     0x10000ca8       0x20 /tmp/ccpiBt1M.o
+                0x10000cc8                        . = ALIGN (0x4)
+                0x10000cc8                        __bss_end = .
+                0x10001000                        __stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000001                        ASSERT (((__bss_end + 0x200) <= __stack_top), less than 512 bytes of stack)
+OUTPUT(soc.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x3c
+ .riscv.attributes
+                0x00000000       0x35 /tmp/ccvdf9s9.o
+ .riscv.attributes
+                0x00000035       0x38 /tmp/ccmhT0ho.o
+ .riscv.attributes
+                0x0000006d       0x38 /tmp/cc8Z5Sfg.o
+ .riscv.attributes
+                0x000000a5       0x3c /tmp/cc9f5iMU.o
+ .riscv.attributes
+                0x000000e1       0x38 /tmp/ccpiBt1M.o
+ .riscv.attributes
+                0x00000119       0x2a /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .riscv.attributes
+                0x00000143       0x2a /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.comment        0x00000000       0x22
+ .comment       0x00000000       0x22 /tmp/ccmhT0ho.o
+                                 0x23 (size before relaxing)
+ .comment       0x00000022       0x23 /tmp/cc8Z5Sfg.o
+ .comment       0x00000022       0x23 /tmp/cc9f5iMU.o
+ .comment       0x00000022       0x23 /tmp/ccpiBt1M.o
+ .comment       0x00000022       0x23 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .comment       0x00000022       0x23 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_info     0x00000000      0x342
+ .debug_info    0x00000000      0x1a1 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_info    0x000001a1      0x1a1 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_abbrev   0x00000000      0x218
+ .debug_abbrev  0x00000000      0x10c /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_abbrev  0x0000010c      0x10c /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_loclists
+                0x00000000       0xd6
+ .debug_loclists
+                0x00000000       0x6b /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_loclists
+                0x0000006b       0x6b /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_aranges  0x00000000       0x40
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_aranges
+                0x00000020       0x20 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_line     0x00000000      0x20e
+ .debug_line    0x00000000      0x107 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_line    0x00000107      0x107 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_str      0x00000000      0x18b
+ .debug_str     0x00000000      0x18b /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+                                0x1c8 (size before relaxing)
+ .debug_str     0x0000018b      0x1c8 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_line_str
+                0x00000000       0xc5
+ .debug_line_str
+                0x00000000       0xc5 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+                                0x148 (size before relaxing)
+ .debug_line_str
+                0x000000c5      0x148 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_frame    0x00000000       0x40
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_frame   0x00000020       0x20 /usr/lib/gcc/riscv64-unknown-elf/13.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)

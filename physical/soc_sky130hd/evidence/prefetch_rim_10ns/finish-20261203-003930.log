@@ -1,0 +1,170 @@
+Running global_route.tcl, stage 5_1_grt
+SOC_PG_ACCESS VDD met5 36460 1886880 38060 1888480 dbu
+SOC_PG_ACCESS VSS met5 22890 1900480 24490 1902080 dbu
+global_route -congestion_report_file /work/reports/sky130hd/morphcore_soc/prefetch_rim_10ns/congestion.rpt -congestion_iterations 120 -congestion_report_iter_step 20 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 13
+[INFO GRT-0004] Blockages: 158691
+[INFO GRT-0019] Found 986 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 51
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     552821        553861          -0.19%
+met2       Vertical       451457        451457          0.00%
+met3       Horizontal     657599        657599          0.00%
+met4       Vertical       438344        438344          0.00%
+met5       Horizontal      98317         98317          0.00%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/120
+[INFO GRT-0102] Start extra iteration 2/120
+[INFO GRT-0102] Start extra iteration 3/120
+[INFO GRT-0102] Start extra iteration 4/120
+[INFO GRT-0102] Start extra iteration 5/120
+[INFO GRT-0102] Start extra iteration 6/120
+[INFO GRT-0102] Start extra iteration 7/120
+[INFO GRT-0102] Start extra iteration 8/120
+[INFO GRT-0102] Start extra iteration 9/120
+[INFO GRT-0102] Start extra iteration 10/120
+[INFO GRT-0102] Start extra iteration 11/120
+[INFO GRT-0102] Start extra iteration 12/120
+[INFO GRT-0102] Start extra iteration 13/120
+[INFO GRT-0102] Start extra iteration 14/120
+[INFO GRT-0102] Start extra iteration 15/120
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_3_0_clk_i_regs
+[INFO GRT-0102] Start extra iteration 1/120
+[INFO GRT-0102] Start extra iteration 2/120
+[INFO GRT-0102] Start extra iteration 3/120
+[INFO GRT-0102] Start extra iteration 4/120
+[INFO GRT-0102] Start extra iteration 5/120
+[INFO GRT-0102] Start extra iteration 6/120
+[INFO GRT-0102] Start extra iteration 7/120
+[INFO GRT-0102] Start extra iteration 8/120
+[INFO GRT-0102] Start extra iteration 9/120
+[INFO GRT-0102] Start extra iteration 10/120
+[INFO GRT-0102] Start extra iteration 11/120
+[INFO GRT-0102] Start extra iteration 12/120
+[INFO GRT-0102] Start extra iteration 13/120
+[INFO GRT-0102] Start extra iteration 14/120
+[INFO GRT-0102] Start extra iteration 15/120
+[INFO GRT-0102] Start extra iteration 16/120
+[INFO GRT-0102] Start extra iteration 17/120
+[INFO GRT-0102] Start extra iteration 18/120
+[INFO GRT-0102] Start extra iteration 19/120
+[INFO GRT-0102] Start extra iteration 20/120
+[INFO GRT-0102] Start extra iteration 21/120
+[INFO GRT-0102] Start extra iteration 22/120
+[INFO GRT-0102] Start extra iteration 23/120
+[INFO GRT-0102] Start extra iteration 24/120
+[INFO GRT-0102] Start extra iteration 25/120
+[INFO GRT-0102] Start extra iteration 26/120
+[INFO GRT-0102] Start extra iteration 27/120
+[INFO GRT-0102] Start extra iteration 28/120
+[INFO GRT-0102] Start extra iteration 29/120
+[INFO GRT-0102] Start extra iteration 30/120
+[INFO GRT-0102] Start extra iteration 31/120
+[INFO GRT-0102] Start extra iteration 32/120
+[INFO GRT-0102] Start extra iteration 33/120
+[INFO GRT-0102] Start extra iteration 34/120
+[INFO GRT-0102] Start extra iteration 35/120
+[INFO GRT-0102] Start extra iteration 36/120
+[INFO GRT-0102] Start extra iteration 37/120
+[INFO GRT-0102] Start extra iteration 38/120
+[INFO GRT-0102] Start extra iteration 39/120
+[INFO GRT-0102] Start extra iteration 40/120
+[INFO GRT-0102] Start extra iteration 41/120
+[INFO GRT-0102] Start extra iteration 42/120
+[INFO GRT-0102] Start extra iteration 43/120
+[INFO GRT-0102] Start extra iteration 44/120
+[INFO GRT-0102] Start extra iteration 45/120
+[INFO GRT-0102] Start extra iteration 46/120
+[INFO GRT-0102] Start extra iteration 47/120
+[INFO GRT-0102] Start extra iteration 48/120
+[INFO GRT-0102] Start extra iteration 49/120
+[INFO GRT-0102] Start extra iteration 50/120
+[INFO GRT-0102] Start extra iteration 51/120
+[INFO GRT-0102] Start extra iteration 52/120
+[INFO GRT-0102] Start extra iteration 53/120
+[INFO GRT-0102] Start extra iteration 54/120
+[INFO GRT-0102] Start extra iteration 55/120
+[INFO GRT-0102] Start extra iteration 56/120
+[INFO GRT-0102] Start extra iteration 57/120
+[INFO GRT-0102] Start extra iteration 58/120
+[INFO GRT-0102] Start extra iteration 59/120
+[INFO GRT-0102] Start extra iteration 60/120
+[INFO GRT-0102] Start extra iteration 61/120
+[INFO GRT-0102] Start extra iteration 62/120
+[INFO GRT-0102] Start extra iteration 63/120
+[INFO GRT-0102] Start extra iteration 64/120
+[INFO GRT-0102] Start extra iteration 65/120
+[INFO GRT-0102] Start extra iteration 66/120
+[INFO GRT-0102] Start extra iteration 67/120
+[INFO GRT-0102] Start extra iteration 68/120
+[INFO GRT-0102] Start extra iteration 69/120
+[INFO GRT-0102] Start extra iteration 70/120
+[INFO GRT-0102] Start extra iteration 71/120
+[INFO GRT-0102] Start extra iteration 72/120
+[INFO GRT-0102] Start extra iteration 73/120
+[INFO GRT-0102] Start extra iteration 74/120
+[INFO GRT-0102] Start extra iteration 75/120
+[INFO GRT-0102] Start extra iteration 76/120
+[INFO GRT-0102] Start extra iteration 77/120
+[INFO GRT-0102] Start extra iteration 78/120
+[INFO GRT-0102] Start extra iteration 79/120
+[INFO GRT-0102] Start extra iteration 80/120
+[INFO GRT-0102] Start extra iteration 81/120
+[INFO GRT-0102] Start extra iteration 82/120
+[INFO GRT-0102] Start extra iteration 83/120
+[INFO GRT-0102] Start extra iteration 84/120
+[INFO GRT-0102] Start extra iteration 85/120
+[INFO GRT-0102] Start extra iteration 86/120
+[INFO GRT-0102] Start extra iteration 87/120
+[INFO GRT-0102] Start extra iteration 88/120
+[WARNING GRT-0230] Congestion iterations cannot increase congestion, reached the maximum number of times the total congestion can be increased.
+[INFO GRT-0197] Via related to pin nodes: 372885
+[INFO GRT-0198] Via related Steiner nodes: 9569
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 500991
+[INFO GRT-0112] Final usage 3D: 2178944
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1            553861        222681           40.21%             0 /  0 /  0
+met2            451457        264956           58.69%             0 /  0 /  0
+met3            657599        100134           15.23%             0 /  1 /  2
+met4            438344         87738           20.02%             0 /  1 / 34
+met5             98317           462            0.47%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total          2199578        675971           30.73%             0 /  2 / 36
+
+[INFO GRT-0018] Total wirelength: 5877882 um
+[INFO GRT-0014] Routed nets: 66435
+[ERROR GRT-0116] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+GRT-0116
+    while executing
+"error $errMsg"
+    (procedure "global_route_helper" line 27)
+    invoked from within
+"global_route_helper"
+    (file "/orfs-flow/flow/scripts/global_route.tcl" line 111)
+Command exited with non-zero status 1
+Elapsed time: 4:51.50[h:]min:sec. CPU time: user 335.48 sys 1.02 (115%). Peak memory: 846404KB.
+make[1]: *** [Makefile:785: do-5_1_grt] Error 1
+make: *** [Makefile:783: /work/results/sky130hd/morphcore_soc/prefetch_rim_10ns/5_1_grt.odb] Error 2

@@ -1,0 +1,9 @@
+PASS reset first fetch and first executed PC = 0x80
+PASS data port read ASCII H from ROM greeting at 0x00000230
+PASS startup copied initialized data to RAM and cleared BSS; C read both values
+PASS RAM word/byte/halfword strobes f,2,c and readback beefa544
+PASS taken/untaken branches, skipped fail path, ecall handler and return in order
+PASS ECALL and MRET executed; return PC equals fault PC + 4
+PASS M-mode mcause=11, mepc=0x00000104
+PASS 16 MMIO console writes spell Hello MorphCore and newline
+PASS single successful SIM_EXIT write, with a response

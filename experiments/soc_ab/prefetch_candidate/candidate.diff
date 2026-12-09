@@ -1,0 +1,59 @@
+--- a/rtl/ibex_prefetch_buffer.sv
++++ b/rtl/ibex_prefetch_buffer.sv
+@@ -52,7 +52,8 @@
+ 
+   logic [31:0]         stored_addr_d, stored_addr_q;
+   logic                stored_addr_en;
+-  logic [31:0]         fetch_addr_d, fetch_addr_q;
++  logic [31:0]         fetch_addr_q, fetch_base_d, fetch_base_q;
++  logic                fetch_inc_d, fetch_inc_q;
+   logic                fetch_addr_en;
+   logic [31:0]         instr_addr, instr_addr_w_aligned;
+ 
+@@ -170,22 +171,40 @@
+   // Update on a branch or as soon as a request is issued
+   assign fetch_addr_en = branch_i | (valid_new_req & ~valid_req_q);
+ 
+-  assign fetch_addr_d = (branch_i ? addr_i : {fetch_addr_q[31:2], 2'b00}) +
+-                        // Current address + 4
+-                        {{29{1'b0}},(valid_new_req & ~valid_req_q),2'b00};
++  // Register the selected base address and increment request separately. The
++  // logical address is available in this same cycle, including branch + issue.
++  assign fetch_base_d = branch_i ? addr_i : {fetch_addr_q[31:2], 2'b00};
++  assign fetch_inc_d = valid_new_req & ~valid_req_q;
++
++  // A word increment starts at bit 2. Six-bit groups let each carry depend
++  // directly on the registered lower bits rather than another group's sum.
++  assign fetch_addr_q[1:0] = fetch_base_q[1:0];
++  for (genvar g=0; g<5; g++) begin : g_fetch_increment
++    localparam int Lo = 2+6*g;
++    logic carry;
++    if (g==0) begin : g_first
++      assign carry = fetch_inc_q;
++    end else begin : g_upper
++      assign carry = fetch_inc_q & (&fetch_base_q[Lo-1:2]);
++    end
++    assign fetch_addr_q[Lo+:6] = fetch_base_q[Lo+:6] + {5'b0,carry};
++  end
+ 
+   if (ResetAll) begin : g_fetch_addr_ra
+     always_ff @(posedge clk_i or negedge rst_ni) begin
+       if (!rst_ni) begin
+-        fetch_addr_q <= '0;
++        fetch_base_q <= '0;
++        fetch_inc_q  <= 1'b0;
+       end else if (fetch_addr_en) begin
+-        fetch_addr_q <= fetch_addr_d;
++        fetch_base_q <= fetch_base_d;
++        fetch_inc_q  <= fetch_inc_d;
+       end
+     end
+   end else begin : g_fetch_addr_nr
+     always_ff @(posedge clk_i) begin
+       if (fetch_addr_en) begin
+-        fetch_addr_q <= fetch_addr_d;
++        fetch_base_q <= fetch_base_d;
++        fetch_inc_q  <= fetch_inc_d;
+       end
+     end
+   end

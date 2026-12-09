@@ -1,0 +1,50 @@
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+memory.g_bank[7].u_mem/addr[5]          0.351000    2.091734   -1.740734 (VIOLATED)
+place13054/A                            1.500000    2.676981   -1.176981 (VIOLATED)
+place13053/A                            1.500000    2.676512   -1.176512 (VIOLATED)
+load_slew163/A                          1.500000    2.675775   -1.175775 (VIOLATED)
+wire225/X                               1.506455    2.671189   -1.164734 (VIOLATED)
+memory.wdata_q[19]$_DFFE_PP_/Q          1.503154    1.707217   -0.204063 (VIOLATED)
+ECO_DIODE_1796695651_139/DIODE          1.500000    1.686484   -0.186484 (VIOLATED)
+_111649_/A2                             1.500000    1.686484   -0.186484 (VIOLATED)
+_111878_/A2                             1.500000    1.686481   -0.186481 (VIOLATED)
+ECO_DIODE_1796695651_140/DIODE          1.500000    1.686479   -0.186479 (VIOLATED)
+_111645_/Y                              1.504704    1.686006   -0.181302 (VIOLATED)
+place5694/A                             1.500000    1.570851   -0.070851 (VIOLATED)
+ANTENNA_533/DIODE                       1.500000    1.568784   -0.068784 (VIOLATED)
+load_slew227/X                          1.506455    1.568691   -0.062236 (VIOLATED)
+npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.u_pe.b_q[7]$_DFFE_PN_/D    1.500000    1.549016   -0.049016 (VIOLATED)
+ECO_DIODE_1796695651_16/DIODE           1.500000    1.549003   -0.049003 (VIOLATED)
+ECO_DIODE_1796695651_15/DIODE           1.500000    1.548990   -0.048990 (VIOLATED)
+ECO_DIODE_1796695651_13/DIODE           1.500000    1.548983   -0.048983 (VIOLATED)
+ECO_DIODE_1796695651_14/DIODE           1.500000    1.548982   -0.048982 (VIOLATED)
+memory.g_bank[10].u_mem/addr[2]         0.351000    0.395814   -0.044814 (VIOLATED)
+_072254_/Y                              1.499799    1.543646   -0.043847 (VIOLATED)
+memory.g_bank[9].u_mem/din[6]           0.351000    0.389527   -0.038527 (VIOLATED)
+memory.g_bank[9].u_mem/din[3]           0.351000    0.381793   -0.030793 (VIOLATED)
+memory.g_bank[6].u_mem/din[0]           0.351000    0.381723   -0.030723 (VIOLATED)
+memory.g_bank[10].u_mem/din[17]         0.351000    0.378309   -0.027309 (VIOLATED)
+memory.g_bank[6].u_mem/din[14]          0.351000    0.367772   -0.016772 (VIOLATED)
+memory.g_bank[4].u_mem/din[31]          0.351000    0.364395   -0.013395 (VIOLATED)
+memory.g_bank[9].u_mem/din[4]           0.351000    0.362234   -0.011234 (VIOLATED)
+memory.g_bank[2].u_mem/dout[4]          0.351000    0.361373   -0.010373 (VIOLATED)
+memory.g_bank[0].u_mem/din[11]          0.351000    0.358969   -0.007969 (VIOLATED)
+memory.g_bank[5].u_mem/dout[16]         0.351000    0.353007   -0.002007 (VIOLATED)
+
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+wire225/X                               0.130015    0.232861   -0.102846 (VIOLATED)
+
+memory.wdata_q[19]$_DFFE_PP_/Q          0.171214    0.195584   -0.024370 (VIOLATED)
+
+_111645_/Y                              0.074168    0.084672   -0.010504 (VIOLATED)
+
+load_slew227/X                          0.130015    0.137055   -0.007040 (VIOLATED)
+
+_072254_/Y                              0.139170    0.145286   -0.006116 (VIOLATED)
+

@@ -1,0 +1,17 @@
+SiliconCrew: test_passed
+PASS hello-fast: host accepts = responses = 587, IF=261, data=65, DMA=261
+PASS device-side hold 0 cycles before grant; grant-to-response 1 cycles
+PASS CPU/DMA simultaneously requested RAM for 10 cycles; all three requested at 65 grant edges
+PASS real DMA: ROM->RAM 64 words, RAM->RAM 64 words, bad read/write and recovery; 129 RAM words checked
+PASS Hello MorphCore + LF, exactly 16 writes. First H: CPU grant 507, console write 508, response 509
+PASS SIM_EXIT=0; final monitored response cycle 1765
+PASS hello-slow: host accepts = responses = 587, IF=261, data=65, DMA=261
+PASS device-side hold 2 cycles before grant; grant-to-response 4 cycles
+PASS CPU/DMA simultaneously requested RAM for 10 cycles; all three requested at 65 grant edges
+PASS real DMA: ROM->RAM 64 words, RAM->RAM 64 words, bad read/write and recovery; 129 RAM words checked
+PASS Hello MorphCore + LF, exactly 16 writes. First H: CPU grant 1342, console write 1345, response 1349
+PASS SIM_EXIT=0; final monitored response cycle 4695
+PASS faults-slow: host accepts = responses = 81, IF=78, data=3, DMA=0
+PASS device-side hold 2 cycles before grant; grant-to-response 4 cycles
+PASS CPU traps: load access fault (5), store access fault (7), instruction access fault (1); firmware checked mcause/mepc, returned three times
+PASS SIM_EXIT=0; final monitored response cycle 636

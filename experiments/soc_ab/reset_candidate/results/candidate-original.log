@@ -1,0 +1,46 @@
+=== COMPILE ===
+$ iverilog -g2012 -gsupported-assertions -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/soc_ab/reset_candidate/src -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_1k_finish -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_1k_finish/macro -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_array_int8 -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/pe_array -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/processing_element -s tb_morphcore_sram_mmio -o /tmp/tmptlmycec_/tb_morphcore_sram_mmio.out -f /tmp/tmptlmycec_/iverilog_dwy7mb4c.f
+--- stdout ---
+
+--- stderr ---
+
+
+=== RUN ===
+$ vvp /tmp/tmptlmycec_/tb_morphcore_sram_mmio.out
+--- stdout ---
+MORPHCORE_MMIO_RESULT 0 0 0000000b
+MORPHCORE_MMIO_RESULT 0 1 fffffff1
+MORPHCORE_MMIO_RESULT 0 2 fffffff6
+MORPHCORE_MMIO_RESULT 0 3 00000017
+MORPHCORE_MMIO_RESULT 0 4 fffffff2
+MORPHCORE_MMIO_RESULT 0 5 00000002
+MORPHCORE_MMIO_RESULT 0 6 00000010
+MORPHCORE_MMIO_RESULT 0 7 ffffffe6
+MORPHCORE_MMIO_RESULT 0 8 00000011
+MORPHCORE_MMIO_RESULT 0 9 0000000b
+MORPHCORE_MMIO_RESULT 0 10 ffffffea
+MORPHCORE_MMIO_RESULT 0 11 0000001d
+MORPHCORE_MMIO_RESULT 0 12 ffffffe4
+MORPHCORE_MMIO_RESULT 0 13 00000004
+MORPHCORE_MMIO_RESULT 0 14 00000020
+MORPHCORE_MMIO_RESULT 0 15 ffffffcc
+MORPHCORE_MMIO_RESULT 1 0 fffffd86
+MORPHCORE_MMIO_RESULT 1 1 fffffceb
+MORPHCORE_MMIO_RESULT 1 2 0000037d
+MORPHCORE_MMIO_RESULT 1 3 fffffc0f
+MORPHCORE_MMIO_RESULT 1 4 fffffff2
+MORPHCORE_MMIO_RESULT 1 5 00000002
+MORPHCORE_MMIO_RESULT 1 6 00000010
+MORPHCORE_MMIO_RESULT 1 7 ffffffe6
+MORPHCORE_MMIO_RESULT 1 8 00000011
+MORPHCORE_MMIO_RESULT 1 9 0000000b
+MORPHCORE_MMIO_RESULT 1 10 ffffffea
+MORPHCORE_MMIO_RESULT 1 11 0000001d
+MORPHCORE_MMIO_RESULT 1 12 ffffffe4
+MORPHCORE_MMIO_RESULT 1 13 00000004
+MORPHCORE_MMIO_RESULT 1 14 00000020
+MORPHCORE_MMIO_RESULT 1 15 ffffffcc
+MORPHCORE_MMIO_RTL_PASSED
+
+--- stderr ---
+

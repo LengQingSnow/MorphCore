@@ -1,0 +1,79 @@
+[
+  {
+    "name": "ROM",
+    "base": "0x00000000",
+    "bytes": 16384,
+    "access": "rx",
+    "device": "Boot ROM"
+  },
+  {
+    "name": "RAM",
+    "base": "0x10000000",
+    "bytes": 4096,
+    "access": "rwx",
+    "device": "system SRAM"
+  },
+  {
+    "name": "UART",
+    "base": "0x20000000",
+    "bytes": 16,
+    "access": "rw",
+    "device": "8N1 serial port"
+  },
+  {
+    "name": "GPIO",
+    "base": "0x20001000",
+    "bytes": 8,
+    "access": "rw",
+    "device": "GPIO"
+  },
+  {
+    "name": "TIMER",
+    "base": "0x20002000",
+    "bytes": 16,
+    "access": "rw",
+    "device": "timer"
+  },
+  {
+    "name": "IRQ",
+    "base": "0x20003000",
+    "bytes": 8,
+    "access": "rw",
+    "device": "external IRQ controller"
+  },
+  {
+    "name": "DMA",
+    "base": "0x30000000",
+    "bytes": 20,
+    "access": "rw",
+    "device": "copy engine"
+  },
+  {
+    "name": "NPU",
+    "base": "0x40000000",
+    "bytes": 2048,
+    "access": "rw",
+    "device": "command, counters and scratch alias"
+  },
+  {
+    "name": "ACT",
+    "base": "0x50000000",
+    "bytes": 4096,
+    "access": "rw",
+    "device": "activation SRAM"
+  },
+  {
+    "name": "WEIGHT",
+    "base": "0x51000000",
+    "bytes": 4096,
+    "access": "rw",
+    "device": "weight SRAM"
+  },
+  {
+    "name": "OUTPUT",
+    "base": "0x52000000",
+    "bytes": 992,
+    "access": "rw",
+    "device": "alias of NPU +0x420..0x7fc"
+  }
+]

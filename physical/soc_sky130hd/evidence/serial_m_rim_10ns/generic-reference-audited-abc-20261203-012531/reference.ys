@@ -1,0 +1,17 @@
+read_verilog -lib /macro.v
+read_liberty -lib /pdk/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog -defer -sv /reference.v
+hierarchy -check -top morphcore_soc
+synth -noabc -flatten -top morphcore_soc -extra-map /pdk/common/lcu_kogge_stone.v
+select -assert-count 13 morphcore_soc/t:sram22_256x32m4w8
+abc -nocleanup -showtmp
+opt -fast
+rename -wire
+opt -purge
+techmap -map /pdk/sky130hd/cells_latch_hd.v
+dfflibmap -liberty /pdk/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+opt
+splitnets
+opt_clean -purge
+check -assert
+write_verilog -noattr /out/reference.v

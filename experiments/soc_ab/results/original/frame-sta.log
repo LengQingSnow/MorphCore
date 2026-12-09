@@ -1,0 +1,41 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[INFO ODB-0227] LEF file: /project/experiments/sram22_1k_finish/macro/sram22_256x32m4w8.lef, created 1 library cells
+worst slack max -6.455129
+tns max -2718.104004
+core_clock period_min = 16.46 fmax = 60.77
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+rst_ni (input)                       cpu.u_ibex_core.cs_registers_i.priv_lvl_q[0]$_DFFE_PN1P_/SET_B (sky130_fd_sc_hd__dfstp_2)    8.127991
+cpu.core_clock_gate_i.en_latch$_DLATCH_N_/Q (sky130_fd_sc_hd__and2_1) _077177_/A (sky130_fd_sc_hd__and2_1)    4.639657
+npu.cmd.u_engine.stride2_q$_DFFE_PP_/Q (sky130_fd_sc_hd__edfxtp_1) npu.cmd.u_engine.positions_q[0]$_DFFE_PP_/DE (sky130_fd_sc_hd__edfxtp_1)   -6.455129
+
+Group                      Internal      Switching        Leakage          Total
+                              Power          Power          Power          Power (Watts)
+--------------------------------------------------------------------------------
+Sequential           2.58521046e-02 3.43157590e-05 7.65354997e-08 2.58864965e-02  87.8%
+Combinational        1.74050831e-04 2.76336592e-04 1.51578135e-07 4.50538995e-04   1.5%
+Clock                -9.64245032e-07 2.41519796e-04 2.32204989e-12 2.40555557e-04   0.8%
+Macro                2.89527653e-03 0.00000000e+00 4.91587161e-06 2.90019251e-03   9.8%
+Pad                  0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+--------------------------------------------------------------------------------
+Total                2.89204586e-02 5.52171667e-04 5.14441399e-06 2.94777751e-02 100.0%
+                              98.1%           1.9%           0.0%
+Annotated 39463 pin activities.
+saif        39463
+unannotated 168555
+Group                      Internal      Switching        Leakage          Total
+                              Power          Power          Power          Power (Watts)
+--------------------------------------------------------------------------------
+Sequential           2.59255655e-02 4.25719045e-05 8.03318230e-08 2.59682182e-02  77.9%
+Combinational        1.33445475e-03 1.82116195e-03 1.55720400e-07 3.15577234e-03   9.5%
+Clock                -9.64245032e-07 2.41519796e-04 2.32204989e-12 2.40555557e-04   0.7%
+Macro                3.96393938e-03 0.00000000e+00 4.91812943e-06 3.96885769e-03  11.9%
+Pad                  0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+--------------------------------------------------------------------------------
+Total                3.12231667e-02 2.10520881e-03 5.15467354e-06 3.33335325e-02 100.0%
+                              93.7%           6.3%           0.0%

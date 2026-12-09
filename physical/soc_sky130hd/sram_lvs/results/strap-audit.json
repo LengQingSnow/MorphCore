@@ -1,0 +1,17 @@
+{
+  "reference_template_edits": 2,
+  "reference_occurrences": 569,
+  "by_master": {
+    "sram_sp_horiz_wlstrap_p2": 561,
+    "sram_sp_rowtapend_replica": 8
+  },
+  "extracted_grounded_devices": 569,
+  "width_um": 0.42,
+  "length_um": 0.15,
+  "original_model": "sky130_fd_pr__nfet_01v8",
+  "physical_model": "sky130_fd_pr__special_nfet_latch",
+  "terminal_mapping": "D=G=S=B=vss in every occurrence",
+  "negative_control": "one actual clk changed to we; top port list unchanged",
+  "source_sha256": "57358960eea3f3c8345137e5d1f544fdb6fbd41d24c40ff12190b8c747e6b020",
+  "physical_reference_sha256": "96d847d7979db9530202977d3a8e18f702b5ea81547bd1b433746db03d921ddd"
+}

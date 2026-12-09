@@ -1,0 +1,16 @@
+read_rtlil /inputs/gold.il
+hierarchy -top morphcore_soc
+rename morphcore_soc gold
+design -stash ref
+read_rtlil /inputs/gate.il
+hierarchy -top morphcore_soc
+rename morphcore_soc gate
+design -copy-from ref gold
+equiv_make gold gate miter
+hierarchy -top miter
+opt_clean
+equiv_status
+equiv_simple -short -seq 1
+equiv_status
+equiv_induct -seq 2
+equiv_status -assert

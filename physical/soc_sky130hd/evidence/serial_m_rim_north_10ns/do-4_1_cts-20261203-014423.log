@@ -1,0 +1,167 @@
+Running cts.tcl, stage 4_1_cts
+clock_tree_synthesis -sink_clustering_enable -balance_levels -sink_clustering_size 20 -sink_clustering_max_diameter 100
+[WARNING CTS-0132] -balance_levels is obsolete.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk_i" found for clock "core_clock".
+[INFO CTS-0011]  Clock net "clk_i" for macros has 14 sinks.
+[INFO CTS-0011]  Clock net "clk_i_regs" for registers has 6410 sinks.
+[INFO CTS-0010]  Clock net "cpu.clk" has 1971 sinks.
+[INFO CTS-0008] TritonCTS found 3 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i.
+[INFO CTS-0028]  Total number of sinks: 14.
+[INFO CTS-0029]  Macro  sinks will be clustered in groups of up to 4 and with maximum cluster diameter of 845.8 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 4 and clustering diameter of 846.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 6.
+[INFO CTS-0024]  Normalized sink region: [(24.7529, 16.7382), (101.162, 120.782)].
+[INFO CTS-0025]     Width:  76.4088.
+[INFO CTS-0026]     Height: 104.0441.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 76.4088 X 52.0221
+[INFO CTS-0034]     Segment length (rounded): 26.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 6.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i_regs.
+[INFO CTS-0028]  Total number of sinks: 6410.
+[INFO CTS-0029]  Register sinks will be clustered in groups of up to 20 and with maximum cluster diameter of 100.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 20 and clustering diameter of 100.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 369.
+[INFO CTS-0024]  Normalized sink region: [(1.30306, 1.52265), (125.265, 105.11)].
+[INFO CTS-0025]     Width:  123.9624.
+[INFO CTS-0026]     Height: 103.5878.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 185
+    Sub-region size: 61.9812 X 103.5878
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 93
+    Sub-region size: 61.9812 X 51.7939
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 47
+    Sub-region size: 30.9906 X 51.7939
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 24
+    Sub-region size: 30.9906 X 25.8969
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 12
+    Sub-region size: 15.4953 X 25.8969
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 369.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net cpu.clk.
+[INFO CTS-0028]  Total number of sinks: 1971.
+[INFO CTS-0029]  Register sinks will be clustered in groups of up to 20 and with maximum cluster diameter of 100.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 20 and clustering diameter of 100.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 119.
+[INFO CTS-0024]  Normalized sink region: [(75.665, 44.9009), (124.795, 105.08)].
+[INFO CTS-0025]     Width:  49.1298.
+[INFO CTS-0026]     Height: 60.1791.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 60
+    Sub-region size: 49.1298 X 30.0896
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 30
+    Sub-region size: 24.5649 X 30.0896
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 15
+    Sub-region size: 24.5649 X 15.0448
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 12.2824 X 15.0448
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 119.
+[INFO CTS-0018]     Created 9 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 9 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:4, 3:4..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 424 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 6.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 6.
+[INFO CTS-0015]     Created 424 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:10, 3:3, 4:7, 5:7, 6:7, 7:5, 8:11, 9:7, 10:9, 11:7, 12:11, 13:7, 14:6, 15:7, 16:4, 17:8, 18:10, 19:5, 20:268, 22:1, 23:1..
+[INFO CTS-0017]     Max level of the clock tree: 5.
+[INFO CTS-0018]     Created 140 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 140 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:3, 4:4, 5:6, 6:4, 7:3, 8:7, 9:3, 10:8, 11:4, 12:1, 13:1, 14:3, 15:3, 16:2, 17:2, 18:4, 19:7, 20:70..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk_i"
+[INFO CTS-0099]  Sinks 14
+[INFO CTS-0100]  Leaf buffers 6
+[INFO CTS-0101]  Average sink wire length 2902.96 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0207]  Dummy loads inserted 4
+[INFO CTS-0098] Clock net "clk_i_regs"
+[INFO CTS-0099]  Sinks 6734
+[INFO CTS-0100]  Leaf buffers 369
+[INFO CTS-0101]  Average sink wire length 1220.75 um
+[INFO CTS-0102]  Path depth 5 - 6
+[INFO CTS-0207]  Dummy loads inserted 324
+[INFO CTS-0098] Clock net "cpu.clk"
+[INFO CTS-0099]  Sinks 2041
+[INFO CTS-0100]  Leaf buffers 119
+[INFO CTS-0101]  Average sink wire length 587.00 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Dummy loads inserted 70
+[INFO CTS-0033] Balancing latency for clock core_clock
+[INFO CTS-0036]  inserted 15 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 15
+[INFO CTS-0500] Runtime: 4.68s
+Missing inserted SRAM_CLK_LEAF_0
+    while executing
+"error "Missing inserted $name""
+    ("foreach" body line 15)
+    invoked from within
+"foreach inst [$block getInsts] {
+  if {[[$inst getMaster] getName] ne "sram22_256x32m4w8"} {continue}
+  set clean [string map [list "\\" ""] [$inst ge..."
+    (file "/morphcore/physical/soc_sky130hd/buffer-macro-clocks.tcl" line 14)
+    invoked from within
+"source /morphcore/physical/soc_sky130hd/buffer-macro-clocks.tcl"
+    (procedure "clock_tree_synthesis" line 3)
+    invoked from within
+"$cmd {*}$args"
+    (procedure "log_cmd" line 3)
+    invoked from within
+"log_cmd clock_tree_synthesis {*}$cts_args"
+    (file "/orfs-flow/flow/scripts/cts.tcl" line 28)
+Command exited with non-zero status 1
+Elapsed time: 0:06.74[h:]min:sec. CPU time: user 5.43 sys 0.30 (85%). Peak memory: 628448KB.
+make: *** [Makefile:749: do-4_1_cts] Error 1

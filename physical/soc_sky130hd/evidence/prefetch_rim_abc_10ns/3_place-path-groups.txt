@@ -1,0 +1,39 @@
+Time ns. Counts refer only to this sample, max 500 distinct endpoints per group.
+core_clock: 500 paths, 500 negative, worst -3.263 ns
+asynchronous: 500 paths, 0 negative, worst 2.098 ns
+gated clock: 1 paths, 0 negative, worst 4.639 ns
+
+launch -> capture | count | worst (ns) | worst launch pin -> capture pin
+cpu.u_ibex_core.if_stage_i -> cpu.u_ibex_core.wb_stage_i | 83 | -3.263 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[20]$_DFFE_PP_/Q -> cpu.u_ibex_core.wb_stage_i.g_writeback_stage.rf_wdata_wb_q[31]$_DFFE_PP_/D
+cpu.u_ibex_core.if_stage_i -> cpu.u_ibex_core.id_stage_i | 13 | -3.115 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[20]$_DFFE_PP_/Q -> cpu.u_ibex_core.id_stage_i.imd_val_q[62]$_DFFE_PN0P_/D
+cpu.u_ibex_core.if_stage_i -> wait_q | 32 | -2.876 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[17]$_DFFE_PP_/Q -> wait_q[31]$_SDFFE_PN0P_/D
+rst_ni -> cpu.u_ibex_core.if_stage_i | 47 | -2.459 | rst_ni -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_q[31]$_DFFE_PP_/D
+cpu.u_ibex_core.if_stage_i -> fabric | 13 | -2.345 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[17]$_DFFE_PP_/Q -> fabric.state_q[2]$_DFF_PN0_/D
+cpu.u_ibex_core.if_stage_i -> cpu.u_ibex_core.if_stage_i | 184 | -2.068 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[17]$_DFFE_PP_/Q -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q[40]$_DFFE_PP_/DE
+rst_ni -> dma_bytes_q | 9 | -1.599 | rst_ni -> dma_bytes_q[28]$_SDFFE_PN0P_/D
+rst_ni -> cpu.wrapper | 117 | -1.398 | rst_ni -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[27].rf_reg_q[23]$_DFFE_PN0P_/D
+rst_ni -> cpu.u_ibex_core.cs_registers_i | 2 | -1.196 | rst_ni -> cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q[1]$_DFFE_PN0P_/D
+
+Worst register pairs (bit suffixes grouped), ns
+  -3.263 | n= 41 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.wb_stage_i.g_writeback_stage.rf_wdata_wb_q
+  -3.115 | n= 10 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.id_stage_i.imd_val_q
+  -2.876 | n= 32 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> wait_q
+  -2.459 | n= 14 | rst_ni -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_q
+  -2.345 | n=  2 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> fabric.state_q
+  -2.266 | n=  2 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> fabric.target_q
+  -2.207 | n= 31 | rst_ni -> cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o
+  -2.068 | n= 64 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q
+  -2.034 | n=  2 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q
+  -1.862 | n= 31 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.wb_stage_i.g_writeback_stage.wb_pc_q
+  -1.861 | n=  3 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.valid_q
+  -1.853 | n=  1 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.wb_stage_i.g_writeback_stage.wb_count_q
+  -1.818 | n= 32 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o
+  -1.818 | n= 16 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.instr_rdata_c_id_o
+  -1.815 | n=  1 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.illegal_c_insn_id_o
+  -1.812 | n=  1 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.instr_is_compressed_id_o
+  -1.784 | n=  1 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.instr_fetch_err_o
+  -1.781 | n=  1 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.instr_fetch_err_plus2_o
+  -1.760 | n= 31 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.pc_id_o
+  -1.727 | n=  2 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.id_stage_i.controller_i.ctrl_fsm_cs
+  -1.712 | n=  5 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.wb_stage_i.g_writeback_stage.rf_waddr_wb_q
+  -1.710 | n= 31 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.instr_addr_q

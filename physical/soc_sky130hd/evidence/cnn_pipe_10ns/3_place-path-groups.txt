@@ -1,0 +1,34 @@
+Time ns. Counts refer only to this sample, max 500 distinct endpoints per group.
+core_clock: 500 paths, 500 negative, worst -6.007 ns
+asynchronous: 500 paths, 0 negative, worst 2.916 ns
+gated clock: 1 paths, 0 negative, worst 4.632 ns
+
+launch -> capture | count | worst (ns) | worst launch pin -> capture pin
+cpu.u_ibex_core.if_stage_i -> cpu.wrapper | 372 | -6.007 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o[15]$_DFFE_PP_/Q -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[3].rf_reg_q[30]$_DFFE_PN0P_/D
+cpu.u_ibex_core.if_stage_i -> cpu.u_ibex_core.id_stage_i | 4 | -5.214 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o[15]$_DFFE_PP_/Q -> cpu.u_ibex_core.id_stage_i.imd_val_q[67]$_DFFE_PN0P_/D
+cpu.u_ibex_core.if_stage_i -> cpu.u_ibex_core.cs_registers_i | 53 | -4.456 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o[17]$_DFFE_PP_/Q -> cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q[58]$_DFFE_PN0P_/D
+cpu.u_ibex_core.if_stage_i -> cpu.u_ibex_core.if_stage_i | 71 | -4.373 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o[17]$_DFFE_PP_/Q -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q[37]$_DFFE_PP_/DE
+
+Worst register pairs (bit suffixes grouped), ns
+  -6.007 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[3].rf_reg_q
+  -6.005 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[29].rf_reg_q
+  -6.003 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[2].rf_reg_q
+  -6.003 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[20].rf_reg_q
+  -5.999 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[7].rf_reg_q
+  -5.998 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[25].rf_reg_q
+  -5.998 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[8].rf_reg_q
+  -5.998 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[1].rf_reg_q
+  -5.997 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[16].rf_reg_q
+  -5.997 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[22].rf_reg_q
+  -5.997 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[12].rf_reg_q
+  -5.996 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[10].rf_reg_q
+  -5.996 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[15].rf_reg_q
+  -5.996 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[17].rf_reg_q
+  -5.995 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[24].rf_reg_q
+  -5.995 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[5].rf_reg_q
+  -5.994 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[23].rf_reg_q
+  -5.994 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[9].rf_reg_q
+  -5.993 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[4].rf_reg_q
+  -5.993 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[28].rf_reg_q
+  -5.993 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[11].rf_reg_q
+  -5.993 | n= 12 | cpu.u_ibex_core.if_stage_i.instr_rdata_id_o -> cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[26].rf_reg_q

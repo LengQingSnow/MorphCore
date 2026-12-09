@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" viewBox="0 0 560 340" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="340" fill="#FAF9F5" rx="6"/>
+<rect x="16" y="12" width="528" height="315" fill="#F2E2D8" stroke="#D97757" rx="7"/>
+<text x="31" y="34" font-size="15" fill="#A45339" text-anchor="start" font-weight="bold">Reconfigurable Processing Element</text>
+<rect x="31" y="48" width="197" height="34" fill="#FAF9F5" stroke="#CBB7A8" rx="4"/>
+<text x="129.5" y="69" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">Operand A · 16-bit</text>
+<rect x="238" y="48" width="197" height="34" fill="#FAF9F5" stroke="#CBB7A8" rx="4"/>
+<text x="336.5" y="69" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">Operand B · 16-bit</text>
+<rect x="445" y="48" width="84" height="34" fill="#E2E8ED" stroke="#8399B1" rx="4"/>
+<text x="487" y="69" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">MODE</text>
+<path d="M129.5 82 V96" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<path d="M336.5 82 V96" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<path d="M487 82 V96" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="31" y="96" width="498" height="38" fill="#E8E5DC" stroke="#C8C4B8" rx="4"/>
+<text x="280" y="119" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">Input Registers / Operand Slice MUX / Sign Control</text>
+<path d="M87 134 V150" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="31" y="150" width="111" height="49" fill="#D97757" rx="4"/>
+<text x="86.5" y="170" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Brick 0</text>
+<text x="86.5" y="185" font-size="10" fill="#FFFFFF" text-anchor="middle">4-bit × 4-bit</text>
+<path d="M87 199 V216" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<path d="M216 134 V150" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="160" y="150" width="111" height="49" fill="#D97757" rx="4"/>
+<text x="215.5" y="170" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Brick 1</text>
+<text x="215.5" y="185" font-size="10" fill="#FFFFFF" text-anchor="middle">4-bit × 4-bit</text>
+<path d="M216 199 V216" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<path d="M345 134 V150" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="289" y="150" width="111" height="49" fill="#D97757" rx="4"/>
+<text x="344.5" y="170" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Brick 2</text>
+<text x="344.5" y="185" font-size="10" fill="#FFFFFF" text-anchor="middle">4-bit × 4-bit</text>
+<path d="M345 199 V216" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<path d="M474 134 V150" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="418" y="150" width="111" height="49" fill="#D97757" rx="4"/>
+<text x="473.5" y="170" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Brick 3</text>
+<text x="473.5" y="185" font-size="10" fill="#FFFFFF" text-anchor="middle">4-bit × 4-bit</text>
+<path d="M474 199 V216" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="31" y="216" width="498" height="40" fill="#FAF9F5" stroke="#CBB7A8" rx="4"/>
+<text x="280" y="233" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">Partial Product Alignment &amp; Reduction</text>
+<text x="280" y="247" font-size="10" fill="#73726C" text-anchor="middle">Sign extension · Shift · Adder tree</text>
+<path d="M280 256 V272" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="31" y="272" width="338" height="40" fill="#E5E8E0" stroke="#A0AA98" rx="4"/>
+<text x="200" y="296" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">32-bit Result / Multi-cycle Accumulation</text>
+<rect x="407" y="272" width="122" height="40" fill="#FAF9F5" stroke="#CBB7A8" rx="4"/>
+<text x="468" y="288" font-size="11" fill="#3D3929" text-anchor="middle">Output</text>
+<text x="468" y="302" font-size="10" fill="#73726C" text-anchor="middle">out_valid</text>
+<path d="M369 292 H407 m-6 -4 l6 4 -6 4" stroke="#73726C" stroke-width="1.4" fill="none"/>
+</svg>

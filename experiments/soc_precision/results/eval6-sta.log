@@ -1,0 +1,58 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+Startpoint: addr_i[6] (input port clocked by clk)
+Endpoint: _2671_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   2.0000    2.0000 ^ input external delay
+   0.0000    2.0000 ^ addr_i[6] (in)
+   0.0350    2.0350 v _1953_/Y (sky130_fd_sc_hd__nor3_1)
+   0.1031    2.1381 ^ _1954_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.0748    2.2129 v _1959_/Y (sky130_fd_sc_hd__nor3_1)
+   0.1608    2.3738 v _1969_/X (sky130_fd_sc_hd__and3_1)
+   0.1765    2.5503 ^ _2064_/Y (sky130_fd_sc_hd__nand4_1)
+   3.8449    6.3951 ^ _2074_/Y (sky130_fd_sc_hd__a21boi_0)
+   2.6558    9.0509 v _2136_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.7188    9.7697 ^ _2175_/Y (sky130_fd_sc_hd__a32oi_1)
+   0.0598    9.8294 v _2176_/Y (sky130_fd_sc_hd__nor2_1)
+   0.0000    9.8294 v _2671_/D (sky130_fd_sc_hd__dfxtp_1)
+             9.8294   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ _2671_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1738    9.8262   library setup time
+             9.8262   data required time
+-------------------------------------------------------------
+             9.8262   data required time
+            -9.8294   data arrival time
+-------------------------------------------------------------
+            -0.0033   slack (VIOLATED)
+
+
+worst slack max -0.0033
+tns max -0.0033
+Annotated 5591 pin activities.
+vcd          5591
+unannotated     0
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           1.024274e-03 1.979013e-05 2.046800e-09 1.044066e-03  86.0%
+Combinational        8.194197e-05 8.870105e-05 3.007109e-09 1.706460e-04  14.0%
+Clock                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                1.106216e-03 1.084912e-04 5.053910e-09 1.214712e-03 100.0%
+                            91.1%         8.9%         0.0%

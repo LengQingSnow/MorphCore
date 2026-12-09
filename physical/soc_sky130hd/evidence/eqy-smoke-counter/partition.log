@@ -1,0 +1,139 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+
+-- Executing script file `partition.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: combined.il
+
+2. Executing INSBUF pass (insert buffer cells for connected wires).
+Add gate.counter/$auto$insbuf.cc:97:execute$259: \state [1] -> $auto$alumacc.cc:548:replace_alu$7.P [1]
+Add gate.counter/$auto$insbuf.cc:97:execute$260: \state [2] -> $auto$alumacc.cc:548:replace_alu$7.P [2]
+Add gate.counter/$auto$insbuf.cc:97:execute$261: \state [3] -> $auto$alumacc.cc:548:replace_alu$7.P [3]
+Add gate.counter/$auto$insbuf.cc:97:execute$262: \state [4] -> $auto$alumacc.cc:548:replace_alu$7.P [4]
+Add gate.counter/$auto$insbuf.cc:97:execute$263: \state [5] -> $auto$alumacc.cc:548:replace_alu$7.P [5]
+Add gate.counter/$auto$insbuf.cc:97:execute$264: \state [6] -> $auto$alumacc.cc:548:replace_alu$7.P [6]
+Add gate.counter/$auto$insbuf.cc:97:execute$265: \state [7] -> $auto$alumacc.cc:548:replace_alu$7.P [7]
+Add gate.counter/$auto$insbuf.cc:97:execute$266: $auto$alumacc.cc:548:replace_alu$7.P [0] -> $auto$alumacc.cc:548:replace_alu$7.Y [0]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$228/A: \state [1] -> $auto$alumacc.cc:548:replace_alu$7.P [1]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$229/A: \state [2] -> $auto$alumacc.cc:548:replace_alu$7.P [2]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$230/A: \state [3] -> $auto$alumacc.cc:548:replace_alu$7.P [3]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$231/A: \state [4] -> $auto$alumacc.cc:548:replace_alu$7.P [4]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$232/A: \state [5] -> $auto$alumacc.cc:548:replace_alu$7.P [5]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$233/A: \state [6] -> $auto$alumacc.cc:548:replace_alu$7.P [6]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$234/A: \state [7] -> $auto$alumacc.cc:548:replace_alu$7.P [7]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$235/A: \state [6] -> $auto$alumacc.cc:548:replace_alu$7.P [6]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$236/A: \state [5] -> $auto$alumacc.cc:548:replace_alu$7.P [5]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$237/A: \state [4] -> $auto$alumacc.cc:548:replace_alu$7.P [4]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$238/A: \state [3] -> $auto$alumacc.cc:548:replace_alu$7.P [3]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$239/A: \state [2] -> $auto$alumacc.cc:548:replace_alu$7.P [2]
+Rewrite gate.counter/$abc$226$auto$blifparse.cc:397:parse_blif$240/A: \state [1] -> $auto$alumacc.cc:548:replace_alu$7.P [1]
+Rewrite gate.counter/$auto$ff.cc:337:slice$84/D: $auto$alumacc.cc:548:replace_alu$7.P [0] -> $auto$alumacc.cc:548:replace_alu$7.Y [0]
+
+3. Executing EQY PARTITION task.
+
+3.1. Processing module pair gold.counter / gate.counter.
+
+3.1.1. Processing matched IDs for module counter.
+
+3.1.2. Create fragment partitions for module counter.
+Adding output bit \state [7] to partition 0.
+Adding output bit \state [6] to partition 0.
+Adding output bit \state [5] to partition 0.
+Adding output bit \state [4] to partition 0.
+Adding output bit \state [3] to partition 0.
+Adding output bit \state [2] to partition 0.
+Adding output bit \state [1] to partition 0.
+Adding output bit \state [0] to partition 0.
+
+Final list of fragment partitions:
+  0 \state [0] \state [1] \state [2] \state [3] \state [4] \state [5] \state [6] \state [7] <= \rst \en \clk
+
+3.1.3. Execute partitioning commands for module counter.
+
+Amending partitions:
+Execute queued amend rules.
+Find automatic amend rules.
+  Checking partition 0:
+    Found 0 po matches and 0 auto/pi matches.
+
+Assigning partition names:
+Automatically naming partition 0 'state' using a PO name: state
+
+Partition Summary:
+  Fragments:
+       0: \state
+  Partitions:
+       0: state
+  Fragment-Partition-Matrix:
+           0          
+           0
+       0   #  state
+  Legend for Fragment-Partition-Matrix:
+      #  .... partition is this single fragment
+      *  .... fragments merged into single partition
+      +  .... fragments amended to the partition
+      =  .... fragment is driving a partition input
+      -  .... fragment is driving an amended fragment
+      .  .... no relationship between fragment and partition
+      ,  .... unused fragment index (as result of grouping)
+
+3.1.4. Write partitions for module counter.
+Adding output bit \state [7] to partition 1.
+Adding output bit \state [6] to partition 1.
+Adding output bit \state [5] to partition 1.
+Adding output bit \state [4] to partition 1.
+Adding output bit \state [3] to partition 1.
+Adding output bit \state [2] to partition 1.
+Adding output bit \state [1] to partition 1.
+Adding output bit \state [0] to partition 1.
+Adding non-output bit \rst to partition 1.
+Adding non-output bit \en to partition 1.
+Adding non-output bit \clk to partition 1.
+Writing partition 0 as counter.state.
+  partition pi bit 0: \rst <-> \rst
+  partition pi bit 1: \en <-> \en
+  partition pi bit 2: \clk <-> \clk
+  partition po bit 0: \state [0] <-> \state [0]
+  partition po bit 1: \state [1] <-> \state [1]
+  partition po bit 2: \state [2] <-> \state [2]
+  partition po bit 3: \state [3] <-> \state [3]
+  partition po bit 4: \state [4] <-> \state [4]
+  partition po bit 5: \state [5] <-> \state [5]
+  partition po bit 6: \state [6] <-> \state [6]
+  partition po bit 7: \state [7] <-> \state [7]
+
+3.1.5. Executing RTLIL backend.
+Output filename: partitions/counter.state.il
+<suppressed ~600 debug messages>
+
+3.1.6. Executing CHECK pass (checking for obvious problems).
+Checking module gate.counter.state...
+Checking module gold.counter.state...
+Found and reported 0 problems.
+
+Writing partition 1 as counter.
+  partition pi bit 0: \clk <-> \clk
+  partition pi bit 1: \rst <-> \rst
+  partition pi bit 2: \en <-> \en
+  partition po bit 0: \state [0] <-> \state [0]
+  partition po bit 1: \state [1] <-> \state [1]
+  partition po bit 2: \state [2] <-> \state [2]
+  partition po bit 3: \state [3] <-> \state [3]
+  partition po bit 4: \state [4] <-> \state [4]
+  partition po bit 5: \state [5] <-> \state [5]
+  partition po bit 6: \state [6] <-> \state [6]
+  partition po bit 7: \state [7] <-> \state [7]
+
+3.1.7. Executing RTLIL backend.
+Output filename: modules/counter.il
+<suppressed ~217 debug messages>
+
+End of script. Logfile hash: 92b9ae7f31, time: 0.32s, user: 0.01s, system: 0.01s, MEM: 25.73 MB peak
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+Time spent: 61% 1x eqy_partition (0 sec), 22% 1x plugin (0 sec), ...

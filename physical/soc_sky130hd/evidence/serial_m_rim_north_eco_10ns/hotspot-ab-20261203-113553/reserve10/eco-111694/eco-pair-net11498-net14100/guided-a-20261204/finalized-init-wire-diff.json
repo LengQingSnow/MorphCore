@@ -1,0 +1,30 @@
+{
+  "nets": 69188,
+  "non_net_sections_sha_equal": true,
+  "logical_net_differences": 0,
+  "changed_wires": 21,
+  "lost_wires": 0,
+  "first_changed": [
+    "SRAM_CLK_LEAF_7_OUT15156",
+    "clk_i",
+    "clk_i_regs",
+    "clknet_0_clk_i",
+    "clknet_0_clk_i_regs",
+    "clknet_1_0_0_clk_i_regs",
+    "clknet_1_1_0_clk_i_regs",
+    "clknet_2_0_0_clk_i_regs",
+    "clknet_2_1_0_clk_i_regs",
+    "clknet_2_2_0_clk_i_regs",
+    "clknet_2_3_0_clk_i_regs",
+    "clknet_leaf_3_clk_i",
+    "delaynet_0_core_clock",
+    "delaynet_10_core_clock",
+    "delaynet_11_core_clock",
+    "delaynet_12_core_clock",
+    "delaynet_13_core_clock",
+    "delaynet_14_core_clock",
+    "delaynet_1_core_clock",
+    "delaynet_2_core_clock"
+  ],
+  "net14100_wire_retained": true
+}

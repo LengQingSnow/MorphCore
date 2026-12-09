@@ -1,0 +1,45 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+[INFO ODB-0227] LEF file: /orfs-flow/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /orfs-flow/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[INFO ODB-0227] LEF file: /morphcore/experiments/sram22_1k_finish/macro/sram22_256x32m4w8.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /verify/port-patched.def
+[INFO ODB-0128] Design: morphcore_soc
+[INFO ODB-0130]     Created 22 pins.
+[INFO ODB-0131]     Created 91992 components and 569234 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 326212 connections.
+[INFO ODB-0133]     Created 69238 nets and 242631 connections.
+[INFO ODB-0134] Finished DEF file: /verify/port-patched.def
+[INFO DPL-0001] Placed 153988 filler instances.
+ROW_SCAN scanned=245967 mismatches=0 apply=0
+FILL_VERIFY_CONNECTIVITY 1
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file /orfs-flow/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation morphcore_soc (max_merge_res 50.0) ...
+[WARNING RCX-0111] Net 22 uart_tx_o has a loop at x=888.03um y=0.12um , on bterm uart_tx_o.
+[INFO RCX-0040] Final 335354 rc segments
+[INFO RCX-0439] Coupling Cap extraction morphcore_soc ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 24% of 864740 wires extracted
+[INFO RCX-0442] 45% of 864740 wires extracted
+[INFO RCX-0442] 59% of 864740 wires extracted
+[INFO RCX-0442] 74% of 864740 wires extracted
+[INFO RCX-0442] 100% of 864740 wires extracted
+[INFO RCX-0045] Extract 69238 nets, 404586 rsegs, 404586 caps, 984966 ccs
+[INFO RCX-0443] 69238 nets finished
+worst slack max 1.590904
+tns max 0.000000
+worst slack min 0.085254
+tns min 0.000000
+[INFO ANT-0002] Found 166 net violations.
+[INFO ANT-0001] Found 185 pin violations.
+[INFO PSM-0040] All shapes on net VDD are connected.
+FILL_POWER VDD 1
+[INFO PSM-0040] All shapes on net VSS are connected.
+FILL_POWER VSS 1
+FILL_AUDIT_FINISHED

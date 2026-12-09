@@ -1,0 +1,21 @@
+CAPI=2:
+name: morphcore:sim:ibex_bringup:1.0
+description: Standalone MorphCore boot ROM and RAM with a single Ibex small core
+filesets:
+  sim:
+    depend: [lowrisc:ibex:ibex_top_tracing]
+    files:
+      - rtl/morphcore_ibex_minimal.sv: {file_type: systemVerilogSource}
+      - tb/sim_main.cc: {file_type: cppSource}
+targets:
+  sim:
+    default_tool: verilator
+    filesets: [sim]
+    toplevel: morphcore_ibex_minimal
+    parameters: [RVFI]
+    tools:
+      verilator:
+        mode: cc
+        verilator_options: ["--unroll-count 72", "-Wno-UNOPTFLAT"]
+parameters:
+  RVFI: {datatype: bool, paramtype: vlogdefine, default: true}

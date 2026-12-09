@@ -1,0 +1,8 @@
+Outside net14100 byte-identical: True
+Connectivity: 1 connected centerline component, 40 unchanged terminal names and 40 unchanged li1 access sites.
+Removed centerline DBU: {'met1': 4020, 'met2': 1530}
+Added centerline DBU: {'met3': 11960, 'met4': 54400, 'met2': 2720}
+hotspot DRC 42 -> 7; new markers 0
+target met1 shorts 29 -> 0
+corridor DRC 37 -> 37; new markers 0
+LOCAL_ECO_PASS

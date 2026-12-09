@@ -1,0 +1,89 @@
+{
+  "clk_i": [
+    {
+      "net": "clk_i",
+      "bbox": [
+        1718870,
+        273550,
+        1719600,
+        273850
+      ],
+      "contains": true,
+      "interior": false
+    }
+  ],
+  "gpio_i[2]": [
+    {
+      "net": "gpio_i[2]",
+      "bbox": [
+        460,
+        976670,
+        7280,
+        976970
+      ],
+      "contains": false,
+      "interior": false
+    }
+  ],
+  "gpio_i[4]": [
+    {
+      "net": "gpio_i[4]",
+      "bbox": [
+        888880,
+        340,
+        889020,
+        12480
+      ],
+      "contains": false,
+      "interior": false
+    }
+  ],
+  "uart_rx_i": [
+    {
+      "net": "uart_rx_i",
+      "bbox": [
+        460,
+        877390,
+        1300,
+        877690
+      ],
+      "contains": false,
+      "interior": false
+    }
+  ],
+  "uart_tx_o": [
+    {
+      "net": "uart_tx_o",
+      "bbox": [
+        887960,
+        340,
+        888100,
+        1090
+      ],
+      "contains": false,
+      "interior": false
+    },
+    {
+      "net": "uart_tx_o",
+      "bbox": [
+        887960,
+        950,
+        888560,
+        1090
+      ],
+      "contains": false,
+      "interior": false
+    },
+    {
+      "net": "uart_tx_o",
+      "bbox": [
+        888420,
+        950,
+        888560,
+        11460
+      ],
+      "contains": false,
+      "interior": false
+    }
+  ]
+}

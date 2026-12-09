@@ -1,0 +1,20 @@
+paused paused=true 33746 sha256:0cfbfb77d13dc430b7212390488871dbddd15a333d1d019ee88459b8dd09c3c9
+PID                 TIME                COMMAND
+33746               00:00:00            bash
+33759               00:00:00            make
+33868               00:00:00            make
+33975               00:00:00            bash
+33976               00:00:00            bash
+33989               00:00:00            time
+33990               00:00:00            tee
+33991               17:24:12            openroad
+MemAvailable:    1790132 kB
+SwapFree:        1880748 kB
+populated 1
+frozen 1
+detail_router_cpu_ticks 6265260
+/morphcore-10pct-111694-route-live2 status=exited exit=0 oom=false
+
+Target guide connectivity, parent followed by candidate:
+connected 19 nodes 13 layer transitions pin sites [('1362750', '941850', 'li1'), ('1452450', '638250', 'li1'), ('1459350', '624450', 'li1')]
+connected 42 nodes 23 layer transitions pin sites [('1362750', '941850', 'li1'), ('1452450', '638250', 'li1'), ('1459350', '624450', 'li1')]

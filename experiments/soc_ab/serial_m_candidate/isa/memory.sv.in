@@ -1,0 +1,45 @@
+// Test adapter: both instruction and data ports see the writable test image.
+module isa_soc(input logic clk_i, rst_ni, output logic done_o, output logic [31:0] result_o);
+  wire timer_irq=0, external_irq=0;
+  wire [1:0] hreq, hwe;
+  wire [63:0] haddr, hwdata;
+  wire [7:0] hbe;
+  logic [1:0] hvalid, herr;
+  logic [63:0] hrdata;
+  logic [3:0] phase;
+  wire [1:0] hgnt = {hreq[1] && phase[1:0]!=1, hreq[0] && phase[2:0]!=2};
+  logic [31:0] image [0:16383]; // Allows the upstream C test to straddle a 4 KiB boundary.
+  logic [31:0] ram [0:1023]; // Also executable for the upstream self-modifying FENCE.I test.
+  string program_path;
+  initial begin
+    if (!$value$plusargs("rom=%s",program_path)) $fatal(1,"missing +rom");
+    $readmemh(program_path,image);
+  end
+  wire [31:0] ia=haddr[31:0], da=haddr[63:32], dw=hwdata[63:32];
+  wire if_image=ia[31:16]==0, d_image=da[31:16]==0;
+  wire if_ram=ia[31:12]==20'h10000, d_ram=da[31:12]==20'h10000;
+  always_ff @(posedge clk_i) begin
+    if (!rst_ni) begin
+      phase<=0; hvalid<=0; herr<=0; hrdata<=0; done_o<=0; result_o<=32'hdeadbeef;
+    end else begin
+      phase<=phase+1'b1; hvalid<=hgnt; herr<=0;
+      if (hgnt[0]) begin
+        if (if_image) hrdata[31:0]<=image[ia[15:2]];
+        else if (if_ram) hrdata[31:0]<=ram[ia[11:2]];
+        else begin hrdata[31:0]<=0; herr[0]<=1; end
+      end
+      if (hgnt[1]) begin
+        hrdata[63:32]<=0;
+        if (da==32'h20000004 && hwe[1] && hbe[7:4]==4'b1111) begin
+          result_o<=dw; done_o<=1;
+        end else if (d_image || d_ram) begin
+          if (hwe[1]) begin
+            for(int lane=0;lane<4;lane++) if(hbe[4+lane]) begin
+              if (d_image) image[da[15:2]][lane*8+:8]<=dw[lane*8+:8];
+              else ram[da[11:2]][lane*8+:8]<=dw[lane*8+:8];
+            end
+          end else hrdata[63:32] <= d_image ? image[da[15:2]] : ram[da[11:2]];
+        end else herr[1]<=1;
+      end
+    end
+  end

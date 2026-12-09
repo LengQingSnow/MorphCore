@@ -1,0 +1,112 @@
+EQY 17:03:35 [proof] read_gold: starting process "yosys -ql proof/gold.log proof/gold.ys"
+EQY 17:03:36 [proof] read_gate: starting process "yosys -ql proof/gate.log proof/gate.ys"
+EQY 17:03:41 [proof] read_gold: Warning: found logic loop in module morphcore_soc:
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:93:sample_control_edge$298070 ($eqx)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:121:mux$298072 ($_MUX_)
+EQY 17:03:41 [proof] read_gold: S[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:121:mux$298078 ($_MUX_)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:121:mux$298080 ($_MUX_)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.u_ibex_core.cs_registers_i.u_mie_csr.rdata_q[15]
+EQY 17:03:41 [proof] read_gold: cell $auto$simplemap.cc:106:simplemap_bitop$64857 ($_AND_)
+EQY 17:03:41 [proof] read_gold: B[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.u_ibex_core.cs_registers_i.irqs_o[15]
+EQY 17:03:41 [proof] read_gold: cell $auto$simplemap.cc:157:simplemap_reduce$136007 ($_OR_)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.irq_pending
+EQY 17:03:41 [proof] read_gold: cell $auto$simplemap.cc:106:simplemap_bitop$136354 ($_OR_)
+EQY 17:03:41 [proof] read_gold: B[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.clock_en
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:121:mux$398594 ($_MUX_)
+EQY 17:03:41 [proof] read_gold: B[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.core_clock_gate_i.en_latch
+EQY 17:03:41 [proof] read_gold: cell $auto$simplemap.cc:106:simplemap_bitop$136349 ($_AND_)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.gen_regfile_ff.register_file_i.clk_i
+EQY 17:03:41 [proof] read_gold: Warning: found logic loop in module morphcore_soc:
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:93:sample_control_edge$298050 ($eqx)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:121:mux$298052 ($_MUX_)
+EQY 17:03:41 [proof] read_gold: S[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:121:mux$298058 ($_MUX_)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:121:mux$298060 ($_MUX_)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.u_ibex_core.cs_registers_i.u_mie_csr.rdata_q[16]
+EQY 17:03:41 [proof] read_gold: cell $auto$simplemap.cc:106:simplemap_bitop$64858 ($_AND_)
+EQY 17:03:41 [proof] read_gold: B[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.u_ibex_core.id_stage_i.controller_i.unused_irq_timer
+EQY 17:03:41 [proof] read_gold: cell $auto$simplemap.cc:157:simplemap_reduce$136007 ($_OR_)
+EQY 17:03:41 [proof] read_gold: B[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.irq_pending
+EQY 17:03:41 [proof] read_gold: cell $auto$simplemap.cc:106:simplemap_bitop$136354 ($_OR_)
+EQY 17:03:41 [proof] read_gold: B[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.clock_en
+EQY 17:03:41 [proof] read_gold: cell $auto$clk2fflogic.cc:121:mux$398594 ($_MUX_)
+EQY 17:03:41 [proof] read_gold: B[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.core_clock_gate_i.en_latch
+EQY 17:03:41 [proof] read_gold: cell $auto$simplemap.cc:106:simplemap_bitop$136349 ($_AND_)
+EQY 17:03:41 [proof] read_gold: A[0] --> Y[0]
+EQY 17:03:41 [proof] read_gold: wire \cpu.gen_regfile_ff.register_file_i.clk_i
+EQY 17:03:44 [proof] read_gate: Warning: found logic loop in module morphcore_soc:
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:93:sample_control_edge$1243037 ($eqx)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:121:mux$1243039 ($_MUX_)
+EQY 17:03:44 [proof] read_gate: S[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:121:mux$1243045 ($_MUX_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:121:mux$1243047 ($_MUX_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: wire \cpu.u_ibex_core.cs_registers_i.mie_q[15]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:46:simplemap_not$35724 ($_NOT_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:106:simplemap_bitop$63151 ($_OR_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:106:simplemap_bitop$35735 ($_AND_)
+EQY 17:03:44 [proof] read_gate: B[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:46:simplemap_not$35736 ($_NOT_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:106:simplemap_bitop$91458 ($_OR_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: wire \cpu.clock_en
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:121:mux$1266009 ($_MUX_)
+EQY 17:03:44 [proof] read_gate: B[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: wire \cpu.core_clock_gate_i.en_latch
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:106:simplemap_bitop$91459 ($_AND_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: wire \cpu.clk
+EQY 17:03:44 [proof] read_gate: Warning: found logic loop in module morphcore_soc:
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:93:sample_control_edge$1243019 ($eqx)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:121:mux$1243021 ($_MUX_)
+EQY 17:03:44 [proof] read_gate: S[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:121:mux$1243027 ($_MUX_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:121:mux$1243029 ($_MUX_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: wire \cpu.u_ibex_core.cs_registers_i.mie_q[16]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:106:simplemap_bitop$35733 ($_AND_)
+EQY 17:03:44 [proof] read_gate: B[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:46:simplemap_not$35734 ($_NOT_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:106:simplemap_bitop$35735 ($_AND_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:46:simplemap_not$35736 ($_NOT_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:106:simplemap_bitop$91458 ($_OR_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: wire \cpu.clock_en
+EQY 17:03:44 [proof] read_gate: cell $auto$clk2fflogic.cc:121:mux$1266009 ($_MUX_)
+EQY 17:03:44 [proof] read_gate: B[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: wire \cpu.core_clock_gate_i.en_latch
+EQY 17:03:44 [proof] read_gate: cell $auto$simplemap.cc:106:simplemap_bitop$91459 ($_AND_)
+EQY 17:03:44 [proof] read_gate: A[0] --> Y[0]
+EQY 17:03:44 [proof] read_gate: wire \cpu.clk
+EQY 17:03:51 [proof] read_gold: finished (returncode=0)
+EQY 17:03:55 [proof] read_gate: finished (returncode=0)
+EQY 17:03:57 [proof] combine: starting process "yosys -ql proof/combine.log proof/combine.ys"
+EQY 17:04:07 [proof] combine: Warning: Ignoring boxed module sram22_256x32m4w8.
+EQY 17:04:29 [proof] combine: finished (returncode=0)
+EQY 17:04:44 [proof] partition: starting process "cd proof; yosys -ql partition.log partition.ys"

@@ -1,0 +1,46 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 3 thread(s).
+CLOSURE_CONNECTIVITY 1
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file /orfs-flow/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation morphcore_soc (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 330463 rc segments
+[INFO RCX-0439] Coupling Cap extraction morphcore_soc ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 24% of 874108 wires extracted
+[INFO RCX-0442] 46% of 874108 wires extracted
+[INFO RCX-0442] 57% of 874108 wires extracted
+[INFO RCX-0442] 73% of 874108 wires extracted
+[INFO RCX-0442] 100% of 874108 wires extracted
+[INFO RCX-0045] Extract 69188 nets, 399647 rsegs, 399647 caps, 938123 ccs
+[INFO RCX-0443] 69188 nets finished
+worst slack max -0.478455
+worst slack min -0.006260
+tns max -56.785229
+tns min -0.006260
+[INFO GRT-0279] Detailed route wire length by layer:
+Layer    Wire length  Percentage
+--------------------------------
+met1    1544013.50um    35%
+met2    1710661.91um    38%
+met3    638390.42um    14%
+met4    500237.79um    11%
+met5     3236.69um     0%
+--------------------------------
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.540275e-02 1.055618e-04 8.582985e-08 3.550840e-02  52.6%
+Combinational        3.245358e-04 9.796435e-04 1.447041e-07 1.304324e-03   1.9%
+Clock                1.177513e-02 1.612252e-02 8.809808e-09 2.789766e-02  41.3%
+Macro                2.829120e-03 0.000000e+00 4.915872e-06 2.834036e-03   4.2%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                5.033079e-02 1.720773e-02 5.155669e-06 6.754368e-02 100.0%
+                            74.5%        25.5%         0.0%
+CLOSURE_STA_DONE

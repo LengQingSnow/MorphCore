@@ -1,0 +1,18 @@
+Net _032020_
+ Pin capacitance: 0.011024-0.012217
+ Wire capacitance: 0.187667
+ Total capacitance: 0.198691-0.199884
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ _084954_/Y output (sky130_fd_sc_hd__nor2_4) (1236, 679)
+
+Load pins
+ _084958_/B1 input (sky130_fd_sc_hd__a221oi_1) 0.002203-0.002446 (1013, 670)
+ _087293_/A2 input (sky130_fd_sc_hd__o22ai_1) 0.002198-0.002491 (1020, 556)
+ _089580_/B input (sky130_fd_sc_hd__nand2_1) 0.002220-0.002428 (1224, 586)
+ _090599_/B input (sky130_fd_sc_hd__nand2_1) 0.002220-0.002428 (1182, 725)
+ _090985_/A2 input (sky130_fd_sc_hd__a221oi_1) 0.002183-0.002424 (995, 722)
+

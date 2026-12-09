@@ -1,0 +1,67 @@
+{
+  "accepted": true,
+  "input_odb": "narrow-a-final.odb",
+  "checks": {
+    "A_improved": true,
+    "A_target_improved": true,
+    "whole_not_worse": true,
+    "prior_fix_unchanged": true,
+    "netlist_placement_and_power_preserved": true,
+    "no_wires_lost": true,
+    "checkpoint_exists": true
+  },
+  "drc": {
+    "A": [
+      116,
+      56
+    ],
+    "A_target_short": [
+      27,
+      0
+    ],
+    "whole_chip_same_routing_mode": [
+      3934,
+      3872
+    ],
+    "prior_window": [
+      7,
+      7
+    ]
+  },
+  "wires": {
+    "nets": 69188,
+    "non_net_sections_sha_equal": true,
+    "protected_sections_equal": {
+      "COMPONENTS": true,
+      "PINS": true,
+      "SPECIALNETS": true,
+      "BLOCKAGES": true
+    },
+    "logical_net_differences": 0,
+    "changed_wires": 24,
+    "lost_wires": 0,
+    "first_changed": [
+      "SRAM_CLK_LEAF_7_OUT15156",
+      "_032950_",
+      "_033129_",
+      "_033130_",
+      "clk_i",
+      "clk_i_regs",
+      "clknet_0_clk_i",
+      "clknet_0_clk_i_regs",
+      "clknet_1_0_0_clk_i_regs",
+      "clknet_1_1_0_clk_i_regs",
+      "clknet_2_0_0_clk_i_regs",
+      "clknet_2_1_0_clk_i_regs",
+      "clknet_2_2_0_clk_i_regs",
+      "clknet_2_3_0_clk_i_regs",
+      "clknet_leaf_3_clk_i",
+      "delaynet_0_core_clock",
+      "delaynet_10_core_clock",
+      "delaynet_11_core_clock",
+      "delaynet_12_core_clock",
+      "delaynet_13_core_clock"
+    ],
+    "net14100_wire_retained": true
+  }
+}

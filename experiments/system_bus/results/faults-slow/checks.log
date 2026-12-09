@@ -1,0 +1,4 @@
+PASS faults-slow: host accepts = responses = 81, IF=78, data=3, DMA=0
+PASS device-side hold 2 cycles before grant; grant-to-response 4 cycles
+PASS CPU traps: load access fault (5), store access fault (7), instruction access fault (1); firmware checked mcause/mepc, returned three times
+PASS SIM_EXIT=0; final monitored response cycle 636

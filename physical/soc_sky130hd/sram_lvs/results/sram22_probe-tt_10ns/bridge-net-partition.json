@@ -1,0 +1,414 @@
+{
+  "top": "sram22_probe",
+  "positions_in_odb": 7474,
+  "positions_in_physical": 7474,
+  "via_occurrences": 11073,
+  "bulk_pin_coordinate_probes": 6509,
+  "top_devices_outside_qualified_cells": [],
+  "sram_ports": {
+    "u_mem": {
+      "addr[0]": [
+        "net230",
+        "183"
+      ],
+      "addr[1]": [
+        "net229",
+        "220"
+      ],
+      "addr[2]": [
+        "net228",
+        "275"
+      ],
+      "addr[3]": [
+        "net227",
+        "4444"
+      ],
+      "addr[4]": [
+        "net226",
+        "619"
+      ],
+      "addr[5]": [
+        "net225",
+        "276"
+      ],
+      "addr[6]": [
+        "net224",
+        "26"
+      ],
+      "addr[7]": [
+        "net223",
+        "66"
+      ],
+      "ce": [
+        "net222",
+        "319"
+      ],
+      "clk": [
+        "clknet_1_0__leaf_clk",
+        "4798"
+      ],
+      "din[0]": [
+        "net184",
+        "8127"
+      ],
+      "din[10]": [
+        "net183",
+        "5613"
+      ],
+      "din[11]": [
+        "net182",
+        "5614"
+      ],
+      "din[12]": [
+        "net181",
+        "5691"
+      ],
+      "din[13]": [
+        "net180",
+        "5713"
+      ],
+      "din[14]": [
+        "net179",
+        "5843"
+      ],
+      "din[15]": [
+        "net178",
+        "5984"
+      ],
+      "din[16]": [
+        "net177",
+        "6036"
+      ],
+      "din[17]": [
+        "net176",
+        "6177"
+      ],
+      "din[18]": [
+        "net175",
+        "5962"
+      ],
+      "din[19]": [
+        "net174",
+        "6278"
+      ],
+      "din[1]": [
+        "net173",
+        "8127"
+      ],
+      "din[20]": [
+        "net172",
+        "5833"
+      ],
+      "din[21]": [
+        "net171",
+        "6270"
+      ],
+      "din[22]": [
+        "net170",
+        "5895"
+      ],
+      "din[23]": [
+        "net169",
+        "6025"
+      ],
+      "din[24]": [
+        "net168",
+        "6016"
+      ],
+      "din[25]": [
+        "net167",
+        "6844"
+      ],
+      "din[26]": [
+        "req_data_q\\[26\\]",
+        "6767"
+      ],
+      "din[27]": [
+        "req_data_q\\[27\\]",
+        "7162"
+      ],
+      "din[28]": [
+        "req_data_q\\[28\\]",
+        "6940"
+      ],
+      "din[29]": [
+        "req_data_q\\[29\\]",
+        "7196"
+      ],
+      "din[2]": [
+        "net166",
+        "5255"
+      ],
+      "din[30]": [
+        "req_data_q\\[30\\]",
+        "7296"
+      ],
+      "din[31]": [
+        "req_data_q\\[31\\]",
+        "7027"
+      ],
+      "din[3]": [
+        "net165",
+        "5322"
+      ],
+      "din[4]": [
+        "net164",
+        "5341"
+      ],
+      "din[5]": [
+        "net163",
+        "5394"
+      ],
+      "din[6]": [
+        "net162",
+        "5413"
+      ],
+      "din[7]": [
+        "net161",
+        "5498"
+      ],
+      "din[8]": [
+        "net160",
+        "5522"
+      ],
+      "din[9]": [
+        "net159",
+        "5518"
+      ],
+      "dout[0]": [
+        "sram_dout\\[0\\]",
+        "8127"
+      ],
+      "dout[10]": [
+        "sram_dout\\[10\\]",
+        "5612"
+      ],
+      "dout[11]": [
+        "sram_dout\\[11\\]",
+        "5615"
+      ],
+      "dout[12]": [
+        "sram_dout\\[12\\]",
+        "5690"
+      ],
+      "dout[13]": [
+        "sram_dout\\[13\\]",
+        "5712"
+      ],
+      "dout[14]": [
+        "sram_dout\\[14\\]",
+        "5844"
+      ],
+      "dout[15]": [
+        "sram_dout\\[15\\]",
+        "5985"
+      ],
+      "dout[16]": [
+        "sram_dout\\[16\\]",
+        "6111"
+      ],
+      "dout[17]": [
+        "sram_dout\\[17\\]",
+        "6176"
+      ],
+      "dout[18]": [
+        "sram_dout\\[18\\]",
+        "6294"
+      ],
+      "dout[19]": [
+        "sram_dout\\[19\\]",
+        "6427"
+      ],
+      "dout[1]": [
+        "sram_dout\\[1\\]",
+        "264"
+      ],
+      "dout[20]": [
+        "sram_dout\\[20\\]",
+        "6514"
+      ],
+      "dout[21]": [
+        "sram_dout\\[21\\]",
+        "6649"
+      ],
+      "dout[22]": [
+        "sram_dout\\[22\\]",
+        "6387"
+      ],
+      "dout[23]": [
+        "sram_dout\\[23\\]",
+        "6617"
+      ],
+      "dout[24]": [
+        "sram_dout\\[24\\]",
+        "6930"
+      ],
+      "dout[25]": [
+        "sram_dout\\[25\\]",
+        "7024"
+      ],
+      "dout[26]": [
+        "sram_dout\\[26\\]",
+        "6807"
+      ],
+      "dout[27]": [
+        "sram_dout\\[27\\]",
+        "6775"
+      ],
+      "dout[28]": [
+        "sram_dout\\[28\\]",
+        "7049"
+      ],
+      "dout[29]": [
+        "sram_dout\\[29\\]",
+        "7098"
+      ],
+      "dout[2]": [
+        "sram_dout\\[2\\]",
+        "5256"
+      ],
+      "dout[30]": [
+        "sram_dout\\[30\\]",
+        "7051"
+      ],
+      "dout[31]": [
+        "sram_dout\\[31\\]",
+        "6935"
+      ],
+      "dout[3]": [
+        "sram_dout\\[3\\]",
+        "5321"
+      ],
+      "dout[4]": [
+        "sram_dout\\[4\\]",
+        "5340"
+      ],
+      "dout[5]": [
+        "sram_dout\\[5\\]",
+        "5393"
+      ],
+      "dout[6]": [
+        "sram_dout\\[6\\]",
+        "5468"
+      ],
+      "dout[7]": [
+        "sram_dout\\[7\\]",
+        "5497"
+      ],
+      "dout[8]": [
+        "sram_dout\\[8\\]",
+        "5520"
+      ],
+      "dout[9]": [
+        "sram_dout\\[9\\]",
+        "5519"
+      ],
+      "rstb": [
+        "net158",
+        "4799"
+      ],
+      "vdd": [
+        "VDD",
+        "6"
+      ],
+      "vss": [
+        "VSS",
+        "8127"
+      ],
+      "we": [
+        "net220",
+        "4797"
+      ],
+      "wmask[0]": [
+        "net221",
+        "5165"
+      ],
+      "wmask[1]": [
+        "req_wmask_q\\[1\\]",
+        "5521"
+      ],
+      "wmask[2]": [
+        "req_wmask_q\\[2\\]",
+        "6035"
+      ],
+      "wmask[3]": [
+        "req_wmask_q\\[3\\]",
+        "6496"
+      ]
+    }
+  },
+  "explicit_external_supplies": [],
+  "external_port_count": 81,
+  "expected_instance_terminals": 29250,
+  "physically_assigned_terminals": 29324,
+  "distinct_intended_nets": 346,
+  "physical_clusters": 343,
+  "missing_cells": {},
+  "unexpected_cells": {},
+  "missing_or_ambiguous_terminals": 0,
+  "missing_examples": [],
+  "missing_by_master": {},
+  "extra_named_pins": {},
+  "expected_unconnected": 7,
+  "unexpectedly_connected": [],
+  "opens": {},
+  "shorts": {
+    "8127": [
+      "VSS",
+      "net173",
+      "net184",
+      "sram_dout\\[0\\]"
+    ]
+  },
+  "short_examples": {
+    "8127": [
+      [
+        "_3_/VGND",
+        "VSS"
+      ],
+      [
+        "_3_/VNB",
+        "VSS"
+      ],
+      [
+        "_4_/VGND",
+        "VSS"
+      ],
+      [
+        "_4_/VNB",
+        "VSS"
+      ],
+      [
+        "_5_/VGND",
+        "VSS"
+      ]
+    ]
+  },
+  "changed_oracle_pin": [],
+  "instances_by_master": {
+    "sky130_fd_sc_hd__and3b_1": 1,
+    "sky130_fd_sc_hd__and2_1": 2,
+    "sky130_fd_sc_hd__dfxtp_1": 48,
+    "sky130_fd_sc_hd__edfxtp_1": 32,
+    "sram22_256x32m4w8": 1,
+    "sky130_fd_sc_hd__buf_16": 5,
+    "sky130_fd_sc_hd__dlygate4sd3_1": 42,
+    "sky130_fd_sc_hd__tapvpwrvgnd_1": 693,
+    "sky130_fd_sc_hd__clkdlybuf4s50_1": 80,
+    "sky130_fd_sc_hd__buf_4": 2,
+    "sky130_fd_sc_hd__buf_2": 34,
+    "sky130_fd_sc_hd__clkbuf_16": 13,
+    "sky130_fd_sc_hd__inv_6": 4,
+    "sky130_fd_sc_hd__inv_8": 1,
+    "sky130_fd_sc_hd__bufinv_16": 1,
+    "sky130_fd_sc_hd__clkinvlp_4": 1,
+    "sky130_fd_sc_hd__clkinv_4": 1,
+    "sky130_fd_sc_hd__clkinv_16": 1,
+    "sky130_fd_sc_hd__clkbuf_4": 3,
+    "sky130_fd_sc_hd__diode_2": 4,
+    "sky130_fd_sc_hd__fill_8": 4644,
+    "sky130_fd_sc_hd__fill_4": 681,
+    "sky130_fd_sc_hd__fill_2": 618,
+    "sky130_fd_sc_hd__fill_1": 562
+  }
+}

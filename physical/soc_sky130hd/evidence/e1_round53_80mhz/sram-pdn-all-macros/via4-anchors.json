@@ -1,0 +1,93 @@
+[
+  {
+    "bank": "memory.g_bank\\[0\\].u_mem",
+    "planned": 2097,
+    "verified": 2097,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[10\\].u_mem",
+    "planned": 2300,
+    "verified": 2300,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[11\\].u_mem",
+    "planned": 2030,
+    "verified": 2030,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[1\\].u_mem",
+    "planned": 2097,
+    "verified": 2097,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[2\\].u_mem",
+    "planned": 2097,
+    "verified": 2097,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[3\\].u_mem",
+    "planned": 2097,
+    "verified": 2097,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[4\\].u_mem",
+    "planned": 2097,
+    "verified": 2097,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[5\\].u_mem",
+    "planned": 2226,
+    "verified": 2226,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[6\\].u_mem",
+    "planned": 2300,
+    "verified": 2300,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[7\\].u_mem",
+    "planned": 2300,
+    "verified": 2300,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[8\\].u_mem",
+    "planned": 2300,
+    "verified": 2300,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "memory.g_bank\\[9\\].u_mem",
+    "planned": 2300,
+    "verified": 2300,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  },
+  {
+    "bank": "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem",
+    "planned": 2221,
+    "verified": 2221,
+    "additional_via_anchors_not_in_pdn_plan": 0,
+    "missing": []
+  }
+]

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="346" viewBox="0 0 560 346" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="346" fill="#FAF9F5" rx="6"/>
+<rect x="13" y="13" width="534" height="121" fill="#E8E5DC" stroke="#C8C4B8" rx="6"/>
+<text x="26" y="32" font-size="12" fill="#3D3929" text-anchor="start" font-weight="bold">Host Build Environment</text>
+<rect x="26" y="48" width="109" height="68" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<path d="M69 57 h15 l8 8 v17 h-23 Z M84 57 v8 h8" stroke="#73726C" stroke-width="1.2" fill="none"/>
+<text x="80.5" y="96" font-size="11.5" fill="#3D3929" text-anchor="middle" font-weight="bold">Source</text>
+<text x="80.5" y="109" font-size="9" fill="#73726C" text-anchor="middle">C / start.S</text>
+<path d="M135 81 h24 m-5 -4 l5 4 -5 4" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="159" y="48" width="109" height="68" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<path d="M202 57 h15 l8 8 v17 h-23 Z M217 57 v8 h8" stroke="#73726C" stroke-width="1.2" fill="none"/>
+<text x="213.5" y="96" font-size="11.5" fill="#3D3929" text-anchor="middle" font-weight="bold">RISC-V GCC</text>
+<text x="213.5" y="109" font-size="9" fill="#73726C" text-anchor="middle">Compile / Link</text>
+<path d="M268 81 h24 m-5 -4 l5 4 -5 4" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="292" y="48" width="109" height="68" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<path d="M335 57 h15 l8 8 v17 h-23 Z M350 57 v8 h8" stroke="#73726C" stroke-width="1.2" fill="none"/>
+<text x="346.5" y="96" font-size="11.5" fill="#3D3929" text-anchor="middle" font-weight="bold">ELF</text>
+<text x="346.5" y="109" font-size="9" fill="#73726C" text-anchor="middle">Executable</text>
+<path d="M401 81 h24 m-5 -4 l5 4 -5 4" stroke="#73726C" stroke-width="1.5" fill="none"/>
+<rect x="425" y="48" width="109" height="68" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
+<path d="M468 57 h15 l8 8 v17 h-23 Z M483 57 v8 h8" stroke="#D97757" stroke-width="1.2" fill="none"/>
+<text x="479.5" y="96" font-size="11.5" fill="#3D3929" text-anchor="middle" font-weight="bold">ROM Image</text>
+<text x="479.5" y="109" font-size="9" fill="#73726C" text-anchor="middle">objcopy / Pack</text>
+<rect x="13" y="155" width="534" height="178" fill="none" stroke="#A0AA98" rx="6"/>
+<text x="26" y="175" font-size="13" fill="#3D3929" text-anchor="start" font-weight="bold">MorphCore SoC</text>
+<rect x="26" y="188" width="140" height="126" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="96" y="206" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">Boot ROM</text>
+<rect x="36" y="215" width="120" height="15" fill="#A0AA98" stroke="#A0AA98" rx="1" stroke-width="0.6"/>
+<text x="96" y="226" font-size="9" fill="#FFFFFF" text-anchor="middle">0x00000000</text>
+<rect x="36" y="232" width="120" height="15" fill="#FAF9F5" stroke="#A0AA98" rx="1" stroke-width="0.6"/>
+<text x="96" y="243" font-size="9" fill="#73726C" text-anchor="middle">32-bit Word</text>
+<rect x="36" y="249" width="120" height="15" fill="#FAF9F5" stroke="#A0AA98" rx="1" stroke-width="0.6"/>
+<text x="96" y="260" font-size="9" fill="#73726C" text-anchor="middle">32-bit Word</text>
+<rect x="36" y="266" width="120" height="15" fill="#FAF9F5" stroke="#A0AA98" rx="1" stroke-width="0.6"/>
+<text x="96" y="277" font-size="9" fill="#73726C" text-anchor="middle">…</text>
+<rect x="36" y="283" width="120" height="15" fill="#FAF9F5" stroke="#A0AA98" rx="1" stroke-width="0.6"/>
+<text x="96" y="294" font-size="9" fill="#73726C" text-anchor="middle">Firmware</text>
+<path d="M480 116 V143 H96 V188 m-4 -5 l4 5 4 -5" stroke="#D97757" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<rect x="204" y="188" width="175" height="126" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="291.5" y="209" font-size="15" fill="#3D3929" text-anchor="middle" font-weight="bold">Ibex RISC-V</text>
+<rect x="216" y="220" width="151" height="27" fill="#FAF9F5" stroke="#A0AA98" rx="3"/>
+<text x="291.5" y="237" font-size="11" fill="#3D3929" text-anchor="middle">Instruction Fetch</text>
+<rect x="216" y="254" width="151" height="25" fill="#FAF9F5" stroke="#A0AA98" rx="3"/>
+<text x="291.5" y="270" font-size="11" fill="#3D3929" text-anchor="middle">Data Interface</text>
+<rect x="216" y="286" width="151" height="19" fill="#FAF9F5" stroke="#A0AA98" rx="3"/>
+<text x="291.5" y="299" font-size="10" fill="#3D3929" text-anchor="middle">Interrupt Interface</text>
+<path d="M166 233 H216 m-5 -4 l5 4 -5 4 M216 224 H166 m5 -4 l-5 4 5 4" stroke="#8399B1" stroke-width="1.5" fill="none"/>
+<rect x="410" y="188" width="124" height="126" fill="#E2E8ED" stroke="#8399B1" rx="5"/>
+<rect x="419" y="200" width="106" height="22" fill="#FAF9F5" stroke="#8399B1" rx="3"/>
+<text x="472" y="215" font-size="10" fill="#3D3929" text-anchor="middle">SYS SRAM</text>
+<rect x="419" y="227" width="106" height="22" fill="#FAF9F5" stroke="#8399B1" rx="3"/>
+<text x="472" y="242" font-size="10" fill="#3D3929" text-anchor="middle">DMA / NPU</text>
+<rect x="419" y="254" width="106" height="22" fill="#FAF9F5" stroke="#8399B1" rx="3"/>
+<text x="472" y="269" font-size="10" fill="#3D3929" text-anchor="middle">UART / GPIO</text>
+<rect x="419" y="281" width="106" height="22" fill="#FAF9F5" stroke="#8399B1" rx="3"/>
+<text x="472" y="296" font-size="10" fill="#3D3929" text-anchor="middle">Timer / IRQ</text>
+<path d="M367 267 H410 m-5 -4 l5 4 -5 4 M410 295 H367 m5 -4 l-5 4 5 4" stroke="#8399B1" stroke-width="1.5" fill="none"/>
+<text x="472" y="325" font-size="9" fill="#73726C" text-anchor="middle">System Bus / MMIO</text>
+</svg>

@@ -1,0 +1,257 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 3 thread(s).
+clock_tree_synthesis -sink_clustering_enable -balance_levels -sink_clustering_size 20 -sink_clustering_max_diameter 100 -macro_clustering_size 1 -macro_clustering_max_diameter 40
+[WARNING CTS-0132] -balance_levels is obsolete.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk_i" found for clock "core_clock".
+[INFO CTS-0011]  Clock net "clk_i" for macros has 14 sinks.
+[INFO CTS-0011]  Clock net "clk_i_regs" for registers has 6410 sinks.
+[INFO CTS-0010]  Clock net "cpu.clk" has 1971 sinks.
+[INFO CTS-0008] TritonCTS found 3 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i.
+[INFO CTS-0028]  Total number of sinks: 14.
+[INFO CTS-0029]  Macro  sinks will be clustered in groups of up to 1 and with maximum cluster diameter of 40.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 0 and clustering diameter of 0.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 0.
+[INFO CTS-0024]  Normalized sink region: [(3.40282e+38, 3.40282e+38), (-3.40282e+38, -3.40282e+38)].
+[INFO CTS-0025]     Width:  -680564693277057719623408366969033850880.0000.
+[INFO CTS-0026]     Height: -680564693277057719623408366969033850880.0000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 0
+    Sub-region size: -680564693277057719623408366969033850880.0000 X -340282346638528859811704183484516925440.0000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 0.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i_regs.
+[INFO CTS-0028]  Total number of sinks: 6410.
+[INFO CTS-0029]  Register sinks will be clustered in groups of up to 20 and with maximum cluster diameter of 100.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 20 and clustering diameter of 100.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 369.
+[INFO CTS-0024]  Normalized sink region: [(1.30306, 1.52265), (125.265, 105.11)].
+[INFO CTS-0025]     Width:  123.9624.
+[INFO CTS-0026]     Height: 103.5878.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 185
+    Sub-region size: 61.9812 X 103.5878
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 93
+    Sub-region size: 61.9812 X 51.7939
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 47
+    Sub-region size: 30.9906 X 51.7939
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 24
+    Sub-region size: 30.9906 X 25.8969
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 12
+    Sub-region size: 15.4953 X 25.8969
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 369.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net cpu.clk.
+[INFO CTS-0028]  Total number of sinks: 1971.
+[INFO CTS-0029]  Register sinks will be clustered in groups of up to 20 and with maximum cluster diameter of 100.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 20 and clustering diameter of 100.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 119.
+[INFO CTS-0024]  Normalized sink region: [(75.665, 44.9009), (124.795, 105.08)].
+[INFO CTS-0025]     Width:  49.1298.
+[INFO CTS-0026]     Height: 60.1791.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 60
+    Sub-region size: 49.1298 X 30.0896
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 30
+    Sub-region size: 24.5649 X 30.0896
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 15
+    Sub-region size: 24.5649 X 15.0448
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 12.2824 X 15.0448
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 119.
+[INFO CTS-0018]     Created 1 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2147483647.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: -2147483648.
+[INFO CTS-0014]     1 clock nets were removed/fixed.
+[INFO CTS-0015]     Created 0 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = ..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 424 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 6.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 6.
+[INFO CTS-0015]     Created 424 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:10, 3:3, 4:7, 5:7, 6:7, 7:5, 8:11, 9:7, 10:9, 11:7, 12:11, 13:7, 14:6, 15:7, 16:4, 17:8, 18:10, 19:5, 20:268, 22:1, 23:1..
+[INFO CTS-0017]     Max level of the clock tree: 5.
+[INFO CTS-0018]     Created 140 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 140 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:3, 4:4, 5:6, 6:4, 7:3, 8:7, 9:3, 10:8, 11:4, 12:1, 13:1, 14:3, 15:3, 16:2, 17:2, 18:4, 19:7, 20:70..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk_i"
+[INFO CTS-0099]  Sinks 0
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0102]  Path depth 0 - 0
+[INFO CTS-0207]  Dummy loads inserted 0
+[INFO CTS-0098] Clock net "clk_i_regs"
+[INFO CTS-0099]  Sinks 6734
+[INFO CTS-0100]  Leaf buffers 369
+[INFO CTS-0101]  Average sink wire length 1220.75 um
+[INFO CTS-0102]  Path depth 5 - 6
+[INFO CTS-0207]  Dummy loads inserted 324
+[INFO CTS-0098] Clock net "cpu.clk"
+[INFO CTS-0099]  Sinks 2041
+[INFO CTS-0100]  Leaf buffers 119
+[INFO CTS-0101]  Average sink wire length 587.00 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Dummy loads inserted 70
+[INFO CTS-0033] Balancing latency for clock core_clock
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.a_q\[12\]$_SDFF_PP0_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.a_q\[13\]$_SDFF_PP0_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.a_q\[14\]$_SDFF_PP0_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.a_q\[15\]$_SDFF_PP0_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.b_q\[7\]$_DFFE_PN_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.b_q\[10\]$_DFFE_PN_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.b_q\[11\]$_DFFE_PN_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.a_q\[8\]$_DFF_P_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.a_q\[9\]$_DFF_P_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.a_q\[11\]$_DFF_P_/CLK.
+[WARNING CTS-0179] No paths found for pin npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell\[5\].u_mac.u_pe.b_q\[14\]$_DFFE_PN_/CLK.
+[INFO CTS-0036]  inserted 0 delay buffers
+[INFO CTS-0500] Runtime: 3.82s
+[INFO RSZ-0058] Using max wire length 2242um.
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 614728.32 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629379.69 um^2
+[INFO DPL-0009] Utilization: 69.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 202 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                     961
+Diamond Move Success:            961 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.60s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                 961
+total displacement       5899.0 u
+average displacement        0.1 u
+max displacement           26.7 u
+original HPWL         3569557.5 u
+legalized HPWL        3569859.6 u
+delta HPWL                    0 %
+
+repair_timing -verbose -setup_margin 0.08 -hold_margin 0.04 -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 1.72s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.03s
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 614728.32 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629379.69 um^2
+[INFO DPL-0009] Utilization: 69.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 202 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                       0
+Diamond Move Success:              0 (  0.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.51s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL         3569859.6 u
+legalized HPWL        3569859.6 u
+delta HPWL                    0 %
+
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 2244108 um^2 70% utilization.
+Signal 11 received
+Stack trace:
+ 0# 0x000000000207E8A5 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 1# 0x0000000000042520 in /lib/x86_64-linux-gnu/libc.so.6
+ 2# 0x0000000005E59003 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 3# 0x000000000611549B in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 4# 0x00000000062DD77E in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 5# 0x00000000062DD559 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 6# 0x00000000062D652F in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 7# 0x00000000062D6235 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 8# 0x00000000062CA786 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 9# 0x00000000062C9163 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+10# 0x0000000006266616 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+11# 0x00000000021873F4 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+12# 0x00000000021DE15C in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+13# 0x00000000063D6733 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+14# 0x00000000063D7DF3 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+15# 0x00000000064C8FF2 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+16# 0x00000000020839B3 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+17# 0x0000000002082E23 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+18# 0x000000000207EBB2 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+19# 0x00000000064E43CC in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+20# 0x000000000207E75E in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+21# 0x0000000000029D90 in /lib/x86_64-linux-gnu/libc.so.6
+22# __libc_start_main in /lib/x86_64-linux-gnu/libc.so.6
+23# 0x000000000207E22A in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+Command terminated by signal 11
+Elapsed time: 0:35.24[h:]min:sec. CPU time: user 25.24 sys 1.15 (74%). Peak memory: 781896KB.

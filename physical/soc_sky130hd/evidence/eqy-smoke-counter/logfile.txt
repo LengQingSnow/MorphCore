@@ -1,0 +1,24 @@
+EQY 15:04:14 [/logs/eqy-smoke-counter] read_gold: starting process "yosys -ql /logs/eqy-smoke-counter/gold.log /logs/eqy-smoke-counter/gold.ys"
+EQY 15:04:14 [/logs/eqy-smoke-counter] read_gold: finished (returncode=0)
+EQY 15:04:14 [/logs/eqy-smoke-counter] read_gate: starting process "yosys -ql /logs/eqy-smoke-counter/gate.log /logs/eqy-smoke-counter/gate.ys"
+EQY 15:04:14 [/logs/eqy-smoke-counter] read_gate: finished (returncode=0)
+EQY 15:04:14 [/logs/eqy-smoke-counter] combine: starting process "yosys -ql /logs/eqy-smoke-counter/combine.log /logs/eqy-smoke-counter/combine.ys"
+EQY 15:04:15 [/logs/eqy-smoke-counter] combine: finished (returncode=0)
+EQY 15:04:15 [/logs/eqy-smoke-counter] partition: starting process "cd /logs/eqy-smoke-counter; yosys -ql partition.log partition.ys"
+EQY 15:04:15 [/logs/eqy-smoke-counter] partition: finished (returncode=0)
+EQY 15:04:15 [/logs/eqy-smoke-counter] run: starting process "make -C /logs/eqy-smoke-counter -f strategies.mk"
+EQY 15:04:15 [/logs/eqy-smoke-counter] run: make: Entering directory '/logs/eqy-smoke-counter'
+EQY 15:04:15 [/logs/eqy-smoke-counter] run: make: Warning: File 'strategies.mk' has modification time 0.17 s in the future
+EQY 15:04:15 [/logs/eqy-smoke-counter] run: Running strategy 'simple' on 'counter.state'..
+EQY 15:04:15 [/logs/eqy-smoke-counter] run: Proved equivalence of partition 'counter.state' using strategy 'simple'
+EQY 15:04:15 [/logs/eqy-smoke-counter] run: make -f strategies.mk summary
+EQY 15:04:15 [/logs/eqy-smoke-counter] run: make[1]: Entering directory '/logs/eqy-smoke-counter'
+EQY 15:04:16 [/logs/eqy-smoke-counter] run: make[1]: Leaving directory '/logs/eqy-smoke-counter'
+EQY 15:04:16 [/logs/eqy-smoke-counter] run: make: warning:  Clock skew detected.  Your build may be incomplete.
+EQY 15:04:16 [/logs/eqy-smoke-counter] run: make: Leaving directory '/logs/eqy-smoke-counter'
+EQY 15:04:16 [/logs/eqy-smoke-counter] run: finished (returncode=0)
+EQY 15:04:16 [/logs/eqy-smoke-counter] Successfully proved equivalence of partition counter.state
+EQY 15:04:16 [/logs/eqy-smoke-counter] Successfully proved designs equivalent
+EQY 15:04:16 [/logs/eqy-smoke-counter] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+EQY 15:04:16 [/logs/eqy-smoke-counter] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+EQY 15:04:16 [/logs/eqy-smoke-counter] DONE (PASS, rc=0)

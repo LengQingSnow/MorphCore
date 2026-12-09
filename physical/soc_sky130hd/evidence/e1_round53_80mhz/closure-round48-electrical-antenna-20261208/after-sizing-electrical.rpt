@@ -1,0 +1,14 @@
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+memory.wdata_q[19]$_DFFE_PP_/Q          1.503154    1.676592   -0.173438 (VIOLATED)
+memory.g_bank[8].u_mem/addr[7]          0.351000    0.442355   -0.091355 (VIOLATED)
+memory.g_bank[6].u_mem/dout[4]          0.351000    0.355415   -0.004415 (VIOLATED)
+
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+memory.wdata_q[19]$_DFFE_PP_/Q          0.171214    0.192053   -0.020839 (VIOLATED)
+

@@ -1,0 +1,6 @@
+PASS hello-slow: host accepts = responses = 587, IF=261, data=65, DMA=261
+PASS device-side hold 2 cycles before grant; grant-to-response 4 cycles
+PASS CPU/DMA simultaneously requested RAM for 10 cycles; all three requested at 65 grant edges
+PASS real DMA: ROM->RAM 64 words, RAM->RAM 64 words, bad read/write and recovery; 129 RAM words checked
+PASS Hello MorphCore + LF, exactly 16 writes. First H: CPU grant 1342, console write 1345, response 1349
+PASS SIM_EXIT=0; final monitored response cycle 4695

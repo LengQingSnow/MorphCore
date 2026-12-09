@@ -1,0 +1,326 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 3 thread(s).
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 13
+[INFO GRT-0004] Blockages: 149863
+[INFO GRT-0019] Found 583 clock nets.
+[INFO GRT-0001] Minimum degree: 0
+[INFO GRT-0002] Maximum degree: 0
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     313270        314310          -0.33%
+met2       Vertical       273712        273712          0.00%
+met3       Horizontal     574498        574498          0.00%
+met4       Vertical       396667        396667          0.00%
+met5       Horizontal      98138         98138          0.00%
+---------------------------------------------------------------
+
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1            314310             0            0.00%             0 /  0 /  0
+met2            273712             0            0.00%             0 /  0 /  0
+met3            574498             0            0.00%             0 /  0 /  0
+met4            396667             0            0.00%             0 /  0 /  0
+met5             98138             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total          1657325             0            0.00%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 0 um
+[INFO GRT-0014] Routed nets: 0
+[INFO GRT-0303] Global routing runtime = 00:00:03
+[INFO GRT-0001] Minimum degree: 0
+[INFO GRT-0002] Maximum degree: 0
+[WARNING EST-0026] Missing route to pin _066630_/S0 in net _000002_.
+[WARNING EST-0026] Missing route to pin _091730_/S0 in net net9434.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.id_stage_i.controller_i.debug_cause_q\[2\]$_DFF_PN0_/RESET_B in net net14495.
+[WARNING EST-0026] Missing route to pin npu.bad_q\[2\]$_DFFE_PN0P_/RESET_B in net net14515.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.load_store_unit_i.rdata_q\[30\]$_DFFE_PN0P_/RESET_B in net net14508.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.load_store_unit_i.rdata_q\[26\]$_DFFE_PN0P_/RESET_B in net net14508.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.load_store_unit_i.rdata_q\[22\]$_DFFE_PN0P_/RESET_B in net net14508.
+[WARNING EST-0026] Missing route to pin _109958_/S0 in net net12454.
+[WARNING EST-0026] Missing route to pin _079182_/S0 in net net12454.
+[WARNING EST-0026] Missing route to pin npu.hold_data_q\[3\]$_DFFE_PN0P_/RESET_B in net net14693.
+[WARNING EST-0026] Missing route to pin _066577_/S0 in net net13289.
+[WARNING EST-0026] Missing route to pin _066588_/S0 in net net13286.
+[WARNING EST-0026] Missing route to pin io.tx_shift\[5\]$_DFFE_PN1P_/SET_B in net net7622.
+[WARNING EST-0026] Missing route to pin io.rx_count\[7\]$_DFFE_PN0P_/RESET_B in net net7622.
+[WARNING EST-0026] Missing route to pin io.rx_count\[5\]$_DFFE_PN0P_/RESET_B in net net7622.
+[WARNING EST-0026] Missing route to pin io.rx_count\[10\]$_DFFE_PN0P_/RESET_B in net net7622.
+[WARNING EST-0026] Missing route to pin io.rx_data\[6\]$_DFFE_PN0P_/RESET_B in net net7624.
+[WARNING EST-0026] Missing route to pin fabric.owner_q\[0\]$_DFFE_PN0P_/RESET_B in net net7624.
+[WARNING EST-0026] Missing route to pin fabric.d_wdata_o\[7\]$_DFFE_PN0P_/RESET_B in net net7624.
+[WARNING EST-0026] Missing route to pin fabric.d_wdata_o\[26\]$_DFFE_PN0P_/RESET_B in net net7624.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mscratch_csr.rdata_q\[0\]$_DFFE_PN0P_/RESET_B in net net7620.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mcounteren_csr.rdata_q\[2\]$_DFFE_PN0P_/RESET_B in net net7620.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_dscratch0_csr.rdata_q\[2\]$_DFFE_PN0P_/RESET_B in net net7620.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_dscratch0_csr.rdata_q\[1\]$_DFFE_PN0P_/RESET_B in net net7620.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.rdata_outstanding_q\[0\]$_DFF_PN0_/RESET_B in net net7621.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.id_stage_i.imd_val_q\[52\]$_DFFE_PN0P_/RESET_B in net net7618.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.id_stage_i.imd_val_q\[23\]$_DFFE_PN0P_/RESET_B in net net7618.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[16\]$_DFFE_PN0P_/RESET_B in net net7619.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[14\]$_DFFE_PN0P_/RESET_B in net net7619.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.mcycle_counter_i.counter_q\[2\]$_DFFE_PN0P_/RESET_B in net net7619.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.load_store_unit_i.addr_last_q\[6\]$_DFFE_PN0P_/RESET_B in net net7615.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.load_store_unit_i.addr_last_q\[5\]$_DFFE_PN0P_/RESET_B in net net7615.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.load_store_unit_i.addr_last_q\[12\]$_DFFE_PN0P_/RESET_B in net net7615.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.load_store_unit_i.addr_last_q\[10\]$_DFFE_PN0P_/RESET_B in net net7615.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.id_stage_i.imd_val_q\[40\]$_DFFE_PN0P_/RESET_B in net net7615.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.id_stage_i.imd_val_q\[35\]$_DFFE_PN0P_/RESET_B in net net7615.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.id_stage_i.controller_i.ctrl_fsm_cs\[2\]$_DFF_PN0_/RESET_B in net net7615.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[62\]$_DFFE_PN0P_/RESET_B in net net7616.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[60\]$_DFFE_PN0P_/RESET_B in net net7616.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[5\]$_DFFE_PN0P_/RESET_B in net net7616.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[59\]$_DFFE_PN0P_/RESET_B in net net7616.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[58\]$_DFFE_PN0P_/RESET_B in net net7616.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[24\]$_DFFE_PN0P_/RESET_B in net net7616.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[12\]$_DFFE_PN0P_/RESET_B in net net7616.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.op_a_shift_q\[31\]$_DFFE_PN0P_/RESET_B in net net7613.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.op_a_shift_q\[2\]$_DFFE_PN0P_/RESET_B in net net7613.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.op_a_shift_q\[14\]$_DFFE_PN0P_/RESET_B in net net7613.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.mcycle_counter_i.counter_q\[39\]$_DFFE_PN0P_/RESET_B in net net7614.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.mcycle_counter_i.counter_q\[28\]$_DFFE_PN0P_/RESET_B in net net7614.
+[WARNING EST-0026] Missing route to pin io.timer_compare\[14\]$_DFFE_PN0P_/RESET_B in net net2413.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mcause_csr.rdata_q\[4\]$_DFFE_PN0P_/RESET_B in net net7612.
+[WARNING EST-0026] Missing route to pin io.dma_words_o\[15\]$_DFFE_PN0P_/RESET_B in net net2413.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_depc_csr.rdata_q\[8\]$_DFFE_PN0P_/RESET_B in net net7612.
+[WARNING EST-0026] Missing route to pin io.uart_div\[3\]$_DFFE_PN0P_/RESET_B in net net2415.
+[WARNING EST-0026] Missing route to pin io.uart_div\[2\]$_DFFE_PN1P_/SET_B in net net2415.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[9\].rf_reg_q\[28\]$_DFFE_PN0P_/RESET_B in net net7611.
+[WARNING EST-0026] Missing route to pin io.uart_div\[11\]$_DFFE_PN0P_/RESET_B in net net2415.
+[WARNING EST-0026] Missing route to pin io.dma_words_o\[7\]$_DFFE_PN0P_/RESET_B in net net2415.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[19\].rf_reg_q\[23\]$_DFFE_PN0P_/RESET_B in net net7611.
+[WARNING EST-0026] Missing route to pin io.timer_count\[9\]$_DFFE_PN0P_/RESET_B in net net2417.
+[WARNING EST-0026] Missing route to pin io.timer_count\[0\]$_DFFE_PN0P_/RESET_B in net net2417.
+[WARNING EST-0026] Missing route to pin io.timer_compare\[9\]$_DFFE_PN0P_/RESET_B in net net2417.
+[WARNING EST-0026] Missing route to pin io.dma_dst_o\[29\]$_DFFE_PN0P_/RESET_B in net net2417.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[16\].rf_reg_q\[28\]$_DFFE_PN0P_/RESET_B in net net7611.
+[WARNING EST-0026] Missing route to pin io.timer_count\[23\]$_DFFE_PN0P_/RESET_B in net net2418.
+[WARNING EST-0026] Missing route to pin io.timer_compare\[16\]$_DFFE_PN0P_/RESET_B in net net2418.
+[WARNING EST-0026] Missing route to pin io.rdata_o\[29\]$_DFF_PN0_/RESET_B in net net2418.
+[WARNING EST-0026] Missing route to pin io.rdata_o\[17\]$_DFF_PN0_/RESET_B in net net2419.
+[WARNING EST-0026] Missing route to pin fabric.state_q\[2\]$_DFF_PN0_/RESET_B in net net2419.
+[WARNING EST-0026] Missing route to pin fabric.d_we_o$_DFFE_PN0P_/RESET_B in net net2419.
+[WARNING EST-0026] Missing route to pin npu.memory_wait_q\[24\]$_DFFE_PN0P_/RESET_B in net net2422.
+[WARNING EST-0026] Missing route to pin npu.busy_cycles_q\[25\]$_DFFE_PN0P_/RESET_B in net net2422.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[13\].rf_reg_q\[8\]$_DFFE_PN0P_/RESET_B in net net13410.
+[WARNING EST-0026] Missing route to pin npu.busy_cycles_q\[22\]$_DFFE_PN0P_/RESET_B in net net2422.
+[WARNING EST-0026] Missing route to pin npu.bad_q\[30\]$_DFFE_PN0P_/RESET_B in net net2422.
+[WARNING EST-0026] Missing route to pin npu.bad_q\[29\]$_DFFE_PN0P_/RESET_B in net net2422.
+[WARNING EST-0026] Missing route to pin npu.multiplicand_q\[29\]$_DFFE_PN0P_/RESET_B in net net2423.
+[WARNING EST-0026] Missing route to pin npu.multiplicand_q\[22\]$_DFFE_PN0P_/RESET_B in net net2423.
+[WARNING EST-0026] Missing route to pin io.rx_bit\[2\]$_DFFE_PN0P_/RESET_B in net net14478.
+[WARNING EST-0026] Missing route to pin io.rx_bit\[0\]$_DFFE_PN0P_/RESET_B in net net14478.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[26\].rf_reg_q\[4\]$_DFFE_PN0P_/RESET_B in net net2455.
+[WARNING EST-0026] Missing route to pin npu.multiplicand_q\[17\]$_DFFE_PN0P_/RESET_B in net net2423.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[3\].rf_reg_q\[11\]$_DFFE_PN0P_/RESET_B in net net2456.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[31\].rf_reg_q\[13\]$_DFFE_PN0P_/RESET_B in net net2456.
+[WARNING EST-0026] Missing route to pin npu.multiplicand_q\[7\]$_DFFE_PN0P_/RESET_B in net net2424.
+[WARNING EST-0026] Missing route to pin npu.multiplicand_q\[6\]$_DFFE_PN0P_/RESET_B in net net2424.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[24\].rf_reg_q\[12\]$_DFFE_PN0P_/RESET_B in net net2456.
+[WARNING EST-0026] Missing route to pin npu.multiplier_q\[4\]$_DFFE_PN0P_/RESET_B in net net2425.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[21\].rf_reg_q\[12\]$_DFFE_PN0P_/RESET_B in net net2456.
+[WARNING EST-0026] Missing route to pin npu.good_q\[13\]$_DFFE_PN0P_/RESET_B in net net2427.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[18\].rf_reg_q\[4\]$_DFFE_PN0P_/RESET_B in net net2456.
+[WARNING EST-0026] Missing route to pin npu.busy_cycles_q\[17\]$_DFFE_PN0P_/RESET_B in net net2427.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[9\].rf_reg_q\[4\]$_DFFE_PN0P_/RESET_B in net net2457.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[8\].rf_reg_q\[12\]$_DFFE_PN0P_/RESET_B in net net2457.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[7\].rf_reg_q\[13\]$_DFFE_PN0P_/RESET_B in net net2457.
+[WARNING EST-0026] Missing route to pin npu.retired_macs_q\[20\]$_DFFE_PN0P_/RESET_B in net net2428.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[24\].rf_reg_q\[16\]$_DFFE_PN0P_/RESET_B in net net2458.
+[WARNING EST-0026] Missing route to pin npu.retired_macs_q\[16\]$_DFFE_PN0P_/RESET_B in net net2428.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[19\].rf_reg_q\[21\]$_DFFE_PN0P_/RESET_B in net net2458.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mie_csr.rdata_q\[4\]$_DFFE_PN0P_/RESET_B in net net2430.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[11\].rf_reg_q\[15\]$_DFFE_PN0P_/RESET_B in net net2458.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_dscratch0_csr.rdata_q\[8\]$_DFFE_PN0P_/RESET_B in net net2431.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[26\].rf_reg_q\[25\]$_DFFE_PN0P_/RESET_B in net net2459.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_dscratch0_csr.rdata_q\[16\]$_DFFE_PN0P_/RESET_B in net net2431.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_dscratch0_csr.rdata_q\[12\]$_DFFE_PN0P_/RESET_B in net net2431.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[17\].rf_reg_q\[26\]$_DFFE_PN0P_/RESET_B in net net2459.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mepc_csr.rdata_q\[31\]$_DFFE_PN0P_/RESET_B in net net2432.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[20\].rf_reg_q\[20\]$_DFFE_PN0P_/RESET_B in net net2460.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mepc_csr.rdata_q\[30\]$_DFFE_PN0P_/RESET_B in net net2432.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mepc_csr.rdata_q\[23\]$_DFFE_PN0P_/RESET_B in net net2432.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[16\].rf_reg_q\[20\]$_DFFE_PN0P_/RESET_B in net net2460.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[13\].rf_reg_q\[17\]$_DFFE_PN0P_/RESET_B in net net2460.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mtvec_csr.rdata_q\[21\]$_DFFE_PN0P_/RESET_B in net net2434.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[8\].rf_reg_q\[16\]$_DFFE_PN0P_/RESET_B in net net2461.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mtval_csr.rdata_q\[20\]$_DFFE_PN0P_/RESET_B in net net2434.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mtval_csr.rdata_q\[18\]$_DFFE_PN0P_/RESET_B in net net2434.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[25\].rf_reg_q\[17\]$_DFFE_PN0P_/RESET_B in net net2461.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_dscratch0_csr.rdata_q\[9\]$_DFFE_PN0P_/RESET_B in net net2434.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_dscratch0_csr.rdata_q\[7\]$_DFFE_PN0P_/RESET_B in net net2434.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[21\].rf_reg_q\[17\]$_DFFE_PN0P_/RESET_B in net net2461.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_dcsr_csr.rdata_q\[12\]$_DFFE_PN0P_/RESET_B in net net2434.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[24\].rf_reg_q\[18\]$_DFFE_PN0P_/RESET_B in net net2462.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mtval_csr.rdata_q\[11\]$_DFFE_PN0P_/RESET_B in net net2435.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[4\].rf_reg_q\[27\]$_DFFE_PN0P_/RESET_B in net net2463.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.priv_lvl_q\[1\]$_DFFE_PN1P_/SET_B in net net2435.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[26\].rf_reg_q\[17\]$_DFFE_PN0P_/RESET_B in net net2463.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.u_mscratch_csr.rdata_q\[19\]$_DFFE_PN0P_/RESET_B in net net2436.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[8\].rf_reg_q\[15\]$_DFFE_PN0P_/RESET_B in net net2464.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.valid_q\[2\]$_DFF_PN0_/RESET_B in net net2437.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[3\].rf_reg_q\[25\]$_DFFE_PN0P_/RESET_B in net net2465.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[31\].rf_reg_q\[24\]$_DFFE_PN0P_/RESET_B in net net2465.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[28\].rf_reg_q\[25\]$_DFFE_PN0P_/RESET_B in net net2465.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[28\].rf_reg_q\[24\]$_DFFE_PN0P_/RESET_B in net net2465.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.id_stage_i.imd_val_q\[64\]$_DFFE_PN0P_/RESET_B in net net2438.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[16\].rf_reg_q\[24\]$_DFFE_PN0P_/RESET_B in net net2465.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[8\]$_DFFE_PN0P_/RESET_B in net net2439.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[7\]$_DFFE_PN0P_/RESET_B in net net2439.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[6\]$_DFFE_PN0P_/RESET_B in net net2439.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[10\].rf_reg_q\[22\]$_DFFE_PN0P_/RESET_B in net net2465.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[11\]$_DFFE_PN0P_/RESET_B in net net2439.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.minstret_counter_i.counter_q\[10\]$_DFFE_PN0P_/RESET_B in net net2439.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[3\].rf_reg_q\[23\]$_DFFE_PN0P_/RESET_B in net net2466.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[25\].rf_reg_q\[24\]$_DFFE_PN0P_/RESET_B in net net2466.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.cs_registers_i.mcycle_counter_i.counter_q\[37\]$_DFFE_PN0P_/RESET_B in net net2440.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.op_b_shift_q\[8\]$_DFFE_PN0P_/RESET_B in net net2441.
+[WARNING EST-0026] Missing route to pin cpu.u_ibex_core.ex_block_i.gen_multdiv_slow.multdiv_i.op_b_shift_q\[3\]$_DFFE_PN0P_/RESET_B in net net2441.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[14\].rf_reg_q\[10\]$_DFFE_PN0P_/RESET_B in net net2444.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[8\].rf_reg_q\[10\]$_DFFE_PN0P_/RESET_B in net net2445.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[15\].rf_reg_q\[6\]$_DFFE_PN0P_/RESET_B in net net2445.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[7\].rf_reg_q\[7\]$_DFFE_PN0P_/RESET_B in net net2446.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[31\].rf_reg_q\[9\]$_DFFE_PN0P_/RESET_B in net net2446.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[27\].rf_reg_q\[6\]$_DFFE_PN0P_/RESET_B in net net2447.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[22\].rf_reg_q\[6\]$_DFFE_PN0P_/RESET_B in net net2447.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[18\].rf_reg_q\[2\]$_DFFE_PN0P_/RESET_B in net net2447.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[30\].rf_reg_q\[2\]$_DFFE_PN0P_/RESET_B in net net2448.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[27\].rf_reg_q\[3\]$_DFFE_PN0P_/RESET_B in net net2449.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[1\].rf_reg_q\[3\]$_DFFE_PN0P_/RESET_B in net net2449.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[30\].rf_reg_q\[1\]$_DFFE_PN0P_/RESET_B in net net2450.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[26\].rf_reg_q\[2\]$_DFFE_PN0P_/RESET_B in net net2450.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[15\].rf_reg_q\[29\]$_DFFE_PN0P_/RESET_B in net net2451.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[3\].rf_reg_q\[29\]$_DFFE_PN0P_/RESET_B in net net2453.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[24\].rf_reg_q\[30\]$_DFFE_PN0P_/RESET_B in net net2453.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[8\].rf_reg_q\[0\]$_DFFE_PN0P_/RESET_B in net net2454.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[3\].rf_reg_q\[0\]$_DFFE_PN0P_/RESET_B in net net2454.
+[WARNING EST-0026] Missing route to pin cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[15\].rf_reg_q\[31\]$_DFFE_PN0P_/RESET_B in net net2454.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file /orfs-flow/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation morphcore_soc (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 329438 rc segments
+[INFO RCX-0439] Coupling Cap extraction morphcore_soc ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 24% of 810046 wires extracted
+[INFO RCX-0442] 45% of 810046 wires extracted
+[INFO RCX-0442] 59% of 810046 wires extracted
+[INFO RCX-0442] 74% of 810046 wires extracted
+[INFO RCX-0442] 100% of 810046 wires extracted
+[INFO RCX-0045] Extract 69020 nets, 398455 rsegs, 398455 caps, 921509 ccs
+[INFO RCX-0443] 69020 nets finished
+ECO_SETUP_IN_MEMORY_STARTED
+[INFO RSZ-0100] Repair move sequence: SizeUpMove 
+[INFO RSZ-0094] Found 298 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 298 out of 298 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.758 |     -104.5 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _066765_/A in net net11808.
+[WARNING EST-0026] Missing route to pin _065861_/A in net net11808.
+       1* |       0 |       2 |        0 |      0 |     0 |    +0.0% |   -0.668 |     -104.2 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+       2* |       0 |       4 |        0 |      0 |     0 |    +0.0% |   -0.628 |     -104.0 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _060401_/B1_N in net _010590_.
+       3* |       0 |       6 |        0 |      0 |     0 |    +0.0% |   -0.626 |     -103.9 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+       4* |       0 |       8 |        0 |      0 |     0 |    +0.0% |   -0.584 |      -87.9 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _059019_/C in net net11254.
+[WARNING EST-0026] Missing route to pin _058183_/Y in net _008373_.
+       5* |       0 |      10 |        0 |      0 |     0 |    +0.0% |   -0.563 |      -84.0 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _060246_/Y in net _010436_.
+[WARNING EST-0026] Missing route to pin _060241_/X in net _010431_.
+[WARNING EST-0026] Missing route to pin _061452_/A1 in net net10159.
+       6* |       0 |      12 |        0 |      0 |     0 |    +0.0% |   -0.563 |      -82.6 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin place11752/X in net net11752.
+[WARNING EST-0026] Missing route to pin _061102_/B in net net10183.
+       7* |       0 |      14 |        0 |      0 |     0 |    +0.0% |   -0.562 |      -82.0 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+       8* |       0 |      16 |        0 |      0 |     0 |    +0.0% |   -0.562 |      -82.0 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _061456_/Y in net _011646_.
+       9* |       0 |      18 |        0 |      0 |     0 |    +0.0% |   -0.560 |      -81.6 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      10* |       0 |      18 |        0 |      0 |     0 |    +0.0% |   -0.560 |      -81.6 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _061519_/B2 in net net9621.
+      10* |       0 |      20 |        0 |      0 |     0 |    +0.0% |   -0.553 |      -79.6 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin place10856/X in net net10856.
+      11* |       0 |      22 |        0 |      0 |     0 |    +0.0% |   -0.534 |      -78.9 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _060568_/Y in net _010758_.
+      12* |       0 |      24 |        0 |      0 |     0 |    +0.0% |   -0.533 |      -78.7 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      13* |       0 |      26 |        0 |      0 |     0 |    +0.0% |   -0.531 |      -77.1 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      14* |       0 |      28 |        0 |      0 |     0 |    +0.0% |   -0.531 |      -76.7 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      15* |       0 |      30 |        0 |      0 |     0 |    +0.0% |   -0.531 |      -74.0 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _060612_/B in net net11128.
+      16* |       0 |      32 |        0 |      0 |     0 |    +0.0% |   -0.500 |      -70.2 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      17* |       0 |      34 |        0 |      0 |     0 |    +0.0% |   -0.493 |      -65.1 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _059217_/X in net _009407_.
+      18* |       0 |      36 |        0 |      0 |     0 |    +0.0% |   -0.493 |      -64.3 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _061519_/Y in net _011709_.
+      19* |       0 |      38 |        0 |      0 |     0 |    +0.0% |   -0.487 |      -62.8 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      20* |       0 |      38 |        0 |      0 |     0 |    +0.0% |   -0.487 |      -62.8 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin place9471/X in net net9471.
+[WARNING EST-0026] Missing route to pin _061452_/A1 in net net10159.
+      20* |       0 |      40 |        0 |      0 |     0 |    +0.0% |   -0.475 |      -60.0 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      21* |       0 |      41 |        0 |      0 |     0 |    +0.0% |   -0.475 |      -59.9 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      22* |       0 |      42 |        0 |      0 |     0 |    +0.0% |   -0.475 |      -59.8 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      23* |       0 |      43 |        0 |      0 |     0 |    +0.0% |   -0.473 |      -59.2 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[WARNING EST-0026] Missing route to pin _061637_/Y in net _011827_.
+      24* |       0 |      44 |        0 |      0 |     0 |    +0.0% |   -0.451 |      -57.7 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+      24* |       0 |      44 |        0 |      0 |     0 |    +0.0% |   -0.451 |      -57.7 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+    final |       0 |      44 |        0 |      0 |     0 |    +0.0% |   -0.451 |      -57.7 |    289 | fabric.state_q\[2\]$_DFF_PN0_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 44 instances: 44 up, 0 up match, 0 down, 0 VT
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 7.73s
+ECO_PRE_ROUTE_SETUP
+worst slack max -0.450766
+tns max -57.723171
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 620746.60 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629379.69 um^2
+[INFO DPL-0009] Utilization: 69.7%
+[INFO DPL-0005] Diamond search max displacement: +/- 54 sites horizontally, +/- 11 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                      44
+Diamond Move Success:             44 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.91s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                  24
+total displacement         58.9 u
+average displacement        0.0 u
+max displacement            6.4 u
+original HPWL         3665474.6 u
+legalized HPWL        3665553.0 u
+delta HPWL                    0 %
+
+ROW_SCAN scanned=89839 mismatches=0 apply=1
+ROW_SCAN scanned=89839 mismatches=0 apply=0
+ECO_DIRTY_NETS 214
+ECO_EDITED_ODB_SAVED

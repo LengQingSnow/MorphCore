@@ -1,0 +1,111 @@
+violation type: Short
+	srcs: net:net11048 net:net14100
+	bbox = (1186.0400, 739.2600) - (1186.1800, 739.4000) on Layer met1
+violation type: Short
+	srcs: net:net11048 net:net14100
+	bbox = (1186.0400, 739.2600) - (1186.6400, 739.4000) on Layer met1
+violation type: Short
+	srcs: net:net11048 net:net14100
+	bbox = (1186.5000, 739.2600) - (1186.6400, 739.4000) on Layer met1
+violation type: Short
+	srcs: net:_032534_ net:net11454
+	bbox = (1191.4700, 738.6100) - (1191.7900, 738.6700) on Layer met1
+violation type: Short
+	srcs: net:_032534_ net:net11454
+	bbox = (1191.4700, 738.6100) - (1191.7900, 738.7200) on Layer met1
+violation type: Short
+	srcs: net:_032534_ net:net11454
+	bbox = (1191.4700, 738.6100) - (1191.7900, 738.7500) on Layer met1
+violation type: Short
+	srcs: net:net11048 net:_033052_
+	bbox = (1191.4850, 739.2600) - (1191.7750, 739.4000) on Layer met1
+violation type: Short
+	srcs: net:_033049_ net:_033094_
+	bbox = (1191.4850, 743.3400) - (1191.8100, 743.4800) on Layer met1
+violation type: Short
+	srcs: net:_033049_ net:_033094_
+	bbox = (1191.4900, 743.3400) - (1191.8100, 743.4800) on Layer met1
+violation type: Short
+	srcs: net:net11048 net:_033052_
+	bbox = (1191.5600, 739.2600) - (1191.7000, 739.4000) on Layer met1
+violation type: Short
+	srcs: net:net11529 net:_032534_
+	bbox = (1192.8650, 738.5350) - (1193.0800, 738.6700) on Layer met1
+violation type: Short
+	srcs: net:net11529 net:_032534_
+	bbox = (1192.8650, 738.5800) - (1193.0800, 738.6700) on Layer met1
+violation type: Short
+	srcs: net:net11529 net:_032534_
+	bbox = (1192.8650, 738.6100) - (1193.0800, 738.6700) on Layer met1
+violation type: Short
+	srcs: net:net11529 net:_032534_
+	bbox = (1192.9400, 738.5350) - (1193.0800, 738.6700) on Layer met1
+violation type: Short
+	srcs: net:net11529 net:_032534_
+	bbox = (1192.9400, 738.5800) - (1193.0800, 738.6700) on Layer met1
+violation type: Short
+	srcs: net:net11529 net:_032534_
+	bbox = (1192.9400, 738.6100) - (1193.0800, 738.6700) on Layer met1
+violation type: Short
+	srcs: net:net11952 net:net12533
+	bbox = (1192.0200, 744.3600) - (1192.1600, 744.5000) on Layer met2
+violation type: Short
+	srcs: net:net11952 net:_032864_
+	bbox = (1192.9400, 744.8700) - (1193.0800, 745.0100) on Layer met2
+violation type: Short
+	srcs: net:net11952 net:_032864_
+	bbox = (1192.9400, 744.8700) - (1193.0800, 745.2700) on Layer met2
+violation type: Short
+	srcs: net:net11952 net:_032864_
+	bbox = (1192.9400, 745.1300) - (1193.0800, 745.2700) on Layer met2
+violation type: Short
+	srcs: net:net11952 net:_032864_
+	bbox = (1193.0350, 744.7000) - (1193.0800, 744.8400) on Layer met2
+violation type: Short
+	srcs: net:net11952 net:_032864_
+	bbox = (1193.0350, 744.7000) - (1193.0800, 745.0100) on Layer met2
+violation type: Short
+	srcs: net:net11952 net:_032864_
+	bbox = (1193.0350, 744.7000) - (1193.0800, 745.2700) on Layer met2
+violation type: Metal Spacing
+	srcs: net:_032174_ net:_033048_
+	bbox = (1191.0100, 744.2700) - (1191.3300, 744.3600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_032534_ net:_033049_
+	bbox = (1192.5300, 738.4400) - (1192.6700, 738.5300) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_032534_ net:_033049_
+	bbox = (1192.5300, 738.4400) - (1192.7100, 738.5300) on Layer met1
+violation type: Metal Spacing
+	srcs: net:net11492
+	bbox = (1194.2450, 730.2650) - (1194.5350, 730.3600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:net12493 net:net11181
+	bbox = (1184.0900, 737.9000) - (1184.1650, 738.0400) on Layer met2
+violation type: Metal Spacing
+	srcs: net:net12493 net:net11181
+	bbox = (1184.0900, 737.9000) - (1184.1650, 738.3700) on Layer met2
+violation type: Metal Spacing
+	srcs: net:net12493 net:net11181
+	bbox = (1184.0900, 737.9000) - (1184.2000, 738.0400) on Layer met2
+violation type: Metal Spacing
+	srcs: net:net12493 net:net11181
+	bbox = (1184.0900, 737.9000) - (1184.2000, 739.0600) on Layer met2
+violation type: Metal Spacing
+	srcs: net:net12493 net:net11181
+	bbox = (1184.0900, 738.2300) - (1184.1650, 738.3700) on Layer met2
+violation type: Metal Spacing
+	srcs: net:net12493 net:net11181
+	bbox = (1184.0900, 738.2300) - (1184.2000, 739.0600) on Layer met2
+violation type: Metal Spacing
+	srcs: net:net12493 net:net11181
+	bbox = (1184.0900, 738.9200) - (1184.2000, 739.0600) on Layer met2
+violation type: Metal Spacing
+	srcs: net:_033048_ net:VSS
+	bbox = (1191.4800, 745.0950) - (1191.6000, 745.4650) on Layer met2
+violation type: Metal Spacing
+	srcs: net:net11952 net:_033049_
+	bbox = (1191.5200, 743.5700) - (1191.7000, 743.6900) on Layer met2
+violation type: Metal Spacing
+	srcs: net:net11952 net:_033049_
+	bbox = (1191.5600, 743.5700) - (1191.7000, 743.6900) on Layer met2

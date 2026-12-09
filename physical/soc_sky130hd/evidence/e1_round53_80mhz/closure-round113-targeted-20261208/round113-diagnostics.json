@@ -1,0 +1,533 @@
+{
+  "violations": {
+    "max slew": 31,
+    "max capacitance": 5
+  },
+  "on_sram_pins": {
+    "max slew": 12
+  },
+  "unique_electrical_nets": 16,
+  "grt_electrical_violations": 70,
+  "post_route_electrical_pins_also_in_grt": 2,
+  "unmapped_electrical_pins": [],
+  "grt_antenna_nets": 370,
+  "drt_antenna_nets": 166,
+  "drt_antenna_not_flagged_in_final_grt": 137,
+  "nets_with_both_antenna_and_electrical": [
+    "net12670",
+    "net221",
+    "net224",
+    "net230",
+    "net232"
+  ],
+  "electrical_nets": [
+    {
+      "net": "net232",
+      "terminals": 4,
+      "antenna": true,
+      "violations": [
+        {
+          "pin": "ANTENNA_533/DIODE",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.568784,
+          "slack": -0.068784,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "place5694/A",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.570851,
+          "slack": -0.070851,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "memory.g_bank[7].u_mem/addr[5]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 2.091734,
+          "slack": -1.740734,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "load_slew227/X",
+          "rule": "max slew",
+          "limit": 1.506455,
+          "measured": 1.568691,
+          "slack": -0.062236,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "load_slew227/X",
+          "rule": "max capacitance",
+          "limit": 0.130015,
+          "measured": 0.137055,
+          "slack": -0.00704,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "ANTENNA_533/DIODE",
+        "place5694/A",
+        "memory.g_bank[7].u_mem/addr[5]",
+        "load_slew227/X"
+      ]
+    },
+    {
+      "net": "net230",
+      "terminals": 4,
+      "antenna": true,
+      "violations": [
+        {
+          "pin": "load_slew163/A",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 2.675775,
+          "slack": -1.175775,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "place13054/A",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 2.676981,
+          "slack": -1.176981,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "place13053/A",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 2.676512,
+          "slack": -1.176512,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "wire225/X",
+          "rule": "max slew",
+          "limit": 1.506455,
+          "measured": 2.671189,
+          "slack": -1.164734,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "wire225/X",
+          "rule": "max capacitance",
+          "limit": 0.130015,
+          "measured": 0.232861,
+          "slack": -0.102846,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "load_slew163/A",
+        "place13054/A",
+        "place13053/A",
+        "wire225/X"
+      ]
+    },
+    {
+      "net": "memory.wdata_q[19]",
+      "terminals": 3,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.wdata_q[19]$_DFFE_PP_/Q",
+          "rule": "max slew",
+          "limit": 1.503154,
+          "measured": 1.707217,
+          "slack": -0.204063,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "memory.wdata_q[19]$_DFFE_PP_/Q",
+          "rule": "max capacitance",
+          "limit": 0.171214,
+          "measured": 0.195584,
+          "slack": -0.02437,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "wire921/A",
+        "wire912/A",
+        "memory.wdata_q[19]$_DFFE_PP_/Q"
+      ]
+    },
+    {
+      "net": "_055246_",
+      "terminals": 5,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "ECO_DIODE_1796695651_140/DIODE",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.686479,
+          "slack": -0.186479,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "ECO_DIODE_1796695651_139/DIODE",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.686484,
+          "slack": -0.186484,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "_111878_/A2",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.686481,
+          "slack": -0.186481,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "_111649_/A2",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.686484,
+          "slack": -0.186484,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "_111645_/Y",
+          "rule": "max slew",
+          "limit": 1.504704,
+          "measured": 1.686006,
+          "slack": -0.181302,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "_111645_/Y",
+          "rule": "max capacitance",
+          "limit": 0.074168,
+          "measured": 0.084672,
+          "slack": -0.010504,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "ECO_DIODE_1796695651_140/DIODE",
+        "ECO_DIODE_1796695651_139/DIODE",
+        "_111878_/A2",
+        "_111649_/A2",
+        "_111645_/Y"
+      ]
+    },
+    {
+      "net": "_000752_",
+      "terminals": 6,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "ECO_DIODE_1796695651_16/DIODE",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.549003,
+          "slack": -0.049003,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "ECO_DIODE_1796695651_15/DIODE",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.54899,
+          "slack": -0.04899,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "ECO_DIODE_1796695651_14/DIODE",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.548982,
+          "slack": -0.048982,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "ECO_DIODE_1796695651_13/DIODE",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.548983,
+          "slack": -0.048983,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.u_pe.b_q[7]$_DFFE_PN_/D",
+          "rule": "max slew",
+          "limit": 1.5,
+          "measured": 1.549016,
+          "slack": -0.049016,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "_072254_/Y",
+          "rule": "max slew",
+          "limit": 1.499799,
+          "measured": 1.543646,
+          "slack": -0.043847,
+          "pin_seen_in_grt": false
+        },
+        {
+          "pin": "_072254_/Y",
+          "rule": "max capacitance",
+          "limit": 0.13917,
+          "measured": 0.145286,
+          "slack": -0.006116,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "ECO_DIODE_1796695651_16/DIODE",
+        "ECO_DIODE_1796695651_15/DIODE",
+        "ECO_DIODE_1796695651_14/DIODE",
+        "ECO_DIODE_1796695651_13/DIODE",
+        "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.u_pe.b_q[7]$_DFFE_PN_/D",
+        "_072254_/Y"
+      ]
+    },
+    {
+      "net": "net231",
+      "terminals": 2,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.g_bank[10].u_mem/addr[2]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.395814,
+          "slack": -0.044814,
+          "pin_seen_in_grt": true
+        }
+      ],
+      "endpoint_names": [
+        "memory.g_bank[10].u_mem/addr[2]",
+        "wire226/X"
+      ]
+    },
+    {
+      "net": "net223",
+      "terminals": 13,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.g_bank[9].u_mem/din[6]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.389527,
+          "slack": -0.038527,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "ANTENNA_840/DIODE",
+        "ANTENNA_839/DIODE",
+        "ANTENNA_838/DIODE",
+        "ANTENNA_837/DIODE",
+        "ANTENNA_836/DIODE",
+        "ANTENNA_835/DIODE",
+        "ANTENNA_834/DIODE",
+        "ANTENNA_833/DIODE",
+        "ANTENNA_832/DIODE",
+        "ANTENNA_831/DIODE",
+        "ANTENNA_830/DIODE",
+        "memory.g_bank[9].u_mem/din[6]",
+        "wire218/X"
+      ]
+    },
+    {
+      "net": "net225",
+      "terminals": 13,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.g_bank[9].u_mem/din[3]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.381793,
+          "slack": -0.030793,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "ANTENNA_862/DIODE",
+        "ANTENNA_861/DIODE",
+        "ANTENNA_860/DIODE",
+        "ANTENNA_859/DIODE",
+        "ANTENNA_858/DIODE",
+        "ANTENNA_857/DIODE",
+        "ANTENNA_856/DIODE",
+        "ANTENNA_855/DIODE",
+        "ANTENNA_854/DIODE",
+        "ANTENNA_853/DIODE",
+        "ANTENNA_852/DIODE",
+        "memory.g_bank[9].u_mem/din[3]",
+        "wire220/X"
+      ]
+    },
+    {
+      "net": "net12684",
+      "terminals": 5,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.g_bank[6].u_mem/din[0]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.381723,
+          "slack": -0.030723,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "ECO_DIODE_1796695651_408/DIODE",
+        "ECO_DIODE_1796695651_407/DIODE",
+        "place12683/A",
+        "memory.g_bank[6].u_mem/din[0]",
+        "place12684/X"
+      ]
+    },
+    {
+      "net": "net221",
+      "terminals": 2,
+      "antenna": true,
+      "violations": [
+        {
+          "pin": "memory.g_bank[10].u_mem/din[17]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.378309,
+          "slack": -0.027309,
+          "pin_seen_in_grt": true
+        }
+      ],
+      "endpoint_names": [
+        "memory.g_bank[10].u_mem/din[17]",
+        "wire216/X"
+      ]
+    },
+    {
+      "net": "net12656",
+      "terminals": 5,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.g_bank[6].u_mem/din[14]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.367772,
+          "slack": -0.016772,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "ECO_DIODE_1796695651_400/DIODE",
+        "ECO_DIODE_1796695651_399/DIODE",
+        "place12655/A",
+        "memory.g_bank[6].u_mem/din[14]",
+        "place12656/X"
+      ]
+    },
+    {
+      "net": "net12603",
+      "terminals": 2,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.g_bank[4].u_mem/din[31]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.364395,
+          "slack": -0.013395,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "memory.g_bank[4].u_mem/din[31]",
+        "place12603/X"
+      ]
+    },
+    {
+      "net": "net224",
+      "terminals": 2,
+      "antenna": true,
+      "violations": [
+        {
+          "pin": "memory.g_bank[9].u_mem/din[4]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.362234,
+          "slack": -0.011234,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "memory.g_bank[9].u_mem/din[4]",
+        "wire219/X"
+      ]
+    },
+    {
+      "net": "memory.outputs[2][4]",
+      "terminals": 2,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.g_bank[2].u_mem/dout[4]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.361373,
+          "slack": -0.010373,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "place12880/A",
+        "memory.g_bank[2].u_mem/dout[4]"
+      ]
+    },
+    {
+      "net": "net12670",
+      "terminals": 6,
+      "antenna": true,
+      "violations": [
+        {
+          "pin": "memory.g_bank[0].u_mem/din[11]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.358969,
+          "slack": -0.007969,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "ECO_DIODE_1796695651_404/DIODE",
+        "ECO_DIODE_1796695651_403/DIODE",
+        "ECO_DIODE_1796695651_402/DIODE",
+        "ECO_DIODE_1796695651_401/DIODE",
+        "memory.g_bank[0].u_mem/din[11]",
+        "place12670/X"
+      ]
+    },
+    {
+      "net": "memory.outputs[5][16]",
+      "terminals": 2,
+      "antenna": false,
+      "violations": [
+        {
+          "pin": "memory.g_bank[5].u_mem/dout[16]",
+          "rule": "max slew",
+          "limit": 0.351,
+          "measured": 0.353007,
+          "slack": -0.002007,
+          "pin_seen_in_grt": false
+        }
+      ],
+      "endpoint_names": [
+        "place12828/A",
+        "memory.g_bank[5].u_mem/dout[16]"
+      ]
+    }
+  ]
+}

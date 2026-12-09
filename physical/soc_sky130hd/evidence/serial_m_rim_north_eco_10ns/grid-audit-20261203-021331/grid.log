@@ -1,0 +1,38 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+CLOCKS core_clock
+MACRO_TERMINAL memory.g_bank\[0\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[0\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[10\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[10\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[11\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[11\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[1\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[1\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[2\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[2\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[3\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[3\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[4\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[4\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[5\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[5\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[6\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[6\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[7\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[7\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[8\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[8\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[9\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[9\].u_mem/vss VSS
+MACRO_TERMINAL npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/vdd VDD
+MACRO_TERMINAL npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/vss VSS
+ROW_SCAN scanned=90024 mismatches=0 apply=0
+[INFO PSM-0040] All shapes on net VDD are connected.
+GRT_GRID_PASSED VDD
+[INFO PSM-0040] All shapes on net VSS are connected.
+GRT_GRID_PASSED VSS
+GRT_GRID_AUDIT_COMPLETED 13

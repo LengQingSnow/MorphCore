@@ -1,0 +1,16 @@
+=== COMPILE ===
+$ iverilog -g2012 -gsupported-assertions -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/soc_peripherals -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_1k_finish -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_1k_finish/macro -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_array_int8 -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/npu -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/pe_array -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/processing_element -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/soc -s tb_npu_device -o /tmp/tmp2sy_fa33/tb_npu_device.out -f /tmp/tmp2sy_fa33/iverilog_n0sz2rao.f
+--- stdout ---
+
+--- stderr ---
+
+
+=== RUN ===
+$ vvp /tmp/tmp2sy_fa33/tb_npu_device.out
+--- stdout ---
+PASS output alias bounds and byte masks; precision subtarget INT16 -300 * 5 = -1500
+NPU_DEVICE_RESULT 0014f60a 00f1fb05 macs=30 wait=43 busy=548
+MORPHCORE_NPU_DEVICE_PASS correct writeback, 3 retire IRQs, 2 x 30 MAC, 1 error and recovery
+
+--- stderr ---
+

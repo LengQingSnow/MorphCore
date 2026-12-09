@@ -1,0 +1,20 @@
+read_rtlil /physical/1_synth.rtlil
+read_liberty -lib /libdata/sky130_fd_sc_hd__tt_025C_1v80.lib /libdata/sram22_256x32m4w8_tt_025C_1v80.lib
+hierarchy -top morphcore_soc
+proc
+check
+flatten
+opt_expr
+opt_clean
+check
+opt -nodffe -nosdff
+write_json /work/fsm-rtl-before.json
+fsm_detect
+fsm_extract
+fsm_opt
+opt_clean
+fsm_opt
+write_json /work/fsm-rtl-abstract.json
+fsm_recode
+fsm_map
+write_json /work/fsm-rtl-after.json

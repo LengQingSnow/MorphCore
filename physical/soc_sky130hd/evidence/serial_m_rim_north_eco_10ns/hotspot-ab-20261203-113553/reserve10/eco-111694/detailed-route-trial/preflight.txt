@@ -1,0 +1,46 @@
+paused paused=true 33746 sha256:0cfbfb77d13dc430b7212390488871dbddd15a333d1d019ee88459b8dd09c3c9
+PID                 TIME                COMMAND
+33746               00:00:00            bash
+33759               00:00:00            make
+33868               00:00:00            make
+33975               00:00:00            bash
+33976               00:00:00            bash
+33989               00:00:00            time
+33990               00:00:00            tee
+33991               17:24:12            openroad
+MemAvailable:    1769588 kB
+SwapFree:        1882212 kB
+populated 1
+frozen 1
+memory.current
+5195296768
+memory.peak
+6979321856
+memory.swap.current
+2108542976
+memory.events
+low 0
+high 0
+max 1681
+oom 0
+oom_kill 0
+oom_group_kill 0
+cpu.max
+300000 100000
+MemTotal:        8134336 kB
+SwapTotal:       6291448 kB
+8
+morphcore-soc-serial_m_rim_north_eco_10ns-finish-from-grt-20261203-021251 Up 11 hours (Paused)
+xenodochial_leavitt Up 22 hours (Paused)
+funny_shamir Up 24 hours (Paused)
+6979321856 12884901888 0 /run/desktop/mnt/host/wsl/docker-desktop-bind-mounts/OpenROAD-Ubuntu-22.04/45834d943df9d7de552d5a6d80732f242ab57216560c107ace7bb6d38862f4ce
+
+Setting up swapspace version 1, size = 4 GiB (4294963200 bytes)
+no label, UUID=52d14c8a-acf4-441b-ae5f-fcc27e6b5d43
+NAME                                                                        TYPE            SIZE       USED PRIO
+/dev/sdc                                                                    partition 2147483648 2147205120   -2
+/home/openroad/.local/share/morphcore/soc-drt-20261203.swap                 file      2147479552 2146160640   -3
+/home/openroad/.local/share/morphcore/soc-drt-20261203-pass15.swap          file      2147479552  221556736   -4
+/home/openroad/.local/share/morphcore/soc-drt-20261203-reserve10-trial.swap file      4294963200          0   -5
+MemAvailable:    1774944 kB
+SwapFree:        6076644 kB

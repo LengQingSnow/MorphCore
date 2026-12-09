@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="375" viewBox="0 0 560 375" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="375" fill="#FAF9F5" rx="6"/>
+<text x="16" y="25" font-size="14" fill="#3D3929" text-anchor="start" font-weight="bold">详布后天线效应收敛</text>
+<text x="543" y="25" font-size="10" fill="#73726C" text-anchor="end">MorphCore · 80 MHz</text>
+<path d="M55 237.0 H535" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="43" y="241.0" font-size="11" fill="#73726C" text-anchor="end">0</text>
+<path d="M55 191.0 H535" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="43" y="195.0" font-size="11" fill="#73726C" text-anchor="end">20</text>
+<path d="M55 145.0 H535" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="43" y="149.0" font-size="11" fill="#73726C" text-anchor="end">40</text>
+<path d="M55 99.0 H535" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="43" y="103.0" font-size="11" fill="#73726C" text-anchor="end">60</text>
+<path d="M55 53.0 H535" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="43" y="57.0" font-size="11" fill="#73726C" text-anchor="end">80</text>
+<path d="M55 45 V237 H535" stroke="#73726C" stroke-width="1.3" fill="none"/>
+<path d="M55 64.5 L123 179.5 L191 207.1 L259 195.6 L327 202.5 L395 223.2" stroke="#D97757" stroke-width="2.7" fill="none" stroke-linejoin="round"/>
+<path d="M395 223.2 L531 237" stroke="#D97757" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<circle cx="55" cy="64.5" r="4.5" fill="#D97757" stroke="#FAF9F5" stroke-width="1"/>
+<text x="55" y="52.5" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">75</text>
+<circle cx="123" cy="179.5" r="4.5" fill="#D97757" stroke="#FAF9F5" stroke-width="1"/>
+<text x="123" y="167.5" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">25</text>
+<circle cx="191" cy="207.1" r="4.5" fill="#D97757" stroke="#FAF9F5" stroke-width="1"/>
+<text x="191" y="195.1" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">13</text>
+<circle cx="259" cy="195.6" r="4.5" fill="#D97757" stroke="#FAF9F5" stroke-width="1"/>
+<text x="259" y="183.6" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">18</text>
+<circle cx="327" cy="202.5" r="4.5" fill="#D97757" stroke="#FAF9F5" stroke-width="1"/>
+<text x="327" y="190.5" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">15</text>
+<circle cx="395" cy="223.2" r="4.5" fill="#D97757" stroke="#FAF9F5" stroke-width="1"/>
+<text x="395" y="211.2" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">6</text>
+<path d="M55 237 H531" stroke="#64977D" stroke-width="2" fill="none"/>
+<circle cx="55" cy="237" r="3.5" fill="#64977D"/>
+<text x="55" y="258" font-size="10" fill="#73726C" text-anchor="middle">基准</text>
+<circle cx="123" cy="237" r="3.5" fill="#64977D"/>
+<text x="123" y="258" font-size="10" fill="#73726C" text-anchor="middle">第1次</text>
+<circle cx="191" cy="237" r="3.5" fill="#64977D"/>
+<text x="191" y="258" font-size="10" fill="#73726C" text-anchor="middle">第2次</text>
+<circle cx="259" cy="237" r="3.5" fill="#64977D"/>
+<text x="259" y="258" font-size="10" fill="#73726C" text-anchor="middle">第3次</text>
+<circle cx="327" cy="237" r="3.5" fill="#64977D"/>
+<text x="327" y="258" font-size="10" fill="#73726C" text-anchor="middle">第4次</text>
+<circle cx="395" cy="237" r="3.5" fill="#64977D"/>
+<text x="395" y="258" font-size="10" fill="#73726C" text-anchor="middle">第5次</text>
+<circle cx="531" cy="237" r="3.5" fill="#64977D"/>
+<text x="531" y="258" font-size="10" fill="#73726C" text-anchor="middle">最终</text>
+<circle cx="531" cy="237" r="5" fill="#D97757" stroke="#FAF9F5" stroke-width="1"/>
+<text x="531" y="224" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">0</text>
+<rect x="416" y="58" width="119" height="100" fill="#E5E8E0" stroke="#A0AA98" rx="4"/>
+<text x="475.5" y="79" font-size="10" fill="#3D3929" text-anchor="middle" font-weight="bold">最终收敛</text>
+<text x="475.5" y="113" font-size="32" fill="#3D3929" text-anchor="middle" font-weight="bold">0</text>
+<text x="475.5" y="132" font-size="10" fill="#73726C" text-anchor="middle">天线 / DRC</text>
+<text x="475.5" y="145" font-size="10" fill="#73726C" text-anchor="middle">转换时间 / 电容</text>
+<path d="M17 279 H543" stroke="#C8C4B8" stroke-width="1" fill="none"/>
+<rect x="17" y="294" width="250" height="62" fill="#F2E2D8" stroke="#D97757" rx="5"/>
+<text x="29" y="313" font-size="12" fill="#A45339" text-anchor="start" font-weight="bold">5 次原生天线修复后</text>
+<text x="58" y="336" font-size="17" fill="#3D3929" text-anchor="middle" font-weight="bold">6</text>
+<text x="58" y="349" font-size="9" fill="#73726C" text-anchor="middle">天线</text>
+<text x="140" y="336" font-size="17" fill="#3D3929" text-anchor="middle" font-weight="bold">12</text>
+<text x="140" y="349" font-size="9" fill="#73726C" text-anchor="middle">转换时间</text>
+<text x="222" y="336" font-size="17" fill="#3D3929" text-anchor="middle" font-weight="bold">1</text>
+<text x="222" y="349" font-size="9" fill="#73726C" text-anchor="middle">最大电容</text>
+<rect x="285" y="294" width="258" height="62" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="414" y="315" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">两次定点 ECO</text>
+<text x="414" y="339" font-size="18" fill="#64977D" text-anchor="middle" font-weight="bold">0 / 0 / 0</text>
+<path d="M267 326 H285 m-5 -4 l5 4 -5 4" stroke="#73726C" stroke-width="1" fill="none"/>
+<path d="M19 369 h25" stroke="#D97757" stroke-width="2" fill="none"/>
+<text x="50" y="372" font-size="10" fill="#73726C" text-anchor="start">天线</text>
+<path d="M128 369 h25" stroke="#64977D" stroke-width="2" fill="none"/>
+<text x="159" y="372" font-size="10" fill="#73726C" text-anchor="start">路由器 DRC</text>
+<text x="543" y="372" font-size="10" fill="#73726C" text-anchor="end">虚线表示未提供中间值的修复阶段</text>
+</svg>

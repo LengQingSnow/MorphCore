@@ -1,0 +1,16 @@
+read_verilog -lib /macro.v
+read_verilog -sv /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v
+read_verilog -sv /inputs/reference.v
+hierarchy -check -top morphcore_soc
+expose -evert morphcore_soc/t:sky130_fd_sc_hd__dfrtp_1 morphcore_soc/t:sky130_fd_sc_hd__dfstp_2 morphcore_soc/t:sky130_fd_sc_hd__dfxtp_1 morphcore_soc/t:sky130_fd_sc_hd__dlxtn_1 morphcore_soc/t:sky130_fd_sc_hd__edfxtp_1 morphcore_soc/t:sram22_256x32m4w8
+hierarchy -top morphcore_soc
+proc
+flatten -noscopeinfo
+opt -full
+techmap
+opt -fast
+aigmap
+opt_clean
+check -assert
+write_json /tmp/gold.json
+write_blif /tmp/gold.blif

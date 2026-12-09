@@ -1,0 +1,2060 @@
+{
+  "rows": [
+    {
+      "bank": "memory.g_bank\\[11\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 1153280,
+      "old_markers": {
+        "m4.2": 2,
+        "via4.2": 2
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 3,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          287040,
+          1153280,
+          1154810
+        ]
+      ],
+      "contacts": 61
+    },
+    {
+      "bank": "memory.g_bank\\[1\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 228480,
+      "old_markers": {
+        "m4.2": 3,
+        "via4.2": 3
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 4,
+        "via4_moves": 2
+      },
+      "via4_moves": [
+        [
+          657400,
+          228480,
+          230010
+        ],
+        [
+          660120,
+          228480,
+          230010
+        ]
+      ],
+      "contacts": 78
+    },
+    {
+      "bank": "memory.g_bank\\[1\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 255680,
+      "old_markers": {
+        "m4.2": 5,
+        "via4.2": 5
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          386760,
+          255680,
+          257210
+        ],
+        [
+          389480,
+          255680,
+          257210
+        ],
+        [
+          529560,
+          255680,
+          257210
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[1\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 282880,
+      "old_markers": {
+        "m4.2": 1,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 2,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          664200,
+          282880,
+          284410
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[1\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 310080,
+      "old_markers": {
+        "m4.2": 5,
+        "via4.2": 5
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          386760,
+          310080,
+          311610
+        ],
+        [
+          389480,
+          310080,
+          311610
+        ],
+        [
+          529560,
+          310080,
+          311610
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[1\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 214880,
+      "old_markers": {
+        "m4.2": 14
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 17
+      },
+      "via4_moves": [],
+      "contacts": 60
+    },
+    {
+      "bank": "memory.g_bank\\[1\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 269280,
+      "old_markers": {
+        "m4.2": 4
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 6
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[1\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 296480,
+      "old_markers": {
+        "m4.2": 4
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 6
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[1\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 350880,
+      "old_markers": {
+        "m4.2": 2
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 3
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[2\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 228480,
+      "old_markers": {
+        "m4.2": 26,
+        "via4.2": 26
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 31,
+        "via4_moves": 14
+      },
+      "via4_moves": [
+        [
+          721760,
+          228480,
+          226950
+        ],
+        [
+          724480,
+          228480,
+          226950
+        ],
+        [
+          727200,
+          228480,
+          226950
+        ],
+        [
+          870000,
+          228480,
+          226950
+        ],
+        [
+          872720,
+          228480,
+          226950
+        ],
+        [
+          884960,
+          228480,
+          226950
+        ],
+        [
+          887680,
+          228480,
+          226950
+        ],
+        [
+          890400,
+          228480,
+          226950
+        ],
+        [
+          950240,
+          228480,
+          226950
+        ],
+        [
+          952960,
+          228480,
+          226950
+        ],
+        [
+          955680,
+          228480,
+          226950
+        ],
+        [
+          959760,
+          228480,
+          226950
+        ],
+        [
+          962480,
+          228480,
+          226950
+        ],
+        [
+          965200,
+          228480,
+          226950
+        ]
+      ],
+      "contacts": 78
+    },
+    {
+      "bank": "memory.g_bank\\[2\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 255680,
+      "old_markers": {
+        "m4.2": 1,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 2,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          999200,
+          255680,
+          257210
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[2\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 282880,
+      "old_markers": {
+        "m4.2": 2
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 4
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[2\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 364480,
+      "old_markers": {
+        "m4.2": 1,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 2,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          999200,
+          364480,
+          366010
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[2\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 187680,
+      "old_markers": {
+        "m4.2": 28
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 32
+      },
+      "via4_moves": [],
+      "contacts": 74
+    },
+    {
+      "bank": "memory.g_bank\\[2\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 269280,
+      "old_markers": {
+        "m4.2": 5
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[2\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 296480,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 9,
+        "via4_moves": 4
+      },
+      "via4_moves": [
+        [
+          722440,
+          296480,
+          298010
+        ],
+        [
+          725160,
+          296480,
+          298010
+        ],
+        [
+          863880,
+          296480,
+          298010
+        ],
+        [
+          998520,
+          296480,
+          298010
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[2\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 378080,
+      "old_markers": {
+        "m4.2": 5
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 201280,
+      "old_markers": {
+        "m4.2": 46
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 55
+      },
+      "via4_moves": [],
+      "contacts": 57
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 228480,
+      "old_markers": {
+        "m4.2": 12,
+        "via4.2": 12
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 16,
+        "via4_moves": 7
+      },
+      "via4_moves": [
+        [
+          1205000,
+          228480,
+          226950
+        ],
+        [
+          1207720,
+          228480,
+          226950
+        ],
+        [
+          1219960,
+          228480,
+          226950
+        ],
+        [
+          1222680,
+          228480,
+          226950
+        ],
+        [
+          1225400,
+          228480,
+          226950
+        ],
+        [
+          1290680,
+          228480,
+          226950
+        ],
+        [
+          1300200,
+          228480,
+          226950
+        ]
+      ],
+      "contacts": 78
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 255680,
+      "old_markers": {
+        "m4.2": 1,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 2,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          1334200,
+          255680,
+          254150
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 282880,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 9,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          1334200,
+          282880,
+          281350
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 310080,
+      "old_markers": {
+        "m4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 9
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 337280,
+      "old_markers": {
+        "m4.2": 5,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          1334200,
+          337280,
+          338810
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 364480,
+      "old_markers": {
+        "m4.2": 2,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 4,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          1334200,
+          364480,
+          366010
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 269280,
+      "old_markers": {
+        "m4.2": 2
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 3
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 296480,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 9,
+        "via4_moves": 4
+      },
+      "via4_moves": [
+        [
+          1057440,
+          296480,
+          298010
+        ],
+        [
+          1060160,
+          296480,
+          298010
+        ],
+        [
+          1198880,
+          296480,
+          298010
+        ],
+        [
+          1333520,
+          296480,
+          298010
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 323680,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 4
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 9,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1057440,
+          323680,
+          325210
+        ],
+        [
+          1060160,
+          323680,
+          325210
+        ],
+        [
+          1198880,
+          323680,
+          325210
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 350880,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 9,
+        "via4_moves": 4
+      },
+      "via4_moves": [
+        [
+          1057440,
+          350880,
+          352410
+        ],
+        [
+          1060160,
+          350880,
+          352410
+        ],
+        [
+          1198880,
+          350880,
+          352410
+        ],
+        [
+          1333520,
+          350880,
+          352410
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 378080,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 9,
+        "via4_moves": 4
+      },
+      "via4_moves": [
+        [
+          1057440,
+          378080,
+          379610
+        ],
+        [
+          1060160,
+          378080,
+          379610
+        ],
+        [
+          1198880,
+          378080,
+          379610
+        ],
+        [
+          1333520,
+          378080,
+          379610
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[3\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 405280,
+      "old_markers": {
+        "m4.2": 3
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 4
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 119680,
+      "old_markers": {
+        "m4.2": 24
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 25
+      },
+      "via4_moves": [],
+      "contacts": 109
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 201280,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1391760,
+          201280,
+          202810
+        ],
+        [
+          1394480,
+          201280,
+          202810
+        ],
+        [
+          1397200,
+          201280,
+          202810
+        ]
+      ],
+      "contacts": 57
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 228480,
+      "old_markers": {
+        "m4.2": 21,
+        "via4.2": 21
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 25,
+        "via4_moves": 11
+      },
+      "via4_moves": [
+        [
+          1391760,
+          228480,
+          230010
+        ],
+        [
+          1394480,
+          228480,
+          230010
+        ],
+        [
+          1397200,
+          228480,
+          230010
+        ],
+        [
+          1540000,
+          228480,
+          230010
+        ],
+        [
+          1542720,
+          228480,
+          230010
+        ],
+        [
+          1554960,
+          228480,
+          230010
+        ],
+        [
+          1557680,
+          228480,
+          230010
+        ],
+        [
+          1560400,
+          228480,
+          230010
+        ],
+        [
+          1620240,
+          228480,
+          230010
+        ],
+        [
+          1622960,
+          228480,
+          230010
+        ],
+        [
+          1625680,
+          228480,
+          230010
+        ]
+      ],
+      "contacts": 78
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 255680,
+      "old_markers": {
+        "m4.2": 3,
+        "via4.2": 3
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 5,
+        "via4_moves": 2
+      },
+      "via4_moves": [
+        [
+          1394480,
+          255680,
+          257210
+        ],
+        [
+          1669200,
+          255680,
+          257210
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 282880,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 9,
+        "via4_moves": 4
+      },
+      "via4_moves": [
+        [
+          1391760,
+          282880,
+          284410
+        ],
+        [
+          1394480,
+          282880,
+          284410
+        ],
+        [
+          1534560,
+          282880,
+          284410
+        ],
+        [
+          1669200,
+          282880,
+          284410
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 310080,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 9,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          1669200,
+          310080,
+          308550
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 337280,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 9,
+        "via4_moves": 4
+      },
+      "via4_moves": [
+        [
+          1391760,
+          337280,
+          335750
+        ],
+        [
+          1394480,
+          337280,
+          335750
+        ],
+        [
+          1534560,
+          337280,
+          335750
+        ],
+        [
+          1669200,
+          337280,
+          335750
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 418880,
+      "old_markers": {
+        "m4.2": 4,
+        "via4.2": 4
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 5,
+        "via4_moves": 2
+      },
+      "via4_moves": [
+        [
+          1391760,
+          418880,
+          417350
+        ],
+        [
+          1394480,
+          418880,
+          417350
+        ]
+      ],
+      "contacts": 21
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 51680,
+      "old_markers": {
+        "m4.2": 1,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 2
+      },
+      "via4_moves": [],
+      "contacts": 205
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 106080,
+      "old_markers": {
+        "m4.2": 7,
+        "via4.2": 7
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 8,
+        "via4_moves": 4
+      },
+      "via4_moves": [
+        [
+          1392440,
+          106080,
+          107610
+        ],
+        [
+          1395160,
+          106080,
+          107610
+        ],
+        [
+          1397880,
+          106080,
+          107610
+        ],
+        [
+          1400600,
+          106080,
+          107610
+        ]
+      ],
+      "contacts": 127
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 187680,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1392440,
+          187680,
+          189210
+        ],
+        [
+          1395160,
+          187680,
+          189210
+        ],
+        [
+          1397880,
+          187680,
+          189210
+        ]
+      ],
+      "contacts": 74
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 269280,
+      "old_markers": {
+        "m4.2": 5,
+        "via4.2": 5
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1392440,
+          269280,
+          270810
+        ],
+        [
+          1395160,
+          269280,
+          270810
+        ],
+        [
+          1668520,
+          269280,
+          270810
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 323680,
+      "old_markers": {
+        "m4.2": 5,
+        "via4.2": 5
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1392440,
+          323680,
+          322150
+        ],
+        [
+          1395160,
+          323680,
+          322150
+        ],
+        [
+          1668520,
+          323680,
+          322150
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 378080,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 2
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 9,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          1668520,
+          378080,
+          376550
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[4\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 405280,
+      "old_markers": {
+        "m4.2": 3
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 4
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 745280,
+      "old_markers": {
+        "m4.2": 7,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 8,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          1394480,
+          745280,
+          741710
+        ]
+      ],
+      "contacts": 209
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 826880,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1391760,
+          826880,
+          828410
+        ],
+        [
+          1394480,
+          826880,
+          828410
+        ],
+        [
+          1397200,
+          826880,
+          828410
+        ]
+      ],
+      "contacts": 85
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 854080,
+      "old_markers": {
+        "m4.2": 69,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 80,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1391760,
+          854080,
+          855610
+        ],
+        [
+          1394480,
+          854080,
+          855610
+        ],
+        [
+          1397200,
+          854080,
+          855610
+        ]
+      ],
+      "contacts": 93
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 881280,
+      "old_markers": {
+        "m4.2": 55,
+        "via4.2": 14
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 61,
+        "via4_moves": 8
+      },
+      "via4_moves": [
+        [
+          1391760,
+          881280,
+          882810
+        ],
+        [
+          1394480,
+          881280,
+          882810
+        ],
+        [
+          1397200,
+          881280,
+          882810
+        ],
+        [
+          1621600,
+          881280,
+          882810
+        ],
+        [
+          1624320,
+          881280,
+          882810
+        ],
+        [
+          1628400,
+          881280,
+          882810
+        ],
+        [
+          1631120,
+          881280,
+          882810
+        ],
+        [
+          1633840,
+          881280,
+          882810
+        ]
+      ],
+      "contacts": 73
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 935680,
+      "old_markers": {
+        "m4.2": 59,
+        "via4.2": 7
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 69,
+        "via4_moves": 4
+      },
+      "via4_moves": [
+        [
+          1391760,
+          935680,
+          937210
+        ],
+        [
+          1394480,
+          935680,
+          937210
+        ],
+        [
+          1397200,
+          935680,
+          937210
+        ],
+        [
+          1548160,
+          935680,
+          937210
+        ]
+      ],
+      "contacts": 78
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 962880,
+      "old_markers": {
+        "m4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 9
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 990080,
+      "old_markers": {
+        "m4.2": 4
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 5
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 758880,
+      "old_markers": {
+        "m4.2": 11
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 14
+      },
+      "via4_moves": [],
+      "contacts": 197
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 786080,
+      "old_markers": {
+        "m4.2": 2,
+        "via4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 2,
+        "via4_moves": 2
+      },
+      "via4_moves": [
+        [
+          1501240,
+          785910,
+          784720
+        ],
+        [
+          1502600,
+          786080,
+          786250
+        ]
+      ],
+      "contacts": 206
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 840480,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1392440,
+          840480,
+          842010
+        ],
+        [
+          1395160,
+          840480,
+          842010
+        ],
+        [
+          1397880,
+          840480,
+          842010
+        ]
+      ],
+      "contacts": 111
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 867680,
+      "old_markers": {
+        "m4.2": 16,
+        "via4.2": 16
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 19,
+        "via4_moves": 9
+      },
+      "via4_moves": [
+        [
+          1392440,
+          867680,
+          866150
+        ],
+        [
+          1395160,
+          867680,
+          866150
+        ],
+        [
+          1397880,
+          867680,
+          866150
+        ],
+        [
+          1605960,
+          867680,
+          866150
+        ],
+        [
+          1659000,
+          867680,
+          866150
+        ],
+        [
+          1661720,
+          867680,
+          866150
+        ],
+        [
+          1664440,
+          867680,
+          866150
+        ],
+        [
+          1667160,
+          867680,
+          866150
+        ],
+        [
+          1669880,
+          867680,
+          866150
+        ]
+      ],
+      "contacts": 107
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 894880,
+      "old_markers": {
+        "m4.2": 48,
+        "via4.2": 21
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 56,
+        "via4_moves": 12
+      },
+      "via4_moves": [
+        [
+          1392440,
+          894880,
+          896410
+        ],
+        [
+          1395160,
+          894880,
+          896410
+        ],
+        [
+          1397880,
+          894880,
+          896410
+        ],
+        [
+          1531160,
+          894880,
+          896410
+        ],
+        [
+          1533880,
+          894880,
+          896410
+        ],
+        [
+          1550200,
+          894880,
+          896410
+        ],
+        [
+          1563800,
+          894880,
+          896410
+        ],
+        [
+          1566520,
+          894880,
+          896410
+        ],
+        [
+          1569240,
+          894880,
+          896410
+        ],
+        [
+          1571960,
+          894880,
+          896410
+        ],
+        [
+          1574680,
+          894880,
+          896410
+        ],
+        [
+          1669880,
+          894880,
+          896410
+        ]
+      ],
+      "contacts": 58
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 922080,
+      "old_markers": {
+        "m4.2": 46,
+        "via4.2": 46
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "met5_extensions": 1,
+        "patch_edits": 55,
+        "via4_moves": 25
+      },
+      "via4_moves": [
+        [
+          1392440,
+          922080,
+          923610
+        ],
+        [
+          1395160,
+          922080,
+          923610
+        ],
+        [
+          1397880,
+          922080,
+          923610
+        ],
+        [
+          1531160,
+          922080,
+          923610
+        ],
+        [
+          1533880,
+          922080,
+          923610
+        ],
+        [
+          1550200,
+          922080,
+          923610
+        ],
+        [
+          1563800,
+          922080,
+          923610
+        ],
+        [
+          1566520,
+          922080,
+          923610
+        ],
+        [
+          1569240,
+          922080,
+          923610
+        ],
+        [
+          1571960,
+          922080,
+          923610
+        ],
+        [
+          1574680,
+          922080,
+          923610
+        ],
+        [
+          1622280,
+          922080,
+          923610
+        ],
+        [
+          1631800,
+          922080,
+          923610
+        ],
+        [
+          1634520,
+          922080,
+          923610
+        ],
+        [
+          1639960,
+          922080,
+          923610
+        ],
+        [
+          1642680,
+          922080,
+          923610
+        ],
+        [
+          1645400,
+          922080,
+          923610
+        ],
+        [
+          1648120,
+          922080,
+          923610
+        ],
+        [
+          1650840,
+          922080,
+          923610
+        ],
+        [
+          1653560,
+          922080,
+          923610
+        ],
+        [
+          1659000,
+          922080,
+          923610
+        ],
+        [
+          1661720,
+          922080,
+          923610
+        ],
+        [
+          1664440,
+          922080,
+          923610
+        ],
+        [
+          1667160,
+          922080,
+          923610
+        ],
+        [
+          1669880,
+          922080,
+          923610
+        ]
+      ],
+      "contacts": 57
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 949280,
+      "old_markers": {
+        "m4.2": 6,
+        "via4.2": 4
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 9,
+        "via4_moves": 3
+      },
+      "via4_moves": [
+        [
+          1392440,
+          949280,
+          947750
+        ],
+        [
+          1395160,
+          949280,
+          947750
+        ],
+        [
+          1533880,
+          949280,
+          947750
+        ]
+      ],
+      "contacts": 24
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 976480,
+      "old_markers": {
+        "m4.2": 2
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 3
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 1003680,
+      "old_markers": {
+        "m4.2": 3,
+        "via4.2": 3
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 5,
+        "via4_moves": 2
+      },
+      "via4_moves": [
+        [
+          1533880,
+          1003680,
+          1002150
+        ],
+        [
+          1668520,
+          1003680,
+          1002150
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 1030880,
+      "old_markers": {
+        "m4.2": 5,
+        "via4.2": 3
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7,
+        "via4_moves": 2
+      },
+      "via4_moves": [
+        [
+          1392440,
+          1030880,
+          1032410
+        ],
+        [
+          1395160,
+          1030880,
+          1032410
+        ]
+      ],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 1058080,
+      "old_markers": {
+        "m4.2": 6
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 9
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[5\\].u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 1085280,
+      "old_markers": {
+        "m4.2": 3
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 4
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "memory.g_bank\\[6\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 1642880,
+      "old_markers": {
+        "m4.2": 12
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 16
+      },
+      "via4_moves": [],
+      "contacts": 78
+    },
+    {
+      "bank": "memory.g_bank\\[8\\].u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 1642880,
+      "old_markers": {
+        "m4.2": 12,
+        "via4.2": 11
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 16,
+        "via4_moves": 8
+      },
+      "via4_moves": [
+        [
+          870000,
+          1642880,
+          1641350
+        ],
+        [
+          872720,
+          1642880,
+          1641350
+        ],
+        [
+          884960,
+          1642880,
+          1641520
+        ],
+        [
+          886320,
+          1642880,
+          1643050
+        ],
+        [
+          887680,
+          1642880,
+          1641520
+        ],
+        [
+          889040,
+          1642880,
+          1643050
+        ],
+        [
+          890400,
+          1642880,
+          1641520
+        ],
+        [
+          955680,
+          1642880,
+          1641520
+        ]
+      ],
+      "contacts": 78
+    },
+    {
+      "bank": "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 718080,
+      "old_markers": {
+        "m4.2": 7
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 10
+      },
+      "via4_moves": [],
+      "contacts": 12
+    },
+    {
+      "bank": "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 799680,
+      "old_markers": {
+        "m4.2": 5
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 7
+      },
+      "via4_moves": [],
+      "contacts": 20
+    },
+    {
+      "bank": "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem",
+      "rail": "VDD",
+      "row_y_dbu": 935680,
+      "old_markers": {
+        "m4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 2
+      },
+      "via4_moves": [],
+      "contacts": 209
+    },
+    {
+      "bank": "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 568480,
+      "old_markers": {
+        "m4.2": 1
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 2
+      },
+      "via4_moves": [],
+      "contacts": 208
+    },
+    {
+      "bank": "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem",
+      "rail": "VSS",
+      "row_y_dbu": 731680,
+      "old_markers": {
+        "m4.2": 2,
+        "via4.2": 2
+      },
+      "counts": {
+        "predicted_pairs": 0,
+        "patch_edits": 3,
+        "via4_moves": 1
+      },
+      "via4_moves": [
+        [
+          328520,
+          731680,
+          733210
+        ]
+      ],
+      "contacts": 20
+    }
+  ],
+  "unattributed": [],
+  "updated_def_records": 1098,
+  "inserted_met4": 9
+}

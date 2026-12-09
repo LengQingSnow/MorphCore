@@ -1,0 +1,37 @@
+[
+  {
+    "branch": "E0",
+    "round": 1,
+    "drc": 20275,
+    "hotspot_drc": 115,
+    "worst_tile": "(300, 900)",
+    "worst_tile_drc": 499,
+    "layers": {
+      "mcon": 217,
+      "via": 36,
+      "via2": 15,
+      "met1": 20007
+    },
+    "report_sha256": "3066159e2417100571d8ef6b8ae5b026fe4dec46c8cd2191f72c67cf02544191",
+    "elapsed_s": 2315
+  },
+  {
+    "branch": "E0",
+    "round": 5,
+    "drc": 15659,
+    "hotspot_drc": 489,
+    "worst_tile": "(1000, 500)",
+    "worst_tile_drc": 2796,
+    "layers": {
+      "mcon": 24,
+      "via": 12,
+      "via2": 9,
+      "met1": 13190,
+      "met2": 1863,
+      "met3": 545,
+      "met4": 16
+    },
+    "report_sha256": "3ec1b0c8e50a57c24f36de99c69423fdb7038ca4e9acae8730816ca120171166",
+    "elapsed_s": 6085
+  }
+]

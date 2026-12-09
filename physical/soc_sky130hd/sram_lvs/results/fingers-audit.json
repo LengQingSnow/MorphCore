@@ -1,0 +1,19 @@
+{
+  "templates": 11,
+  "original_reference_multiplicity": {
+    "XSWOP": 2,
+    "XSWON": 2,
+    "XSWMP": 2,
+    "XSWMN": 2,
+    "XPFBP": 2,
+    "XPFBN": 2,
+    "XTAIL": 4,
+    "XNFBP": 2,
+    "XNFBN": 2,
+    "XINP": 2,
+    "XINN": 2
+  },
+  "physical_reference_sha256": "9083a97e93bd76b71220ffa636a3837d7f4dbd2d338004f1cf4d88ce4e12e825",
+  "senseamp_source_sha256": "0c670ed0ab1b7a26201ab189133bebe8884bf6d23a893fc17707511cb2a02612",
+  "negative_control": "One of two 1.00 um SWOP fingers changed to 0.50 um; connectivity unchanged."
+}

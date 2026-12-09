@@ -1,0 +1,11 @@
+plugin -i /stage/eqy/bin/../share/yosys/plugins/eqy_combine.so
+read_rtlil /logs/rtl-to-synth-20261202-232830/gold.il
+uniquify
+hierarchy
+design -stash gold
+read_rtlil /logs/rtl-to-synth-20261202-232830/gate_recoded.il
+uniquify
+hierarchy
+design -stash gate
+eqy_combine -gold_ids /logs/rtl-to-synth-20261202-232830/gold.ids -gate_ids /logs/rtl-to-synth-20261202-232830/gate_recoded.ids
+write_rtlil /logs/rtl-to-synth-20261202-232830/combined.il

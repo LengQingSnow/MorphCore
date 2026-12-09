@@ -1,0 +1,323 @@
+{
+  "earlier_report": "5_route_drc.rpt-5.rpt",
+  "earlier_sha256": "3ec1b0c8e50a57c24f36de99c69423fdb7038ca4e9acae8730816ca120171166",
+  "later_report": "5_route_drc.rpt-10.rpt",
+  "later_sha256": "8886b1f20d7e75d654f770076fb41aa4d56a31bc0045fc21efc913ade00722e1",
+  "identity": [
+    "rule",
+    "layer",
+    "sorted source objects with type and multiplicity",
+    "complete bbox at 0.0001um"
+  ],
+  "all_visible": {
+    "earlier": 15659,
+    "later": 13441,
+    "exactly_retained": 5969,
+    "visible_only_earlier": 9690,
+    "visible_only_later": 7472,
+    "retention_fraction_of_earlier": 0.38119
+  },
+  "by_rule": {
+    "Cut Short": {
+      "earlier": 10,
+      "later": 9,
+      "exactly_retained": 8,
+      "visible_only_earlier": 2,
+      "visible_only_later": 1,
+      "retention_fraction_of_earlier": 0.8
+    },
+    "Cut Spacing": {
+      "earlier": 35,
+      "later": 23,
+      "exactly_retained": 17,
+      "visible_only_earlier": 18,
+      "visible_only_later": 6,
+      "retention_fraction_of_earlier": 0.48571
+    },
+    "Metal Spacing": {
+      "earlier": 5607,
+      "later": 3408,
+      "exactly_retained": 1514,
+      "visible_only_earlier": 4093,
+      "visible_only_later": 1894,
+      "retention_fraction_of_earlier": 0.27002
+    },
+    "Min Hole": {
+      "earlier": 6,
+      "later": 1,
+      "exactly_retained": 0,
+      "visible_only_earlier": 6,
+      "visible_only_later": 1,
+      "retention_fraction_of_earlier": 0.0
+    },
+    "NS Metal": {
+      "earlier": 1,
+      "later": 0,
+      "exactly_retained": 0,
+      "visible_only_earlier": 1,
+      "visible_only_later": 0,
+      "retention_fraction_of_earlier": 0.0
+    },
+    "Short": {
+      "earlier": 10000,
+      "later": 10000,
+      "exactly_retained": 4430,
+      "visible_only_earlier": 5570,
+      "visible_only_later": 5570,
+      "retention_fraction_of_earlier": 0.443
+    }
+  },
+  "unmatched_projected_overlaps": {
+    "same_rule_layer_box_other_sources": 45,
+    "same_rule_layer_sources_different_box": 587,
+    "same_rule_layer_sources_different_box_in_same_100um_square": 551
+  },
+  "top_shared_hot_regions": [
+    {
+      "x_um": 1000,
+      "y_um": 500,
+      "earlier": 2796,
+      "later": 2647,
+      "exactly_retained": 2258,
+      "earlier_only": 538,
+      "later_only": 389
+    },
+    {
+      "x_um": 1100,
+      "y_um": 500,
+      "earlier": 2188,
+      "later": 2381,
+      "exactly_retained": 1605,
+      "earlier_only": 583,
+      "later_only": 776
+    },
+    {
+      "x_um": 1000,
+      "y_um": 600,
+      "earlier": 1623,
+      "later": 1373,
+      "exactly_retained": 1305,
+      "earlier_only": 318,
+      "later_only": 68
+    },
+    {
+      "x_um": 1100,
+      "y_um": 600,
+      "earlier": 661,
+      "later": 1236,
+      "exactly_retained": 379,
+      "earlier_only": 282,
+      "later_only": 857
+    },
+    {
+      "x_um": 1100,
+      "y_um": 700,
+      "earlier": 1010,
+      "later": 657,
+      "exactly_retained": 4,
+      "earlier_only": 1006,
+      "later_only": 653
+    },
+    {
+      "x_um": 1000,
+      "y_um": 800,
+      "earlier": 1045,
+      "later": 585,
+      "exactly_retained": 23,
+      "earlier_only": 1022,
+      "later_only": 562
+    },
+    {
+      "x_um": 1200,
+      "y_um": 600,
+      "earlier": 400,
+      "later": 1212,
+      "exactly_retained": 154,
+      "earlier_only": 246,
+      "later_only": 1058
+    },
+    {
+      "x_um": 900,
+      "y_um": 800,
+      "earlier": 888,
+      "later": 417,
+      "exactly_retained": 6,
+      "earlier_only": 882,
+      "later_only": 411
+    },
+    {
+      "x_um": 1100,
+      "y_um": 800,
+      "earlier": 914,
+      "later": 373,
+      "exactly_retained": 4,
+      "earlier_only": 910,
+      "later_only": 369
+    },
+    {
+      "x_um": 1200,
+      "y_um": 500,
+      "earlier": 289,
+      "later": 844,
+      "exactly_retained": 125,
+      "earlier_only": 164,
+      "later_only": 719
+    },
+    {
+      "x_um": 900,
+      "y_um": 500,
+      "earlier": 629,
+      "later": 479,
+      "exactly_retained": 42,
+      "earlier_only": 587,
+      "later_only": 437
+    },
+    {
+      "x_um": 1000,
+      "y_um": 900,
+      "earlier": 634,
+      "later": 249,
+      "exactly_retained": 2,
+      "earlier_only": 632,
+      "later_only": 247
+    }
+  ],
+  "most_frequent_exactly_retained_source_groups": [
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:_032106_",
+        "net:_034599_"
+      ],
+      "exact_count": 25
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net14120",
+        "net:net14134"
+      ],
+      "exact_count": 17
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net10736",
+        "net:net14160"
+      ],
+      "exact_count": 17
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:_033866_",
+        "net:net14131"
+      ],
+      "exact_count": 16
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net11498",
+        "net:net14036"
+      ],
+      "exact_count": 16
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:_033499_",
+        "net:net11157"
+      ],
+      "exact_count": 15
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net11490",
+        "net:net14121"
+      ],
+      "exact_count": 15
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net12075",
+        "net:net12453"
+      ],
+      "exact_count": 15
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net11512",
+        "net:net12076"
+      ],
+      "exact_count": 14
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net12488",
+        "net:net14121"
+      ],
+      "exact_count": 13
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net11091",
+        "net:net14155"
+      ],
+      "exact_count": 13
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net12559",
+        "net:net14155"
+      ],
+      "exact_count": 12
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:_037908_",
+        "net:net11517"
+      ],
+      "exact_count": 12
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net11976",
+        "net:net14123"
+      ],
+      "exact_count": 12
+    },
+    {
+      "rule": "Short",
+      "layer": "met1",
+      "objects": [
+        "net:net11481",
+        "net:net12487"
+      ],
+      "exact_count": 12
+    }
+  ],
+  "sample_caveat": "Counts apply to printed records. A capped category cannot establish a global disappearance rate."
+}

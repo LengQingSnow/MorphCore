@@ -1,0 +1,69 @@
+Startpoint: npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.u_pe.result[0]$_SDFFE_PN0P_
+            (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.result[15]$_SDFFE_PN0P_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+        Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------
+                           0.000000    0.000000   clock core_clock (rise edge)
+                           2.207641    2.207641   clock network delay (propagated)
+               0.093312    0.000000    2.207641 ^ npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.u_pe.result[0]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.038077    0.178770    0.431848    2.639489 v npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.u_pe.result[0]$_SDFFE_PN0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+               0.178866    0.003838    2.643327 v _101853_/A (sky130_fd_sc_hd__nand2_1)
+   0.008328    0.099143    0.145938    2.789264 ^ _101853_/Y (sky130_fd_sc_hd__nand2_1)
+               0.099143    0.000233    2.789497 ^ _101855_/A2 (sky130_fd_sc_hd__o21ai_0)
+   0.008788    0.130129    0.135624    2.925121 v _101855_/Y (sky130_fd_sc_hd__o21ai_0)
+               0.130129    0.000120    2.925241 v _101856_/C (sky130_fd_sc_hd__maj3_1)
+   0.011830    0.110059    0.429396    3.354637 v _101856_/X (sky130_fd_sc_hd__maj3_1)
+               0.110059    0.000422    3.355058 v _101857_/C (sky130_fd_sc_hd__maj3_1)
+   0.009283    0.098770    0.410270    3.765329 v _101857_/X (sky130_fd_sc_hd__maj3_1)
+               0.098770    0.000270    3.765599 v _101858_/C (sky130_fd_sc_hd__maj3_1)
+   0.023282    0.159465    0.475285    4.240883 v _101858_/X (sky130_fd_sc_hd__maj3_1)
+               0.159475    0.001485    4.242369 v _101859_/C (sky130_fd_sc_hd__maj3_1)
+   0.010855    0.105746    0.436011    4.678380 v _101859_/X (sky130_fd_sc_hd__maj3_1)
+               0.105746    0.000297    4.678677 v _101860_/C (sky130_fd_sc_hd__maj3_1)
+   0.012735    0.114460    0.425922    5.104599 v _101860_/X (sky130_fd_sc_hd__maj3_1)
+               0.114460    0.000500    5.105099 v _101861_/C (sky130_fd_sc_hd__maj3_1)
+   0.009132    0.098310    0.410876    5.515975 v _101861_/X (sky130_fd_sc_hd__maj3_1)
+               0.098310    0.000153    5.516129 v _101862_/C (sky130_fd_sc_hd__maj3_1)
+   0.009377    0.099366    0.407283    5.923412 v _101862_/X (sky130_fd_sc_hd__maj3_1)
+               0.099366    0.000218    5.923629 v _101863_/C (sky130_fd_sc_hd__maj3_1)
+   0.008831    0.096891    0.404923    6.328553 v _101863_/X (sky130_fd_sc_hd__maj3_1)
+               0.096891    0.000129    6.328682 v _101864_/C (sky130_fd_sc_hd__maj3_1)
+   0.016901    0.134883    0.443722    6.772404 v _101864_/X (sky130_fd_sc_hd__maj3_1)
+               0.134885    0.000735    6.773139 v _101865_/C (sky130_fd_sc_hd__maj3_1)
+   0.010289    0.103283    0.423684    7.196823 v _101865_/X (sky130_fd_sc_hd__maj3_1)
+               0.103283    0.000310    7.197133 v _101866_/C (sky130_fd_sc_hd__maj3_1)
+   0.008219    0.093866    0.401825    7.598958 v _101866_/X (sky130_fd_sc_hd__maj3_1)
+               0.093866    0.000111    7.599069 v _101867_/C (sky130_fd_sc_hd__maj3_1)
+   0.014478    0.122760    0.430990    8.030060 v _101867_/X (sky130_fd_sc_hd__maj3_1)
+               0.122761    0.000558    8.030618 v _101868_/C (sky130_fd_sc_hd__maj3_1)
+   0.011720    0.109687    0.426089    8.456707 v _101868_/X (sky130_fd_sc_hd__maj3_1)
+               0.109687    0.000214    8.456921 v _101879_/B (sky130_fd_sc_hd__xor2_1)
+   0.009319    0.227212    0.237034    8.693954 ^ _101879_/X (sky130_fd_sc_hd__xor2_1)
+               0.227212    0.000257    8.694211 ^ _101880_/B (sky130_fd_sc_hd__xnor2_1)
+   0.005688    0.071316    0.116113    8.810325 v _101880_/Y (sky130_fd_sc_hd__xnor2_1)
+               0.071316    0.000185    8.810509 v _101881_/B (sky130_fd_sc_hd__nor2_2)
+   0.072837    0.770384    0.598934    9.409443 ^ _101881_/Y (sky130_fd_sc_hd__nor2_2)
+               0.770414    0.004073    9.413516 ^ _101882_/B1 (sky130_fd_sc_hd__a21oi_1)
+   0.002967    0.138709    0.083936    9.497453 v _101882_/Y (sky130_fd_sc_hd__a21oi_1)
+               0.138709    0.000058    9.497511 v _101883_/B (sky130_fd_sc_hd__nor2_1)
+   0.002747    0.093674    0.116401    9.613912 ^ _101883_/Y (sky130_fd_sc_hd__nor2_1)
+               0.093674    0.000076    9.613988 ^ npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.result[15]$_SDFFE_PN0P_/D (sky130_fd_sc_hd__dfxtp_1)
+                                       9.613988   data arrival time
+
+                          10.000000   10.000000   clock core_clock (rise edge)
+                           2.251202   12.251203   clock network delay (propagated)
+                           0.000000   12.251203   clock reconvergence pessimism
+                                      12.251203 ^ npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.result[15]$_SDFFE_PN0P_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                          -0.058662   12.192541   library setup time
+                                      12.192541   data required time
+---------------------------------------------------------------------------------------
+                                      12.192541   data required time
+                                      -9.613988   data arrival time
+---------------------------------------------------------------------------------------
+                                       2.578552   slack (MET)
+
+

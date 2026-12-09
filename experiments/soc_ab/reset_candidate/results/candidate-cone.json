@@ -1,0 +1,21 @@
+{
+  "version": "candidate",
+  "payload_logical_bits": 512,
+  "unique_capture_enables": 1,
+  "enable_has_unregistered_reset": false,
+  "gate_types_from_enable_to_leaves": [
+    "$logic_and"
+  ],
+  "register_or_input_sources": {
+    "1285": [
+      "tile_valid",
+      "u_npu.core_out_valid",
+      "u_npu.out_valid",
+      "u_npu.u_core.out_valid",
+      "u_npu.u_core.u_array.out_valid"
+    ],
+    "1448": [
+      "busy_q"
+    ]
+  }
+}

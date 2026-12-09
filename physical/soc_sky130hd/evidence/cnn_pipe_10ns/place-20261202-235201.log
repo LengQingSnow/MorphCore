@@ -1,0 +1,1689 @@
+Running io_placement_random.tcl, stage 2_2_floorplan_io
+place_pins -hor_layers met3 -ver_layers met2 -random
+[WARNING PPL-0113] -random and -random_seed are obsolete. Skipping random pin placement.
+Elapsed time: 0:03.20[h:]min:sec. CPU time: user 0.31 sys 0.10 (12%). Peak memory: 175236KB.
+Running tdms_place.tcl, stage 2_3_floorplan_tdms
+exec cp /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/2_2_floorplan_io.odb /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/2_3_floorplan_tdms.odb
+Elapsed time: 0:01.37[h:]min:sec. CPU time: user 0.04 sys 0.05 (6%). Peak memory: 79548KB.
+Running macro_place.tcl, stage 2_4_floorplan_macro
+SOC_SRAM_PLACED memory.g_bank\[0\].u_mem R90 bbox_dbu=90000,65000,381640,487880
+SOC_SRAM_PLACED memory.g_bank\[1\].u_mem R90 bbox_dbu=490000,65000,781640,487880
+SOC_SRAM_PLACED memory.g_bank\[2\].u_mem R90 bbox_dbu=90000,525000,381640,947880
+SOC_SRAM_PLACED memory.g_bank\[3\].u_mem R90 bbox_dbu=490000,525000,781640,947880
+SOC_SRAM_PLACED memory.g_bank\[4\].u_mem R90 bbox_dbu=900000,65000,1191640,487880
+SOC_SRAM_PLACED memory.g_bank\[5\].u_mem R90 bbox_dbu=1300000,65000,1591640,487880
+SOC_SRAM_PLACED memory.g_bank\[6\].u_mem R90 bbox_dbu=900000,525000,1191640,947880
+SOC_SRAM_PLACED memory.g_bank\[7\].u_mem R90 bbox_dbu=1300000,525000,1591640,947880
+SOC_SRAM_PLACED memory.g_bank\[8\].u_mem R90 bbox_dbu=90000,985000,381640,1407880
+SOC_SRAM_PLACED memory.g_bank\[9\].u_mem R90 bbox_dbu=490000,985000,781640,1407880
+SOC_SRAM_PLACED memory.g_bank\[10\].u_mem R90 bbox_dbu=90000,1445000,381640,1867880
+SOC_SRAM_PLACED memory.g_bank\[11\].u_mem R90 bbox_dbu=490000,1445000,781640,1867880
+SOC_SRAM_PLACED npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem R90 bbox_dbu=1300000,1445000,1591640,1867880
+Using manual macro placement file /morphcore/physical/soc_sky130hd/place_macros.tcl
+Elapsed time: 0:02.83[h:]min:sec. CPU time: user 0.43 sys 0.09 (18%). Peak memory: 183524KB.
+Running tapcell.tcl, stage 2_5_floorplan_tapcell
+[INFO ODB-0303] The initial 698 rows (2579110 sites) were cut with 13 shapes for a total of 2752 rows (1257282 sites).
+[INFO TAP-0005] Inserted 20948 tapcells.
+Elapsed time: 0:03.17[h:]min:sec. CPU time: user 0.31 sys 0.10 (13%). Peak memory: 187148KB.
+Running pdn.tcl, stage 2_6_floorplan_pdn
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_1).
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[0\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[10\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[11\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[1\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[2\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[3\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[4\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[5\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[6\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[7\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[8\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - memory.g_bank\[9\].u_mem
+[INFO PDN-0001] Inserting grid: CORE_macro_grid_2 - npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem
+[WARNING PDN-0110] No via inserted between met2 and met5 at (90.1600, 65.1600) - (91.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (95.2400, 65.1600) - (95.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (96.6000, 65.1600) - (96.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (97.9600, 65.1600) - (98.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (99.3200, 65.1600) - (99.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (100.6800, 65.1600) - (101.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (102.0400, 65.1600) - (102.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (103.4000, 65.1600) - (103.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (104.7600, 65.1600) - (105.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (105.2300, 200.4800) - (233.2000, 200.7300) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (105.2300, 254.8800) - (233.2000, 256.0500) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (106.1200, 65.1600) - (106.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (107.4800, 65.1600) - (107.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (108.8400, 65.1600) - (109.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (110.2000, 65.1600) - (110.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (111.5600, 65.1600) - (111.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (112.9200, 65.1600) - (113.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (114.2800, 65.1600) - (114.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (115.6400, 65.1600) - (115.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (117.0000, 65.1600) - (117.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (118.3600, 65.1600) - (118.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (119.7200, 65.1600) - (120.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (121.0800, 65.1600) - (121.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (122.4400, 65.1600) - (122.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (123.8000, 65.1600) - (124.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (125.1600, 65.1600) - (125.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (126.5200, 65.1600) - (126.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (127.8800, 65.1600) - (128.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (129.2400, 65.1600) - (129.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (130.6000, 65.1600) - (130.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (131.9600, 65.1600) - (132.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (133.3200, 65.1600) - (133.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (134.6800, 65.1600) - (135.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (136.0400, 65.1600) - (136.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (137.4000, 65.1600) - (137.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (138.7600, 65.1600) - (139.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (140.1200, 65.1600) - (140.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (141.4800, 65.1600) - (141.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (142.8400, 65.1600) - (143.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (144.2000, 65.1600) - (144.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (145.5600, 65.1600) - (145.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (146.9200, 65.1600) - (147.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (148.2800, 65.1600) - (148.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (149.6400, 65.1600) - (149.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (151.0000, 65.1600) - (151.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (152.3600, 65.1600) - (152.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (153.7200, 65.1600) - (154.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (155.0800, 65.1600) - (155.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (156.4400, 65.1600) - (156.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (157.8000, 65.1600) - (158.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (159.1600, 65.1600) - (159.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (160.5200, 65.1600) - (160.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (161.8800, 65.1600) - (162.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (163.2400, 65.1600) - (163.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (164.6000, 65.1600) - (164.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (165.9600, 65.1600) - (166.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (167.3200, 65.1600) - (167.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (168.6800, 65.1600) - (169.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (170.0400, 65.1600) - (170.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (171.4000, 65.1600) - (171.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (172.7600, 65.1600) - (173.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (174.1200, 65.1600) - (174.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (175.4800, 65.1600) - (175.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (176.8400, 65.1600) - (177.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (178.2000, 65.1600) - (178.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (179.5600, 65.1600) - (179.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (180.9200, 65.1600) - (181.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (182.2800, 65.1600) - (182.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (183.6400, 65.1600) - (183.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (185.0000, 65.1600) - (185.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (186.3600, 65.1600) - (186.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (187.7200, 65.1600) - (188.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (189.0800, 65.1600) - (189.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (190.4400, 65.1600) - (190.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (191.8000, 65.1600) - (192.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (193.1600, 65.1600) - (193.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (194.5200, 65.1600) - (194.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (195.8800, 65.1600) - (196.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (197.2400, 65.1600) - (197.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (198.6000, 65.1600) - (198.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (199.9600, 65.1600) - (200.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (201.3200, 65.1600) - (201.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (202.6800, 65.1600) - (203.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (204.0400, 65.1600) - (204.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (205.4000, 65.1600) - (205.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (206.7600, 65.1600) - (207.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (208.1200, 65.1600) - (208.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (208.8000, 132.8000) - (209.1200, 134.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (209.4800, 65.1600) - (209.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (210.1600, 78.0800) - (210.4800, 78.7200) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (210.8400, 65.1600) - (211.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (211.5200, 78.0800) - (211.8400, 79.4000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (212.2000, 65.1600) - (212.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (213.5600, 65.1600) - (213.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (214.9200, 65.1600) - (215.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (216.2800, 65.1600) - (216.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (217.6400, 65.1600) - (217.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (219.0000, 65.1600) - (219.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (220.3600, 65.1600) - (220.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (221.7200, 65.1600) - (222.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (223.0800, 65.1600) - (223.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (224.4400, 65.1600) - (224.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (225.8000, 65.1600) - (226.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (227.1600, 65.1600) - (227.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (228.5200, 65.1600) - (228.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (229.8800, 65.1600) - (230.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (231.2400, 65.1600) - (231.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (232.6000, 65.1600) - (232.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (233.9600, 65.1600) - (234.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (235.3200, 65.1600) - (235.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (236.6800, 65.1600) - (237.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (238.0400, 65.1600) - (238.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (239.4000, 65.1600) - (239.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (240.7600, 65.1600) - (241.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (242.1200, 65.1600) - (242.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (242.3500, 146.9700) - (243.1500, 147.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (243.4800, 65.1600) - (243.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (244.8400, 65.1600) - (245.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (246.2000, 65.1600) - (246.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (247.5600, 65.1600) - (247.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (248.9200, 65.1600) - (249.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (250.2800, 65.1600) - (250.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (251.6400, 65.1600) - (251.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (253.0000, 65.1600) - (253.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (254.3600, 65.1600) - (254.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (255.7200, 65.1600) - (256.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (257.0800, 65.1600) - (257.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (258.4400, 65.1600) - (258.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (259.2700, 269.8600) - (260.6700, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (259.8000, 65.1600) - (260.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (261.1600, 65.1600) - (261.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (262.5200, 65.1600) - (262.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (263.8800, 65.1600) - (264.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (265.2400, 65.1600) - (265.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (266.6000, 65.1600) - (266.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (266.6000, 174.2800) - (266.9200, 174.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (267.9600, 65.1600) - (268.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (269.3200, 65.1600) - (269.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (270.6800, 65.1600) - (271.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (272.0400, 65.1600) - (272.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (273.4000, 65.1600) - (273.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (274.7600, 65.1600) - (275.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (276.1200, 65.1600) - (276.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (277.4800, 65.1600) - (277.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (278.6600, 269.8600) - (278.9400, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (278.8400, 65.1600) - (279.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (280.2000, 65.1600) - (280.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (280.5100, 228.2300) - (324.5000, 229.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (280.8800, 187.2000) - (281.2000, 188.4800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (281.5600, 65.1600) - (281.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (282.9200, 65.1600) - (283.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (284.2800, 65.1600) - (284.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (285.6400, 65.1600) - (285.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (287.0000, 65.1600) - (287.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (288.3600, 65.1600) - (288.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (289.7200, 65.1600) - (290.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (291.0800, 65.1600) - (291.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (292.4400, 65.1600) - (292.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (293.8000, 65.1600) - (294.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (295.1600, 65.1600) - (295.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (296.5200, 65.1600) - (296.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (297.8800, 65.1600) - (298.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (297.9600, 269.8600) - (300.0500, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (299.2400, 65.1600) - (299.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (300.6000, 65.1600) - (300.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (301.9600, 65.1600) - (302.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (302.4900, 269.8600) - (303.2900, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (303.3200, 65.1600) - (303.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (304.6800, 65.1600) - (305.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (304.6800, 173.6000) - (305.0000, 174.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (305.7000, 269.8600) - (306.5000, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (306.0400, 65.1600) - (306.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (306.0400, 173.2800) - (306.3600, 173.9200) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (307.3800, 269.8600) - (308.1800, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (307.4000, 65.1600) - (307.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (308.7600, 65.1600) - (309.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (309.4400, 186.8800) - (309.7600, 188.2000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (310.1200, 65.1600) - (310.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (310.3900, 269.8600) - (311.1900, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (311.4800, 65.1600) - (311.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (312.8400, 65.1600) - (313.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (314.2000, 65.1600) - (314.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (315.5600, 65.1600) - (315.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (316.9200, 65.1600) - (317.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (318.2800, 65.1600) - (318.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (318.4400, 269.8600) - (320.2400, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (319.6400, 65.1600) - (319.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (321.0000, 65.1600) - (321.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (322.3600, 65.1600) - (322.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (323.7200, 65.1600) - (324.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (325.0800, 65.1600) - (325.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (326.4400, 65.1600) - (326.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (327.8000, 65.1600) - (328.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (329.1600, 65.1600) - (329.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (330.5200, 65.1600) - (330.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (330.5200, 173.6000) - (330.8400, 174.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (331.8800, 65.1600) - (332.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (333.2400, 65.1600) - (333.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (333.8200, 269.8600) - (334.5200, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (334.6000, 65.1600) - (334.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (335.9600, 65.1600) - (336.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (337.3200, 65.1600) - (337.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (338.6800, 65.1600) - (339.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (339.4100, 269.8600) - (340.1100, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (340.0400, 65.1600) - (340.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (341.4000, 65.1600) - (341.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (342.7600, 65.1600) - (343.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (344.1200, 65.1600) - (344.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (345.3800, 269.8600) - (346.1400, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (345.4800, 65.1600) - (345.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (346.8400, 65.1600) - (347.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (348.2000, 65.1600) - (348.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (349.5600, 65.1600) - (349.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (350.8900, 269.8600) - (352.0100, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (350.9200, 65.1600) - (351.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (352.2800, 65.1600) - (352.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (353.6400, 65.1600) - (353.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (355.0000, 65.1600) - (355.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (356.3600, 65.1600) - (356.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (357.7200, 65.1600) - (358.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (359.0800, 65.1600) - (359.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (359.5800, 269.8600) - (361.3800, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (360.4400, 65.1600) - (360.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (361.8000, 65.1600) - (362.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (363.1600, 65.1600) - (363.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (364.5200, 65.1600) - (364.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (365.8800, 65.1600) - (366.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (367.2400, 65.1600) - (367.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (368.6000, 65.1600) - (368.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (369.9600, 65.1600) - (370.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (371.3200, 65.1600) - (371.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (372.6800, 65.1600) - (373.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (374.0400, 65.1600) - (374.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (375.4000, 65.1600) - (375.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (380.1200, 65.1600) - (381.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (102.0400, 1860.2800) - (102.3600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (103.4000, 1860.2800) - (103.7200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (104.7600, 1860.2800) - (105.0800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (106.1200, 1860.2800) - (106.4400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (107.4800, 1860.2800) - (107.8000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (108.8400, 1860.2800) - (109.1600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (110.2000, 1860.2800) - (110.5200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (111.5600, 1860.2800) - (111.8800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (112.9200, 1860.2800) - (113.2400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (114.2800, 1860.2800) - (114.6000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (115.6400, 1860.2800) - (115.9600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (117.0000, 1860.2800) - (117.3200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (118.3600, 1860.2800) - (118.6800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (119.7200, 1860.2800) - (120.0400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (121.0800, 1860.2800) - (121.4000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (122.4400, 1860.2800) - (122.7600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (123.8000, 1860.2800) - (124.1200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (125.1600, 1860.2800) - (125.4800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (126.5200, 1860.2800) - (126.8400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (127.8800, 1860.2800) - (128.2000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (129.2400, 1860.2800) - (129.5600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (130.6000, 1860.2800) - (130.9200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (131.9600, 1860.2800) - (132.2800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (133.3200, 1860.2800) - (133.6400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (134.6800, 1860.2800) - (135.0000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (136.0400, 1860.2800) - (136.3600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (137.4000, 1860.2800) - (137.7200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (138.7600, 1506.0800) - (139.0800, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (138.7600, 1860.2800) - (139.0800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (140.1200, 1506.0800) - (140.4400, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (140.1200, 1860.2800) - (140.4400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (141.4800, 1506.0800) - (141.8000, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (141.4800, 1860.2800) - (141.8000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (142.8400, 1860.2800) - (143.1600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (144.2000, 1860.2800) - (144.5200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (145.5600, 1860.2800) - (145.8800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (146.9200, 1506.0800) - (147.2400, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (146.9200, 1860.2800) - (147.2400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (148.2800, 1506.0800) - (148.6000, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (148.2800, 1860.2800) - (148.6000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (149.6400, 1506.0800) - (149.9600, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (149.6400, 1860.2800) - (149.9600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (151.0000, 1506.0800) - (151.3200, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (151.0000, 1860.2800) - (151.3200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (152.3600, 1860.2800) - (152.6800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (153.7200, 1860.2800) - (154.0400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (155.0800, 1506.0800) - (155.4000, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (155.0800, 1860.2800) - (155.4000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (156.4400, 1506.0800) - (156.7600, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (156.4400, 1860.2800) - (156.7600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (157.8000, 1506.0800) - (158.1200, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (157.8000, 1860.2800) - (158.1200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (159.1600, 1506.0800) - (159.4800, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (159.1600, 1860.2800) - (159.4800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (160.5200, 1860.2800) - (160.8400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (161.8800, 1860.2800) - (162.2000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (163.2400, 1860.2800) - (163.5600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (164.6000, 1860.2800) - (164.9200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (165.9600, 1860.2800) - (166.2800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (167.3200, 1860.2800) - (167.6400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (168.6800, 1860.2800) - (169.0000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (170.0400, 1860.2800) - (170.3600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (171.4000, 1860.2800) - (171.7200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (172.7600, 1860.2800) - (173.0800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (174.1200, 1860.2800) - (174.4400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (175.4800, 1506.0800) - (175.8000, 1506.3200) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (175.4800, 1860.2800) - (175.8000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (176.8400, 1860.2800) - (177.1600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (178.2000, 1860.2800) - (178.5200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (179.5600, 1860.2800) - (179.8800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (180.9200, 1860.2800) - (181.2400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (182.2800, 1860.2800) - (182.6000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (183.6400, 1506.0800) - (183.9600, 1506.3200) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (183.6400, 1860.2800) - (183.9600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (185.0000, 1506.6800) - (185.3200, 1507.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (185.0000, 1860.2800) - (185.3200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (186.3600, 1860.2800) - (186.6800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (187.7200, 1860.2800) - (188.0400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (189.0800, 1860.2800) - (189.4000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (190.4400, 1860.2800) - (190.7600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (191.8000, 1860.2800) - (192.1200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (193.1600, 1860.2800) - (193.4800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (194.5200, 1860.2800) - (194.8400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (195.8800, 1860.2800) - (196.2000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (197.2400, 1860.2800) - (197.5600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (198.6000, 1860.2800) - (198.9200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (199.9600, 1860.2800) - (200.2800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (201.3200, 1860.2800) - (201.6400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (202.6800, 1860.2800) - (203.0000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (204.0400, 1860.2800) - (204.3600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (205.4000, 1860.2800) - (205.7200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (206.7600, 1860.2800) - (207.0800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (208.1200, 1860.2800) - (208.4400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (209.4800, 1860.2800) - (209.8000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (210.8400, 1860.2800) - (211.1600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (212.2000, 1860.2800) - (212.5200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (213.5600, 1860.2800) - (213.8800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (214.9200, 1860.2800) - (215.2400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (216.2800, 1860.2800) - (216.6000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (217.6400, 1860.2800) - (217.9600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (219.0000, 1860.2800) - (219.3200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (220.3600, 1860.2800) - (220.6800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (221.7200, 1860.2800) - (222.0400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (223.0800, 1860.2800) - (223.4000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (224.4400, 1479.4800) - (224.7600, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (224.4400, 1860.2800) - (224.7600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (225.8000, 1479.4800) - (226.1200, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (225.8000, 1860.2800) - (226.1200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (227.1600, 1860.2800) - (227.4800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (228.5200, 1479.4800) - (228.8400, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (228.5200, 1860.2800) - (228.8400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (229.8800, 1479.4800) - (230.2000, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (229.8800, 1860.2800) - (230.2000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (231.2400, 1479.4800) - (231.5600, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (231.2400, 1860.2800) - (231.5600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (232.6000, 1478.8800) - (232.9200, 1479.8000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (232.6000, 1860.2800) - (232.9200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (233.9600, 1860.2800) - (234.2800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (235.3200, 1860.2800) - (235.6400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (236.6800, 1860.2800) - (237.0000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (239.8400, 1601.2800) - (252.3200, 1601.8600) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (240.0800, 1546.8800) - (240.4000, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (240.7600, 1506.0800) - (241.0800, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (242.1200, 1506.0800) - (242.4400, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (243.4800, 1506.0800) - (243.8000, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (244.8400, 1506.0800) - (245.1600, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (258.3200, 1601.2800) - (266.6400, 1601.7500) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (274.7600, 1642.0800) - (275.0800, 1643.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (275.4400, 1546.8800) - (275.7600, 1547.1200) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (280.5100, 1587.6800) - (324.5000, 1587.8400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (285.6400, 1561.0800) - (285.9600, 1562.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (291.7600, 1546.8800) - (292.0800, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (293.1200, 1546.8800) - (293.4400, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (303.3200, 1643.3600) - (303.6400, 1643.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (304.6800, 1643.3600) - (305.0000, 1643.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (308.0800, 1546.8800) - (308.4000, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (308.7600, 1561.0800) - (309.0800, 1562.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (310.1200, 1643.3600) - (310.4400, 1643.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (311.4800, 1643.3600) - (311.8000, 1643.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (312.1600, 1546.8800) - (312.4800, 1547.1200) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (333.9200, 1546.8800) - (334.2400, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (371.3200, 1805.8800) - (371.6400, 1806.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (502.0400, 1860.2800) - (502.3600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (503.4000, 1860.2800) - (503.7200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (504.7600, 1860.2800) - (505.0800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (506.1200, 1860.2800) - (506.4400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (507.4800, 1860.2800) - (507.8000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (508.8400, 1860.2800) - (509.1600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (510.2000, 1860.2800) - (510.5200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (511.5600, 1860.2800) - (511.8800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (512.9200, 1860.2800) - (513.2400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (514.2800, 1860.2800) - (514.6000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (515.6400, 1860.2800) - (515.9600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (517.0000, 1860.2800) - (517.3200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (518.3600, 1860.2800) - (518.6800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (519.7200, 1860.2800) - (520.0400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (521.0800, 1860.2800) - (521.4000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (522.4400, 1860.2800) - (522.7600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (523.8000, 1860.2800) - (524.1200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (525.1600, 1860.2800) - (525.4800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (526.5200, 1860.2800) - (526.8400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (527.8800, 1860.2800) - (528.2000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (529.2400, 1860.2800) - (529.5600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (530.6000, 1860.2800) - (530.9200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (531.9600, 1860.2800) - (532.2800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (533.3200, 1860.2800) - (533.6400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (534.6800, 1860.2800) - (535.0000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (536.0400, 1860.2800) - (536.3600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (537.4000, 1860.2800) - (537.7200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (538.7600, 1506.0800) - (539.0800, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (538.7600, 1860.2800) - (539.0800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (540.1200, 1506.0800) - (540.4400, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (540.1200, 1860.2800) - (540.4400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (541.4800, 1506.0800) - (541.8000, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (541.4800, 1860.2800) - (541.8000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (542.8400, 1860.2800) - (543.1600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (544.2000, 1860.2800) - (544.5200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (545.5600, 1860.2800) - (545.8800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (546.9200, 1506.0800) - (547.2400, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (546.9200, 1860.2800) - (547.2400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (548.2800, 1506.0800) - (548.6000, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (548.2800, 1860.2800) - (548.6000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (549.6400, 1506.0800) - (549.9600, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (549.6400, 1860.2800) - (549.9600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (551.0000, 1506.0800) - (551.3200, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (551.0000, 1860.2800) - (551.3200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (552.3600, 1860.2800) - (552.6800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (553.7200, 1860.2800) - (554.0400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (555.0800, 1506.0800) - (555.4000, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (555.0800, 1860.2800) - (555.4000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (556.4400, 1506.0800) - (556.7600, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (556.4400, 1860.2800) - (556.7600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (557.8000, 1506.0800) - (558.1200, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (557.8000, 1860.2800) - (558.1200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (559.1600, 1506.0800) - (559.4800, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (559.1600, 1860.2800) - (559.4800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (560.5200, 1860.2800) - (560.8400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (561.8800, 1860.2800) - (562.2000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (563.2400, 1860.2800) - (563.5600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (564.6000, 1860.2800) - (564.9200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (565.9600, 1860.2800) - (566.2800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (567.3200, 1860.2800) - (567.6400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (568.6800, 1860.2800) - (569.0000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (570.0400, 1860.2800) - (570.3600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (571.4000, 1860.2800) - (571.7200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (572.7600, 1860.2800) - (573.0800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (574.1200, 1860.2800) - (574.4400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (575.4800, 1506.0800) - (575.8000, 1506.3200) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (575.4800, 1860.2800) - (575.8000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (576.8400, 1860.2800) - (577.1600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (578.2000, 1860.2800) - (578.5200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (579.5600, 1860.2800) - (579.8800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (580.9200, 1860.2800) - (581.2400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (582.2800, 1860.2800) - (582.6000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (583.6400, 1506.0800) - (583.9600, 1506.3200) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (583.6400, 1860.2800) - (583.9600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (585.0000, 1506.6800) - (585.3200, 1507.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (585.0000, 1860.2800) - (585.3200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (586.3600, 1860.2800) - (586.6800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (587.7200, 1860.2800) - (588.0400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (589.0800, 1860.2800) - (589.4000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (590.4400, 1860.2800) - (590.7600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (591.8000, 1860.2800) - (592.1200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (593.1600, 1860.2800) - (593.4800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (594.5200, 1860.2800) - (594.8400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (595.8800, 1860.2800) - (596.2000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (597.2400, 1860.2800) - (597.5600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (598.6000, 1860.2800) - (598.9200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (599.9600, 1860.2800) - (600.2800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (601.3200, 1860.2800) - (601.6400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (602.6800, 1860.2800) - (603.0000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (604.0400, 1860.2800) - (604.3600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (605.4000, 1860.2800) - (605.7200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (606.7600, 1860.2800) - (607.0800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (608.1200, 1860.2800) - (608.4400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (609.4800, 1860.2800) - (609.8000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (610.8400, 1860.2800) - (611.1600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (612.2000, 1860.2800) - (612.5200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (613.5600, 1860.2800) - (613.8800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (614.9200, 1860.2800) - (615.2400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (616.2800, 1860.2800) - (616.6000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (617.6400, 1860.2800) - (617.9600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (619.0000, 1860.2800) - (619.3200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (620.3600, 1860.2800) - (620.6800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (621.7200, 1860.2800) - (622.0400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (623.0800, 1860.2800) - (623.4000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (624.4400, 1479.4800) - (624.7600, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (624.4400, 1860.2800) - (624.7600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (625.8000, 1479.4800) - (626.1200, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (625.8000, 1860.2800) - (626.1200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (627.1600, 1860.2800) - (627.4800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (628.5200, 1479.4800) - (628.8400, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (628.5200, 1860.2800) - (628.8400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (629.8800, 1479.4800) - (630.2000, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (629.8800, 1860.2800) - (630.2000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (631.2400, 1479.4800) - (631.5600, 1480.4800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (631.2400, 1860.2800) - (631.5600, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (632.6000, 1478.8800) - (632.9200, 1479.8000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (632.6000, 1860.2800) - (632.9200, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (633.9600, 1860.2800) - (634.2800, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (635.3200, 1860.2800) - (635.6400, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (636.6800, 1860.2800) - (637.0000, 1861.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (639.8400, 1601.2800) - (652.3200, 1601.8600) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (640.0800, 1546.8800) - (640.4000, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (640.7600, 1506.0800) - (641.0800, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (642.1200, 1506.0800) - (642.4400, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (643.4800, 1506.0800) - (643.8000, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (644.8400, 1506.0800) - (645.1600, 1507.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (658.3200, 1601.2800) - (666.6400, 1601.7500) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (674.7600, 1642.0800) - (675.0800, 1643.0000) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (675.4400, 1546.8800) - (675.7600, 1547.1200) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (680.5100, 1587.6800) - (724.5000, 1587.8400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (685.6400, 1561.0800) - (685.9600, 1562.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (691.7600, 1546.8800) - (692.0800, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (693.1200, 1546.8800) - (693.4400, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (703.3200, 1643.3600) - (703.6400, 1643.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (704.6800, 1643.3600) - (705.0000, 1643.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (708.0800, 1546.8800) - (708.4000, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (708.7600, 1561.0800) - (709.0800, 1562.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (710.1200, 1643.3600) - (710.4400, 1643.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (711.4800, 1643.3600) - (711.8000, 1643.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (712.1600, 1546.8800) - (712.4800, 1547.1200) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (733.9200, 1546.8800) - (734.2400, 1547.8000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (771.3200, 1805.8800) - (771.6400, 1806.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (490.1600, 65.1600) - (491.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (495.2400, 65.1600) - (495.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (496.6000, 65.1600) - (496.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (497.9600, 65.1600) - (498.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (499.3200, 65.1600) - (499.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (500.6800, 65.1600) - (501.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (502.0400, 65.1600) - (502.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (503.4000, 65.1600) - (503.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (504.7600, 65.1600) - (505.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (505.2300, 200.4800) - (633.2000, 200.7300) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (505.2300, 254.8800) - (633.2000, 256.0500) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (506.1200, 65.1600) - (506.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (507.4800, 65.1600) - (507.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (508.8400, 65.1600) - (509.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (510.2000, 65.1600) - (510.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (511.5600, 65.1600) - (511.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (512.9200, 65.1600) - (513.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (514.2800, 65.1600) - (514.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (515.6400, 65.1600) - (515.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (517.0000, 65.1600) - (517.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (518.3600, 65.1600) - (518.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (519.7200, 65.1600) - (520.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (521.0800, 65.1600) - (521.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (522.4400, 65.1600) - (522.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (523.8000, 65.1600) - (524.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (525.1600, 65.1600) - (525.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (526.5200, 65.1600) - (526.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (527.8800, 65.1600) - (528.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (529.2400, 65.1600) - (529.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (530.6000, 65.1600) - (530.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (531.9600, 65.1600) - (532.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (533.3200, 65.1600) - (533.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (534.6800, 65.1600) - (535.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (536.0400, 65.1600) - (536.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (537.4000, 65.1600) - (537.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (538.7600, 65.1600) - (539.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (540.1200, 65.1600) - (540.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (541.4800, 65.1600) - (541.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (542.8400, 65.1600) - (543.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (544.2000, 65.1600) - (544.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (545.5600, 65.1600) - (545.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (546.9200, 65.1600) - (547.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (548.2800, 65.1600) - (548.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (549.6400, 65.1600) - (549.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (551.0000, 65.1600) - (551.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (552.3600, 65.1600) - (552.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (553.7200, 65.1600) - (554.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (555.0800, 65.1600) - (555.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (556.4400, 65.1600) - (556.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (557.8000, 65.1600) - (558.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (559.1600, 65.1600) - (559.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (560.5200, 65.1600) - (560.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (561.8800, 65.1600) - (562.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (563.2400, 65.1600) - (563.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (564.6000, 65.1600) - (564.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (565.9600, 65.1600) - (566.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (567.3200, 65.1600) - (567.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (568.6800, 65.1600) - (569.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (570.0400, 65.1600) - (570.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (571.4000, 65.1600) - (571.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (572.7600, 65.1600) - (573.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (574.1200, 65.1600) - (574.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (575.4800, 65.1600) - (575.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (576.8400, 65.1600) - (577.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (578.2000, 65.1600) - (578.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (579.5600, 65.1600) - (579.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (580.9200, 65.1600) - (581.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (582.2800, 65.1600) - (582.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (583.6400, 65.1600) - (583.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (585.0000, 65.1600) - (585.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (586.3600, 65.1600) - (586.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (587.7200, 65.1600) - (588.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (589.0800, 65.1600) - (589.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (590.4400, 65.1600) - (590.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (591.8000, 65.1600) - (592.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (593.1600, 65.1600) - (593.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (594.5200, 65.1600) - (594.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (595.8800, 65.1600) - (596.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (597.2400, 65.1600) - (597.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (598.6000, 65.1600) - (598.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (599.9600, 65.1600) - (600.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (601.3200, 65.1600) - (601.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (602.6800, 65.1600) - (603.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (604.0400, 65.1600) - (604.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (605.4000, 65.1600) - (605.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (606.7600, 65.1600) - (607.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (608.1200, 65.1600) - (608.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (608.8000, 132.8000) - (609.1200, 134.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (609.4800, 65.1600) - (609.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (610.1600, 78.0800) - (610.4800, 78.7200) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (610.8400, 65.1600) - (611.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (611.5200, 78.0800) - (611.8400, 79.4000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (612.2000, 65.1600) - (612.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (613.5600, 65.1600) - (613.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (614.9200, 65.1600) - (615.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (616.2800, 65.1600) - (616.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (617.6400, 65.1600) - (617.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (619.0000, 65.1600) - (619.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (620.3600, 65.1600) - (620.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (621.7200, 65.1600) - (622.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (623.0800, 65.1600) - (623.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (624.4400, 65.1600) - (624.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (625.8000, 65.1600) - (626.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (627.1600, 65.1600) - (627.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (628.5200, 65.1600) - (628.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (629.8800, 65.1600) - (630.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (631.2400, 65.1600) - (631.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (632.6000, 65.1600) - (632.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (633.9600, 65.1600) - (634.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (635.3200, 65.1600) - (635.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (636.6800, 65.1600) - (637.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (638.0400, 65.1600) - (638.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (639.4000, 65.1600) - (639.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (640.7600, 65.1600) - (641.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (642.1200, 65.1600) - (642.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (642.3500, 146.9700) - (643.1500, 147.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (643.4800, 65.1600) - (643.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (644.8400, 65.1600) - (645.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (646.2000, 65.1600) - (646.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (647.5600, 65.1600) - (647.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (648.9200, 65.1600) - (649.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (650.2800, 65.1600) - (650.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (651.6400, 65.1600) - (651.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (653.0000, 65.1600) - (653.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (654.3600, 65.1600) - (654.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (655.7200, 65.1600) - (656.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (657.0800, 65.1600) - (657.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (658.4400, 65.1600) - (658.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (659.2700, 269.8600) - (660.6700, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (659.8000, 65.1600) - (660.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (661.1600, 65.1600) - (661.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (662.5200, 65.1600) - (662.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (663.8800, 65.1600) - (664.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (665.2400, 65.1600) - (665.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (666.6000, 65.1600) - (666.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (666.6000, 174.2800) - (666.9200, 174.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (667.9600, 65.1600) - (668.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (669.3200, 65.1600) - (669.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (670.6800, 65.1600) - (671.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (672.0400, 65.1600) - (672.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (673.4000, 65.1600) - (673.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (674.7600, 65.1600) - (675.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (676.1200, 65.1600) - (676.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (677.4800, 65.1600) - (677.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (678.6600, 269.8600) - (678.9400, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (678.8400, 65.1600) - (679.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (680.2000, 65.1600) - (680.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (680.5100, 228.2300) - (724.5000, 229.2800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (680.8800, 187.2000) - (681.2000, 188.4800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (681.5600, 65.1600) - (681.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (682.9200, 65.1600) - (683.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (684.2800, 65.1600) - (684.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (685.6400, 65.1600) - (685.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (687.0000, 65.1600) - (687.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (688.3600, 65.1600) - (688.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (689.7200, 65.1600) - (690.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (691.0800, 65.1600) - (691.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (692.4400, 65.1600) - (692.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (693.8000, 65.1600) - (694.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (695.1600, 65.1600) - (695.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (696.5200, 65.1600) - (696.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (697.8800, 65.1600) - (698.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (697.9600, 269.8600) - (700.0500, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (699.2400, 65.1600) - (699.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (700.6000, 65.1600) - (700.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (701.9600, 65.1600) - (702.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (702.4900, 269.8600) - (703.2900, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (703.3200, 65.1600) - (703.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (704.6800, 65.1600) - (705.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (704.6800, 173.6000) - (705.0000, 174.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (705.7000, 269.8600) - (706.5000, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (706.0400, 65.1600) - (706.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (706.0400, 173.2800) - (706.3600, 173.9200) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (707.3800, 269.8600) - (708.1800, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (707.4000, 65.1600) - (707.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (708.7600, 65.1600) - (709.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (709.4400, 186.8800) - (709.7600, 188.2000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (710.1200, 65.1600) - (710.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (710.3900, 269.8600) - (711.1900, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (711.4800, 65.1600) - (711.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (712.8400, 65.1600) - (713.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (714.2000, 65.1600) - (714.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (715.5600, 65.1600) - (715.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (716.9200, 65.1600) - (717.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (718.2800, 65.1600) - (718.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (718.4400, 269.8600) - (720.2400, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (719.6400, 65.1600) - (719.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (721.0000, 65.1600) - (721.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (722.3600, 65.1600) - (722.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (723.7200, 65.1600) - (724.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (725.0800, 65.1600) - (725.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (726.4400, 65.1600) - (726.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (727.8000, 65.1600) - (728.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (729.1600, 65.1600) - (729.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (730.5200, 65.1600) - (730.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (730.5200, 173.6000) - (730.8400, 174.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (731.8800, 65.1600) - (732.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (733.2400, 65.1600) - (733.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (733.8200, 269.8600) - (734.5200, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (734.6000, 65.1600) - (734.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (735.9600, 65.1600) - (736.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (737.3200, 65.1600) - (737.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (738.6800, 65.1600) - (739.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (739.4100, 269.8600) - (740.1100, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (740.0400, 65.1600) - (740.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (741.4000, 65.1600) - (741.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (742.7600, 65.1600) - (743.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (744.1200, 65.1600) - (744.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (745.3800, 269.8600) - (746.1400, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (745.4800, 65.1600) - (745.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (746.8400, 65.1600) - (747.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (748.2000, 65.1600) - (748.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (749.5600, 65.1600) - (749.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (750.8900, 269.8600) - (752.0100, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (750.9200, 65.1600) - (751.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (752.2800, 65.1600) - (752.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (753.6400, 65.1600) - (753.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (755.0000, 65.1600) - (755.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (756.3600, 65.1600) - (756.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (757.7200, 65.1600) - (758.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (759.0800, 65.1600) - (759.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (759.5800, 269.8600) - (761.3800, 270.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (760.4400, 65.1600) - (760.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (761.8000, 65.1600) - (762.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (763.1600, 65.1600) - (763.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (764.5200, 65.1600) - (764.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (765.8800, 65.1600) - (766.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (767.2400, 65.1600) - (767.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (768.6000, 65.1600) - (768.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (769.9600, 65.1600) - (770.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (771.3200, 65.1600) - (771.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (772.6800, 65.1600) - (773.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (774.0400, 65.1600) - (774.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (775.4000, 65.1600) - (775.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (780.1200, 65.1600) - (781.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (105.2300, 609.2300) - (233.2000, 610.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (105.2300, 677.7100) - (233.2000, 678.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (105.2300, 691.0900) - (233.2000, 691.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (105.2300, 717.9700) - (233.2000, 718.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (215.6000, 540.4800) - (215.9200, 540.7600) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (218.3200, 540.4800) - (218.6400, 541.4400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (242.8000, 623.4000) - (243.1200, 623.6800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (258.3200, 691.6500) - (266.6400, 691.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (263.8800, 635.6800) - (264.2000, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (265.9200, 677.1200) - (266.2400, 678.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (270.6800, 717.2800) - (271.0000, 717.5600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (272.0400, 717.2800) - (272.3600, 717.5600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (280.2000, 662.8800) - (280.5200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (280.5100, 676.6900) - (324.5000, 677.5800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (280.5100, 690.0800) - (324.5000, 690.1400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (281.5600, 662.8800) - (281.8800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (282.9200, 662.8800) - (283.2400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (284.2800, 662.8800) - (284.6000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (285.6400, 662.8800) - (285.9600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (287.0000, 662.8800) - (287.3200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (288.3600, 662.8800) - (288.6800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (289.7200, 635.6800) - (290.0400, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (289.7200, 662.8800) - (290.0400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (291.0800, 662.8800) - (291.4000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (292.4400, 662.8800) - (292.7600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (293.8000, 635.6800) - (294.1200, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (293.8000, 662.8800) - (294.1200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (295.1600, 635.6800) - (295.4800, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (295.1600, 662.8800) - (295.4800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (296.5200, 635.6800) - (296.8400, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (296.5200, 662.8800) - (296.8400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (297.8800, 662.8800) - (298.2000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (299.2400, 662.8800) - (299.5600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (300.6000, 662.8800) - (300.9200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (301.9600, 662.8800) - (302.2800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (303.3200, 662.8800) - (303.6400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (304.6800, 635.6800) - (305.0000, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (304.6800, 662.8800) - (305.0000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (306.0400, 662.8800) - (306.3600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (307.4000, 635.6800) - (307.7200, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (307.4000, 662.8800) - (307.7200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (308.7600, 662.8800) - (309.0800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (310.1200, 635.6800) - (310.4400, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (310.1200, 662.8800) - (310.4400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (311.4800, 635.6800) - (311.8000, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (311.4800, 662.8800) - (311.8000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (312.1600, 649.9200) - (312.4800, 650.8800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (312.8400, 662.8800) - (313.1600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (314.2000, 662.8800) - (314.5200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (315.5600, 662.8800) - (315.8800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (316.9200, 662.8800) - (317.2400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (318.2800, 635.6800) - (318.6000, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (318.2800, 662.8800) - (318.6000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (319.6400, 662.8800) - (319.9600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (321.0000, 635.6800) - (321.3200, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (321.0000, 662.8800) - (321.3200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (322.3600, 662.8800) - (322.6800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (323.7200, 662.8800) - (324.0400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (327.8000, 635.6800) - (328.1200, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (329.8400, 703.6800) - (330.1600, 704.6400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (331.2000, 703.6800) - (331.5200, 704.6400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (332.5600, 703.6800) - (332.8800, 704.6400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (333.9200, 703.6800) - (334.2400, 704.6400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (344.1200, 690.7200) - (344.4400, 691.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (505.2300, 609.2300) - (633.2000, 610.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (505.2300, 677.7100) - (633.2000, 678.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (505.2300, 691.0900) - (633.2000, 691.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (505.2300, 717.9700) - (633.2000, 718.8800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (615.6000, 540.4800) - (615.9200, 540.7600) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (618.3200, 540.4800) - (618.6400, 541.4400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (642.8000, 623.4000) - (643.1200, 623.6800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (658.3200, 691.6500) - (666.6400, 691.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (663.8800, 635.6800) - (664.2000, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (665.9200, 677.1200) - (666.2400, 678.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (670.6800, 717.2800) - (671.0000, 717.5600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (672.0400, 717.2800) - (672.3600, 717.5600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (680.2000, 662.8800) - (680.5200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (680.5100, 676.6900) - (724.5000, 677.5800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (680.5100, 690.0800) - (724.5000, 690.1400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (681.5600, 662.8800) - (681.8800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (682.9200, 662.8800) - (683.2400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (684.2800, 662.8800) - (684.6000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (685.6400, 662.8800) - (685.9600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (687.0000, 662.8800) - (687.3200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (688.3600, 662.8800) - (688.6800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (689.7200, 635.6800) - (690.0400, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (689.7200, 662.8800) - (690.0400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (691.0800, 662.8800) - (691.4000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (692.4400, 662.8800) - (692.7600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (693.8000, 635.6800) - (694.1200, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (693.8000, 662.8800) - (694.1200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (695.1600, 635.6800) - (695.4800, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (695.1600, 662.8800) - (695.4800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (696.5200, 635.6800) - (696.8400, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (696.5200, 662.8800) - (696.8400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (697.8800, 662.8800) - (698.2000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (699.2400, 662.8800) - (699.5600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (700.6000, 662.8800) - (700.9200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (701.9600, 662.8800) - (702.2800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (703.3200, 662.8800) - (703.6400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (704.6800, 635.6800) - (705.0000, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (704.6800, 662.8800) - (705.0000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (706.0400, 662.8800) - (706.3600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (707.4000, 635.6800) - (707.7200, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (707.4000, 662.8800) - (707.7200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (708.7600, 662.8800) - (709.0800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (710.1200, 635.6800) - (710.4400, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (710.1200, 662.8800) - (710.4400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (711.4800, 635.6800) - (711.8000, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (711.4800, 662.8800) - (711.8000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (712.1600, 649.9200) - (712.4800, 650.8800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (712.8400, 662.8800) - (713.1600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (714.2000, 662.8800) - (714.5200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (715.5600, 662.8800) - (715.8800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (716.9200, 662.8800) - (717.2400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (718.2800, 635.6800) - (718.6000, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (718.2800, 662.8800) - (718.6000, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (719.6400, 662.8800) - (719.9600, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (721.0000, 635.6800) - (721.3200, 635.9600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (721.0000, 662.8800) - (721.3200, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (722.3600, 662.8800) - (722.6800, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (723.7200, 662.8800) - (724.0400, 663.1600) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (727.8000, 635.6800) - (728.1200, 636.6400) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (729.8400, 703.6800) - (730.1600, 704.6400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (731.2000, 703.6800) - (731.5200, 704.6400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (732.5600, 703.6800) - (732.8800, 704.6400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (733.9200, 703.6800) - (734.2400, 704.6400) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (744.1200, 690.7200) - (744.4400, 691.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (900.1600, 65.1600) - (901.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (905.2400, 65.1600) - (905.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (906.6000, 65.1600) - (906.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (907.9600, 65.1600) - (908.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (909.3200, 65.1600) - (909.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (910.6800, 65.1600) - (911.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (912.0400, 65.1600) - (912.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (913.4000, 65.1600) - (913.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (914.7600, 65.1600) - (915.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (915.2300, 200.4800) - (1043.2000, 200.7300) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (915.2300, 254.8800) - (1043.2000, 256.0500) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (916.1200, 65.1600) - (916.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (917.4800, 65.1600) - (917.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (918.8400, 65.1600) - (919.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (920.2000, 65.1600) - (920.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (921.5600, 65.1600) - (921.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (922.9200, 65.1600) - (923.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (924.2800, 65.1600) - (924.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (925.6400, 65.1600) - (925.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (927.0000, 65.1600) - (927.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (928.3600, 65.1600) - (928.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (929.7200, 65.1600) - (930.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (931.0800, 65.1600) - (931.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (932.4400, 65.1600) - (932.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (933.8000, 65.1600) - (934.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (935.1600, 65.1600) - (935.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (936.5200, 65.1600) - (936.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (937.8800, 65.1600) - (938.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (939.2400, 65.1600) - (939.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (940.6000, 65.1600) - (940.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (941.9600, 65.1600) - (942.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (943.3200, 65.1600) - (943.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (944.6800, 65.1600) - (945.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (946.0400, 65.1600) - (946.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (947.4000, 65.1600) - (947.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (948.7600, 65.1600) - (949.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (950.1200, 65.1600) - (950.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (951.4800, 65.1600) - (951.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (952.8400, 65.1600) - (953.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (954.2000, 65.1600) - (954.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (955.5600, 65.1600) - (955.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (956.9200, 65.1600) - (957.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (958.2800, 65.1600) - (958.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (959.6400, 65.1600) - (959.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (961.0000, 65.1600) - (961.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (962.3600, 65.1600) - (962.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (963.7200, 65.1600) - (964.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (965.0800, 65.1600) - (965.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (966.4400, 65.1600) - (966.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (967.8000, 65.1600) - (968.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (969.1600, 65.1600) - (969.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (970.5200, 65.1600) - (970.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (971.8800, 65.1600) - (972.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (973.2400, 65.1600) - (973.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (974.6000, 65.1600) - (974.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (975.9600, 65.1600) - (976.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (977.3200, 65.1600) - (977.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (978.6800, 65.1600) - (979.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (980.0400, 65.1600) - (980.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (981.4000, 65.1600) - (981.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (982.7600, 65.1600) - (983.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (984.1200, 65.1600) - (984.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (985.4800, 65.1600) - (985.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (986.8400, 65.1600) - (987.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (988.2000, 65.1600) - (988.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (989.5600, 65.1600) - (989.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (990.9200, 65.1600) - (991.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (992.2800, 65.1600) - (992.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (993.6400, 65.1600) - (993.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (995.0000, 65.1600) - (995.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (996.3600, 65.1600) - (996.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (997.7200, 65.1600) - (998.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (999.0800, 65.1600) - (999.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1000.4400, 65.1600) - (1000.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1001.8000, 65.1600) - (1002.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1003.1600, 65.1600) - (1003.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1004.5200, 65.1600) - (1004.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1005.8800, 65.1600) - (1006.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1007.2400, 65.1600) - (1007.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1008.6000, 65.1600) - (1008.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1009.9600, 65.1600) - (1010.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1011.3200, 65.1600) - (1011.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1012.6800, 65.1600) - (1013.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1014.0400, 65.1600) - (1014.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1015.4000, 65.1600) - (1015.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1016.7600, 65.1600) - (1017.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1018.1200, 65.1600) - (1018.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1018.8000, 132.8000) - (1019.1200, 134.0800) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1019.4800, 65.1600) - (1019.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1020.1600, 78.0800) - (1020.4800, 78.7200) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1020.8400, 65.1600) - (1021.1600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1021.5200, 78.0800) - (1021.8400, 79.4000) on VSS
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1022.2000, 65.1600) - (1022.5200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1023.5600, 65.1600) - (1023.8800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1024.9200, 65.1600) - (1025.2400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1026.2800, 65.1600) - (1026.6000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1027.6400, 65.1600) - (1027.9600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1029.0000, 65.1600) - (1029.3200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1030.3600, 65.1600) - (1030.6800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1031.7200, 65.1600) - (1032.0400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1033.0800, 65.1600) - (1033.4000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1034.4400, 65.1600) - (1034.7600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1035.8000, 65.1600) - (1036.1200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1037.1600, 65.1600) - (1037.4800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1038.5200, 65.1600) - (1038.8400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1039.8800, 65.1600) - (1040.2000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1041.2400, 65.1600) - (1041.5600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1042.6000, 65.1600) - (1042.9200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1043.9600, 65.1600) - (1044.2800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1045.3200, 65.1600) - (1045.6400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1046.6800, 65.1600) - (1047.0000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1048.0400, 65.1600) - (1048.3600, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1049.4000, 65.1600) - (1049.7200, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1050.7600, 65.1600) - (1051.0800, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1052.1200, 65.1600) - (1052.4400, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1052.3500, 146.9700) - (1053.1500, 147.6800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1053.4800, 65.1600) - (1053.8000, 66.0800) on VDD
+[WARNING PDN-0110] No via inserted between met2 and met5 at (1054.8400, 65.1600) - (1055.1600, 66.0800) on VDD
+[WARNING PDN-0110] message limit (1000) reached. This message will no longer print.
+[INFO PDN-0500] Runtime: 4.62s
+Elapsed time: 0:09.10[h:]min:sec. CPU time: user 5.91 sys 0.17 (66%). Peak memory: 244392KB.
+cp /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/2_6_floorplan_pdn.odb /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/2_floorplan.odb
+Running global_place_skip_io.tcl, stage 3_1_place_gp_skip_io
+[INFO GPL-0022] Initialize gpl and calculate uniform density.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 1709.820 1909.440 ) um
+[INFO GPL-0016] Core area:                  3226982.432 um^2
+[INFO GPL-0036] Movable instances area:     524588.122 um^2
+[INFO GPL-0037] Total instances area:       2165246.643 um^2
+[INFO GPL-0035] Pin density area adjust:     37728.655 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             78073
+[INFO GPL-0007] Movable instances:               55940
+[INFO GPL-0008] Fixed instances:                 20961
+[INFO GPL-0009] Dummy instances:                  1172
+[INFO GPL-0010] Number of nets:                  62062
+[INFO GPL-0011] Number of pins:                 202166
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1720.000 1920.000 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 1709.820 1909.440 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                3226982.432 um^2
+[INFO GPL-0017] Fixed instances area:       1753580.573 um^2
+[INFO GPL-0018] Movable instances area:     562316.776 um^2
+[INFO GPL-0019] Utilization:                    38.165 %
+[INFO GPL-0020] Standard cells area:        562316.776 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 77	Core center = 55863	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5220
+[INFO GPL-0024] Movable insts average area:     10.052 um^2
+[INFO GPL-0025] Ideal bin area:                 19.257 um^2
+[INFO GPL-0026] Ideal bin count:                167574
+[INFO GPL-0027] Total bin area:             3226982.432 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       6.639 *  7.416 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9957 |  8.684377e+05 |   +0.00% |  2.42e-15 |      
+       10 |   0.9881 |  8.218819e+05 |   -5.36% |  3.93e-15 |      
+       20 |   0.9844 |  8.715270e+05 |   +6.04% |  6.36e-15 |      
+       30 |   0.9825 |  9.132396e+05 |   +4.79% |  1.03e-14 |      
+       40 |   0.9815 |  9.320998e+05 |   +2.07% |  1.68e-14 |      
+       50 |   0.9810 |  9.374943e+05 |   +0.58% |  2.73e-14 |      
+       60 |   0.9806 |  9.406865e+05 |   +0.34% |  4.44e-14 |      
+       70 |   0.9803 |  9.438658e+05 |   +0.34% |  7.23e-14 |      
+       80 |   0.9800 |  9.453195e+05 |   +0.15% |  1.18e-13 |      
+       90 |   0.9796 |  9.449610e+05 |   -0.04% |  1.92e-13 |      
+      100 |   0.9785 |  9.455440e+05 |   +0.06% |  3.13e-13 |      
+      110 |   0.9771 |  9.515067e+05 |   +0.63% |  5.09e-13 |      
+      120 |   0.9744 |  9.661683e+05 |   +1.54% |  8.28e-13 |      
+      130 |   0.9703 |  9.916686e+05 |   +2.64% |  1.34e-12 |      
+      140 |   0.9636 |  1.028980e+06 |   +3.76% |  2.18e-12 |      
+      150 |   0.9523 |  1.078927e+06 |   +4.85% |  3.53e-12 |      
+      160 |   0.9381 |  1.143356e+06 |   +5.97% |  5.72e-12 |      
+      170 |   0.9196 |  1.225187e+06 |   +7.16% |  9.23e-12 |      
+      180 |   0.8992 |  1.318403e+06 |   +7.61% |  1.49e-11 |      
+      190 |   0.8793 |  1.425936e+06 |   +8.16% |  2.40e-11 |      
+      200 |   0.8606 |  1.558710e+06 |   +9.31% |  3.85e-11 |      
+      210 |   0.8410 |  1.724236e+06 |  +10.62% |  6.16e-11 |      
+      220 |   0.8147 |  1.909528e+06 |  +10.75% |  9.84e-11 |      
+      230 |   0.7851 |  2.095357e+06 |   +9.73% |  1.57e-10 |      
+      240 |   0.7542 |  2.268451e+06 |   +8.26% |  2.51e-10 |      
+      250 |   0.7137 |  2.418974e+06 |   +6.64% |  4.02e-10 |      
+      260 |   0.6756 |  2.526289e+06 |   +4.44% |  6.47e-10 |      
+      270 |   0.6337 |  2.646225e+06 |   +4.75% |  1.04e-09 |      
+      280 |   0.5906 |  2.772271e+06 |   +4.76% |  1.67e-09 |      
+      290 |   0.5485 |  2.857842e+06 |   +3.09% |  2.69e-09 |      
+      300 |   0.5051 |  2.959007e+06 |   +3.54% |  4.34e-09 |      
+      310 |   0.4640 |  3.069199e+06 |   +3.72% |  6.99e-09 |      
+      320 |   0.4082 |  3.175196e+06 |   +3.45% |  1.12e-08 |      
+      330 |   0.3559 |  3.244372e+06 |   +2.18% |  1.82e-08 |      
+      340 |   0.3127 |  3.263024e+06 |   +0.57% |  2.73e-08 |      
+      350 |   0.2754 |  3.266598e+06 |   +0.11% |  4.01e-08 |      
+      360 |   0.2419 |  3.253414e+06 |   -0.40% |  5.91e-08 |      
+      370 |   0.2127 |  3.248177e+06 |   -0.16% |  8.71e-08 |      
+      380 |   0.1830 |  3.253342e+06 |   +0.16% |  1.28e-07 |      
+      390 |   0.1572 |  3.257925e+06 |   +0.14% |  1.89e-07 |      
+      400 |   0.1357 |  3.258136e+06 |   +0.01% |  2.78e-07 |      
+      410 |   0.1163 |  3.258611e+06 |   +0.01% |  4.10e-07 |      
+      420 |   0.0994 |  3.260566e+06 |   +0.06% |  6.03e-07 |      
+      420 |   0.0994 |  3.260566e+06 |          |  6.27e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 420
+[INFO GPL-1002] Placed Cell Area            562316.7765
+[INFO GPL-1003] Available Free Area         1473401.8592
+[INFO GPL-1004] Minimum Feasible Density        0.3900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4241
+[INFO GPL-1008]     - For 80% usage of free space: 0.4771
+[INFO GPL-1009]     - For 50% usage of free space: 0.7633
+[INFO GPL-1014] Final placement area: 562316.78 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 3286294.56
+Elapsed time: 0:10.80[h:]min:sec. CPU time: user 13.02 sys 0.50 (125%). Peak memory: 327748KB.
+Running io_placement.tcl, stage 3_2_place_iop
+place_pins -hor_layers met3 -ver_layers met2
+Found 13 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 6552
+[INFO PPL-0002] Number of I/O             20
+[INFO PPL-0003] Number of I/O w/sink      20
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 15050.33 um.
+Elapsed time: 0:03.45[h:]min:sec. CPU time: user 0.40 sys 0.13 (15%). Peak memory: 215800KB.
+Running global_place.tcl, stage 3_3_place_gp
+[INFO GPL-0022] Initialize gpl and calculate uniform density.
+global_placement -density 0.5219999885559082 -pad_left 0 -pad_right 0 -routability_driven -timing_driven
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 1709.820 1909.440 ) um
+[INFO GPL-0016] Core area:                  3226982.432 um^2
+[INFO GPL-0036] Movable instances area:     524588.122 um^2
+[INFO GPL-0037] Total instances area:       2165246.643 um^2
+[INFO GPL-0035] Pin density area adjust:     37728.655 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             78073
+[INFO GPL-0007] Movable instances:               55940
+[INFO GPL-0008] Fixed instances:                 20961
+[INFO GPL-0009] Dummy instances:                  1172
+[INFO GPL-0010] Number of nets:                  62062
+[INFO GPL-0011] Number of pins:                 202186
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1720.000 1920.000 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 1709.820 1909.440 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                3226982.432 um^2
+[INFO GPL-0017] Fixed instances area:       1753580.573 um^2
+[INFO GPL-0018] Movable instances area:     562316.776 um^2
+[INFO GPL-0019] Utilization:                    38.165 %
+[INFO GPL-0020] Standard cells area:        562316.776 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 55940	Core center = 0	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00089369 HPWL: 3994988195
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00068806 HPWL: 2329134684
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00051753 HPWL: 1817475092
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00040322 HPWL: 1641847826
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00051561 HPWL: 1570751862
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00040790 HPWL: 1512641421
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00034746 HPWL: 1478323244
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00035902 HPWL: 1449325953
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00027874 HPWL: 1427373358
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00015007 HPWL: 1406622387
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00051225 HPWL: 1392390227
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00010915 HPWL: 1384805502
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00013812 HPWL: 1381024460
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00010023 HPWL: 1377438862
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00012549 HPWL: 1375426697
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00010926 HPWL: 1372697750
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00016035 HPWL: 1370347062
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00012168 HPWL: 1369215314
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00009509 HPWL: 1367680181
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00011295 HPWL: 1365154364
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5220
+[INFO GPL-0024] Movable insts average area:     10.052 um^2
+[INFO GPL-0025] Ideal bin area:                 19.257 um^2
+[INFO GPL-0026] Ideal bin count:                167574
+[INFO GPL-0027] Total bin area:             3226982.432 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       6.639 *  7.416 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9889 |  6.911986e+05 |   +0.00% |  1.70e-16 |      
+       10 |   0.9791 |  8.016283e+05 |  +15.98% |  2.73e-16 |      
+       20 |   0.9739 |  8.378748e+05 |   +4.52% |  4.43e-16 |      
+       30 |   0.9718 |  8.558252e+05 |   +2.14% |  7.19e-16 |      
+       40 |   0.9705 |  8.616896e+05 |   +0.69% |  1.17e-15 |      
+       50 |   0.9694 |  8.647900e+05 |   +0.36% |  1.91e-15 |      
+       60 |   0.9688 |  8.676921e+05 |   +0.34% |  3.10e-15 |      
+       70 |   0.9687 |  8.692452e+05 |   +0.18% |  5.06e-15 |      
+       80 |   0.9689 |  8.689588e+05 |   -0.03% |  8.23e-15 |      
+       90 |   0.9691 |  8.671407e+05 |   -0.21% |  1.34e-14 |      
+      100 |   0.9697 |  8.648931e+05 |   -0.26% |  2.18e-14 |      
+      110 |   0.9701 |  8.633752e+05 |   -0.18% |  3.56e-14 |      
+      120 |   0.9706 |  8.631551e+05 |   -0.03% |  5.80e-14 |      
+      130 |   0.9709 |  8.643709e+05 |   +0.14% |  9.44e-14 |      
+      140 |   0.9713 |  8.668614e+05 |   +0.29% |  1.54e-13 |      
+      150 |   0.9714 |  8.708691e+05 |   +0.46% |  2.50e-13 |      
+      160 |   0.9709 |  8.775341e+05 |   +0.77% |  4.08e-13 |      
+      170 |   0.9698 |  8.890895e+05 |   +1.32% |  6.63e-13 |      
+      180 |   0.9677 |  9.082472e+05 |   +2.15% |  1.08e-12 |      
+      190 |   0.9634 |  9.391912e+05 |   +3.41% |  1.75e-12 |      
+      200 |   0.9559 |  9.855072e+05 |   +4.93% |  2.84e-12 |      
+      210 |   0.9460 |  1.052885e+06 |   +6.84% |  4.59e-12 |      
+      220 |   0.9324 |  1.142755e+06 |   +8.54% |  7.40e-12 |      
+      230 |   0.9164 |  1.254391e+06 |   +9.77% |  1.19e-11 |      
+      240 |   0.8985 |  1.394841e+06 |  +11.20% |  1.91e-11 |      
+      250 |   0.8774 |  1.561562e+06 |  +11.95% |  3.06e-11 |      
+      260 |   0.8563 |  1.747431e+06 |  +11.90% |  4.88e-11 |      
+      270 |   0.8356 |  1.922926e+06 |  +10.04% |  7.80e-11 |      
+      280 |   0.8054 |  2.083218e+06 |   +8.34% |  1.25e-10 |      
+      290 |   0.7781 |  2.221629e+06 |   +6.64% |  2.00e-10 |      
+      300 |   0.7384 |  2.389422e+06 |   +7.55% |  3.20e-10 |      
+      310 |   0.6938 |  2.556827e+06 |   +7.01% |  5.12e-10 |      
+      320 |   0.6511 |  2.721239e+06 |   +6.43% |  8.19e-10 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+[INFO GPL-0101]    Iter: 325, overflow: 0.635, keep resizer changes at: 1, HPWL: 2769358198
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     62063
+    final |     +1.2% |     365 |    2107 |           742 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 737 slew violations.
+[INFO RSZ-0035] Found 14 fanout violations.
+[INFO RSZ-0036] Found 73 capacitance violations.
+[INFO RSZ-0037] Found 1 long wires.
+[INFO RSZ-0039] Resized 365 instances.
+[INFO RSZ-0038] Inserted 2107 buffers in 742 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     58171
+     5800 |     +0.2% |     178 |      532 |     52371
+    11600 |     +0.3% |     437 |      970 |     46571
+    17400 |     +0.5% |     737 |     1541 |     40771
+    23200 |     +0.6% |     997 |     1915 |     34971
+    29000 |     +0.6% |    1155 |     2181 |     29171
+    34800 |     +0.7% |    1515 |     2474 |     23371
+[WARNING RSZ-2009] Skipping buffering because no valid buffering solution satisfying the design rules can be found for net connected to pin _072289_/Y.
+[WARNING RSZ-2005] cannot find a viable buffering solution on pin _072289_/Y after 1 rounds of buffering (no solution meets design rules)
+[WARNING RSZ-2009] Skipping buffering because no valid buffering solution satisfying the design rules can be found for net connected to pin _072282_/Y.
+[WARNING RSZ-2005] cannot find a viable buffering solution on pin _072282_/Y after 1 rounds of buffering (no solution meets design rules)
+[WARNING RSZ-2009] Skipping buffering because no valid buffering solution satisfying the design rules can be found for net connected to pin _072272_/Y.
+[WARNING RSZ-2005] cannot find a viable buffering solution on pin _072272_/Y after 1 rounds of buffering (no solution meets design rules)
+    40600 |     +0.8% |    1953 |     2968 |     17571
+    46400 |     +0.9% |    2634 |     3873 |     11771
+    52200 |     +1.1% |    3234 |     4591 |      5971
+    58000 |     +0.4% |    5835 |     5747 |       171
+    final |     +0.4% |    5868 |     5754 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -5.626147e-09
+[INFO GPL-0107] Timing-driven: repair_design delta area: 34536.324 um^2 (+6.14%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 1993 (+3.56%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 7861, deleted: 5868
+[INFO GPL-0110] Timing-driven: new target density: 0.5454399
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      330 |   0.6236 |  2.683979e+06 |   -1.37% |  1.31e-09 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 336
+      335 |   0.5954 |  2.705730e+06 |          |           |      
+      340 |   0.5675 |  2.729960e+06 |   +1.71% |  2.11e-09 |      
+      350 |   0.5222 |  2.768682e+06 |   +1.42% |  3.42e-09 |      
+      360 |   0.4843 |  2.848300e+06 |   +2.88% |  5.53e-09 |      
+      370 |   0.4391 |  2.960312e+06 |   +3.93% |  8.91e-09 |      
+      380 |   0.3888 |  3.077562e+06 |   +3.96% |  1.43e-08 |      
+      390 |   0.3438 |  3.179913e+06 |   +3.33% |  2.31e-08 |      
+      400 |   0.2993 |  3.205244e+06 |   +0.80% |  3.39e-08 |      
+[INFO GPL-0040] Routability iteration: 1
+[WARNING GRT-0281] Net clk_i has a large fanout of 6270 terminals.
+[WARNING GRT-0281] Net cpu.clk has a large fanout of 1902 terminals.
+[INFO GPL-0088] Tiles the placer can act on: 18349 of 69222 (26.51%)
+[INFO GPL-0041] Total routing overflow: 2259.5703
+[INFO GPL-0042] Number of overflowed tiles: 3277 (17.86%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 3.4861
+[INFO GPL-0044] Average top 1.0% routing congestion: 3.2228
+[INFO GPL-0045] Average top 2.0% routing congestion: 2.9428
+[INFO GPL-0046] Average top 5.0% routing congestion: 2.4830
+[INFO GPL-0047] Routability iteration weighted routing congestion: 3.3545
+[INFO GPL-0048] Routing congestion (3.3545) lower than previous minimum (1e+30). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 15.31% of what this iteration asked for; 25.00% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:               28054.309 um^2 (+4.70%)
+[INFO GPL-0052] Placement target density:       0.5454
+[INFO GPL-0076] Removing fillers, count: Before: 21117, After: 18253 (-13.56%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 206799.039, After: 178749.585 (-13.56%)
+[INFO GPL-0078] Removed fillers count: 2864, area removed: 28046.831 um^2. Remaining area to be compensated by modifying density: 7.478 um^2
+[INFO GPL-0058] White space area:           1473401.859 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     803652.174 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:          178749.585 um^2 (-13.56%)
+[INFO GPL-0061] Total non-inflated area:    803656.996 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        831711.305 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.5454
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      410 |   0.5531 |  2.840186e+06 |   +0.00% |  2.44e-09 |      
+      420 |   0.5213 |  2.908830e+06 |   +2.42% |  3.58e-09 |      
+      430 |   0.4989 |  2.996249e+06 |   +3.01% |  5.23e-09 |      
+      440 |   0.4549 |  3.102329e+06 |   +3.54% |  7.63e-09 |      
+      450 |   0.4133 |  3.176534e+06 |   +2.39% |  1.12e-08 |      
+      460 |   0.3797 |  3.255667e+06 |   +2.49% |  1.63e-08 |      
+      470 |   0.3335 |  3.302270e+06 |   +1.43% |  2.40e-08 |      
+[INFO GPL-0040] Routability iteration: 2
+[INFO GPL-0088] Tiles the placer can act on: 19233 of 69222 (27.78%)
+[INFO GPL-0041] Total routing overflow: 1607.5182
+[INFO GPL-0042] Number of overflowed tiles: 3139 (16.32%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 2.9750
+[INFO GPL-0044] Average top 1.0% routing congestion: 2.7465
+[INFO GPL-0045] Average top 2.0% routing congestion: 2.4863
+[INFO GPL-0046] Average top 5.0% routing congestion: 2.0954
+[INFO GPL-0047] Routability iteration weighted routing congestion: 2.8608
+[INFO GPL-0048] Routing congestion (2.8608) lower than previous minimum (3.354). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 20.00% of what this iteration asked for; 20.01% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:               28064.193 um^2 (+4.49%)
+[INFO GPL-0052] Placement target density:       0.5454
+[INFO GPL-0076] Removing fillers, count: Before: 18253, After: 15388 (-15.70%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 178749.585, After: 150692.961 (-15.70%)
+[INFO GPL-0078] Removed fillers count: 2865, area removed: 28056.624 um^2. Remaining area to be compensated by modifying density: 7.569 um^2
+[INFO GPL-0058] White space area:           1473401.859 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     803652.174 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:          150692.961 um^2 (-15.70%)
+[INFO GPL-0061] Total non-inflated area:    803664.565 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        831728.757 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.5454
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      480 |   0.6231 |  2.679153e+06 |   +0.00% |  1.74e-09 |      
+      490 |   0.5524 |  2.983771e+06 |  +11.37% |  2.50e-09 |      
+      500 |   0.5304 |  3.085806e+06 |   +3.42% |  3.65e-09 |      
+      510 |   0.5062 |  3.221755e+06 |   +4.41% |  5.32e-09 |      
+      520 |   0.4534 |  3.334925e+06 |   +3.51% |  7.75e-09 |      
+      530 |   0.4091 |  3.391221e+06 |   +1.69% |  1.14e-08 |      
+      540 |   0.3659 |  3.433328e+06 |   +1.24% |  1.67e-08 |      
+      550 |   0.3218 |  3.447679e+06 |   +0.42% |  2.45e-08 |      
+[INFO GPL-0040] Routability iteration: 3
+[INFO GPL-0088] Tiles the placer can act on: 19917 of 69222 (28.77%)
+[INFO GPL-0041] Total routing overflow: 1191.1147
+[INFO GPL-0042] Number of overflowed tiles: 2843 (14.27%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 2.6521
+[INFO GPL-0044] Average top 1.0% routing congestion: 2.4396
+[INFO GPL-0045] Average top 2.0% routing congestion: 2.2143
+[INFO GPL-0046] Average top 5.0% routing congestion: 1.8511
+[INFO GPL-0047] Routability iteration weighted routing congestion: 2.5459
+[INFO GPL-0048] Routing congestion (2.5459) lower than previous minimum (2.861). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 24.69% of what this iteration asked for; 15.02% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:               28073.938 um^2 (+4.30%)
+[INFO GPL-0052] Placement target density:       0.5454
+[INFO GPL-0076] Removing fillers, count: Before: 15388, After: 12522 (-18.62%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 150692.961, After: 122626.544 (-18.62%)
+[INFO GPL-0078] Removed fillers count: 2866, area removed: 28066.417 um^2. Remaining area to be compensated by modifying density: 7.521 um^2
+[INFO GPL-0058] White space area:           1473401.859 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     803652.174 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:          122626.544 um^2 (-18.62%)
+[INFO GPL-0061] Total non-inflated area:    803672.085 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        831746.023 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.5454
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      560 |   0.6205 |  2.752009e+06 |   +0.00% |  1.88e-09 |      
+      570 |   0.5482 |  3.169277e+06 |  +15.16% |  2.66e-09 |      
+      580 |   0.5449 |  3.319743e+06 |   +4.75% |  3.86e-09 |      
+      590 |   0.5023 |  3.505985e+06 |   +5.61% |  5.60e-09 |      
+      600 |   0.4373 |  3.573346e+06 |   +1.92% |  8.19e-09 |      
+      610 |   0.4009 |  3.597743e+06 |   +0.68% |  1.20e-08 |      
+      620 |   0.3524 |  3.623924e+06 |   +0.73% |  1.77e-08 |      
+      630 |   0.3169 |  3.641011e+06 |   +0.47% |  2.60e-08 |      
+[INFO GPL-0040] Routability iteration: 4
+[INFO GPL-0088] Tiles the placer can act on: 20725 of 69222 (29.94%)
+[INFO GPL-0041] Total routing overflow: 918.0319
+[INFO GPL-0042] Number of overflowed tiles: 2711 (13.08%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 2.3329
+[INFO GPL-0044] Average top 1.0% routing congestion: 2.1501
+[INFO GPL-0045] Average top 2.0% routing congestion: 1.9480
+[INFO GPL-0046] Average top 5.0% routing congestion: 1.6545
+[INFO GPL-0047] Routability iteration weighted routing congestion: 2.2415
+[INFO GPL-0048] Routing congestion (2.2415) lower than previous minimum (2.546). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 28.62% of what this iteration asked for; 10.03% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:               28078.439 um^2 (+4.12%)
+[INFO GPL-0052] Placement target density:       0.5454
+[INFO GPL-0076] Removing fillers, count: Before: 12522, After: 9655 (-22.90%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 122626.544, After: 94550.334 (-22.90%)
+[INFO GPL-0078] Removed fillers count: 2867, area removed: 28076.210 um^2. Remaining area to be compensated by modifying density: 2.230 um^2
+[INFO GPL-0058] White space area:           1473401.859 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     803652.174 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:           94550.334 um^2 (-22.90%)
+[INFO GPL-0061] Total non-inflated area:    803674.315 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        831752.755 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.5454
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      640 |   0.6018 |  3.013136e+06 |   +0.00% |  1.99e-09 |      
+      650 |   0.5558 |  3.386060e+06 |  +12.38% |  2.82e-09 |      
+      660 |   0.5537 |  3.602871e+06 |   +6.40% |  4.07e-09 |      
+      670 |   0.4786 |  3.787135e+06 |   +5.11% |  5.90e-09 |      
+      680 |   0.4329 |  3.810652e+06 |   +0.62% |  8.67e-09 |      
+      690 |   0.3924 |  3.830433e+06 |   +0.52% |  1.27e-08 |      
+      700 |   0.3493 |  3.847066e+06 |   +0.43% |  1.87e-08 |      
+      710 |   0.3126 |  3.889124e+06 |   +1.09% |  2.75e-08 |      
+[INFO GPL-0040] Routability iteration: 5
+[INFO GPL-0088] Tiles the placer can act on: 21463 of 69222 (31.01%)
+[INFO GPL-0041] Total routing overflow: 718.6494
+[INFO GPL-0042] Number of overflowed tiles: 2509 (11.69%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 2.1490
+[INFO GPL-0044] Average top 1.0% routing congestion: 1.9818
+[INFO GPL-0045] Average top 2.0% routing congestion: 1.7846
+[INFO GPL-0046] Average top 5.0% routing congestion: 1.5257
+[INFO GPL-0047] Routability iteration weighted routing congestion: 2.0654
+[INFO GPL-0048] Routing congestion (2.0654) lower than previous minimum (2.242). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 35.03% of what this iteration asked for; 5.03% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:               28082.893 um^2 (+3.96%)
+[INFO GPL-0052] Placement target density:       0.5454
+[INFO GPL-0076] Removing fillers, count: Before: 9655, After: 6788 (-29.69%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 94550.334, After: 66474.124 (-29.69%)
+[INFO GPL-0078] Removed fillers count: 2867, area removed: 28076.210 um^2. Remaining area to be compensated by modifying density: 6.683 um^2
+[INFO GPL-0058] White space area:           1473401.859 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     803652.174 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:           66474.124 um^2 (-29.69%)
+[INFO GPL-0061] Total non-inflated area:    803680.998 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        831763.892 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.5454
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      720 |   0.5741 |  3.335587e+06 |   +0.00% |  2.09e-09 |      
+      730 |   0.5688 |  3.659316e+06 |   +9.71% |  2.97e-09 |      
+      740 |   0.5394 |  3.917823e+06 |   +7.06% |  4.28e-09 |      
+      750 |   0.4648 |  4.030330e+06 |   +2.87% |  6.23e-09 |      
+      760 |   0.4346 |  4.099907e+06 |   +1.73% |  9.13e-09 |      
+      770 |   0.3914 |  4.152695e+06 |   +1.29% |  1.34e-08 |      
+      780 |   0.3455 |  4.168497e+06 |   +0.38% |  1.97e-08 |      
+      790 |   0.3082 |  4.177138e+06 |   +0.21% |  2.89e-08 |      
+[INFO GPL-0040] Routability iteration: 6
+[INFO GPL-0088] Tiles the placer can act on: 21882 of 69222 (31.61%)
+[INFO GPL-0041] Total routing overflow: 580.3332
+[INFO GPL-0042] Number of overflowed tiles: 2329 (10.64%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 1.9518
+[INFO GPL-0044] Average top 1.0% routing congestion: 1.8062
+[INFO GPL-0045] Average top 2.0% routing congestion: 1.6518
+[INFO GPL-0046] Average top 5.0% routing congestion: 1.4359
+[INFO GPL-0047] Routability iteration weighted routing congestion: 1.8790
+[INFO GPL-0048] Routing congestion (1.8790) lower than previous minimum (2.065). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 39.97% of what this iteration asked for; 0.04% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:               28084.645 um^2 (+3.81%)
+[INFO GPL-0052] Placement target density:       0.5454
+[INFO GPL-0076] Removing fillers, count: Before: 6788, After: 3921 (-42.24%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 66474.124, After: 38397.914 (-42.24%)
+[INFO GPL-0078] Removed fillers count: 2867, area removed: 28076.210 um^2. Remaining area to be compensated by modifying density: 8.434 um^2
+[INFO GPL-0058] White space area:           1473401.859 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     803652.174 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:           38397.914 um^2 (-42.24%)
+[INFO GPL-0061] Total non-inflated area:    803689.433 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        831774.077 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.5454
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      800 |   0.5732 |  3.509965e+06 |   +0.00% |  2.05e-09 |      
+      810 |   0.5761 |  3.907509e+06 |  +11.33% |  2.90e-09 |      
+      820 |   0.5274 |  4.161236e+06 |   +6.49% |  4.18e-09 |      
+      830 |   0.4677 |  4.301539e+06 |   +3.37% |  6.07e-09 |      
+      840 |   0.4496 |  4.391087e+06 |   +2.08% |  8.88e-09 |      
+      850 |   0.3952 |  4.416808e+06 |   +0.59% |  1.30e-08 |      
+      860 |   0.3543 |  4.446295e+06 |   +0.67% |  1.91e-08 |      
+      870 |   0.3100 |  4.454687e+06 |   +0.19% |  2.81e-08 |      
+[INFO GPL-0040] Routability iteration: 7
+[INFO GPL-0088] Tiles the placer can act on: 22787 of 69222 (32.92%)
+[INFO GPL-0041] Total routing overflow: 430.6539
+[INFO GPL-0042] Number of overflowed tiles: 1932 (8.48%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 1.8030
+[INFO GPL-0044] Average top 1.0% routing congestion: 1.6756
+[INFO GPL-0045] Average top 2.0% routing congestion: 1.5310
+[INFO GPL-0046] Average top 5.0% routing congestion: 1.3372
+[INFO GPL-0047] Routability iteration weighted routing congestion: 1.7393
+[INFO GPL-0048] Routing congestion (1.7393) lower than previous minimum (1.879). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 0.45% of what this iteration asked for; 0.00% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:                 232.895 um^2 (+0.03%)
+[INFO GPL-0052] Placement target density:       0.5454
+[INFO GPL-0076] Removing fillers, count: Before: 3921, After: 3898 (-0.59%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 38397.914, After: 38172.677 (-0.59%)
+[INFO GPL-0078] Removed fillers count: 23, area removed: 225.236 um^2. Remaining area to be compensated by modifying density: 7.658 um^2
+[INFO GPL-0058] White space area:           1473401.859 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     803652.174 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:           38172.677 um^2 (-0.59%)
+[INFO GPL-0061] Total non-inflated area:    803697.091 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        803929.986 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.5454
+[INFO GPL-0097] Total routability inflation 30.00% of the movable area spent the 30.00% budget, ending routability.
+[INFO GPL-0055] Reverting inflation values and target density from the iteration with minimum observed routing congestion.
+[INFO GPL-0056] Minimum observed routing congestion: 1.7393
+[INFO GPL-0057] Target density at minimum routing congestion: 0.5454
+[INFO GPL-0080] Restoring 23 previously removed fillers.
+[INFO GPL-0081] Number of fillers before restoration 3898 and after 3921 . Relative change: +0.59%%
+[INFO GPL-0082] Total filler area before restoration 38172.68 and after 38397.91 (um^2). Relative change: +0.59%%
+[INFO GPL-0089] Routability finished. Reverting to minimal observed routing congestion, could not reach target.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      880 |   0.5731 |  3.509292e+06 |   +0.00% |  2.05e-09 |      
+      890 |   0.5760 |  3.906750e+06 |  +11.33% |  2.90e-09 |      
+      900 |   0.5274 |  4.161163e+06 |   +6.51% |  4.18e-09 |      
+      910 |   0.4674 |  4.301438e+06 |   +3.37% |  6.07e-09 |      
+      920 |   0.4496 |  4.392872e+06 |   +2.13% |  8.88e-09 |      
+      930 |   0.3948 |  4.416010e+06 |   +0.53% |  1.30e-08 |      
+      940 |   0.3543 |  4.444522e+06 |   +0.65% |  1.92e-08 |      
+      950 |   0.3099 |  4.456182e+06 |   +0.26% |  2.81e-08 |      
+      960 |   0.2749 |  4.402358e+06 |   -1.21% |  4.15e-08 |      
+      970 |   0.2466 |  4.356661e+06 |   -1.04% |  6.11e-08 |      
+      980 |   0.2183 |  4.320186e+06 |   -0.84% |  9.00e-08 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+[INFO GPL-0101]    Iter: 989, overflow: 0.193, keep resizer changes at: 1, HPWL: 4288494934
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     64056
+    final |     +1.2% |     829 |    1427 |          1292 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 1300 slew violations.
+[INFO RSZ-0036] Found 126 capacitance violations.
+[INFO RSZ-0039] Resized 829 instances.
+[INFO RSZ-0038] Inserted 1427 buffers in 1292 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     58171
+     5800 |     +0.1% |     583 |      780 |     52371
+    11600 |     +0.2% |    1065 |     1311 |     46571
+    17400 |     +0.1% |    1699 |     1875 |     40771
+    23200 |     +0.2% |    2182 |     2412 |     34971
+    29000 |     +0.2% |    2510 |     2857 |     29171
+    34800 |     +0.3% |    2948 |     3608 |     23371
+[WARNING RSZ-2009] Skipping buffering because no valid buffering solution satisfying the design rules can be found for net connected to pin _072289_/Y.
+[WARNING RSZ-2005] cannot find a viable buffering solution on pin _072289_/Y after 1 rounds of buffering (no solution meets design rules)
+[WARNING RSZ-2009] Skipping buffering because no valid buffering solution satisfying the design rules can be found for net connected to pin _072284_/Y.
+[WARNING RSZ-2005] cannot find a viable buffering solution on pin _072284_/Y after 1 rounds of buffering (no solution meets design rules)
+[WARNING RSZ-2009] Skipping buffering because no valid buffering solution satisfying the design rules can be found for net connected to pin _072282_/Y.
+[WARNING RSZ-2005] cannot find a viable buffering solution on pin _072282_/Y after 1 rounds of buffering (no solution meets design rules)
+[WARNING RSZ-2009] Skipping buffering because no valid buffering solution satisfying the design rules can be found for net connected to pin _072272_/Y.
+[WARNING RSZ-2005] cannot find a viable buffering solution on pin _072272_/Y after 1 rounds of buffering (no solution meets design rules)
+    40600 |     +0.4% |    3541 |     4447 |     17571
+[WARNING RSZ-2009] Skipping buffering because no valid buffering solution satisfying the design rules can be found for net connected to pin _072281_/Y.
+[WARNING RSZ-2005] cannot find a viable buffering solution on pin _072281_/Y after 1 rounds of buffering (no solution meets design rules)
+    46400 |     +0.5% |    4506 |     5641 |     11771
+    52200 |     +0.5% |    5242 |     6480 |      5971
+    58000 |     +0.2% |    7116 |     7894 |       171
+    final |     +0.2% |    7123 |     7903 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -5.049551e-09
+[INFO GPL-0107] Timing-driven: repair_design delta area: 8500.882 um^2 (+1.11%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 2207 (+3.81%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 9330, deleted: 7123
+[INFO GPL-0110] Timing-driven: new target density: 0.5513928
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      990 |   0.1951 |  4.537120e+06 |   +5.02% |  1.29e-07 |      
+     1000 |   0.1719 |  4.458436e+06 |   -1.73% |  1.91e-07 |      
+     1010 |   0.1481 |  4.403269e+06 |   -1.24% |  2.81e-07 |      
+     1020 |   0.1272 |  4.361734e+06 |   -0.94% |  4.14e-07 |      
+     1030 |   0.1093 |  4.331213e+06 |   -0.70% |  6.10e-07 |      
+     1036 |   0.0996 |  4.318221e+06 |          |  8.00e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 1036
+[INFO GPL-1017] Routability mode iteration count: 611
+[INFO GPL-1005] Routability final weighted congestion: 1.7840
+[INFO GPL-1002] Placed Cell Area            773792.4005
+[INFO GPL-1003] Available Free Area         1473401.8592
+[INFO GPL-1004] Minimum Feasible Density        0.3900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.5835
+[INFO GPL-1008]     - For 80% usage of free space: 0.6565
+[INFO GPL-1011] Original area (um^2): 562316.78
+[INFO GPL-1012] Total routability artificial inflation: 168438.42 (+29.95%)
+[INFO GPL-1013] Total timing-driven delta area: 43037.21 (+7.65%)
+[INFO GPL-1014] Final placement area: 773792.40 (+37.61%)
+[INFO GPL-1018] Final HPWL (um): 4387672.07
+Report metrics stage 5, global place...
+
+==========================================================================
+global place report_design_area
+--------------------------------------------------------------------------
+Design area 2219202 um^2 69% utilization.
+Elapsed time: 3:06.03[h:]min:sec. CPU time: user 197.51 sys 1.60 (107%). Peak memory: 953272KB.
+Running resize.tcl, stage 3_4_place_resized
+Perform port buffering...
+[INFO RSZ-0027] Inserted 9 sky130_fd_sc_hd__clkdlybuf4s50_1 input buffers.
+[INFO RSZ-0028] Inserted 9 sky130_fd_sc_hd__clkdlybuf4s50_1 output buffers.
+Perform buffer insertion...
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     66281
+    final |     +0.4% |      29 |     718 |           432 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 433 slew violations.
+[INFO RSZ-0036] Found 2 capacitance violations.
+[INFO RSZ-0039] Resized 29 instances.
+[INFO RSZ-0038] Inserted 718 buffers in 432 nets.
+[INFO RSZ-0504] Runtime: 3.44s
+Repair tie lo fanout...
+[INFO RSZ-0042] Inserted 7 tie sky130_fd_sc_hd__conb_1 instances.
+Repair tie hi fanout...
+Floating nets: 
+Report metrics stage 3, resizer...
+
+==========================================================================
+resizer report_design_area
+--------------------------------------------------------------------------
+Design area 2229231 um^2 69% utilization.
+Instance count before 81101, after 81843
+Pin count before 210567, after 212051
+Elapsed time: 0:26.24[h:]min:sec. CPU time: user 18.05 sys 0.33 (70%). Peak memory: 547472KB.
+Running detail_place.tcl, stage 3_5_place_dp
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 599747.71 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629483.54 um^2
+[INFO DPL-0009] Utilization: 69.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 202 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                   60882
+Diamond Move Success:          60882 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.62s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves               60882
+total displacement     140282.2 u
+average displacement        1.7 u
+max displacement          153.2 u
+original HPWL         4391684.2 u
+legalized HPWL        4479409.4 u
+delta HPWL                    2 %
+
+[INFO DPL-0020] Mirrored 22657 instances
+[INFO DPL-0021] HPWL before          4479409.4 u
+[INFO DPL-0022] HPWL after           4442492.5 u
+[INFO DPL-0023] HPWL delta               -0.8 %
+[INFO FLW-0012] Placement violations .
+Report metrics stage 3, detailed place...
+
+==========================================================================
+detailed place report_design_area
+--------------------------------------------------------------------------
+Design area 2229231 um^2 69% utilization.
+Elapsed time: 0:24.68[h:]min:sec. CPU time: user 17.48 sys 0.45 (72%). Peak memory: 738152KB.
+cp /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/3_5_place_dp.odb /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/3_place.odb
+cp /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/2_floorplan.sdc /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/3_place.sdc

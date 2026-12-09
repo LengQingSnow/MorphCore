@@ -1,0 +1,972 @@
+{
+  "stable": {
+    "total": 5969,
+    "by_relation": {
+      "all_sources_on_cell_containing_center": 1039,
+      "no_matching_cell_within_1um": 4610,
+      "fewer_than_two_named_nets": 136,
+      "all_sources_on_cell_within_1um": 184
+    },
+    "top_masters": [
+      {
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "markers": 266,
+        "distinct_instances": 63
+      },
+      {
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "markers": 265,
+        "distinct_instances": 53
+      },
+      {
+        "master": "sky130_fd_sc_hd__nand2_1",
+        "markers": 79,
+        "distinct_instances": 17
+      },
+      {
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "markers": 58,
+        "distinct_instances": 13
+      },
+      {
+        "master": "sky130_fd_sc_hd__a221oi_1",
+        "markers": 55,
+        "distinct_instances": 7
+      },
+      {
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "markers": 50,
+        "distinct_instances": 9
+      },
+      {
+        "master": "sky130_fd_sc_hd__o211ai_1",
+        "markers": 41,
+        "distinct_instances": 7
+      },
+      {
+        "master": "sky130_fd_sc_hd__a31oi_1",
+        "markers": 41,
+        "distinct_instances": 8
+      },
+      {
+        "master": "sky130_fd_sc_hd__nor3_1",
+        "markers": 40,
+        "distinct_instances": 11
+      },
+      {
+        "master": "sky130_fd_sc_hd__o22ai_1",
+        "markers": 27,
+        "distinct_instances": 8
+      },
+      {
+        "master": "sky130_fd_sc_hd__nand3_1",
+        "markers": 27,
+        "distinct_instances": 6
+      },
+      {
+        "master": "sky130_fd_sc_hd__a311oi_1",
+        "markers": 24,
+        "distinct_instances": 5
+      },
+      {
+        "master": "sky130_fd_sc_hd__o32ai_1",
+        "markers": 22,
+        "distinct_instances": 1
+      },
+      {
+        "master": "sky130_fd_sc_hd__a2111oi_2",
+        "markers": 21,
+        "distinct_instances": 2
+      },
+      {
+        "master": "sky130_fd_sc_hd__a211oi_1",
+        "markers": 21,
+        "distinct_instances": 9
+      }
+    ],
+    "top_instances": [
+      {
+        "instance": "_089420_",
+        "master": "sky130_fd_sc_hd__a221oi_1",
+        "markers": 32
+      },
+      {
+        "instance": "_089754_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "markers": 25
+      },
+      {
+        "instance": "_089654_",
+        "master": "sky130_fd_sc_hd__o32ai_1",
+        "markers": 22
+      },
+      {
+        "instance": "_089970_",
+        "master": "sky130_fd_sc_hd__a31oi_1",
+        "markers": 21
+      },
+      {
+        "instance": "_086809_",
+        "master": "sky130_fd_sc_hd__nand2_1",
+        "markers": 16
+      },
+      {
+        "instance": "_090134_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "markers": 16
+      },
+      {
+        "instance": "_087715_",
+        "master": "sky130_fd_sc_hd__a311oi_1",
+        "markers": 14
+      },
+      {
+        "instance": "_085309_",
+        "master": "sky130_fd_sc_hd__a2111oi_2",
+        "markers": 13
+      },
+      {
+        "instance": "_085295_",
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "markers": 13
+      },
+      {
+        "instance": "_089438_",
+        "master": "sky130_fd_sc_hd__o221ai_2",
+        "markers": 12
+      },
+      {
+        "instance": "_087315_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "markers": 11
+      },
+      {
+        "instance": "_086754_",
+        "master": "sky130_fd_sc_hd__nand3_1",
+        "markers": 11
+      },
+      {
+        "instance": "_086441_",
+        "master": "sky130_fd_sc_hd__o211ai_1",
+        "markers": 11
+      },
+      {
+        "instance": "_087713_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "markers": 11
+      },
+      {
+        "instance": "_085234_",
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "markers": 11
+      }
+    ],
+    "examples": [
+      {
+        "instance": "_089324_",
+        "master": "sky130_fd_sc_hd__a22oi_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_036172_",
+          "net:_036173_"
+        ],
+        "bbox_um": [
+          1025.485,
+          599.675,
+          1025.655,
+          599.845
+        ]
+      },
+      {
+        "instance": "_085309_",
+        "master": "sky130_fd_sc_hd__a2111oi_2",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_032374_",
+          "net:net14036"
+        ],
+        "bbox_um": [
+          1118.865,
+          588.795,
+          1119.035,
+          588.965
+        ]
+      },
+      {
+        "instance": "_085309_",
+        "master": "sky130_fd_sc_hd__a2111oi_2",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_032370_",
+          "net:_032375_"
+        ],
+        "bbox_um": [
+          1120.245,
+          588.795,
+          1120.415,
+          588.965
+        ]
+      },
+      {
+        "instance": "_086043_",
+        "master": "sky130_fd_sc_hd__nor2_4",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_033105_",
+          "net:net11959"
+        ],
+        "bbox_um": [
+          1168.545,
+          575.195,
+          1168.715,
+          575.365
+        ]
+      },
+      {
+        "instance": "_089412_",
+        "master": "sky130_fd_sc_hd__nor2_4",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_034252_",
+          "net:_036261_"
+        ],
+        "bbox_um": [
+          1204.425,
+          594.235,
+          1204.595,
+          594.405
+        ]
+      },
+      {
+        "instance": "_090323_",
+        "master": "sky130_fd_sc_hd__a222oi_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_037163_",
+          "net:net14138"
+        ],
+        "bbox_um": [
+          1211.325,
+          621.24,
+          1211.495,
+          621.33
+        ]
+      },
+      {
+        "instance": "_085770_",
+        "master": "sky130_fd_sc_hd__a22oi_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_032834_",
+          "net:net11536"
+        ],
+        "bbox_um": [
+          1213.165,
+          591.515,
+          1213.335,
+          591.685
+        ]
+      },
+      {
+        "instance": "_091023_",
+        "master": "sky130_fd_sc_hd__o22ai_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_037859_",
+          "net:_037860_"
+        ],
+        "bbox_um": [
+          1247.375,
+          787.185,
+          1247.555,
+          787.355
+        ]
+      },
+      {
+        "instance": "_087277_",
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "rule": "Cut Spacing",
+        "layer": "via",
+        "sources": [
+          "net:_034331_",
+          "net:net14087"
+        ],
+        "bbox_um": [
+          1010.315,
+          588.615,
+          1010.465,
+          588.635
+        ]
+      },
+      {
+        "instance": "_091069_",
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "rule": "Cut Spacing",
+        "layer": "via",
+        "sources": [
+          "net:net11527",
+          "net:net12050"
+        ],
+        "bbox_um": [
+          1080.695,
+          602.835,
+          1080.845,
+          602.915
+        ]
+      },
+      {
+        "instance": "_108134_",
+        "master": "sky130_fd_sc_hd__a222oi_1",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:net12369",
+          "net:net13714"
+        ],
+        "bbox_um": [
+          927.66,
+          909.555,
+          927.755,
+          909.57
+        ]
+      },
+      {
+        "instance": "_108134_",
+        "master": "sky130_fd_sc_hd__a222oi_1",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:net12369",
+          "net:net13714"
+        ],
+        "bbox_um": [
+          927.66,
+          909.57,
+          927.755,
+          909.6
+        ]
+      },
+      {
+        "instance": "_086278_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:_033339_",
+          "net:net14056"
+        ],
+        "bbox_um": [
+          1009.31,
+          621.43,
+          1009.63,
+          621.56
+        ]
+      },
+      {
+        "instance": "_086278_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:_033339_",
+          "net:net14056"
+        ],
+        "bbox_um": [
+          1009.86,
+          621.125,
+          1010.0,
+          621.25
+        ]
+      },
+      {
+        "instance": "_086278_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:_033339_",
+          "net:net14056"
+        ],
+        "bbox_um": [
+          1009.86,
+          621.125,
+          1010.075,
+          621.25
+        ]
+      },
+      {
+        "instance": "_086278_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:_033339_",
+          "net:net14056"
+        ],
+        "bbox_um": [
+          1010.075,
+          621.125,
+          1010.185,
+          621.205
+        ]
+      },
+      {
+        "instance": "_089329_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:_036175_",
+          "net:net14121"
+        ],
+        "bbox_um": [
+          1021.745,
+          599.705,
+          1022.035,
+          599.8
+        ]
+      },
+      {
+        "instance": "_089329_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:_036175_",
+          "net:net14121"
+        ],
+        "bbox_um": [
+          1021.82,
+          599.705,
+          1021.96,
+          599.8
+        ]
+      },
+      {
+        "instance": "_089326_",
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:_033488_",
+          "net:_036175_"
+        ],
+        "bbox_um": [
+          1022.495,
+          597.325,
+          1022.565,
+          597.435
+        ]
+      },
+      {
+        "instance": "_089329_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "rule": "Metal Spacing",
+        "layer": "met1",
+        "sources": [
+          "net:_036175_",
+          "net:net14121"
+        ],
+        "bbox_um": [
+          1022.74,
+          599.32,
+          1022.88,
+          599.35
+        ]
+      }
+    ]
+  },
+  "later_only": {
+    "total": 7472,
+    "by_relation": {
+      "all_sources_on_cell_containing_center": 1448,
+      "all_sources_on_cell_within_1um": 260,
+      "no_matching_cell_within_1um": 5382,
+      "fewer_than_two_named_nets": 382
+    },
+    "top_masters": [
+      {
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "markers": 349,
+        "distinct_instances": 81
+      },
+      {
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "markers": 289,
+        "distinct_instances": 66
+      },
+      {
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "markers": 149,
+        "distinct_instances": 34
+      },
+      {
+        "master": "sky130_fd_sc_hd__a221oi_1",
+        "markers": 108,
+        "distinct_instances": 16
+      },
+      {
+        "master": "sky130_fd_sc_hd__nand2_1",
+        "markers": 96,
+        "distinct_instances": 19
+      },
+      {
+        "master": "sky130_fd_sc_hd__o22ai_1",
+        "markers": 88,
+        "distinct_instances": 15
+      },
+      {
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "markers": 81,
+        "distinct_instances": 12
+      },
+      {
+        "master": "sky130_fd_sc_hd__a31oi_1",
+        "markers": 78,
+        "distinct_instances": 18
+      },
+      {
+        "master": "sky130_fd_sc_hd__o211ai_1",
+        "markers": 56,
+        "distinct_instances": 6
+      },
+      {
+        "master": "sky130_fd_sc_hd__a211oi_1",
+        "markers": 50,
+        "distinct_instances": 9
+      },
+      {
+        "master": "sky130_fd_sc_hd__a222oi_1",
+        "markers": 47,
+        "distinct_instances": 11
+      },
+      {
+        "master": "sky130_fd_sc_hd__nand3_1",
+        "markers": 40,
+        "distinct_instances": 10
+      },
+      {
+        "master": "sky130_fd_sc_hd__nor3_1",
+        "markers": 33,
+        "distinct_instances": 9
+      },
+      {
+        "master": "sky130_fd_sc_hd__o311ai_0",
+        "markers": 25,
+        "distinct_instances": 3
+      },
+      {
+        "master": "sky130_fd_sc_hd__buf_4",
+        "markers": 24,
+        "distinct_instances": 8
+      }
+    ],
+    "top_instances": [
+      {
+        "instance": "_089517_",
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "markers": 39
+      },
+      {
+        "instance": "_087552_",
+        "master": "sky130_fd_sc_hd__o211ai_1",
+        "markers": 33
+      },
+      {
+        "instance": "_085225_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "markers": 24
+      },
+      {
+        "instance": "_089712_",
+        "master": "sky130_fd_sc_hd__a221oi_1",
+        "markers": 22
+      },
+      {
+        "instance": "_085533_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "markers": 20
+      },
+      {
+        "instance": "_090154_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "markers": 19
+      },
+      {
+        "instance": "_087159_",
+        "master": "sky130_fd_sc_hd__a31oi_1",
+        "markers": 18
+      },
+      {
+        "instance": "_086299_",
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "markers": 17
+      },
+      {
+        "instance": "_086657_",
+        "master": "sky130_fd_sc_hd__nand2_1",
+        "markers": 17
+      },
+      {
+        "instance": "_089170_",
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "markers": 16
+      },
+      {
+        "instance": "_083009_",
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "markers": 16
+      },
+      {
+        "instance": "_087760_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "markers": 16
+      },
+      {
+        "instance": "_090009_",
+        "master": "sky130_fd_sc_hd__o311ai_0",
+        "markers": 15
+      },
+      {
+        "instance": "_090005_",
+        "master": "sky130_fd_sc_hd__a21oi_1",
+        "markers": 15
+      },
+      {
+        "instance": "_089581_",
+        "master": "sky130_fd_sc_hd__a221oi_1",
+        "markers": 15
+      }
+    ],
+    "examples": [
+      {
+        "instance": "_090029_",
+        "master": "sky130_fd_sc_hd__nand3_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_036869_",
+          "net:_036873_"
+        ],
+        "bbox_um": [
+          986.845,
+          581.315,
+          987.015,
+          581.485
+        ]
+      },
+      {
+        "instance": "_089500_",
+        "master": "sky130_fd_sc_hd__o22ai_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_036347_",
+          "net:_036348_"
+        ],
+        "bbox_um": [
+          1146.175,
+          534.225,
+          1146.355,
+          534.395
+        ]
+      },
+      {
+        "instance": "_086944_",
+        "master": "sky130_fd_sc_hd__a31oi_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_034001_",
+          "net:net12465"
+        ],
+        "bbox_um": [
+          1183.94,
+          537.395,
+          1184.125,
+          537.405
+        ]
+      },
+      {
+        "instance": "_086718_",
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_033776_",
+          "net:net12538"
+        ],
+        "bbox_um": [
+          1210.635,
+          667.845,
+          1210.81,
+          668.015
+        ]
+      },
+      {
+        "instance": "_069811_",
+        "master": "sky130_fd_sc_hd__a22oi_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_019649_",
+          "net:cpu.u_ibex_core.cs_registers_i.mscratch_q\\[6\\]"
+        ],
+        "bbox_um": [
+          1353.005,
+          722.075,
+          1353.14,
+          722.245
+        ]
+      },
+      {
+        "instance": "_069917_",
+        "master": "sky130_fd_sc_hd__a22oi_1",
+        "rule": "Cut Spacing",
+        "layer": "mcon",
+        "sources": [
+          "net:_019751_",
+          "net:cpu.u_ibex_core.cs_registers_i.csr_depc_o\\[2\\]"
+        ],
+        "bbox_um": [
+          1362.665,
+          724.795,
+          1362.835,
+          724.965
+        ]
+      },
+      {
+        "instance": "_080339_",
+        "master": "sky130_fd_sc_hd__a31oi_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:net10290",
+          "net:net12594"
+        ],
+        "bbox_um": [
+          901.76,
+          969.735,
+          901.9,
+          969.965
+        ]
+      },
+      {
+        "instance": "_080339_",
+        "master": "sky130_fd_sc_hd__a31oi_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:net10290",
+          "net:net12594"
+        ],
+        "bbox_um": [
+          901.76,
+          969.78,
+          901.9,
+          969.92
+        ]
+      },
+      {
+        "instance": "_086608_",
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:net11972",
+          "net:net12537"
+        ],
+        "bbox_um": [
+          969.705,
+          838.85,
+          969.995,
+          838.99
+        ]
+      },
+      {
+        "instance": "_086608_",
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:net11972",
+          "net:net12537"
+        ],
+        "bbox_um": [
+          969.705,
+          838.88,
+          969.995,
+          838.99
+        ]
+      },
+      {
+        "instance": "_086608_",
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:net11972",
+          "net:net12537"
+        ],
+        "bbox_um": [
+          969.74,
+          838.85,
+          969.88,
+          838.99
+        ]
+      },
+      {
+        "instance": "_086608_",
+        "master": "sky130_fd_sc_hd__nor2_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:net11972",
+          "net:net12537"
+        ],
+        "bbox_um": [
+          969.74,
+          838.88,
+          969.88,
+          838.99
+        ]
+      },
+      {
+        "instance": "_087377_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:_034432_",
+          "net:net11488"
+        ],
+        "bbox_um": [
+          970.3,
+          601.9,
+          970.44,
+          602.04
+        ]
+      },
+      {
+        "instance": "_087377_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:_034432_",
+          "net:net11488"
+        ],
+        "bbox_um": [
+          970.3,
+          601.9,
+          970.975,
+          602.04
+        ]
+      },
+      {
+        "instance": "_087377_",
+        "master": "sky130_fd_sc_hd__o221ai_1",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:_034432_",
+          "net:net11488"
+        ],
+        "bbox_um": [
+          970.685,
+          601.9,
+          970.975,
+          602.04
+        ]
+      },
+      {
+        "instance": "_090700_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:_034407_",
+          "net:net14103"
+        ],
+        "bbox_um": [
+          972.535,
+          841.645,
+          972.825,
+          841.74
+        ]
+      },
+      {
+        "instance": "_090700_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:_034407_",
+          "net:net14103"
+        ],
+        "bbox_um": [
+          972.535,
+          841.645,
+          972.825,
+          841.75
+        ]
+      },
+      {
+        "instance": "_090734_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:_033991_",
+          "net:net11536"
+        ],
+        "bbox_um": [
+          975.82,
+          887.85,
+          975.96,
+          887.98
+        ]
+      },
+      {
+        "instance": "_090734_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:_033991_",
+          "net:net11536"
+        ],
+        "bbox_um": [
+          975.82,
+          887.85,
+          976.265,
+          887.98
+        ]
+      },
+      {
+        "instance": "_090734_",
+        "master": "sky130_fd_sc_hd__o21ai_0",
+        "rule": "Short",
+        "layer": "met1",
+        "sources": [
+          "net:_033991_",
+          "net:net11536"
+        ],
+        "bbox_um": [
+          975.975,
+          887.85,
+          976.265,
+          887.98
+        ]
+      }
+    ]
+  }
+}

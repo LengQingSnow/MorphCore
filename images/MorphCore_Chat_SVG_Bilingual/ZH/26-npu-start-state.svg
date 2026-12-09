@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="310" viewBox="0 0 560 310" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="310" fill="#FAF9F5" rx="6"/>
+<defs><marker id="a26" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#73726C"/></marker></defs>
+<defs><marker id="c26" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#D97757"/></marker></defs>
+<text x="15" y="23" font-size="11" fill="#73726C" text-anchor="start">复位</text>
+<path d="M38 29 V54 H69" stroke="#73726C" stroke-width="1.5" fill="none" marker-end="url(#a26)"/>
+<ellipse cx="135" cy="75" rx="66" ry="33" fill="#E5E8E0" stroke="#A0AA98" stroke-width="1.7"/>
+<text x="135" y="80" font-size="17" fill="#3D3929" text-anchor="middle" font-weight="bold">IDLE</text>
+<ellipse cx="400" cy="75" rx="66" ry="33" fill="#F2E2D8" stroke="#D97757" stroke-width="1.7"/>
+<text x="400" y="80" font-size="17" fill="#3D3929" text-anchor="middle" font-weight="bold">BUSY</text>
+<path d="M201 75 H334" stroke="#73726C" stroke-width="1.7" fill="none" marker-end="url(#a26)"/>
+<text x="267" y="48" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">START</text>
+<text x="267" y="62" font-size="10" fill="#73726C" text-anchor="middle">合法参数 / 锁存描述符</text>
+<path d="M400 42 V22 H515 V75 H466" stroke="#D97757" stroke-width="1.6" fill="none" marker-end="url(#c26)"/>
+<text x="514" y="16" font-size="10" fill="#A45339" text-anchor="end">继续执行</text>
+<rect x="40" y="144" width="191" height="53" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="135.5" y="163" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">DONE / ERROR</text>
+<text x="135.5" y="181" font-size="10" fill="#73726C" text-anchor="middle">任务结果状态保持</text>
+<path d="M400 108 V122 H135 V144 M40 171 H25 V75 H69" stroke="#73726C" stroke-width="1.5" fill="none" marker-end="url(#a26)"/>
+<text x="265" y="118" font-size="10" fill="#73726C" text-anchor="middle">任务完成或执行出错</text>
+<path d="M135 108 V144" stroke="#D97757" stroke-width="1" fill="none" stroke-dasharray="4 3" marker-end="url(#c26)"/>
+<text x="145" y="134" font-size="10" fill="#A45339" text-anchor="start">非法参数</text>
+<rect x="275" y="144" width="269" height="53" fill="#FAF9F5" stroke="#CBB7A8" rx="5"/>
+<text x="409.5" y="163" font-size="12" fill="#A45339" text-anchor="middle" font-weight="bold">BUSY 时再次 START</text>
+<text x="409.5" y="181" font-size="10.5" fill="#73726C" text-anchor="middle">拒绝新写请求，原任务继续执行</text>
+<path d="M466 75 H535 V144" stroke="#D97757" stroke-width="1.4" fill="none" stroke-dasharray="4 3" marker-end="url(#c26)"/>
+<rect x="16" y="220" width="528" height="77" fill="#E8E5DC" stroke="#C8C4B8" rx="5"/>
+<text x="29" y="237" font-size="11" fill="#3D3929" text-anchor="start" font-weight="bold">BUSY 期间的 MMIO 访问</text>
+<rect x="28" y="246" width="117" height="39" fill="#FAF9F5" stroke="#C8C4B8" rx="3"/>
+<text x="86.5" y="260" font-size="9.5" fill="#3D3929" text-anchor="middle">读 STATUS</text>
+<text x="86.5" y="276" font-size="11" fill="#64977D" text-anchor="middle" font-weight="bold">允许</text>
+<rect x="157" y="246" width="117" height="39" fill="#FAF9F5" stroke="#C8C4B8" rx="3"/>
+<text x="215.5" y="260" font-size="9.5" fill="#3D3929" text-anchor="middle">写 START</text>
+<text x="215.5" y="276" font-size="11" fill="#D97757" text-anchor="middle" font-weight="bold">拒绝</text>
+<rect x="286" y="246" width="117" height="39" fill="#FAF9F5" stroke="#C8C4B8" rx="3"/>
+<text x="344.5" y="260" font-size="9.5" fill="#3D3929" text-anchor="middle">写描述符</text>
+<text x="344.5" y="276" font-size="11" fill="#D97757" text-anchor="middle" font-weight="bold">拒绝</text>
+<rect x="415" y="246" width="117" height="39" fill="#FAF9F5" stroke="#C8C4B8" rx="3"/>
+<text x="473.5" y="260" font-size="9.5" fill="#3D3929" text-anchor="middle">访问结果 SRAM</text>
+<text x="473.5" y="276" font-size="11" fill="#D97757" text-anchor="middle" font-weight="bold">拒绝</text>
+</svg>

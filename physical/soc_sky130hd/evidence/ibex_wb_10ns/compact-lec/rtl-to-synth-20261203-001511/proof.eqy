@@ -1,0 +1,30 @@
+[gold]
+read_verilog -lib /project/experiments/sram22_1k_finish/macro/sram22_256x32m4w8.v
+read_verilog -sv /project/experiments/soc_timing/variants/ibex_wb/generated/morphcore_soc.v
+[gate]
+read_verilog -lib /project/experiments/sram22_1k_finish/macro/sram22_256x32m4w8.v
+read_verilog -sv /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v
+read_verilog -sv /inputs/1_synth.v
+[script]
+hierarchy -check -top morphcore_soc
+proc
+flatten -noscopeinfo
+select -assert-count 13 morphcore_soc/t:sram22_256x32m4w8
+expose -evert morphcore_soc/t:sram22_256x32m4w8
+opt -full
+memory_map
+opt -full
+techmap
+opt -fast
+splitnets morphcore_soc/w:*
+rename -hide */w:_* */w:*.base.* */w:*$_*.*
+setattr -unset src -unset hdlname
+opt_clean
+check -assert
+
+[collect morphcore_soc]
+solo *
+
+[strategy sat]
+use sat
+depth 8

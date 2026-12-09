@@ -1,0 +1,18 @@
+=== COMPILE ===
+$ iverilog -g2012 -gsupported-assertions -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/npu -I /tmp/tmpotwa_baa -s tb_precision -o /tmp/tmpotwa_baa/tb_precision.out -f /tmp/tmpotwa_baa/iverilog_569a4wl5.f
+--- stdout ---
+
+--- stderr ---
+
+
+=== RUN ===
+$ vvp /tmp/tmpotwa_baa/tb_precision.out
+--- stdout ---
+WORKLOAD mode=0 terms=193 cycles=2123
+WORKLOAD mode=1 terms=193 cycles=2123
+WORKLOAD mode=2 terms=193 cycles=2702
+PRECISION_PYTHON_MATCH terms=579 rejected=17
+PRECISION_TB_PASS
+
+--- stderr ---
+

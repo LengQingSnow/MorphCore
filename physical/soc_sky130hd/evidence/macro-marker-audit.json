@@ -1,0 +1,397 @@
+{
+  "top": "sram22_256x32m4w8",
+  "dbu_um": 0.001,
+  "marker_layer": "areaid.ce (81,2)",
+  "direct_marker_shapes_by_cell": {
+    "sram_sp_corner": 1,
+    "sky130_fd_bd_sram__sram_sp_rowend_replica_ce": 1,
+    "sky130_fd_bd_sram__sram_sp_rowend_replica_ce_2": 1,
+    "sram_sp_rowtapend_replica": 1,
+    "sram_sp_rowend_hstrap2": 1,
+    "sram_sp_cornera": 1,
+    "sram_sp_colend": 1,
+    "sky130_fd_bd_sram__openram_sp_cell_opt1_replica_cell": 1,
+    "sky130_fd_bd_sram__openram_sp_cell_opt1a_cell": 1,
+    "sram_sp_hstrap": 1,
+    "sram_sp_colenda": 1,
+    "sky130_fd_bd_sram__sram_sp_rowend_ce": 1,
+    "sky130_fd_bd_sram__sram_sp_cell": 1,
+    "sky130_fd_bd_sram__sram_sp_rowend_ce_2": 1,
+    "sky130_fd_bd_sram__sram_sp_cell_2": 1,
+    "sram_sp_colend_p_cent": 1,
+    "sky130_fd_bd_sram__sram_sp_wlstrap_p_ce": 1,
+    "sram_sp_horiz_wlstrap_p2": 1,
+    "sky130_fd_bd_sram__sram_sp_wlstrapa_p_ce": 1,
+    "sram_sp_colenda_p_cent": 1
+  },
+  "spelling_exception_s8rf2_xcmvpp_hd5_cells": [],
+  "interpretation": "centre relative to descendant markers in each RDB cell; ancestor context excluded",
+  "rule_cell_local_centres": [
+    {
+      "rule": "li.1",
+      "cell": "replica_cell_array",
+      "inside": true,
+      "items": 328
+    },
+    {
+      "rule": "li.1",
+      "cell": "replica_cell_array_center",
+      "inside": true,
+      "items": 48
+    },
+    {
+      "rule": "li.1",
+      "cell": "replica_cell_array_colend_top",
+      "inside": true,
+      "items": 12
+    },
+    {
+      "rule": "li.1",
+      "cell": "replica_cell_array_colend_top_1",
+      "inside": true,
+      "items": 24
+    },
+    {
+      "rule": "li.1",
+      "cell": "sky130_fd_bd_sram__openram_sp_cell_opt1_replica_cell",
+      "inside": true,
+      "items": 7
+    },
+    {
+      "rule": "li.1",
+      "cell": "sky130_fd_bd_sram__openram_sp_cell_opt1a_cell",
+      "inside": true,
+      "items": 7
+    },
+    {
+      "rule": "li.1",
+      "cell": "sky130_fd_bd_sram__sram_sp_cell",
+      "inside": true,
+      "items": 14
+    },
+    {
+      "rule": "li.1",
+      "cell": "sky130_fd_bd_sram__sram_sp_cell_2",
+      "inside": true,
+      "items": 14
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array",
+      "inside": true,
+      "items": 14382
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_bot",
+      "inside": true,
+      "items": 48
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_center",
+      "inside": true,
+      "items": 98
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_corner_ll",
+      "inside": true,
+      "items": 12
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_corner_lr",
+      "inside": true,
+      "items": 12
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_corner_ul",
+      "inside": true,
+      "items": 6
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_corner_ur",
+      "inside": true,
+      "items": 6
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_left",
+      "inside": true,
+      "items": 24
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_right",
+      "inside": true,
+      "items": 26
+    },
+    {
+      "rule": "li.1",
+      "cell": "sp_cell_array_top",
+      "inside": true,
+      "items": 24
+    },
+    {
+      "rule": "li.3",
+      "cell": "replica_cell_array_center",
+      "inside": true,
+      "items": 5
+    },
+    {
+      "rule": "li.3",
+      "cell": "replica_cell_array_colend_top",
+      "inside": true,
+      "items": 2
+    },
+    {
+      "rule": "li.3",
+      "cell": "replica_cell_array_colend_top_1",
+      "inside": true,
+      "items": 7
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__openram_sp_cell_opt1_replica_cell",
+      "inside": false,
+      "items": 2
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__openram_sp_cell_opt1_replica_cell",
+      "inside": true,
+      "items": 40
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__openram_sp_cell_opt1a_cell",
+      "inside": false,
+      "items": 2
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__openram_sp_cell_opt1a_cell",
+      "inside": true,
+      "items": 40
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_cell",
+      "inside": true,
+      "items": 34
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_cell_2",
+      "inside": true,
+      "items": 34
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_ce",
+      "inside": false,
+      "items": 2
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_ce",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_ce_2",
+      "inside": false,
+      "items": 2
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_ce_2",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_replica_ce",
+      "inside": false,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_replica_ce",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_replica_ce_2",
+      "inside": false,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_replica_ce_2",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_wlstrap_p_ce",
+      "inside": false,
+      "items": 4
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_wlstrap_p_ce",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_wlstrapa_p_ce",
+      "inside": false,
+      "items": 4
+    },
+    {
+      "rule": "li.3",
+      "cell": "sky130_fd_bd_sram__sram_sp_wlstrapa_p_ce",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sp_cell_array_bot",
+      "inside": true,
+      "items": 51
+    },
+    {
+      "rule": "li.3",
+      "cell": "sp_cell_array_center",
+      "inside": true,
+      "items": 135
+    },
+    {
+      "rule": "li.3",
+      "cell": "sp_cell_array_top",
+      "inside": true,
+      "items": 36
+    },
+    {
+      "rule": "li.3",
+      "cell": "sram_sp_cell",
+      "inside": true,
+      "items": 2
+    },
+    {
+      "rule": "li.3",
+      "cell": "sram_sp_cell_opt1a",
+      "inside": true,
+      "items": 2
+    },
+    {
+      "rule": "li.3",
+      "cell": "sram_sp_cell_opt1a_replica",
+      "inside": true,
+      "items": 4
+    },
+    {
+      "rule": "li.3",
+      "cell": "sram_sp_cell_replica",
+      "inside": true,
+      "items": 4
+    },
+    {
+      "rule": "li.3",
+      "cell": "sram_sp_hstrap",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.3",
+      "cell": "sram_sp_wlstrap_p",
+      "inside": true,
+      "items": 2
+    },
+    {
+      "rule": "li.3",
+      "cell": "sram_sp_wlstrapa_p",
+      "inside": true,
+      "items": 2
+    },
+    {
+      "rule": "li.5",
+      "cell": "sky130_fd_bd_sram__openram_sp_cell_opt1_replica_cell",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.5",
+      "cell": "sky130_fd_bd_sram__openram_sp_cell_opt1a_cell",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.5",
+      "cell": "sky130_fd_bd_sram__sram_sp_cell",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "li.5",
+      "cell": "sky130_fd_bd_sram__sram_sp_cell_2",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "m1.4",
+      "cell": "sky130_fd_bd_sram__sram_sp_corner_ce",
+      "inside": false,
+      "items": 3
+    },
+    {
+      "rule": "m1.4",
+      "cell": "sky130_fd_bd_sram__sram_sp_corner_ce_2",
+      "inside": false,
+      "items": 3
+    },
+    {
+      "rule": "m1.4",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_ce",
+      "inside": true,
+      "items": 3
+    },
+    {
+      "rule": "m1.4",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_ce_2",
+      "inside": true,
+      "items": 3
+    },
+    {
+      "rule": "m1.4",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_replica_ce",
+      "inside": true,
+      "items": 3
+    },
+    {
+      "rule": "m1.4",
+      "cell": "sky130_fd_bd_sram__sram_sp_rowend_replica_ce_2",
+      "inside": true,
+      "items": 3
+    },
+    {
+      "rule": "m2.4",
+      "cell": "sky130_fd_bd_sram__sram_sp_wlstrap_p_ce",
+      "inside": true,
+      "items": 1
+    },
+    {
+      "rule": "m2.4",
+      "cell": "sky130_fd_bd_sram__sram_sp_wlstrapa_p_ce",
+      "inside": true,
+      "items": 1
+    }
+  ]
+}

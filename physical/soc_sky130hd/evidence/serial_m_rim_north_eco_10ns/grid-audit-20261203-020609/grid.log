@@ -1,0 +1,75 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+CLOCKS core_clock
+MACRO_TERMINAL memory.g_bank\[0\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[0\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[10\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[10\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[11\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[11\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[1\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[1\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[2\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[2\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[3\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[3\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[4\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[4\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[5\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[5\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[6\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[6\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[7\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[7\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[8\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[8\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[9\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[9\].u_mem/vss VSS
+MACRO_TERMINAL npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/vdd VDD
+MACRO_TERMINAL npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/vss VSS
+[WARNING PSM-0038] Unconnected shape on net VDD at (679.880um, 255.440um) - (685.400um, 255.920um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VDD at (969.680um, 723.280um) - (973.820um, 723.760um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VDD at (1017.980um, 957.200um) - (1020.740um, 957.680um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VDD at (1017.980um, 1773.200um) - (1023.500um, 1773.680um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VDD at (1017.980um, 1729.680um) - (1025.340um, 1730.160um), layer: met1.
+[WARNING PSM-0038] Unconnected shape on net VDD at (1259.480um, 930.000um) - (1263.620um, 930.480um), layer: met1.
+[WARNING PSM-0039] Unconnected instance wire15385/VPWR at location (682.640um, 255.680um).
+[WARNING PSM-0039] Unconnected instance wire15322/VPWR at location (971.750um, 723.520um).
+[WARNING PSM-0039] Unconnected instance rebuffer15395/VPWR at location (1019.360um, 957.440um).
+[WARNING PSM-0039] Unconnected instance wire15355/VPWR at location (1020.740um, 1773.440um).
+[WARNING PSM-0039] Unconnected instance wire15363/VPWR at location (1021.660um, 1729.920um).
+[WARNING PSM-0039] Unconnected instance wire15323/VPWR at location (1261.550um, 930.240um).
+[WARNING PSM-0043] Shorted shape on net VDD to net VSS at (1017.980um, 1773.200um) - (1023.500um, 1773.680um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to net VSS at (1017.980um, 1729.680um) - (1025.340um, 1730.160um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to net VSS at (679.880um, 255.440um) - (685.400um, 255.920um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to net VSS at (1259.480um, 930.000um) - (1263.620um, 930.480um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to net VSS at (969.680um, 723.280um) - (973.820um, 723.760um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to net VSS at (1017.980um, 957.200um) - (1020.740um, 957.680um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to net VSS at (972.790um, 723.280um) - (973.820um, 723.760um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal place8119/VGND (net VSS) at (1259.480um, 930.000um) - (1262.240um, 930.480um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal _086350_/VGND (net VSS) at (969.680um, 723.280um) - (973.820um, 723.760um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal TAP_TAPCELL_ROW_632_4_20587/VGND (net VSS) at (1022.580um, 1729.680um) - (1023.040um, 1730.160um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal TAP_TAPCELL_ROW_648_4_20667/VGND (net VSS) at (1022.580um, 1773.200um) - (1023.040um, 1773.680um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal place13912/VGND (net VSS) at (684.940um, 255.440um) - (685.400um, 255.920um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal wire15322/VGND (net VSS) at (969.680um, 720.560um) - (973.820um, 721.040um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal wire15323/VGND (net VSS) at (1259.480um, 927.280um) - (1263.620um, 927.760um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal wire15355/VGND (net VSS) at (1017.980um, 1770.480um) - (1023.500um, 1770.960um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal wire15363/VGND (net VSS) at (1017.980um, 1726.960um) - (1025.340um, 1727.440um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal wire15385/VGND (net VSS) at (679.880um, 252.720um) - (685.400um, 253.200um), layer: met1.
+[WARNING PSM-0043] Shorted shape on net VDD to terminal rebuffer15395/VGND (net VSS) at (1017.980um, 954.480um) - (1020.740um, 954.960um), layer: met1.
+[ERROR PSM-0069] Check connectivity failed on VDD.
+PSM-0069
+    while executing
+"psm::check_connectivity_cmd  [psm::find_net $keys(-net)]  $floorplanning  $error_file  $dont_require_bterm"
+    (procedure "check_power_grid" line 16)
+    invoked from within
+"check_power_grid -net $rail -error_file /proof/$rail-errors.rpt"
+    ("foreach" body line 6)
+    invoked from within
+"foreach rail {VDD VSS} {
+  set term [$block findBTerm $rail]
+  if {$term eq "NULL" || ![llength [$term getBPins]] || [[$term getNet] getName] ne $rail..."
+    (file "/audit.tcl" line 22)

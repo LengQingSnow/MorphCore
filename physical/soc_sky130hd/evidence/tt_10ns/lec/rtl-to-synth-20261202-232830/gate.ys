@@ -1,0 +1,16 @@
+read_verilog -lib /morphcore/experiments/sram22_1k_finish/macro/sram22_256x32m4w8.v
+read_verilog -sv /orfs/platforms/sky130hd/work_around_yosys/formal_pdk.v
+read_verilog -sv /work/results/sky130hd/morphcore_soc/tt_10ns/1_synth.v
+hierarchy -check -top morphcore_soc
+proc
+flatten
+select -assert-count 13 morphcore_soc/t:sram22_256x32m4w8
+expose -evert morphcore_soc/t:sram22_256x32m4w8
+prep -flatten -top morphcore_soc
+memory_map
+opt -full
+check -assert
+opt_clean
+check -initdrv
+setundef -undriven -undef
+write_rtlil /logs/rtl-to-synth-20261202-232830/gate.il

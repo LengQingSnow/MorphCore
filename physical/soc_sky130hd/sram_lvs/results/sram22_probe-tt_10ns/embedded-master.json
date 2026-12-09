@@ -1,0 +1,454 @@
+{
+  "top": "sram22_probe",
+  "master": "sram22_256x32m4w8",
+  "instance_count": 1,
+  "transforms": [
+    "r90 *1 339640,48000"
+  ],
+  "mask_dbu_um": 0.001,
+  "nonempty_mask_or_label_pairs": 40,
+  "reference_labels": 1480,
+  "layers": [
+    {
+      "layer": [
+        22,
+        21
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        22,
+        22
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        33,
+        43
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        64,
+        5
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        64,
+        16
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        64,
+        18
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        64,
+        20
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        64,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        64,
+        59
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        65,
+        20
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        65,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        66,
+        5
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        66,
+        16
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        66,
+        20
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        66,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        66,
+        83
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        67,
+        5
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 4,
+      "actual_text": 4,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        67,
+        16
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        67,
+        20
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        67,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        68,
+        5
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 84,
+      "actual_text": 84,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        68,
+        16
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        68,
+        20
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        68,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        69,
+        5
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 1392,
+      "actual_text": 1392,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        69,
+        16
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        69,
+        20
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        78,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        81,
+        2
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        81,
+        4
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        83,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        92,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        93,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        94,
+        20
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        95,
+        20
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        115,
+        43
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        122,
+        16
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        125,
+        44
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        235,
+        4
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    },
+    {
+      "layer": [
+        236,
+        0
+      ],
+      "xor_area_dbu2": 0,
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0
+    }
+  ],
+  "errors": []
+}

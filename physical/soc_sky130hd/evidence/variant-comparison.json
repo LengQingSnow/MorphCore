@@ -1,0 +1,425 @@
+{
+  "timing_unit": "ns",
+  "variants": {
+    "cnn_pipe_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -747.635,
+        "timing__setup__ws": -2.5542,
+        "power__total": 0.0329149,
+        "design__instance__area__stdcell": 524588
+      },
+      "detailedplace": {
+        "timing__setup__tns": -4456.9,
+        "timing__setup__ws": -6.00654,
+        "power__total": 0.0338828,
+        "design__instance__area__stdcell": 625958
+      },
+      "cts": {
+        "timing__setup__tns": -2859.92,
+        "timing__setup__ws": -3.94675,
+        "power__total": 0.0816226,
+        "design__instance__area__stdcell": 667634
+      },
+      "sampled_core_path": {
+        "from": "cpu.u_ibex_core.if_stage_i.instr_rdata_id_o[15]$_DFFE_PP_/Q",
+        "to": "cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops[3].rf_reg_q[30]$_DFFE_PN0P_/D",
+        "slack_ns": -6.007,
+        "gate_arcs_excluding_launch_Q": 61,
+        "launch_Q_arrival_ns": 0.3567,
+        "wires_ns": 0.2481,
+        "inverters_and_buffers_ns": 2.4363,
+        "other_gates_ns": 12.8189,
+        "sum_pin_manhattan_um": 5063.8,
+        "longest_net_hop": [
+          762.5880000000001,
+          "place14182/X",
+          "place14176/A"
+        ]
+      }
+    },
+    "ibex_wb_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -263.083,
+        "timing__setup__ws": -2.84983,
+        "power__total": 0.0343381,
+        "design__instance__area__stdcell": 529908
+      },
+      "detailedplace": {
+        "timing__setup__tns": -5079.58,
+        "timing__setup__ws": -7.62338,
+        "power__total": 0.0351452,
+        "design__instance__area__stdcell": 635751
+      },
+      "sampled_core_path": {
+        "from": "cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[17]$_DFFE_PP_/Q",
+        "to": "cpu.u_ibex_core.id_stage_i.imd_val_q[67]$_DFFE_PN0P_/D",
+        "slack_ns": -7.623,
+        "gate_arcs_excluding_launch_Q": 68,
+        "launch_Q_arrival_ns": 0.4199,
+        "wires_ns": 0.1203,
+        "inverters_and_buffers_ns": 2.8744,
+        "other_gates_ns": 14.1454,
+        "sum_pin_manhattan_um": 3605.8,
+        "longest_net_hop": [
+          574.0039999999999,
+          "place14710/X",
+          "_054304_/B1"
+        ]
+      }
+    },
+    "ibex_wb_rim_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -263.083,
+        "timing__setup__ws": -2.84983,
+        "power__total": 0.0343381,
+        "design__instance__area__stdcell": 529908
+      },
+      "detailedplace": {
+        "timing__setup__tns": -2134.71,
+        "timing__setup__ws": -5.80327,
+        "power__total": 0.0349309,
+        "design__instance__area__stdcell": 618696
+      },
+      "cts": {
+        "timing__setup__tns": -1259.21,
+        "timing__setup__ws": -4.41886,
+        "power__total": 0.0815026,
+        "design__instance__area__stdcell": 655083
+      },
+      "sampled_core_path": {
+        "from": "cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[21]$_DFFE_PP_/Q",
+        "to": "cpu.u_ibex_core.id_stage_i.imd_val_q[67]$_DFFE_PN0P_/D",
+        "slack_ns": -5.803,
+        "gate_arcs_excluding_launch_Q": 65,
+        "launch_Q_arrival_ns": 0.3994,
+        "wires_ns": 0.0632,
+        "inverters_and_buffers_ns": 2.3159,
+        "other_gates_ns": 12.8815,
+        "sum_pin_manhattan_um": 2286.0,
+        "longest_net_hop": [
+          399.1449999999999,
+          "_058242_/Y",
+          "place12213/A"
+        ]
+      }
+    },
+    "pool_guard_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -1564.58,
+        "timing__setup__ws": -2.83945,
+        "power__total": 0.0343208,
+        "design__instance__area__stdcell": 528653
+      }
+    },
+    "prefetch_rim_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -265.252,
+        "timing__setup__ws": -1.58128,
+        "power__total": 0.0432065,
+        "design__instance__area__stdcell": 530568
+      },
+      "detailedplace": {
+        "timing__setup__tns": -2408,
+        "timing__setup__ws": -4.78178,
+        "power__total": 0.0727591,
+        "design__instance__area__stdcell": 618353
+      },
+      "cts": {
+        "timing__setup__tns": -888.807,
+        "timing__setup__ws": -3.13284,
+        "power__total": 0.118445,
+        "design__instance__area__stdcell": 655415
+      },
+      "globalroute": {
+        "global_route__wirelength": 5877882
+      },
+      "sampled_core_path": {
+        "from": "cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[15]$_DFFE_PP_/Q",
+        "to": "cpu.u_ibex_core.id_stage_i.imd_val_q[67]$_DFFE_PN0P_/D",
+        "slack_ns": -4.782,
+        "gate_arcs_excluding_launch_Q": 67,
+        "launch_Q_arrival_ns": 0.34409999999999996,
+        "wires_ns": 0.0508,
+        "inverters_and_buffers_ns": 2.0266,
+        "other_gates_ns": 12.2385,
+        "sum_pin_manhattan_um": 2285.6,
+        "longest_net_hop": [
+          196.33900000000003,
+          "_63198_/Y",
+          "place10737/A"
+        ]
+      }
+    },
+    "prefetch_rim_abc_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -15.4442,
+        "timing__setup__ws": -1.55333,
+        "power__total": 0.0330585,
+        "design__instance__area__stdcell": 550320
+      },
+      "detailedplace": {
+        "timing__setup__tns": -2242.18,
+        "timing__setup__ws": -3.26339,
+        "power__total": 0.0337315,
+        "design__instance__area__stdcell": 645534
+      },
+      "cts": {
+        "timing__setup__tns": -134.915,
+        "timing__setup__ws": -0.834705,
+        "power__total": 0.080685,
+        "design__instance__area__stdcell": 683634
+      },
+      "globalroute": {
+        "global_route__wirelength": 6406456
+      },
+      "sampled_core_path": {
+        "from": "cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[20]$_DFFE_PP_/Q",
+        "to": "cpu.u_ibex_core.wb_stage_i.g_writeback_stage.rf_wdata_wb_q[31]$_DFFE_PP_/D",
+        "slack_ns": -3.263,
+        "gate_arcs_excluding_launch_Q": 48,
+        "launch_Q_arrival_ns": 0.3735,
+        "wires_ns": 0.0854,
+        "inverters_and_buffers_ns": 2.7034,
+        "other_gates_ns": 9.9377,
+        "sum_pin_manhattan_um": 3092.3,
+        "longest_net_hop": [
+          478.579,
+          "place12918/X",
+          "_069126_/A2"
+        ]
+      }
+    },
+    "prefetch_rim_north_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -265.252,
+        "timing__setup__ws": -1.58128,
+        "power__total": 0.0432065,
+        "design__instance__area__stdcell": 530568
+      },
+      "detailedplace": {
+        "timing__setup__tns": -1480.91,
+        "timing__setup__ws": -6.98676,
+        "power__total": 0.0670721,
+        "design__instance__area__stdcell": 615507
+      },
+      "cts": {
+        "timing__setup__tns": -665.221,
+        "timing__setup__ws": -3.44156,
+        "power__total": 0.111569,
+        "design__instance__area__stdcell": 652382
+      },
+      "globalroute": {
+        "global_route__wirelength": 5292348,
+        "timing__setup__tns": -631.684,
+        "timing__setup__ws": -3.25509,
+        "power__total": 0.112018,
+        "design__instance__area__stdcell": 655424
+      }
+    },
+    "serial_m_rim_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -15.4442,
+        "timing__setup__ws": -1.55333,
+        "power__total": 0.0331262,
+        "design__instance__area__stdcell": 541826
+      },
+      "detailedplace": {
+        "timing__setup__tns": -2163.2,
+        "timing__setup__ws": -2.78346,
+        "power__total": 0.0339392,
+        "design__instance__area__stdcell": 618562
+      },
+      "cts": {
+        "timing__setup__tns": 0,
+        "timing__setup__ws": 0.00083844,
+        "power__total": 0.0805409,
+        "design__instance__area__stdcell": 654971
+      },
+      "globalroute": {
+        "global_route__wirelength": 5994099
+      }
+    },
+    "serial_m_rim_north_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -15.4442,
+        "timing__setup__ws": -1.55333,
+        "power__total": 0.0331262,
+        "design__instance__area__stdcell": 541826
+      },
+      "detailedplace": {
+        "timing__setup__tns": -7966.47,
+        "timing__setup__ws": -4.86938,
+        "power__total": 0.0338987,
+        "design__instance__area__stdcell": 623438
+      },
+      "cts": {
+        "timing__setup__tns": 0,
+        "timing__setup__ws": 0.0523563,
+        "power__total": 0.0674394,
+        "design__instance__area__stdcell": 644237
+      },
+      "globalroute": {
+        "global_route__wirelength": 5452856,
+        "timing__setup__tns": 0,
+        "timing__setup__ws": 0.0574829,
+        "power__total": 0.0678334,
+        "design__instance__area__stdcell": 645961
+      }
+    },
+    "serial_m_rim_north_eco_10ns": {
+      "globalroute": {
+        "global_route__wirelength": 5454056,
+        "timing__setup__tns": 0,
+        "timing__setup__ws": 0.0687628,
+        "power__total": 0.0678323,
+        "design__instance__area__stdcell": 646166
+      }
+    },
+    "tt_10ns": {
+      "floorplan": {
+        "timing__setup__tns": -1262.11,
+        "timing__setup__ws": -4.77706,
+        "power__total": 0.0330319,
+        "design__instance__area__stdcell": 520191
+      },
+      "detailedplace": {
+        "timing__setup__tns": -10140.7,
+        "timing__setup__ws": -13.9705,
+        "power__total": 0.0343617,
+        "design__instance__area__stdcell": 626737
+      },
+      "cts": {
+        "timing__setup__tns": -5290.4,
+        "timing__setup__ws": -9.25769,
+        "power__total": 0.0773584,
+        "design__instance__area__stdcell": 663769
+      }
+    }
+  },
+  "orfs_agent_analysis": {
+    "best_run": {
+      "iteration": 1,
+      "run": 9,
+      "value": null,
+      "surrogate": 9.9476437,
+      "parameters": {
+        "variant": "serial_m_rim_north_10ns"
+      },
+      "metrics": {
+        "clock_period": 10.0,
+        "cts_ws": 0.0523563
+      }
+    },
+    "top_runs": [
+      {
+        "iteration": 1,
+        "run": 9,
+        "value": null,
+        "surrogate": 9.9476437,
+        "parameters": {
+          "variant": "serial_m_rim_north_10ns"
+        },
+        "metrics": {
+          "clock_period": 10.0,
+          "cts_ws": 0.0523563
+        }
+      },
+      {
+        "iteration": 1,
+        "run": 8,
+        "value": null,
+        "surrogate": 9.99916156,
+        "parameters": {
+          "variant": "serial_m_rim_10ns"
+        },
+        "metrics": {
+          "clock_period": 10.0,
+          "cts_ws": 0.00083844
+        }
+      },
+      {
+        "iteration": 1,
+        "run": 6,
+        "value": null,
+        "surrogate": 10.834705,
+        "parameters": {
+          "variant": "prefetch_rim_abc_10ns"
+        },
+        "metrics": {
+          "clock_period": 10.0,
+          "cts_ws": -0.834705
+        }
+      },
+      {
+        "iteration": 1,
+        "run": 5,
+        "value": null,
+        "surrogate": 13.13284,
+        "parameters": {
+          "variant": "prefetch_rim_10ns"
+        },
+        "metrics": {
+          "clock_period": 10.0,
+          "cts_ws": -3.13284
+        }
+      },
+      {
+        "iteration": 1,
+        "run": 7,
+        "value": null,
+        "surrogate": 13.441559999999999,
+        "parameters": {
+          "variant": "prefetch_rim_north_10ns"
+        },
+        "metrics": {
+          "clock_period": 10.0,
+          "cts_ws": -3.44156
+        }
+      },
+      {
+        "iteration": 1,
+        "run": 1,
+        "value": null,
+        "surrogate": 13.94675,
+        "parameters": {
+          "variant": "cnn_pipe_10ns"
+        },
+        "metrics": {
+          "clock_period": 10.0,
+          "cts_ws": -3.94675
+        }
+      },
+      {
+        "iteration": 1,
+        "run": 3,
+        "value": null,
+        "surrogate": 14.418859999999999,
+        "parameters": {
+          "variant": "ibex_wb_rim_10ns"
+        },
+        "metrics": {
+          "clock_period": 10.0,
+          "cts_ws": -4.41886
+        }
+      },
+      {
+        "iteration": 1,
+        "run": 11,
+        "value": null,
+        "surrogate": 19.25769,
+        "parameters": {
+          "variant": "tt_10ns"
+        },
+        "metrics": {
+          "clock_period": 10.0,
+          "cts_ws": -9.25769
+        }
+      }
+    ],
+    "num_value_runs": 0,
+    "num_surrogate_runs": 8,
+    "best_value": null,
+    "best_surrogate": 9.9476437,
+    "objective": "ECP"
+  }
+}

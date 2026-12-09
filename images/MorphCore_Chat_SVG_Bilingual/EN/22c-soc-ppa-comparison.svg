@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="253" viewBox="0 0 560 253" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="253" fill="#FAF9F5" rx="6"/>
+<text x="17" y="25" font-size="15" fill="#3D3929" text-anchor="start" font-weight="bold">Full SoC · Same-frame Comparison</text>
+<rect x="17" y="38" width="11" height="11" fill="#B4AFA4" rx="1"/>
+<text x="34" y="47" font-size="10" fill="#73726C" text-anchor="start">Original</text>
+<rect x="103" y="38" width="11" height="11" fill="#D97757" rx="1"/>
+<text x="120" y="47" font-size="10" fill="#73726C" text-anchor="start">eval6</text>
+<text x="17" y="72" font-size="11" fill="#3D3929" text-anchor="start" font-weight="bold">Cell Area</text>
+<rect x="109" y="59" width="220" height="14" fill="#B4AFA4" rx="2"/>
+<rect x="109" y="76" width="217.47440000000003" height="14" fill="#D97757" rx="2"/>
+<text x="337" y="70" font-size="10.5" fill="#73726C" text-anchor="start">523,290.6</text>
+<text x="347" y="87" font-size="10.5" fill="#3D3929" text-anchor="start">517,283.6</text>
+<text x="545" y="80" font-size="13" fill="#64977D" text-anchor="end" font-weight="bold">−1.15%</text>
+<text x="17" y="118" font-size="11" fill="#3D3929" text-anchor="start" font-weight="bold">Cycles</text>
+<rect x="109" y="105" width="220" height="14" fill="#B4AFA4" rx="2"/>
+<rect x="109" y="122" width="220.0" height="14" fill="#D97757" rx="2"/>
+<text x="337" y="116" font-size="10.5" fill="#73726C" text-anchor="start">14,936,920</text>
+<text x="347" y="133" font-size="10.5" fill="#3D3929" text-anchor="start">14,936,920</text>
+<text x="545" y="126" font-size="13" fill="#73726C" text-anchor="end" font-weight="bold">0%</text>
+<text x="17" y="164" font-size="11" fill="#3D3929" text-anchor="start" font-weight="bold">Avg. Power</text>
+<rect x="109" y="151" width="220" height="14" fill="#B4AFA4" rx="2"/>
+<rect x="109" y="168" width="232.342" height="14" fill="#D97757" rx="2"/>
+<text x="337" y="162" font-size="10.5" fill="#73726C" text-anchor="start">33.3335 mW</text>
+<text x="347" y="179" font-size="10.5" fill="#3D3929" text-anchor="start">35.2031 mW</text>
+<text x="545" y="172" font-size="13" fill="#A45339" text-anchor="end" font-weight="bold">+5.61%</text>
+<text x="17" y="210" font-size="11" fill="#3D3929" text-anchor="start" font-weight="bold">Frame Energy</text>
+<rect x="109" y="197" width="220" height="14" fill="#B4AFA4" rx="2"/>
+<rect x="109" y="214" width="232.342" height="14" fill="#D97757" rx="2"/>
+<text x="337" y="208" font-size="10.5" fill="#73726C" text-anchor="start">4.9790 mJ</text>
+<text x="347" y="225" font-size="10.5" fill="#3D3929" text-anchor="start">5.2583 mJ</text>
+<text x="545" y="218" font-size="13" fill="#A45339" text-anchor="end" font-weight="bold">+5.61%</text>
+</svg>

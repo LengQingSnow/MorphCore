@@ -1,0 +1,23 @@
+read_liberty -ignore_miss_func /flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+design -save cell_library
+design -load cell_library
+equiv_make sky130_fd_sc_hd__dfrtp_1 sky130_fd_sc_hd__dfrtp_2 equiv_pair
+hierarchy -top equiv_pair
+async2sync
+equiv_simple -seq 2
+equiv_induct -seq 2
+equiv_status -assert
+design -load cell_library
+equiv_make sky130_fd_sc_hd__dfxtp_1 sky130_fd_sc_hd__dfxtp_2 equiv_pair
+hierarchy -top equiv_pair
+async2sync
+equiv_simple -seq 2
+equiv_induct -seq 2
+equiv_status -assert
+design -load cell_library
+equiv_make sky130_fd_sc_hd__dfxtp_1 sky130_fd_sc_hd__dfxtp_4 equiv_pair
+hierarchy -top equiv_pair
+async2sync
+equiv_simple -seq 2
+equiv_induct -seq 2
+equiv_status -assert

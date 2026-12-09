@@ -1,0 +1,698 @@
+[
+  {
+    "master": "sky130_fd_sc_hd__and2_1",
+    "nets": [
+      9,
+      9
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        3
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        3
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "B",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 6,
+    "raw_reference_instances": 6
+  },
+  {
+    "master": "sky130_fd_sc_hd__and3b_1",
+    "nets": [
+      12,
+      12
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__nfet_01v8",
+        5
+      ],
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        5
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A_N",
+      "B",
+      "C",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 10,
+    "raw_reference_instances": 10
+  },
+  {
+    "master": "sky130_fd_sc_hd__buf_16",
+    "nets": [
+      7,
+      7
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__nfet_01v8",
+        2
+      ],
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        2
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 44,
+    "raw_reference_instances": 44
+  },
+  {
+    "master": "sky130_fd_sc_hd__buf_2",
+    "nets": [
+      7,
+      7
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        2
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        2
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 6,
+    "raw_reference_instances": 6
+  },
+  {
+    "master": "sky130_fd_sc_hd__buf_4",
+    "nets": [
+      7,
+      7
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        2
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        2
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 10,
+    "raw_reference_instances": 10
+  },
+  {
+    "master": "sky130_fd_sc_hd__bufinv_16",
+    "nets": [
+      8,
+      8
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__nfet_01v8",
+        3
+      ],
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        3
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "Y"
+    ],
+    "raw_extracted_instances": 50,
+    "raw_reference_instances": 50
+  },
+  {
+    "master": "sky130_fd_sc_hd__clkbuf_16",
+    "nets": [
+      7,
+      7
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        2
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        2
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 40,
+    "raw_reference_instances": 40
+  },
+  {
+    "master": "sky130_fd_sc_hd__clkbuf_4",
+    "nets": [
+      7,
+      7
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        2
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        2
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 10,
+    "raw_reference_instances": 10
+  },
+  {
+    "master": "sky130_fd_sc_hd__clkdlybuf4s50_1",
+    "nets": [
+      9,
+      9
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        4
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        4
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 8,
+    "raw_reference_instances": 8
+  },
+  {
+    "master": "sky130_fd_sc_hd__clkinv_16",
+    "nets": [
+      6,
+      6
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__nfet_01v8",
+        1
+      ],
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        1
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "Y"
+    ],
+    "raw_extracted_instances": 40,
+    "raw_reference_instances": 40
+  },
+  {
+    "master": "sky130_fd_sc_hd__clkinv_4",
+    "nets": [
+      6,
+      6
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        1
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        1
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "Y"
+    ],
+    "raw_extracted_instances": 10,
+    "raw_reference_instances": 10
+  },
+  {
+    "master": "sky130_fd_sc_hd__clkinvlp_4",
+    "nets": [
+      8,
+      8
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        1
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        4
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "Y"
+    ],
+    "raw_extracted_instances": 8,
+    "raw_reference_instances": 8
+  },
+  {
+    "master": "sky130_fd_sc_hd__dfxtp_1",
+    "nets": [
+      18,
+      18
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__nfet_01v8",
+        8
+      ],
+      [
+        "sky130_fd_pr__special_nfet_01v8",
+        4
+      ],
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        12
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "CLK",
+      "D",
+      "Q",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR"
+    ],
+    "raw_extracted_instances": 24,
+    "raw_reference_instances": 24
+  },
+  {
+    "master": "sky130_fd_sc_hd__diode_2",
+    "nets": [
+      2,
+      2
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__diode_pw2nd_05v5",
+        1
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "DIODE",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR"
+    ],
+    "raw_extracted_instances": 1,
+    "raw_reference_instances": 1
+  },
+  {
+    "master": "sky130_fd_sc_hd__dlygate4sd3_1",
+    "nets": [
+      9,
+      9
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        4
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        4
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "X"
+    ],
+    "raw_extracted_instances": 8,
+    "raw_reference_instances": 8
+  },
+  {
+    "master": "sky130_fd_sc_hd__edfxtp_1",
+    "nets": [
+      26,
+      26
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        17
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        13
+      ],
+      [
+        "sky130_fd_pr__special_nfet_01v8",
+        4
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "CLK",
+      "D",
+      "DE",
+      "Q",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR"
+    ],
+    "raw_extracted_instances": 34,
+    "raw_reference_instances": 34
+  },
+  {
+    "master": "sky130_fd_sc_hd__fill_1",
+    "nets": null,
+    "pinmatch": true,
+    "unique": false,
+    "mismatch": false,
+    "devices": [],
+    "errors": {},
+    "passed": true,
+    "disposition": "port-only physical cell",
+    "full_named_ports": [
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR"
+    ],
+    "raw_extracted_instances": 0,
+    "raw_reference_instances": 0
+  },
+  {
+    "master": "sky130_fd_sc_hd__fill_2",
+    "nets": null,
+    "pinmatch": true,
+    "unique": false,
+    "mismatch": false,
+    "devices": [],
+    "errors": {},
+    "passed": true,
+    "disposition": "port-only physical cell",
+    "full_named_ports": [
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR"
+    ],
+    "raw_extracted_instances": 0,
+    "raw_reference_instances": 0
+  },
+  {
+    "master": "sky130_fd_sc_hd__fill_4",
+    "nets": null,
+    "pinmatch": true,
+    "unique": false,
+    "mismatch": false,
+    "devices": [],
+    "errors": {},
+    "passed": true,
+    "disposition": "port-only physical cell",
+    "full_named_ports": [
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR"
+    ],
+    "raw_extracted_instances": 0,
+    "raw_reference_instances": 0
+  },
+  {
+    "master": "sky130_fd_sc_hd__fill_8",
+    "nets": null,
+    "pinmatch": true,
+    "unique": false,
+    "mismatch": false,
+    "devices": [],
+    "errors": {},
+    "passed": true,
+    "disposition": "port-only physical cell",
+    "full_named_ports": [
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR"
+    ],
+    "raw_extracted_instances": 0,
+    "raw_reference_instances": 0
+  },
+  {
+    "master": "sky130_fd_sc_hd__inv_6",
+    "nets": [
+      6,
+      6
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        1
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        1
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "Y"
+    ],
+    "raw_extracted_instances": 12,
+    "raw_reference_instances": 12
+  },
+  {
+    "master": "sky130_fd_sc_hd__inv_8",
+    "nets": [
+      6,
+      6
+    ],
+    "pinmatch": true,
+    "unique": true,
+    "mismatch": false,
+    "devices": [
+      [
+        "sky130_fd_pr__pfet_01v8_hvt",
+        1
+      ],
+      [
+        "sky130_fd_pr__nfet_01v8",
+        1
+      ]
+    ],
+    "errors": {},
+    "passed": true,
+    "disposition": "transistors and parameters match",
+    "full_named_ports": [
+      "A",
+      "VGND",
+      "VNB",
+      "VPB",
+      "VPWR",
+      "Y"
+    ],
+    "raw_extracted_instances": 16,
+    "raw_reference_instances": 16
+  },
+  {
+    "master": "sky130_fd_sc_hd__tapvpwrvgnd_1",
+    "nets": null,
+    "pinmatch": true,
+    "unique": false,
+    "mismatch": false,
+    "devices": [],
+    "errors": {},
+    "passed": true,
+    "disposition": "port-only physical cell",
+    "full_named_ports": [
+      "VGND",
+      "VPWR"
+    ],
+    "raw_extracted_instances": 0,
+    "raw_reference_instances": 0
+  }
+]

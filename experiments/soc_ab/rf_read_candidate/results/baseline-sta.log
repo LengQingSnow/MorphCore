@@ -1,0 +1,134 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+READ_PORT a
+Startpoint: raddr_a_i[4] (input port clocked by clk)
+Endpoint: rdata_a_o[31] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ input external delay
+   0.51925    0.51925 ^ raddr_a_i[4] (in)
+   1.64220    2.16145 v _2695_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.92283    3.08428 v _2700_/X (sky130_fd_sc_hd__and2_0)
+   0.44807    3.53235 ^ _5374_/Y (sky130_fd_sc_hd__a222oi_1)
+   0.09935    3.63170 v _5375_/Y (sky130_fd_sc_hd__nand3_1)
+   0.63146    4.26317 v _5385_/X (sky130_fd_sc_hd__or4_1)
+   0.00000    4.26317 v rdata_a_o[31] (out)
+              4.26317   data arrival time
+
+  10.00000   10.00000   clock clk (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+   0.00000   10.00000   clock reconvergence pessimism
+   0.00000   10.00000   output external delay
+             10.00000   data required time
+---------------------------------------------------------------
+             10.00000   data required time
+             -4.26317   data arrival time
+---------------------------------------------------------------
+              5.73683   slack (MET)
+
+
+READ_PORT_BIT2 a
+Startpoint: raddr_a_i[2] (input port clocked by clk)
+Endpoint: rdata_a_o[16] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.04597    0.04597 v raddr_a_i[2] (in)
+   1.46497    1.51094 ^ _2755_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.85472    2.36566 ^ _2756_/X (sky130_fd_sc_hd__and2_0)
+   0.21524    2.58090 v _2959_/Y (sky130_fd_sc_hd__a2111oi_0)
+   0.23563    2.81653 v _2960_/X (sky130_fd_sc_hd__and4b_1)
+   0.25797    3.07450 ^ _2961_/X (sky130_fd_sc_hd__or3b_1)
+   0.00000    3.07450 ^ rdata_a_o[16] (out)
+              3.07450   data arrival time
+
+  10.00000   10.00000   clock clk (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+   0.00000   10.00000   clock reconvergence pessimism
+   0.00000   10.00000   output external delay
+             10.00000   data required time
+---------------------------------------------------------------
+             10.00000   data required time
+             -3.07450   data arrival time
+---------------------------------------------------------------
+              6.92550   slack (MET)
+
+
+READ_PORT b
+Startpoint: raddr_b_i[4] (input port clocked by clk)
+Endpoint: rdata_b_o[17] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ input external delay
+   0.52805    0.52805 ^ raddr_b_i[4] (in)
+   1.92534    2.45339 v _2694_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.96659    3.41998 v _3429_/X (sky130_fd_sc_hd__and2_0)
+   0.43353    3.85351 ^ _3833_/Y (sky130_fd_sc_hd__a222oi_1)
+   0.11404    3.96755 v _3834_/Y (sky130_fd_sc_hd__nand4_1)
+   0.63246    4.60000 v _3843_/X (sky130_fd_sc_hd__or4_1)
+   0.00000    4.60000 v rdata_b_o[17] (out)
+              4.60000   data arrival time
+
+  10.00000   10.00000   clock clk (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+   0.00000   10.00000   clock reconvergence pessimism
+   0.00000   10.00000   output external delay
+             10.00000   data required time
+---------------------------------------------------------------
+             10.00000   data required time
+             -4.60000   data arrival time
+---------------------------------------------------------------
+              5.40000   slack (MET)
+
+
+READ_PORT_BIT2 b
+Startpoint: raddr_b_i[2] (input port clocked by clk)
+Endpoint: rdata_b_o[9] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.04619    0.04619 v raddr_b_i[2] (in)
+   1.69442    1.74061 ^ _3466_/Y (sky130_fd_sc_hd__nor4bb_1)
+   0.72372    2.46433 ^ _3469_/X (sky130_fd_sc_hd__and2_0)
+   0.19981    2.66414 v _4049_/Y (sky130_fd_sc_hd__a2111oi_0)
+   0.21186    2.87601 v _4051_/X (sky130_fd_sc_hd__and4b_1)
+   0.25777    3.13377 ^ _4052_/X (sky130_fd_sc_hd__or3b_1)
+   0.00000    3.13377 ^ rdata_b_o[9] (out)
+              3.13377   data arrival time
+
+  10.00000   10.00000   clock clk (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+   0.00000   10.00000   clock reconvergence pessimism
+   0.00000   10.00000   output external delay
+             10.00000   data required time
+---------------------------------------------------------------
+             10.00000   data required time
+             -3.13377   data arrival time
+---------------------------------------------------------------
+              6.86623   slack (MET)
+
+

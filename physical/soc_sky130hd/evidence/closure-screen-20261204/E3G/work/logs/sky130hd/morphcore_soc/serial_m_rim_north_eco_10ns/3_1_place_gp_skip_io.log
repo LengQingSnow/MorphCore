@@ -1,0 +1,102 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 3 thread(s).
+[INFO GPL-0022] Initialize gpl and calculate uniform density.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 1709.820 1909.440 ) um
+[INFO GPL-0016] Core area:                  3226982.432 um^2
+[INFO GPL-0036] Movable instances area:     705387.773 um^2
+[INFO GPL-0037] Total instances area:       2350709.517 um^2
+[INFO GPL-0035] Pin density area adjust:     95996.956 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             88638
+[INFO GPL-0007] Movable instances:               65362
+[INFO GPL-0008] Fixed instances:                 20878
+[INFO GPL-0009] Dummy instances:                  2398
+[INFO GPL-0010] Number of nets:                  65789
+[INFO GPL-0011] Number of pins:                 233439
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1720.000 1920.000 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 1709.820 1909.440 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                3226982.432 um^2
+[INFO GPL-0017] Fixed instances area:       1873436.774 um^2
+[INFO GPL-0018] Movable instances area:     801384.729 um^2
+[INFO GPL-0019] Utilization:                    59.206 %
+[INFO GPL-0020] Standard cells area:        801384.729 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 2	Core center = 65360	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6900
+[INFO GPL-0024] Movable insts average area:     12.261 um^2
+[INFO GPL-0025] Ideal bin area:                 17.769 um^2
+[INFO GPL-0026] Ideal bin count:                181605
+[INFO GPL-0027] Total bin area:             3226982.432 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       6.639 *  7.416 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9937 |  7.535182e+05 |   +0.00% |  1.15e-15 |      
+       10 |   0.9860 |  7.919597e+05 |   +5.10% |  1.86e-15 |      
+       20 |   0.9836 |  8.179114e+05 |   +3.28% |  3.02e-15 |      
+       30 |   0.9834 |  8.294465e+05 |   +1.41% |  4.91e-15 |      
+       40 |   0.9831 |  8.322908e+05 |   +0.34% |  8.00e-15 |      
+       50 |   0.9830 |  8.322563e+05 |   -0.00% |  1.30e-14 |      
+       60 |   0.9828 |  8.327978e+05 |   +0.07% |  2.12e-14 |      
+       70 |   0.9827 |  8.345690e+05 |   +0.21% |  3.46e-14 |      
+       80 |   0.9824 |  8.375150e+05 |   +0.35% |  5.63e-14 |      
+       90 |   0.9820 |  8.417296e+05 |   +0.50% |  9.17e-14 |      
+      100 |   0.9815 |  8.484433e+05 |   +0.80% |  1.49e-13 |      
+      110 |   0.9803 |  8.599319e+05 |   +1.35% |  2.43e-13 |      
+      120 |   0.9788 |  8.788652e+05 |   +2.20% |  3.95e-13 |      
+      130 |   0.9759 |  9.078494e+05 |   +3.30% |  6.41e-13 |      
+      140 |   0.9712 |  9.492877e+05 |   +4.56% |  1.04e-12 |      
+      150 |   0.9639 |  1.007954e+06 |   +6.18% |  1.68e-12 |      
+      160 |   0.9530 |  1.088789e+06 |   +8.02% |  2.72e-12 |      
+      170 |   0.9384 |  1.183273e+06 |   +8.68% |  4.38e-12 |      
+      180 |   0.9201 |  1.289283e+06 |   +8.96% |  7.06e-12 |      
+      190 |   0.8959 |  1.409194e+06 |   +9.30% |  1.13e-11 |      
+      200 |   0.8693 |  1.537928e+06 |   +9.14% |  1.82e-11 |      
+      210 |   0.8424 |  1.677571e+06 |   +9.08% |  2.92e-11 |      
+      220 |   0.8155 |  1.826286e+06 |   +8.86% |  4.69e-11 |      
+      230 |   0.7898 |  1.975805e+06 |   +8.19% |  7.51e-11 |      
+      240 |   0.7538 |  2.121461e+06 |   +7.37% |  1.20e-10 |      
+      250 |   0.7138 |  2.241702e+06 |   +5.67% |  1.93e-10 |      
+      260 |   0.6748 |  2.343876e+06 |   +4.56% |  3.12e-10 |      
+      270 |   0.6356 |  2.466659e+06 |   +5.24% |  5.01e-10 |      
+      280 |   0.5956 |  2.617800e+06 |   +6.13% |  8.03e-10 |      
+      290 |   0.5652 |  2.723822e+06 |   +4.05% |  1.29e-09 |      
+      300 |   0.5260 |  2.824357e+06 |   +3.69% |  2.08e-09 |      
+      310 |   0.4887 |  2.903824e+06 |   +2.81% |  3.36e-09 |      
+      320 |   0.4394 |  2.985651e+06 |   +2.82% |  5.42e-09 |      
+      330 |   0.3911 |  3.087477e+06 |   +3.41% |  8.74e-09 |      
+      340 |   0.3411 |  3.156962e+06 |   +2.25% |  1.41e-08 |      
+      350 |   0.3036 |  3.174693e+06 |   +0.56% |  2.08e-08 |      
+      360 |   0.2683 |  3.158066e+06 |   -0.52% |  3.06e-08 |      
+      370 |   0.2367 |  3.145685e+06 |   -0.39% |  4.50e-08 |      
+      380 |   0.2060 |  3.139713e+06 |   -0.19% |  6.64e-08 |      
+      390 |   0.1790 |  3.145284e+06 |   +0.18% |  9.77e-08 |      
+      400 |   0.1550 |  3.138400e+06 |   -0.22% |  1.44e-07 |      
+      410 |   0.1332 |  3.127545e+06 |   -0.35% |  2.12e-07 |      
+      420 |   0.1150 |  3.123684e+06 |   -0.12% |  3.12e-07 |      
+      430 |   0.0988 |  3.119894e+06 |   -0.12% |  4.60e-07 |      
+      430 |   0.0988 |  3.119894e+06 |          |  4.78e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 430
+[INFO GPL-1002] Placed Cell Area            801384.7291
+[INFO GPL-1003] Available Free Area         1353545.6576
+[INFO GPL-1004] Minimum Feasible Density        0.6000 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.6578
+[INFO GPL-1008]     - For 80% usage of free space: 0.7401
+[INFO GPL-1014] Final placement area: 801384.73 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 3144044.30
+Elapsed time: 0:10.70[h:]min:sec. CPU time: user 13.30 sys 0.46 (128%). Peak memory: 352360KB.

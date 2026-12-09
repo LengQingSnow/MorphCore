@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="305" viewBox="0 0 560 305" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="305" fill="#FAF9F5" rx="6"/>
+<defs><marker id="a17" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#73726C"/></marker></defs>
+<rect x="14" y="10" width="158" height="93" fill="#F2E2D8" stroke="#D97757" rx="5"/>
+<text x="93" y="27" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">GEMM / GEMV</text>
+<text x="93" y="91" font-size="10" fill="#73726C" text-anchor="middle">矩阵分块</text>
+<rect x="72" y="37" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="87" y="37" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="102" y="37" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="72" y="52" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="87" y="52" width="12" height="12" fill="#D97757" rx="1"/>
+<rect x="102" y="52" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="72" y="67" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="87" y="67" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="102" y="67" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="201" y="10" width="158" height="93" fill="#F2E2D8" stroke="#D97757" rx="5"/>
+<text x="280" y="27" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">卷积</text>
+<text x="280" y="91" font-size="10" fill="#73726C" text-anchor="middle">1×1 / 3×3</text>
+<rect x="259" y="37" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="274" y="37" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="289" y="37" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="259" y="52" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="274" y="52" width="12" height="12" fill="#D97757" rx="1"/>
+<rect x="289" y="52" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="259" y="67" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="274" y="67" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="289" y="67" width="12" height="12" fill="#E5AD95" rx="1"/>
+<rect x="388" y="10" width="158" height="93" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="467" y="27" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">池化</text>
+<text x="467" y="91" font-size="10" fill="#73726C" text-anchor="middle">2×2 · INT8</text>
+<rect x="446" y="37" width="12" height="12" fill="#64977D" rx="1"/>
+<rect x="461" y="37" width="12" height="12" fill="#64977D" rx="1"/>
+<rect x="446" y="52" width="12" height="12" fill="#64977D" rx="1"/>
+<rect x="461" y="52" width="12" height="12" fill="#64977D" rx="1"/>
+<path d="M93 103 V117 H186 V130 M280 103 V117 H186" stroke="#73726C" stroke-width="1.6" fill="none" marker-end="url(#a17)"/>
+<rect x="14" y="130" width="344" height="91" fill="#F2E2D8" stroke="#D97757" rx="5"/>
+<text x="27" y="147" font-size="12" fill="#A45339" text-anchor="start" font-weight="bold">共享后处理</text>
+<rect x="26" y="158" width="98" height="39" fill="#FAF9F5" stroke="#CBB7A8" rx="4"/>
+<text x="75" y="182" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">偏置 / ReLU</text>
+<path d="M124 178 h12" stroke="#73726C" stroke-width="1" fill="none" marker-end="url(#a17)"/>
+<rect x="136" y="158" width="98" height="39" fill="#FAF9F5" stroke="#CBB7A8" rx="4"/>
+<text x="185" y="182" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">再量化</text>
+<path d="M234 178 h12" stroke="#73726C" stroke-width="1" fill="none" marker-end="url(#a17)"/>
+<rect x="246" y="158" width="98" height="39" fill="#FAF9F5" stroke="#CBB7A8" rx="4"/>
+<text x="295" y="182" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">饱和</text>
+<rect x="388" y="130" width="158" height="91" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
+<text x="467" y="151" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">最大值 / 平均值</text>
+<rect x="407" y="162" width="120" height="35" fill="#FAF9F5" stroke="#A0AA98" rx="4"/>
+<text x="467" y="184" font-size="12" fill="#3D3929" text-anchor="middle">INT8 结果</text>
+<path d="M467 103 V130 M186 221 V235 H280 V248 M467 221 V235 H280" stroke="#73726C" stroke-width="1.5" fill="none" marker-end="url(#a17)"/>
+<rect x="93" y="248" width="374" height="43" fill="#3D3929" rx="4"/>
+<text x="280" y="265" font-size="13" fill="#FAF9F5" text-anchor="middle" font-weight="bold">结果打包与 SRAM 写回</text>
+<text x="280" y="280" font-size="10" fill="#E8E5DC" text-anchor="middle">INT4 / INT8 / INT16 · 每32位字打包8 / 4 / 2项</text>
+</svg>

@@ -1,0 +1,147 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+CLOSURE_STAGE targeted1_baseline
+worst slack max 1.590904
+tns max 0.000000
+worst slack min 0.085254
+tns min 0.000000
+CLOSURE_STAGE targeted1_global_seed
+CLOSURE_STAGE targeted1_resize
+ROUND113_RESIZED wire225 clkbuf_1 clkbuf_8
+ROUND113_RESIZED load_slew227 clkbuf_1 clkbuf_8
+ROUND113_RESIZED _111645_ a21oi_1 a21oi_2
+ROUND113_RESIZED _072254_ o21ai_2 o21ai_4
+ROUND113_BUFFERED memory.wdata_q[19]$_DFFE_PP_/Q
+ECO_SRAM_BUFFER memory.g_bank[0].u_mem/din[11] target=344.64 321.38
+ECO_SRAM_BUFFER memory.g_bank[10].u_mem/addr[2] target=344.64 1615.44
+ECO_SRAM_BUFFER memory.g_bank[10].u_mem/din[17] target=344.64 1772.98
+ECO_SRAM_BUFFER memory.g_bank[2].u_mem/dout[4] target=1014.64 279.1
+ECO_SRAM_BUFFER memory.g_bank[4].u_mem/din[31] target=1684.64 443.38
+ECO_SRAM_BUFFER memory.g_bank[5].u_mem/dout[16] target=1684.64 1052.3
+ECO_SRAM_BUFFER memory.g_bank[6].u_mem/din[0] target=1684.64 1669.28
+ECO_SRAM_BUFFER memory.g_bank[6].u_mem/din[14] target=1684.64 1754.68
+ECO_SRAM_BUFFER memory.g_bank[7].u_mem/addr[5] target=1349.64 1597.08
+ECO_SRAM_BUFFER memory.g_bank[9].u_mem/din[6] target=679.64 1705.88
+ECO_SRAM_BUFFER memory.g_bank[9].u_mem/din[3] target=679.64 1687.58
+ECO_SRAM_BUFFER memory.g_bank[9].u_mem/din[4] target=679.64 1693.68
+ECO_SRAM_BUFFER_COUNT 12
+[WARNING EST-0027] no estimated parasitics. Using wire load models.
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     69642
+     1000 |     +0.0% |       0 |       0 |             0 |     68642
+     2000 |     +0.0% |       0 |       0 |             0 |     67642
+     3000 |     +0.0% |       0 |       0 |             0 |     66642
+     4000 |     +0.0% |       0 |       0 |             0 |     65642
+     5000 |     +0.0% |       0 |       0 |             0 |     64642
+     6000 |     +0.0% |       0 |       0 |             0 |     63642
+     7000 |     +0.0% |       0 |       0 |             0 |     62642
+     8000 |     +0.0% |       0 |       0 |             0 |     61642
+     9000 |     +0.0% |       0 |       0 |             0 |     60642
+    10000 |     +0.0% |       0 |       0 |             0 |     59642
+    11000 |     +0.0% |       0 |       0 |             0 |     58642
+    12000 |     +0.0% |       0 |       0 |             0 |     57642
+    13000 |     +0.0% |       0 |       0 |             0 |     56642
+    14000 |     +0.0% |       0 |       0 |             0 |     55642
+    15000 |     +0.0% |       0 |       0 |             0 |     54642
+    16000 |     +0.0% |       1 |       0 |             0 |     53642
+    17000 |     +0.0% |       1 |       1 |             1 |     52642
+    18000 |     +0.0% |       2 |       1 |             1 |     51642
+    19000 |     +0.0% |       2 |       1 |             1 |     50642
+    20000 |     +0.0% |       2 |       1 |             1 |     49642
+    21000 |     +0.0% |       2 |       9 |             2 |     48642
+    22000 |     +0.0% |       2 |       9 |             2 |     47642
+    23000 |     +0.0% |       2 |       9 |             2 |     46642
+    24000 |     +0.0% |       2 |      10 |             3 |     45642
+    25000 |     +0.0% |       3 |      10 |             3 |     44642
+    26000 |     +0.0% |       3 |      10 |             3 |     43642
+    27000 |     +0.0% |       3 |      10 |             3 |     42642
+    28000 |     +0.0% |       4 |      10 |             3 |     41642
+    29000 |     +0.0% |       4 |      10 |             3 |     40642
+    30000 |     +0.0% |       4 |      10 |             3 |     39642
+    31000 |     +0.0% |       5 |      10 |             3 |     38642
+    32000 |     +0.0% |       5 |      10 |             3 |     37642
+    33000 |     +0.0% |       5 |      10 |             3 |     36642
+    34000 |     +0.0% |       5 |      11 |             4 |     35642
+    35000 |     +0.0% |       5 |      11 |             4 |     34642
+    36000 |     +0.0% |       5 |      13 |             6 |     33642
+    37000 |     +0.0% |       6 |      13 |             6 |     32642
+    38000 |     +0.0% |       6 |      13 |             6 |     31642
+    39000 |     +0.0% |       6 |      14 |             7 |     30642
+    40000 |     +0.0% |       6 |      16 |             9 |     29642
+    41000 |     +0.0% |       6 |      21 |            14 |     28642
+    42000 |     +0.0% |       6 |      21 |            14 |     27642
+    43000 |     +0.0% |       6 |      21 |            14 |     26642
+    44000 |     +0.0% |       6 |      21 |            14 |     25642
+    45000 |     +0.0% |       7 |      21 |            14 |     24642
+    46000 |     +0.0% |       7 |      21 |            14 |     23642
+    47000 |     +0.0% |       7 |      22 |            15 |     22642
+    48000 |     +0.0% |       7 |      22 |            15 |     21642
+    49000 |     +0.0% |       7 |      22 |            15 |     20642
+    50000 |     +0.0% |       7 |      22 |            15 |     19642
+    51000 |     +0.0% |       7 |      22 |            15 |     18642
+    52000 |     +0.0% |       7 |      22 |            15 |     17642
+    53000 |     +0.0% |       7 |      22 |            15 |     16642
+    54000 |     +0.0% |       7 |      22 |            15 |     15642
+    55000 |     +0.0% |       7 |      22 |            15 |     14642
+    56000 |     +0.0% |       7 |      23 |            16 |     13642
+    57000 |     +0.0% |       7 |      23 |            16 |     12642
+    58000 |     +0.0% |       7 |      23 |            16 |     11642
+    59000 |     +0.0% |       7 |      23 |            16 |     10642
+    60000 |     +0.0% |       7 |      23 |            16 |      9642
+    61000 |     +0.0% |       7 |      23 |            16 |      8642
+    62000 |     +0.0% |       7 |      23 |            16 |      7642
+    63000 |     +0.0% |       7 |      23 |            16 |      6642
+    64000 |     +0.0% |       7 |      23 |            16 |      5642
+    65000 |     +0.0% |       7 |      23 |            16 |      4642
+    66000 |     +0.0% |       7 |      23 |            17 |      3642
+    67000 |     +0.0% |       7 |      23 |            17 |      2642
+    68000 |     +0.0% |       7 |      23 |            19 |      1642
+    69000 |     +0.0% |       7 |      23 |            20 |       642
+    final |     +0.0% |       7 |      24 |            32 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 33 slew violations.
+[INFO RSZ-0035] Found 1 fanout violations.
+[INFO RSZ-0036] Found 8 capacitance violations.
+[INFO RSZ-0039] Resized 7 instances.
+[INFO RSZ-0038] Inserted 24 buffers in 32 nets.
+[INFO RSZ-0504] Runtime: 2.94s
+worst slack max 1.590904
+tns max 0.000000
+worst slack min 0.085254
+tns min 0.000000
+ECO_MANUAL_DIODE_RESULT inserted=263 clock_diodes=0 split_endpoints=1
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 628876.89 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629379.69 um^2
+[INFO DPL-0009] Utilization: 70.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 97 sites horizontally, +/- 16 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                     309
+Diamond Move Success:            309 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.54s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                 305
+total displacement        903.7 u
+average displacement        0.0 u
+max displacement           11.8 u
+original HPWL         3709029.3 u
+legalized HPWL        3709160.5 u
+delta HPWL                    0 %
+
+ROW_SCAN scanned=92279 mismatches=0 apply=1
+ELECTRICAL_ECO_EDITED instances=314 dirty=275 removed_existing_wires=0 missing_guides=0
+CLOSURE_STAGE targeted1_prepared

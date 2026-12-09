@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="375" viewBox="0 0 560 375" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="375" fill="#FAF9F5" rx="6"/>
+<rect x="15" y="15" width="254" height="46" fill="#E2E8ED" stroke="#8399B1" rx="5"/>
+<text x="142" y="34" font-size="14" fill="#3D3929" text-anchor="middle" font-weight="bold">System Bus</text>
+<text x="142" y="50" font-size="10" fill="#61788F" text-anchor="middle">CPU / DMA</text>
+<rect x="291" y="15" width="254" height="46" fill="#F2E2D8" stroke="#D97757" rx="5"/>
+<text x="418" y="34" font-size="14" fill="#A45339" text-anchor="middle" font-weight="bold">NPU Compute Engine</text>
+<text x="418" y="50" font-size="10" fill="#A45339" text-anchor="middle">Dedicated read port</text>
+<rect x="15" y="87" width="398" height="261" fill="#E5E8E0" stroke="#A0AA98" rx="6"/>
+<text x="29" y="107" font-size="13" fill="#3D3929" text-anchor="start" font-weight="bold">Shared SRAM Controller</text>
+<rect x="29" y="119" width="370" height="31" fill="#FAF9F5" stroke="#A0AA98" rx="4"/>
+<text x="214" y="139" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">Arbitration / Bank Decode / Read MUX</text>
+<path d="M142 61 V119 M418 61 V75 H345 V119" stroke="#8399B1" stroke-width="1.8" fill="none"/>
+<rect x="29" y="174" width="120" height="158" fill="#FAF9F5" stroke="#A0AA98" rx="4"/>
+<text x="89" y="191" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">System</text>
+<text x="89" y="204" font-size="9" fill="#73726C" text-anchor="middle">0x10000000</text>
+<path d="M89 150 V174" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<rect x="37" y="216" width="49" height="34" fill="#8399B1" rx="2"/>
+<text x="61.5" y="229" font-size="10" fill="#FFFFFF" text-anchor="middle">B0</text>
+<text x="61.5" y="241" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="90" y="216" width="49" height="34" fill="#8399B1" rx="2"/>
+<text x="114.5" y="229" font-size="10" fill="#FFFFFF" text-anchor="middle">B1</text>
+<text x="114.5" y="241" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="37" y="256" width="49" height="34" fill="#8399B1" rx="2"/>
+<text x="61.5" y="269" font-size="10" fill="#FFFFFF" text-anchor="middle">B2</text>
+<text x="61.5" y="281" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="90" y="256" width="49" height="34" fill="#8399B1" rx="2"/>
+<text x="114.5" y="269" font-size="10" fill="#FFFFFF" text-anchor="middle">B3</text>
+<text x="114.5" y="281" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<text x="89" y="322" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">4 KiB</text>
+<rect x="154" y="174" width="120" height="158" fill="#FAF9F5" stroke="#A0AA98" rx="4"/>
+<text x="214" y="191" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">Activation</text>
+<text x="214" y="204" font-size="9" fill="#73726C" text-anchor="middle">0x50000000</text>
+<path d="M214 150 V174" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<rect x="162" y="216" width="49" height="34" fill="#64977D" rx="2"/>
+<text x="186.5" y="229" font-size="10" fill="#FFFFFF" text-anchor="middle">B4</text>
+<text x="186.5" y="241" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="215" y="216" width="49" height="34" fill="#64977D" rx="2"/>
+<text x="239.5" y="229" font-size="10" fill="#FFFFFF" text-anchor="middle">B5</text>
+<text x="239.5" y="241" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="162" y="256" width="49" height="34" fill="#64977D" rx="2"/>
+<text x="186.5" y="269" font-size="10" fill="#FFFFFF" text-anchor="middle">B6</text>
+<text x="186.5" y="281" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="215" y="256" width="49" height="34" fill="#64977D" rx="2"/>
+<text x="239.5" y="269" font-size="10" fill="#FFFFFF" text-anchor="middle">B7</text>
+<text x="239.5" y="281" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<text x="214" y="322" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">4 KiB</text>
+<rect x="279" y="174" width="120" height="158" fill="#FAF9F5" stroke="#A0AA98" rx="4"/>
+<text x="339" y="191" font-size="11" fill="#3D3929" text-anchor="middle" font-weight="bold">Weight</text>
+<text x="339" y="204" font-size="9" fill="#73726C" text-anchor="middle">0x51000000</text>
+<path d="M339 150 V174" stroke="#64977D" stroke-width="1.6" fill="none"/>
+<rect x="287" y="216" width="49" height="34" fill="#87977F" rx="2"/>
+<text x="311.5" y="229" font-size="10" fill="#FFFFFF" text-anchor="middle">B8</text>
+<text x="311.5" y="241" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="340" y="216" width="49" height="34" fill="#87977F" rx="2"/>
+<text x="364.5" y="229" font-size="10" fill="#FFFFFF" text-anchor="middle">B9</text>
+<text x="364.5" y="241" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="287" y="256" width="49" height="34" fill="#87977F" rx="2"/>
+<text x="311.5" y="269" font-size="10" fill="#FFFFFF" text-anchor="middle">B10</text>
+<text x="311.5" y="281" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<rect x="340" y="256" width="49" height="34" fill="#87977F" rx="2"/>
+<text x="364.5" y="269" font-size="10" fill="#FFFFFF" text-anchor="middle">B11</text>
+<text x="364.5" y="281" font-size="9" fill="#FFFFFF" text-anchor="middle">1 KiB</text>
+<text x="339" y="322" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">4 KiB</text>
+<rect x="425" y="87" width="120" height="261" fill="#F2E2D8" stroke="#D97757" rx="5"/>
+<text x="485" y="110" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">NPU Local</text>
+<path d="M485 61 V87" stroke="#D97757" stroke-width="1.6" fill="none"/>
+<rect x="437" y="130" width="96" height="159" fill="#FAF9F5" stroke="#CBB7A8" rx="4"/>
+<text x="485" y="151" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">Bank 12</text>
+<rect x="445" y="166" width="80" height="26" fill="#E8E5DC" stroke="#C8C4B8" rx="0"/>
+<text x="485" y="183.0" font-size="10" fill="#3D3929" text-anchor="middle">Bias</text>
+<rect x="445" y="195" width="80" height="47" fill="#E5E8E0" stroke="#C8C4B8" rx="0"/>
+<text x="485" y="222.5" font-size="10" fill="#3D3929" text-anchor="middle">Result</text>
+<rect x="445" y="245" width="80" height="32" fill="#F2E2D8" stroke="#C8C4B8" rx="0"/>
+<text x="485" y="265.0" font-size="10" fill="#3D3929" text-anchor="middle">Ping-Pong</text>
+<text x="485" y="310" font-size="13" fill="#A45339" text-anchor="middle" font-weight="bold">1 KiB</text>
+<text x="485" y="325" font-size="9" fill="#73726C" text-anchor="middle">0x52000000</text>
+<text x="280" y="365" font-size="12" fill="#3D3929" text-anchor="middle" font-weight="bold">13 × 256 × 32-bit SRAM Macro = 13 KiB</text>
+</svg>

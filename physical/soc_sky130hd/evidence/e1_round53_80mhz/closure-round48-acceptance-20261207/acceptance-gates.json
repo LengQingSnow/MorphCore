@@ -1,0 +1,74 @@
+{
+  "passed": false,
+  "checks": {
+    "router DRC": {
+      "status": "pass",
+      "value": 0
+    },
+    "router connectivity": {
+      "status": "pass",
+      "value": 1
+    },
+    "independent full DRC": {
+      "status": "pass",
+      "value": 0
+    },
+    "setup WNS, ns": {
+      "status": "pass",
+      "value": 1.646602
+    },
+    "setup TNS, ns": {
+      "status": "pass",
+      "value": 0.0
+    },
+    "hold WNS, ns": {
+      "status": "pass",
+      "value": 0.088026
+    },
+    "hold TNS, ns": {
+      "status": "pass",
+      "value": 0.0
+    },
+    "power rail VDD": {
+      "status": "pass",
+      "value": 1
+    },
+    "power rail VSS": {
+      "status": "pass",
+      "value": 1
+    },
+    "antenna affected nets": {
+      "status": "fail",
+      "value": 630
+    },
+    "slew/cap violations": {
+      "status": "fail",
+      "value": 114
+    },
+    "unconstrained setup diagnostics": {
+      "status": "pass",
+      "value": 0
+    },
+    "routed CEC": {
+      "status": "pass",
+      "value": true
+    },
+    "hierarchical top connectivity": {
+      "status": "pass",
+      "value": {
+        "missing_cells": 0,
+        "unexpected_cells": 0,
+        "missing_or_ambiguous_terminals": 0,
+        "extra_named_pins": 0,
+        "opens": 0,
+        "shorts": 0,
+        "unexpectedly_connected": 0,
+        "top_devices_outside_qualified_cells": 0
+      }
+    },
+    "qualified physical cell libraries": {
+      "status": "pass",
+      "value": 209
+    }
+  }
+}

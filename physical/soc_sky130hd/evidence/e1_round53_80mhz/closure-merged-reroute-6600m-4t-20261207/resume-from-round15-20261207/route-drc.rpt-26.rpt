@@ -1,0 +1,12 @@
+violation type: Short
+	srcs: net:_034734_ net:_034740_
+	bbox = (1214.5600, 1149.6400) - (1214.7000, 1149.7800) on Layer met1
+violation type: Short
+	srcs: net:VDD net:_034734_
+	bbox = (1214.5600, 1150.3200) - (1214.7000, 1150.8000) on Layer met1
+violation type: Short
+	srcs: net:VDD net:_034193_
+	bbox = (1227.9000, 1144.8800) - (1228.0400, 1145.3600) on Layer met1
+violation type: Short
+	srcs: net:VSS net:_034738_
+	bbox = (1238.9400, 1147.6000) - (1239.0800, 1148.0800) on Layer met1

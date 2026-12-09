@@ -1,0 +1,18 @@
+read_verilog -lib /macro.v
+read_liberty -ignore_miss_func /flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog -sv -nooverwrite /flow/platforms/sky130hd/work_around_yosys/formal_pdk.v
+read_verilog -sv /inputs/1_synth.v
+hierarchy -check -top sram22_probe
+expose -evert sram22_probe/t:sky130_fd_sc_hd__dfxtp_1 sram22_probe/t:sky130_fd_sc_hd__edfxtp_1 sram22_probe/t:sram22_256x32m4w8
+hierarchy -top sram22_probe
+proc
+flatten -noscopeinfo
+rename -hide sram22_probe/w:*
+opt_clean -purge
+opt -full
+techmap
+opt -fast
+aigmap
+opt_clean
+check -assert
+write_json /tmp/gold.json

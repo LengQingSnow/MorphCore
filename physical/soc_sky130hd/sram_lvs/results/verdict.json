@@ -1,0 +1,35 @@
+{
+  "result": "PASS using documented physical reference normalization",
+  "external_pins": 82,
+  "matched_nets": 19572,
+  "merged_devices": 74092,
+  "classes": {
+    "sky130_fd_pr__special_nfet_latch": 17217,
+    "sky130_fd_pr__special_pfet_latch": 34406,
+    "sky130_fd_pr__special_nfet_pass": 17449,
+    "sky130_fd_pr__nfet_01v8": 1432,
+    "sky130_fd_pr__pfet_01v8": 2687,
+    "sky130_fd_pr__nfet_01v8_lvt": 901
+  },
+  "normalized": {
+    "badnets": 0,
+    "badelements": 0,
+    "properties": 0
+  },
+  "vendor_after_pmos_alias": {
+    "badnets": 1,
+    "badelements": 1,
+    "properties": 0
+  },
+  "negative_control_clock_to_we": {
+    "badnets": 1,
+    "badelements": 0,
+    "properties": 0
+  },
+  "negative_control_one_finger_narrowed": {
+    "badnets": 0,
+    "badelements": 0,
+    "properties": 32
+  },
+  "corrected_reference_sha256": "9083a97e93bd76b71220ffa636a3837d7f4dbd2d338004f1cf4d88ce4e12e825"
+}

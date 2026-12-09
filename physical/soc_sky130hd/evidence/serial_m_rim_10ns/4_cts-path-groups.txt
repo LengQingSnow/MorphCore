@@ -1,0 +1,11 @@
+Time ns. Counts refer only to this sample, max 500 distinct endpoints per group.
+core_clock: 500 paths, 4 negative, worst -0.006 ns
+asynchronous: 500 paths, 0 negative, worst 2.332 ns
+gated clock: 1 paths, 0 negative, worst 2.712 ns
+
+launch -> capture | count | worst (ns) | worst launch pin -> capture pin
+cpu.u_ibex_core.if_stage_i -> cpu.u_ibex_core.if_stage_i | 4 | -0.006 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o[20]$_DFFE_PP_/Q -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q[1]$_DFFE_PP_/DE
+
+Worst register pairs (bit suffixes grouped), ns
+  -0.006 | n=  1 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q
+  -0.004 | n=  3 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o -> cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.rdata_q

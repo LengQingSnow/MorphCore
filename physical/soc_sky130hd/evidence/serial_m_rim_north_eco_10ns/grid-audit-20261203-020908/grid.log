@@ -1,0 +1,44 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+CLOCKS core_clock
+MACRO_TERMINAL memory.g_bank\[0\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[0\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[10\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[10\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[11\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[11\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[1\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[1\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[2\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[2\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[3\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[3\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[4\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[4\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[5\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[5\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[6\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[6\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[7\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[7\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[8\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[8\].u_mem/vss VSS
+MACRO_TERMINAL memory.g_bank\[9\].u_mem/vdd VDD
+MACRO_TERMINAL memory.g_bank\[9\].u_mem/vss VSS
+MACRO_TERMINAL npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/vdd VDD
+MACRO_TERMINAL npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/vss VSS
+ROW_POLARITY wire15322 sky130_fd_sc_hd__buf_6 969680 720800 ROW_261_2 row=MX cell=R0 corrected=MX
+ROW_POLARITY wire15323 sky130_fd_sc_hd__buf_6 1259480 927520 ROW_337_2 row=MX cell=R0 corrected=MX
+ROW_POLARITY wire15355 sky130_fd_sc_hd__buf_8 1017980 1770720 ROW_647_4 row=MX cell=R0 corrected=MX
+ROW_POLARITY wire15363 sky130_fd_sc_hd__buf_12 1017980 1727200 ROW_631_4 row=MX cell=R0 corrected=MX
+ROW_POLARITY wire15385 sky130_fd_sc_hd__buf_8 679880 252960 ROW_89_3 row=MX cell=R0 corrected=MX
+ROW_POLARITY rebuffer15395 sky130_fd_sc_hd__buf_4 1017980 954720 ROW_347_1 row=MX cell=R0 corrected=MX
+ROW_SCAN scanned=90024 mismatches=6 apply=1
+[INFO PSM-0040] All shapes on net VDD are connected.
+GRT_GRID_PASSED VDD
+[INFO PSM-0040] All shapes on net VSS are connected.
+GRT_GRID_PASSED VSS
+GRT_GRID_AUDIT_COMPLETED 13

@@ -1,0 +1,136 @@
+violation type: Vertical congestion
+	srcs: net:_43165_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1531.8000, 1462.8000) - (1538.7000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_32256_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1242.0000, 1462.8000) - (1248.9000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net9990 net:net317
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (1524.9000, 1462.8000) - (1531.8000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_31236_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (924.6000, 1462.8000) - (931.5000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_14942_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1255.8000, 1462.8000) - (1262.7000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_32849_ net:_37944_
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (931.5000, 1462.8000) - (938.4000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_04507_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1642.2000, 1462.8000) - (1649.1000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net15655 net:net13688
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (1511.1000, 1462.8000) - (1518.0000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net10843
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (772.8000, 1462.8000) - (779.7000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_07390_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (427.8000, 1462.8000) - (434.7000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_07415_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (289.8000, 1462.8000) - (296.7000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_33053_ net:_33580_
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (903.9000, 1462.8000) - (910.8000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_32940_ net:_50539_
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (765.9000, 1462.8000) - (772.8000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_01723_ net:net14575
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (75.9000, 1462.8000) - (82.8000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net12161
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1062.6000, 1462.8000) - (1069.5000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_33809_ net:net10000
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (1248.9000, 1462.8000) - (1255.8000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[7\].rf_reg_q\[14\] net:net14967 net:net15056
+	comment: capacity:2 usage:3 congestion:1
+	bbox = (1490.4000, 1462.8000) - (1497.3000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_07394_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (441.6000, 1462.8000) - (448.5000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_12580_ net:net14067
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (282.9000, 1462.8000) - (289.8000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_33026_ net:_33599_
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (917.7000, 1462.8000) - (924.6000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net14735 net:clknet_2_3_0_clk_i_regs
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (434.7000, 1462.8000) - (441.6000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_01726_ net:_07438_
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (89.7000, 1462.8000) - (96.6000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_12579_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (96.6000, 1462.8000) - (103.5000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net15124
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (248.4000, 1462.8000) - (255.3000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_01098_ net:npu.cmd.config_q\[102\]
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (627.9000, 1462.8000) - (634.8000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_10136_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (262.2000, 1462.8000) - (269.1000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[15\].rf_reg_q\[15\]
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1476.6000, 1462.8000) - (1483.5000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net11598
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (910.8000, 1462.8000) - (917.7000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net15452
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1173.0000, 1462.8000) - (1179.9000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:_33438_
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1090.2000, 1462.8000) - (1097.1000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net11908
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (276.0000, 1462.8000) - (282.9000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[10\].rf_reg_q\[14\]
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (1518.0000, 1462.8000) - (1524.9000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:net10054 net:clknet_4_15__leaf_cpu.clk
+	comment: capacity:1 usage:2 congestion:1
+	bbox = (1262.7000, 1462.8000) - (1269.6000, 1469.7000) on Layer -
+violation type: Vertical congestion
+	srcs: net:clknet_6_57_0_clk_i_regs
+	comment: capacity:0 usage:1 congestion:1
+	bbox = (634.8000, 1462.8000) - (641.7000, 1469.7000) on Layer -

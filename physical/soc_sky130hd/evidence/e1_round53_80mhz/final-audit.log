@@ -1,0 +1,54 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clock               12.50        0.00      6.25
+SIGNAL_CONNECTIVITY 1
+FINAL_CHECK PLACEMENT code=0 result=
+ROW_SCAN scanned=89839 mismatches=0 apply=0
+ROW_POLARITY_MISMATCHES 0
+SRAM_RAIL_OK memory.g_bank\[0\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[0\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[10\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[10\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[11\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[11\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[1\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[1\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[2\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[2\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[3\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[3\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[4\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[4\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[5\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[5\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[6\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[6\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[7\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[7\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[8\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[8\].u_mem vss VSS
+SRAM_RAIL_OK memory.g_bank\[9\].u_mem vdd VDD
+SRAM_RAIL_OK memory.g_bank\[9\].u_mem vss VSS
+SRAM_RAIL_OK npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem vdd VDD
+SRAM_RAIL_OK npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem vss VSS
+SRAM_RAIL_RESULT instances=13 bad=0
+[INFO PSM-0040] All shapes on net VDD are connected.
+FINAL_CHECK PDN_VDD code=0 result=1
+[INFO PSM-0040] All shapes on net VSS are connected.
+FINAL_CHECK PDN_VSS code=0 result=1
+FINAL_CHECK CONSTRAINTS code=0 result=1
+FINAL_CHECK ELECTRICAL code=0 result=
+FINAL_CHECK PARASITIC_ANNOTATION code=0 result=
+worst slack max 1.742051
+worst slack min 0.128375
+tns max 0.000000
+tns min 0.000000
+[INFO ANT-0002] Found 886 net violations.
+[INFO ANT-0001] Found 1100 pin violations.
+FINAL_CHECK ANTENNA code=0 result=886
+FINAL_AUDIT_RETURNED

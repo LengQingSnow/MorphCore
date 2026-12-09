@@ -1,0 +1,38 @@
+riscv64-unknown-elf-gcc (13.2.0-11ubuntu1+12) 13.2.0
+   text	   data	    bss	    dec	    hex	filename
+    376	      0	      0	    376	    178	/out/peripherals.o
+    302	      0	      0	    302	    12e	/out/npu.o
+  Class:                             ELF32
+  Machine:                           RISC-V
+  Flags:                             0x1, RVC, soft-float ABI
+  Class:                             ELF32
+  Machine:                           RISC-V
+  Flags:                             0x1, RVC, soft-float ABI
+
+/out/peripherals.o:
+00000100 T mc_dma_start
+000000f8 T mc_dma_status
+00000156 T mc_dma_wait
+00000094 T mc_gpio_read
+0000008c T mc_gpio_write
+000000ee T mc_irq_clear
+000000e4 T mc_irq_enable
+000000dc T mc_irq_pending
+000000d2 T mc_timer_ack
+000000a8 T mc_timer_arm
+000000a0 T mc_timer_count
+000000c8 T mc_timer_stop
+00000082 T mc_uart_clear_errors
+0000004e T mc_uart_read
+00000008 T mc_uart_set_divisor
+00000000 T mc_uart_status
+00000030 T mc_uart_write
+
+/out/npu.o:
+00000124 T mc_npu_counter
+00000000 T mc_npu_reg_read
+0000000a T mc_npu_reg_write
+000000ea T mc_npu_result_word
+000000f6 T mc_npu_set_bias
+00000014 T mc_npu_start_gemm
+000000c8 T mc_npu_wait

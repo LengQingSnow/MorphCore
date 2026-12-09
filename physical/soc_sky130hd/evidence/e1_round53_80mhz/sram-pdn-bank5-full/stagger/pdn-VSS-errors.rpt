@@ -1,0 +1,6 @@
+violation type: Shorts
+	srcs: inst:memory.g_bank\[5\].u_mem net:VSS
+	bbox = (1586.7600, 842.8010) - (1587.0800, 843.3200) on Layer met2
+violation type: Shorts
+	srcs: inst:memory.g_bank\[5\].u_mem net:VSS
+	bbox = (1603.0800, 842.8010) - (1603.4000, 843.3200) on Layer met2

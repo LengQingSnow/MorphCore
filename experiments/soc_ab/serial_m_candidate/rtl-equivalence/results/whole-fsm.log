@@ -1,0 +1,22 @@
+Pre/post FSM design: 729 unchanged word registers, 32 re-encoded state registers, 13 hard SRAMs, 3 inferred memory arrays. Both circuits normalize current-state index and compare next state, ordinary register data/controls, memory IO, primary outputs.
+{
+  "top": "morphcore_soc",
+  "gold_json_gz_sha256": "73f617c4f2f532b86f165de8bc8c9049cd34b68a40d3a9b5486bcc7518c8c21d",
+  "gate_json_gz_sha256": "75aa5e23bf8376dbcb2e067be91d35b547d8d3d7028a6269a0bd3c985e296f50",
+  "enable_gated_d_pins": 0,
+  "ports": 2549,
+  "input_bits": 10852,
+  "output_bits": 12067,
+  "equivalent": true,
+  "aig_cells": [
+    {
+      "$_AND_": 190151,
+      "$_NOT_": 246180
+    },
+    {
+      "$_AND_": 189637,
+      "$_NOT_": 246274
+    }
+  ],
+  "counterexample_outputs": []
+}

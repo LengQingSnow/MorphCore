@@ -1,0 +1,19 @@
+=== COMPILE ===
+$ iverilog -g2012 -gsupported-assertions -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/soc_peripherals -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/peripherals -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/soc -s tb_peripherals -o /tmp/tmptmy0kgu2/tb_peripherals.out -f /tmp/tmptmy0kgu2/iverilog_gz4nt862.f
+--- stdout ---
+
+--- stderr ---
+
+
+=== RUN ===
+$ vvp /tmp/tmptmy0kgu2/tb_peripherals.out
+--- stdout ---
+PASS UART pin-level 8N1 TX/RX, busy, illegal divider, overrun, framing and W1C flags
+PASS GPIO synchronized input, output byte enable and illegal addresses
+PASS timer wraps, compare match, stop, interrupt mask and sticky W1C
+PASS IRQ rise latch, enable, W1C, new-event wins and no repeated held-level IRQ
+PASS DMA descriptor locking, masks, exactly one START and status bits
+MORPHCORE_PERIPHERALS_PASS transactions=65 checks=273
+
+--- stderr ---
+

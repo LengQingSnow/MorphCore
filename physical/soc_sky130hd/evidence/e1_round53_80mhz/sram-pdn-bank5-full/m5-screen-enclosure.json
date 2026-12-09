@@ -1,0 +1,20 @@
+{
+  "scope": "DEF explicit ordinary M5 planar segments within bank bbox; nominal-width interval screen only",
+  "archived_m5_segments_full_soc": 16,
+  "archived_m5_segments_in_bbox": 1,
+  "archived_m5_via_only_records_in_bbox": 0,
+  "archived_m5_net_counts_in_bbox": {
+    "net12786": 1
+  },
+  "raw_spacing_screen_nets_before": [],
+  "raw_spacing_screen_nets_after": [
+    "net12786"
+  ],
+  "aggregate_width_um_before": 49.6,
+  "aggregate_width_um_after": 118.96,
+  "added_horizontal_metal_area_inside_macro_bbox_um2": 20228.1504,
+  "stripe_width_histogram_dbu": {
+    "3640": 28,
+    "5680": 3
+  }
+}

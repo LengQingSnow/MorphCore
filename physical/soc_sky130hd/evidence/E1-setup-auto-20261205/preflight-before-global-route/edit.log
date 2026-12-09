@@ -1,0 +1,37 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 3 thread(s).
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file /orfs-flow/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation morphcore_soc (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 329438 rc segments
+[INFO RCX-0439] Coupling Cap extraction morphcore_soc ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 24% of 810046 wires extracted
+[INFO RCX-0442] 45% of 810046 wires extracted
+[INFO RCX-0442] 59% of 810046 wires extracted
+[INFO RCX-0442] 74% of 810046 wires extracted
+[INFO RCX-0442] 100% of 810046 wires extracted
+[INFO RCX-0045] Extract 69020 nets, 398455 rsegs, 398455 caps, 921509 ccs
+[INFO RCX-0443] 69020 nets finished
+ECO_SETUP_IN_MEMORY_STARTED
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 298 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 298 out of 298 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.758 |     -104.5 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+       1* |       0 |       1 |        0 |      0 |     1 |    +0.0% |   -0.641 |     -104.0 |    298 | fabric.state_q\[2\]$_DFF_PN0_/D
+[ERROR RSZ-0074] Failed to build tree from global routes for pin 'place11254/X' and net 'net11254' at grid (1431750, 1279950): found route to 1 pins, expected 9
+RSZ-0074
+    while executing
+"rsz::repair_setup $setup_margin $repair_tns_end_percent $max_passes  $max_iterations $max_repairs_per_pass $match_cell_footprint $verbose  $sequence $..."
+    (procedure "repair_timing" line 134)
+    invoked from within
+"repair_timing -setup -max_iterations $::env(ECO_MAX_ITER) -max_passes 1 -max_repairs_per_pass 2 {*}$flags -verbose"
+    (file "/drivers/morph-eco-edit.tcl" line 35)

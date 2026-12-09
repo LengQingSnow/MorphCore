@@ -1,0 +1,177 @@
+{
+  "net14087": {
+    "root_or_nonbuffer_input": "\\addr[4]",
+    "buffer_count": 6,
+    "buffer_chain": [
+      [
+        "place14087",
+        "net14087",
+        "net14088"
+      ],
+      [
+        "place14088",
+        "net14088",
+        "net14089"
+      ],
+      [
+        "place14089",
+        "net14089",
+        "net14103"
+      ],
+      [
+        "place14103",
+        "net14103",
+        "net14105"
+      ],
+      [
+        "place14105",
+        "net14105",
+        "net14106"
+      ],
+      [
+        "place14106",
+        "net14106",
+        "\\addr[4]"
+      ]
+    ],
+    "source_cell": {
+      "cell": "sky130_fd_sc_hd__dfrtp_1",
+      "instance": "\\fabric.d_addr_o[4]$_DFFE_PN0P_",
+      "pin": "Q"
+    }
+  },
+  "net14028": {
+    "root_or_nonbuffer_input": "\\addr[9]",
+    "buffer_count": 4,
+    "buffer_chain": [
+      [
+        "place14028",
+        "net14028",
+        "net14030"
+      ],
+      [
+        "place14030",
+        "net14030",
+        "net14031"
+      ],
+      [
+        "place14031",
+        "net14031",
+        "net14032"
+      ],
+      [
+        "place14032",
+        "net14032",
+        "\\addr[9]"
+      ]
+    ],
+    "source_cell": {
+      "cell": "sky130_fd_sc_hd__dfrtp_1",
+      "instance": "\\fabric.d_addr_o[9]$_DFFE_PN0P_",
+      "pin": "Q"
+    }
+  },
+  "net14133": {
+    "root_or_nonbuffer_input": "\\addr[2]",
+    "buffer_count": 5,
+    "buffer_chain": [
+      [
+        "place14133",
+        "net14133",
+        "net14134"
+      ],
+      [
+        "place14134",
+        "net14134",
+        "net14135"
+      ],
+      [
+        "place14135",
+        "net14135",
+        "net14136"
+      ],
+      [
+        "place14136",
+        "net14136",
+        "net14143"
+      ],
+      [
+        "place14143",
+        "net14143",
+        "\\addr[2]"
+      ]
+    ],
+    "source_cell": {
+      "cell": "sky130_fd_sc_hd__dfrtp_1",
+      "instance": "\\fabric.d_addr_o[2]$_DFFE_PN0P_",
+      "pin": "Q"
+    }
+  },
+  "net12487": {
+    "root_or_nonbuffer_input": "_016255_",
+    "buffer_count": 3,
+    "buffer_chain": [
+      [
+        "place12487",
+        "net12487",
+        "net12488"
+      ],
+      [
+        "place12488",
+        "net12488",
+        "net12491"
+      ],
+      [
+        "place12491",
+        "net12491",
+        "_016255_"
+      ]
+    ],
+    "source_cell": {
+      "cell": "sky130_fd_sc_hd__clkinv_1",
+      "instance": "_066236_",
+      "pin": "Y"
+    }
+  },
+  "net14092": {
+    "root_or_nonbuffer_input": "\\addr[4]",
+    "buffer_count": 6,
+    "buffer_chain": [
+      [
+        "place14092",
+        "net14092",
+        "net14093"
+      ],
+      [
+        "place14093",
+        "net14093",
+        "net14102"
+      ],
+      [
+        "place14102",
+        "net14102",
+        "net14103"
+      ],
+      [
+        "place14103",
+        "net14103",
+        "net14105"
+      ],
+      [
+        "place14105",
+        "net14105",
+        "net14106"
+      ],
+      [
+        "place14106",
+        "net14106",
+        "\\addr[4]"
+      ]
+    ],
+    "source_cell": {
+      "cell": "sky130_fd_sc_hd__dfrtp_1",
+      "instance": "\\fabric.d_addr_o[4]$_DFFE_PN0P_",
+      "pin": "Q"
+    }
+  }
+}

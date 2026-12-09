@@ -1,0 +1,14 @@
+=== COMPILE ===
+$ iverilog -g2012 -gsupported-assertions -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/soc_timing -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/soc_timing/rtl -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_1k_finish/macro -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/soc -s tb_reset_at_write -o /tmp/tmp2b6f2a3z/tb_reset_at_write.out -f /tmp/tmp2b6f2a3z/iverilog_7g1qldk1.f
+--- stdout ---
+
+--- stderr ---
+
+
+=== RUN ===
+$ vvp /tmp/tmp2b6f2a3z/tb_reset_at_write.out
+--- stdout ---
+PASS_RESET_WRITE
+
+--- stderr ---
+

@@ -1,0 +1,38 @@
+=== COMPILE ===
+$ iverilog -g2012 -gsupported-assertions -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/soc_timing/rtl -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_1k_finish/macro -I /mnt/e/Workspace/OpenROAD/2_MorphCore/experiments/sram22_array_int8 -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/pe_array -I /mnt/e/Workspace/OpenROAD/2_MorphCore/rtl/processing_element -s tb_morphcore_npu_command -o /tmp/tmpdhmtol8v/tb_morphcore_npu_command.out -f /tmp/tmpdhmtol8v/iverilog_1d2hvv5o.f
+--- stdout ---
+
+--- stderr ---
+
+
+=== RUN ===
+$ vvp /tmp/tmpdhmtol8v/tb_morphcore_npu_command.out
+--- stdout ---
+MMIO_BUSY_START_REJECTED
+CMD_CASE 0 00050002 00000000 12
+CMD_WORD 0 0 0cf3f0ed
+CMD_WORD 0 1 0000000f
+CMD_WORD 0 2 04ffe4c9
+CMD_WORD 0 3 0000001f
+CMD_CASE 1 00020002 00000000 94
+CMD_WORD 1 0 0000000e
+CMD_WORD 1 1 00000000
+CMD_WORD 1 2 0000000b
+CMD_WORD 1 3 0000001c
+CMD_WORD 1 4 000b0000
+CMD_WORD 1 5 00000014
+CMD_WORD 1 6 00230009
+CMD_WORD 1 7 00000029
+CMD_CASE 2 00050001 80000003 12
+CMD_WORD 2 0 07f1f1f1
+CMD_WORD 2 1 00000007
+MMIO_BUSY_START_REJECTED
+CMD_CASE 0 00050002 00000000 12
+CMD_WORD 0 0 0cf3f0ed
+CMD_WORD 0 1 0000000f
+CMD_WORD 0 2 04ffe4c9
+CMD_WORD 0 3 0000001f
+MORPHCORE_COMMAND_RTL_PASSED
+
+--- stderr ---
+

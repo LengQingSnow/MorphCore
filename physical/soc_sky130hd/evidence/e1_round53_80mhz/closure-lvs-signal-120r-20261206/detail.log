@@ -1,0 +1,11 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+cannot read file /morphcore/experiments/sram22_1k_finish/macro/sram22_256x32m4w8.lib.
+    while executing
+"read_liberty_cmd $filename $corner $min_max $infer_latches "
+    invoked from within
+"read_liberty $macro.lib"
+    (file "/drivers/prepare-route.tcl" line 6)

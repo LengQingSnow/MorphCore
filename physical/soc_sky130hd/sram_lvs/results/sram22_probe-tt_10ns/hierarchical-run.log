@@ -1,0 +1,133 @@
+sram22_probe: 1 SRAM copies verified; zero polygon XOR on 40 nonempty layer pairs; all 1480 master labels match.
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+sky130_fd_sc_hd__and2_1 [9, 9] {} True
+sky130_fd_sc_hd__and3b_1 [12, 12] {} True
+sky130_fd_sc_hd__buf_16 [7, 7] {} True
+sky130_fd_sc_hd__buf_2 [7, 7] {} True
+sky130_fd_sc_hd__buf_4 [7, 7] {} True
+sky130_fd_sc_hd__bufinv_16 [8, 8] {} True
+sky130_fd_sc_hd__clkbuf_16 [7, 7] {} True
+sky130_fd_sc_hd__clkbuf_4 [7, 7] {} True
+sky130_fd_sc_hd__clkdlybuf4s50_1 [9, 9] {} True
+sky130_fd_sc_hd__clkinv_16 [6, 6] {} True
+sky130_fd_sc_hd__clkinv_4 [6, 6] {} True
+sky130_fd_sc_hd__clkinvlp_4 [8, 8] {} True
+sky130_fd_sc_hd__dfxtp_1 [18, 18] {} True
+sky130_fd_sc_hd__diode_2 [2, 2] {} True
+sky130_fd_sc_hd__dlygate4sd3_1 [9, 9] {} True
+sky130_fd_sc_hd__edfxtp_1 [26, 26] {} True
+sky130_fd_sc_hd__fill_1 None {} False
+sky130_fd_sc_hd__fill_2 None {} False
+sky130_fd_sc_hd__fill_4 None {} False
+sky130_fd_sc_hd__fill_8 None {} False
+sky130_fd_sc_hd__inv_6 [6, 6] {} True
+sky130_fd_sc_hd__inv_8 [6, 6] {} True
+sky130_fd_sc_hd__tapvpwrvgnd_1 None {} False
+{
+  "top": "sram22_probe",
+  "positions_in_odb": 7474,
+  "positions_in_physical": 7474,
+  "external_port_count": 81,
+  "expected_instance_terminals": 29250,
+  "physically_assigned_terminals": 29324,
+  "distinct_intended_nets": 346,
+  "physical_clusters": 346,
+  "missing_cells": {},
+  "unexpected_cells": {},
+  "missing_or_ambiguous_terminals": 0,
+  "missing_by_master": {},
+  "extra_named_pins": {},
+  "expected_unconnected": 7,
+  "opens": {},
+  "shorts": {}
+}
+{
+  "top": "sram22_probe",
+  "positions_in_odb": 7474,
+  "positions_in_physical": 7474,
+  "external_port_count": 81,
+  "expected_instance_terminals": 29250,
+  "physically_assigned_terminals": 29324,
+  "distinct_intended_nets": 346,
+  "physical_clusters": 346,
+  "missing_cells": {},
+  "unexpected_cells": {},
+  "missing_or_ambiguous_terminals": 0,
+  "missing_by_master": {},
+  "extra_named_pins": {},
+  "expected_unconnected": 7,
+  "opens": {
+    "net173": [
+      "5164",
+      "626"
+    ]
+  },
+  "shorts": {
+    "5164": [
+      "net173",
+      "net184"
+    ]
+  }
+}
+{
+  "top": "sram22_probe",
+  "positions_in_odb": 7474,
+  "positions_in_physical": 7474,
+  "external_port_count": 81,
+  "expected_instance_terminals": 29250,
+  "physically_assigned_terminals": 29324,
+  "distinct_intended_nets": 346,
+  "physical_clusters": 343,
+  "missing_cells": {},
+  "unexpected_cells": {},
+  "missing_or_ambiguous_terminals": 0,
+  "missing_by_master": {},
+  "extra_named_pins": {},
+  "expected_unconnected": 7,
+  "opens": {},
+  "shorts": {
+    "8127": [
+      "VSS",
+      "net173",
+      "net184",
+      "sram_dout\\[0\\]"
+    ]
+  }
+}
+Physical bridge detected {'8127': ['VSS', 'net173', 'net184', 'sram_dout\\[0\\]']}
+{
+  "verdict": "PASS, hierarchical GDS versus routed implementation netlist",
+  "top": "sram22_probe",
+  "gds_sha256": "29cb08d5404dc27398e59c7162a5f245c7b183fc32ae44e277489a81605c945e",
+  "sram_instances": 1,
+  "sram_gds_sha256": "fdce2603a8750c3ac24d950c67255d58fde1647e98bb45255376a55f94e440ed",
+  "positions": 7474,
+  "external_ports": 81,
+  "routed_nets": 346,
+  "assigned_terminals": 29324,
+  "expected_unconnected": 7,
+  "bulk_coordinate_probes": 6509,
+  "standard_cell_results": {
+    "transistors and parameters match": 18,
+    "port-only physical cell": 5
+  },
+  "upper_level_opens": 0,
+  "upper_level_shorts": 0,
+  "bridge_shorts": {
+    "8127": [
+      "VSS",
+      "net173",
+      "net184",
+      "sram_dout\\[0\\]"
+    ]
+  },
+  "oracle_wrong_pin": [
+    "u_mem/din[0]",
+    "net184",
+    "net173"
+  ]
+}

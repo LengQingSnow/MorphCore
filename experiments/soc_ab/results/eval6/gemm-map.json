@@ -1,0 +1,32 @@
+{
+  "rtl_signals": 138956,
+  "matched_bits": 9102,
+  "ambiguous_bits_skipped": 0,
+  "duration_ns": 304020,
+  "array_mac_output_valid_cycles": {
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[0].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[10].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[11].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[12].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[13].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[14].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[15].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[1].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[2].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[3].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[4].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[5].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[6].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[7].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[8].u_mac.pe_out_valid": 784.0,
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_core.u_array.g_cell[9].u_mac.pe_out_valid": 784.0
+  },
+  "top_pins": 20,
+  "connected_functional_cell_pins": 201152,
+  "logic_pins": 171237,
+  "logic_matched_pins": 21855,
+  "register_pins": 28875,
+  "register_matched_pins": 19813,
+  "macro_pins": 1040,
+  "macro_matched_pins": 1028
+}

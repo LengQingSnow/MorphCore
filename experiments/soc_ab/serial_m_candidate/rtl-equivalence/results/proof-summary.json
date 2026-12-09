@@ -1,0 +1,74 @@
+{
+  "source_rtl_sha256": "ed187047daf34701099e1d033d683a9f09d7ba119608857de77bd4454e599ef5",
+  "source_canonical_rtlil_sha256": "6c77b92357d61827cd42b3553df56fc0ce1fecc12803fc5644b35f62cae41f9b",
+  "stage": "3.12.3 frozen serial-M RTL through generic/reference netlist",
+  "checks": [
+    {
+      "name": "frozen_verilog_to_canonical_reproducibility",
+      "log": "frontend-identity.log",
+      "replay_and_physical_rtlil_byte_identical": true
+    },
+    {
+      "name": "release_replay",
+      "log": "exact-anchor.log",
+      "matched_checkpoints": 4
+    },
+    {
+      "name": "fsm_tables",
+      "log": "fsm.log",
+      "machines": 32,
+      "encodings": 147,
+      "cubes": 483
+    },
+    {
+      "name": "fsm_tables_vs_gate_logic",
+      "log": "fsm-gates.log",
+      "deterministic_state_input_pairs_per_encoding": 4642239,
+      "abstract_pairs_without_a_unique_expectation": 769
+    },
+    {
+      "name": "full_chip_original_fsm_vs_mapped_fsm_before_datapath_optimization",
+      "log": "whole-fsm.log",
+      "input_bits": 10852,
+      "output_bits": 12067,
+      "equivalent": true
+    },
+    {
+      "name": "fsm_next_state_closed_over_legal_codes",
+      "log": "fsm-invariant.log",
+      "positive_equivalent": true,
+      "injected_fault_detected": true
+    },
+    {
+      "name": "reference_default_arithmetic_noabc_vs_real_kogge_stone_and_first_abc",
+      "log": "fine-cec.log",
+      "reference_storage": 8499,
+      "production_storage": 8381,
+      "mapped_direct_or_merged_source_bits": 8448,
+      "additional_merged_replica_source_bits": 45,
+      "source_constant_zero_bits": 6,
+      "boolean_inputs": 8808,
+      "boolean_outputs": 26124,
+      "equivalent": true
+    },
+    {
+      "name": "word_address_boot_contents",
+      "log": "boot-rom.log",
+      "address_count": 4096,
+      "explicit_words": 1066,
+      "default_zero_words": 3030,
+      "data_bits_checked": 131072,
+      "hold_when_disabled": true
+    },
+    {
+      "name": "raw_generic_to_sky130_storage_and_control_logic",
+      "log": "dff.log",
+      "storage": 8381,
+      "hard_sram_interfaces": 13,
+      "boolean_inputs": 8808,
+      "boolean_outputs": 25776,
+      "equivalent": true
+    }
+  ],
+  "scope": "Binary functional equivalence at the stated cutpoints, shared Yosys Verilog elaboration and generic lowering as reference semantics; hard SRAM implementations abstracted at their pins. Legal related current states and corresponding reset behavior. Independent full coverage of boot memory address space."
+}

@@ -1,0 +1,51 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+
+-- Executing script file `/logs/eqy-smoke-counter/combine.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: /logs/eqy-smoke-counter/gold.il
+
+2. Executing UNIQUIFY pass (creating unique copies of modules).
+Created 0 unique modules.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `counter'. Setting top module to counter.
+
+3.1. Analyzing design hierarchy..
+Top module:  \counter
+
+3.2. Analyzing design hierarchy..
+Top module:  \counter
+Removed 0 unused modules.
+
+4. Executing RTLIL frontend.
+Input filename: /logs/eqy-smoke-counter/gate_recoded.il
+
+5. Executing UNIQUIFY pass (creating unique copies of modules).
+Created 0 unique modules.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `counter'. Setting top module to counter.
+
+6.1. Analyzing design hierarchy..
+Top module:  \counter
+
+6.2. Analyzing design hierarchy..
+Top module:  \counter
+Removed 0 unused modules.
+
+7. Executing MITER pass (creating miter circuit).
+Creating miter cell "miter" with gold cell "gold.counter" and gate cell "gate.counter".
+
+8. Executing RTLIL backend.
+Output filename: /logs/eqy-smoke-counter/combined.il
+
+End of script. Logfile hash: 518755c0c4, time: 0.10s, user: 0.00s, system: 0.01s, MEM: 23.15 MB peak
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+Time spent: 29% 4x read_rtlil (0 sec), 26% 1x plugin (0 sec), ...

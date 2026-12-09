@@ -1,0 +1,24 @@
+{
+  "iterations": [
+    {
+      "local_iteration": 0,
+      "drc": 93,
+      "worsening_threshold": 112
+    },
+    {
+      "local_iteration": 1,
+      "drc": 93,
+      "worsening_threshold": 112
+    },
+    {
+      "local_iteration": 2,
+      "drc": 93,
+      "worsening_threshold": 112
+    }
+  ],
+  "stop_reason": "budget_or_native_exit",
+  "fatal": null,
+  "exit_code": 0,
+  "final_db": true,
+  "drc_1010": false
+}

@@ -1,0 +1,100 @@
+addr[2]                                    |addr[2]                                    
+addr[5]                                    |addr[5]                                    
+addr[4]                                    |addr[4]                                    
+addr[7]                                    |addr[7]                                    
+din[28]                                    |din[31] **Mismatch**                       
+din[31]                                    |din[30] **Mismatch**                       
+din[15]                                    |din[29] **Mismatch**                       
+din[3]                                     |din[28] **Mismatch**                       
+din[13]                                    |din[27] **Mismatch**                       
+din[6]                                     |din[26] **Mismatch**                       
+din[7]                                     |din[25] **Mismatch**                       
+din[25]                                    |din[24] **Mismatch**                       
+din[16]                                    |din[23] **Mismatch**                       
+din[17]                                    |din[22] **Mismatch**                       
+din[26]                                    |din[21] **Mismatch**                       
+din[27]                                    |din[20] **Mismatch**                       
+din[0]                                     |din[19] **Mismatch**                       
+din[10]                                    |din[18] **Mismatch**                       
+din[20]                                    |din[17] **Mismatch**                       
+din[23]                                    |din[16] **Mismatch**                       
+din[1]                                     |din[15] **Mismatch**                       
+din[24]                                    |din[14] **Mismatch**                       
+din[2]                                     |din[13] **Mismatch**                       
+din[11]                                    |din[12] **Mismatch**                       
+din[12]                                    |din[11] **Mismatch**                       
+din[30]                                    |din[10] **Mismatch**                       
+din[21]                                    |din[9] **Mismatch**                        
+din[22]                                    |din[8] **Mismatch**                        
+din[4]                                     |din[7] **Mismatch**                        
+din[5]                                     |din[6] **Mismatch**                        
+din[14]                                    |din[5] **Mismatch**                        
+din[8]                                     |din[4] **Mismatch**                        
+din[9]                                     |din[3] **Mismatch**                        
+din[18]                                    |din[2] **Mismatch**                        
+din[19]                                    |din[1] **Mismatch**                        
+din[29]                                    |din[0] **Mismatch**                        
+we                                         |we                                         
+ce                                         |ce                                         
+wmask[2]                                   |wmask[3] **Mismatch**                      
+wmask[3]                                   |wmask[2] **Mismatch**                      
+wmask[0]                                   |wmask[1] **Mismatch**                      
+wmask[1]                                   |wmask[0] **Mismatch**                      
+addr[0]                                    |addr[0]                                    
+addr[1]                                    |addr[1]                                    
+dout[8]                                    |(no pin, node is sram22_inner:0/col_periph 
+dout[18]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[28]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[25]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[3]                                    |(no pin, node is sram22_inner:0/col_periph 
+dout[21]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[13]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[6]                                    |(no pin, node is sram22_inner:0/col_periph 
+dout[0]                                    |(no pin, node is sram22_inner:0/col_periph 
+dout[10]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[20]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[24]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[12]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[7]                                    |(no pin, node is sram22_inner:0/col_periph 
+dout[30]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[4]                                    |(no pin, node is sram22_inner:0/col_periph 
+dout[22]                                   |(no pin, node is sram22_inner:0/col_periph 
+dout[14]                                   |dout[30] **Mismatch**                      
+dout[5]                                    |dout[28] **Mismatch**                      
+dout[16]                                   |dout[22] **Mismatch**                      
+dout[26]                                   |dout[19] **Mismatch**                      
+dout[17]                                   |dout[16] **Mismatch**                      
+dout[9]                                    |dout[13] **Mismatch**                      
+dout[27]                                   |dout[12] **Mismatch**                      
+dout[1]                                    |dout[11] **Mismatch**                      
+dout[19]                                   |dout[10] **Mismatch**                      
+dout[11]                                   |dout[9] **Mismatch**                       
+dout[29]                                   |dout[8] **Mismatch**                       
+dout[2]                                    |dout[7] **Mismatch**                       
+dout[31]                                   |dout[3] **Mismatch**                       
+dout[15]                                   |dout[2] **Mismatch**                       
+dout[23]                                   |dout[0] **Mismatch**                       
+(no pin, node is a_13970_27159#)           |vdd                                        
+(no pin, node is a_13970_27159#)           |vss                                        
+(no pin, node is dout[23])                 |dout[1]                                    
+(no pin, node is dout[23])                 |dout[4]                                    
+(no pin, node is dout[23])                 |dout[5]                                    
+(no pin, node is dout[23])                 |dout[6]                                    
+(no pin, node is dout[23])                 |dout[14]                                   
+(no pin, node is dout[23])                 |dout[15]                                   
+(no pin, node is dout[23])                 |dout[17]                                   
+(no pin, node is dout[23])                 |dout[18]                                   
+(no pin, node is dout[23])                 |dout[20]                                   
+(no pin, node is dout[23])                 |dout[21]                                   
+(no pin, node is dout[23])                 |dout[23]                                   
+(no pin, node is dout[23])                 |dout[24]                                   
+(no pin, node is dout[23])                 |dout[25]                                   
+(no pin, node is dout[23])                 |dout[26]                                   
+(no pin, node is dout[23])                 |dout[27]                                   
+(no pin, node is dout[23])                 |dout[29]                                   
+(no pin, node is dout[23])                 |dout[31]                                   
+---------------------------------------------------------------------------------------
+Cell pin lists for physical_macro_flat and sram22_256x32m4w8 altered to match.
+
+Final result: Netlists do not match.
+Port matching may fail to disambiguate symmetries.

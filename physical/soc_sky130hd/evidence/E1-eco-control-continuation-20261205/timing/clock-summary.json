@@ -1,0 +1,346 @@
+{
+  "round-0": {
+    "clock_nets": {
+      "SRAM_CLK_LEAF_6_OUT14307": {
+        "sram": {
+          "pin": "memory.g_bank[4].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.743149,
+            "rise_max": 1.853761,
+            "fall_min": 6.702885,
+            "fall_max": 6.774701
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_614307/X",
+          "arrivals_ns": {
+            "rise_min": 1.741135,
+            "rise_max": 1.847071,
+            "fall_min": 6.700873,
+            "fall_max": 6.768116
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.014,
+          "rise_max": 6.69,
+          "fall_min": 2.012,
+          "fall_max": 6.585
+        }
+      },
+      "SRAM_CLK_LEAF_7_OUT14308": {
+        "sram": {
+          "pin": "memory.g_bank[5].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.742746,
+            "rise_max": 1.853515,
+            "fall_min": 6.702346,
+            "fall_max": 6.774267
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_714308/X",
+          "arrivals_ns": {
+            "rise_min": 1.740409,
+            "rise_max": 1.845793,
+            "fall_min": 6.700012,
+            "fall_max": 6.76667
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.337,
+          "rise_max": 7.722,
+          "fall_min": 2.334,
+          "fall_max": 7.597
+        }
+      }
+    },
+    "sram_sink_skew_second_minus_first_ps": {
+      "rise_min": -0.403,
+      "rise_max": -0.246,
+      "fall_min": -0.539,
+      "fall_max": -0.434
+    },
+    "global_clock_skew_ns": {
+      "setup": 0.88982,
+      "hold": 0.779051
+    },
+    "full_sta_ns": {
+      "max": {
+        "ws": -0.757948,
+        "tns": -104.481583
+      },
+      "min": {
+        "ws": 0.128375,
+        "tns": 0.0
+      }
+    }
+  },
+  "round-1": {
+    "clock_nets": {
+      "SRAM_CLK_LEAF_6_OUT14307": {
+        "sram": {
+          "pin": "memory.g_bank[4].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.744789,
+            "rise_max": 1.855401,
+            "fall_min": 6.704335,
+            "fall_max": 6.776147
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_614307/X",
+          "arrivals_ns": {
+            "rise_min": 1.742781,
+            "rise_max": 1.848718,
+            "fall_min": 6.702329,
+            "fall_max": 6.769569
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.008,
+          "rise_max": 6.683,
+          "fall_min": 2.006,
+          "fall_max": 6.578
+        }
+      },
+      "SRAM_CLK_LEAF_7_OUT14308": {
+        "sram": {
+          "pin": "memory.g_bank[5].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.74423,
+            "rise_max": 1.854999,
+            "fall_min": 6.703632,
+            "fall_max": 6.77555
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_714308/X",
+          "arrivals_ns": {
+            "rise_min": 1.741901,
+            "rise_max": 1.847285,
+            "fall_min": 6.701305,
+            "fall_max": 6.767961
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.329,
+          "rise_max": 7.714,
+          "fall_min": 2.327,
+          "fall_max": 7.589
+        }
+      }
+    },
+    "sram_sink_skew_second_minus_first_ps": {
+      "rise_min": -0.559,
+      "rise_max": -0.402,
+      "fall_min": -0.703,
+      "fall_max": -0.597
+    },
+    "global_clock_skew_ns": {
+      "setup": 0.891413,
+      "hold": 0.780645
+    },
+    "full_sta_ns": {}
+  },
+  "round-3": {
+    "clock_nets": {
+      "SRAM_CLK_LEAF_6_OUT14307": {
+        "sram": {
+          "pin": "memory.g_bank[4].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.744789,
+            "rise_max": 1.855401,
+            "fall_min": 6.704335,
+            "fall_max": 6.776147
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_614307/X",
+          "arrivals_ns": {
+            "rise_min": 1.742781,
+            "rise_max": 1.848718,
+            "fall_min": 6.702329,
+            "fall_max": 6.769569
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.008,
+          "rise_max": 6.683,
+          "fall_min": 2.006,
+          "fall_max": 6.578
+        }
+      },
+      "SRAM_CLK_LEAF_7_OUT14308": {
+        "sram": {
+          "pin": "memory.g_bank[5].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.74423,
+            "rise_max": 1.854999,
+            "fall_min": 6.703632,
+            "fall_max": 6.77555
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_714308/X",
+          "arrivals_ns": {
+            "rise_min": 1.741901,
+            "rise_max": 1.847285,
+            "fall_min": 6.701305,
+            "fall_max": 6.767961
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.329,
+          "rise_max": 7.714,
+          "fall_min": 2.327,
+          "fall_max": 7.589
+        }
+      }
+    },
+    "sram_sink_skew_second_minus_first_ps": {
+      "rise_min": -0.559,
+      "rise_max": -0.402,
+      "fall_min": -0.703,
+      "fall_max": -0.597
+    },
+    "global_clock_skew_ns": {
+      "setup": 0.891413,
+      "hold": 0.780645
+    },
+    "full_sta_ns": {}
+  },
+  "round-4": {
+    "clock_nets": {
+      "SRAM_CLK_LEAF_6_OUT14307": {
+        "sram": {
+          "pin": "memory.g_bank[4].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.744789,
+            "rise_max": 1.855401,
+            "fall_min": 6.704335,
+            "fall_max": 6.776147
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_614307/X",
+          "arrivals_ns": {
+            "rise_min": 1.742781,
+            "rise_max": 1.848718,
+            "fall_min": 6.702329,
+            "fall_max": 6.769569
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.008,
+          "rise_max": 6.683,
+          "fall_min": 2.006,
+          "fall_max": 6.578
+        }
+      },
+      "SRAM_CLK_LEAF_7_OUT14308": {
+        "sram": {
+          "pin": "memory.g_bank[5].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.74423,
+            "rise_max": 1.854999,
+            "fall_min": 6.703632,
+            "fall_max": 6.77555
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_714308/X",
+          "arrivals_ns": {
+            "rise_min": 1.741901,
+            "rise_max": 1.847285,
+            "fall_min": 6.701305,
+            "fall_max": 6.767961
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.329,
+          "rise_max": 7.714,
+          "fall_min": 2.327,
+          "fall_max": 7.589
+        }
+      }
+    },
+    "sram_sink_skew_second_minus_first_ps": {
+      "rise_min": -0.559,
+      "rise_max": -0.402,
+      "fall_min": -0.703,
+      "fall_max": -0.597
+    },
+    "global_clock_skew_ns": {
+      "setup": 0.891413,
+      "hold": 0.780645
+    },
+    "full_sta_ns": {}
+  },
+  "round-5": {
+    "clock_nets": {
+      "SRAM_CLK_LEAF_6_OUT14307": {
+        "sram": {
+          "pin": "memory.g_bank[4].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.744789,
+            "rise_max": 1.855401,
+            "fall_min": 6.704335,
+            "fall_max": 6.776147
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_614307/X",
+          "arrivals_ns": {
+            "rise_min": 1.742781,
+            "rise_max": 1.848718,
+            "fall_min": 6.702329,
+            "fall_max": 6.769569
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.008,
+          "rise_max": 6.683,
+          "fall_min": 2.006,
+          "fall_max": 6.578
+        }
+      },
+      "SRAM_CLK_LEAF_7_OUT14308": {
+        "sram": {
+          "pin": "memory.g_bank[5].u_mem/clk",
+          "arrivals_ns": {
+            "rise_min": 1.74423,
+            "rise_max": 1.854999,
+            "fall_min": 6.703632,
+            "fall_max": 6.77555
+          }
+        },
+        "driver": {
+          "pin": "SRAM_CLK_LEAF_714308/X",
+          "arrivals_ns": {
+            "rise_min": 1.741901,
+            "rise_max": 1.847285,
+            "fall_min": 6.701305,
+            "fall_max": 6.767961
+          }
+        },
+        "wire_delay_ps": {
+          "rise_min": 2.329,
+          "rise_max": 7.714,
+          "fall_min": 2.327,
+          "fall_max": 7.589
+        }
+      }
+    },
+    "sram_sink_skew_second_minus_first_ps": {
+      "rise_min": -0.559,
+      "rise_max": -0.402,
+      "fall_min": -0.703,
+      "fall_max": -0.597
+    },
+    "global_clock_skew_ns": {
+      "setup": 0.891413,
+      "hold": 0.780645
+    },
+    "full_sta_ns": {}
+  }
+}

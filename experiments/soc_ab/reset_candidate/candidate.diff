@@ -1,0 +1,41 @@
+--- a/experiments/sram22_array_int8/morphcore_sram_int8_k2_direct.sv
++++ b/experiments/sram22_array_int8/morphcore_sram_int8_k2_direct.sv
+@@ -1,6 +1,7 @@
+ module morphcore_sram_int8_k2_core #(
+   parameter bit DOUBLE_BUFFER = 1'b0,
+-  parameter bit SCRATCH_PORT = 1'b0
++  parameter bit SCRATCH_PORT = 1'b0,
++  parameter bit RAW_TILE_VALID = 1'b0
+ ) (
+   input  wire         clk,
+   input  wire         rst_n,
+@@ -45,7 +46,7 @@
+   wire can_stage_next = DOUBLE_BUFFER && mem_wr_addr[2] != active_bank_q && !req_valid;
+   assign mem_wr_ready = rst_n && (core_start_ready || can_stage_next);
+   assign start_ready = rst_n && core_start_ready && !mem_wr_valid;
+-  assign out_valid = rst_n && core_out_valid;
++  assign out_valid = RAW_TILE_VALID ? core_out_valid : (rst_n && core_out_valid);
+   wire write_fire = mem_wr_valid && mem_wr_ready;
+ 
+   // Auxiliary accesses use addresses 8..255. The array and its feeder
+--- a/experiments/sram22_array_int8/morphcore_sram_mmio.sv
++++ b/experiments/sram22_array_int8/morphcore_sram_mmio.sv
+@@ -59,7 +59,7 @@
+                start_requested && !busy_q;
+   wire tile_ready = rst_n && busy_q;
+ 
+-  morphcore_sram_int8_k2_core #(.DOUBLE_BUFFER(DOUBLE_BUFFER), .SCRATCH_PORT(SCRATCH_PORT)) u_npu (
++  morphcore_sram_int8_k2_core #(.DOUBLE_BUFFER(DOUBLE_BUFFER), .SCRATCH_PORT(SCRATCH_PORT), .RAW_TILE_VALID(1'b1)) u_npu (
+     .clk(clk), .rst_n(rst_n),
+     .mem_wr_valid(operand_write), .mem_wr_ready(mem_wr_ready),
+     .mem_wr_addr({5'b0, operand_bank1, req_addr[3:2]}), .mem_wr_data(req_wdata), .mem_wr_mask(req_wstrb),
+@@ -133,7 +133,8 @@
+   // The low 32 bits retain its full value. DONE gates reads after reset.
+   for (genvar lane = 0; lane < 16; lane++) begin : g_result
+     always_ff @(posedge clk) begin
+-      if (tile_valid && tile_ready)
++      // Both enables are registered. A payload captured at reset is hidden by DONE.
++      if (tile_valid && busy_q)
+         result_q[32*lane+:32] <= tile[48*lane+:32];
+     end
+   end

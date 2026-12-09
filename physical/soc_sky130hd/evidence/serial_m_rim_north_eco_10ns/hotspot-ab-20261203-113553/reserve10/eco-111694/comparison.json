@@ -1,0 +1,102 @@
+{
+  "parent_odb_sha256": "9d0b68f3d6422458658184ea765e42fb71d31ceaed700e3a1fdaf7347214d945",
+  "parent_segments_sha256": "ae323f0caf31a4ca70c2592239546c6a53d8293fcf49ac23e54ec700ae5959e3",
+  "matched_parent_reports": {
+    "worst-setup.rpt": true,
+    "worst-hold.rpt": true,
+    "slew-cap.rpt": true
+  },
+  "net_count": 69188,
+  "changed_segment_nets": [
+    "_055288_"
+  ],
+  "violations": {
+    "max slew": {
+      "before": 57,
+      "after": 54,
+      "cleared": [
+        "_111694_/Y",
+        "_111698_/A2",
+        "_111902_/A2"
+      ],
+      "new": [],
+      "worst_before": [
+        "_111902_/A2",
+        -0.577936
+      ],
+      "worst_after": [
+        "_111678_/A2",
+        -0.507981
+      ]
+    },
+    "max capacitance": {
+      "before": 15,
+      "after": 14,
+      "cleared": [
+        "_111694_/Y"
+      ],
+      "new": [],
+      "worst_before": [
+        "_111694_/Y",
+        -0.050565
+      ],
+      "worst_after": [
+        "_085785_/Y",
+        -0.03738
+      ]
+    }
+  },
+  "timing_before_ns": {
+    "worst slack max": 0.07225,
+    "worst slack min": 0.050392,
+    "tns max": 0,
+    "tns min": 0
+  },
+  "timing_after_ns": {
+    "worst slack max": 0.07225,
+    "worst slack min": 0.050392,
+    "tns max": 0,
+    "tns min": 0
+  },
+  "congestion_before_capacity_demand_overflow": [
+    2200061,
+    613532,
+    0
+  ],
+  "congestion_after_capacity_demand_overflow": [
+    2200061,
+    613473,
+    0
+  ],
+  "met5_full_before_after": [
+    539,
+    539
+  ],
+  "met5_samples": 841,
+  "met5_changed_bins": 0,
+  "lengths_before": {
+    "_055288_": {
+      "length_um": 931.5,
+      "by_layer_um": {
+        "met1": 6.9,
+        "met2": 303.6,
+        "met3": 607.2,
+        "met4": 13.8
+      },
+      "in_hotspot_um": 0
+    }
+  },
+  "lengths_after": {
+    "_055288_": {
+      "length_um": 524.4,
+      "by_layer_um": {
+        "met1": 124.2,
+        "met2": 131.1,
+        "met3": 82.8,
+        "met4": 186.3
+      },
+      "in_hotspot_um": 0
+    }
+  },
+  "target_checks_after": "max slew\n\nPin                                        Limit        Slew       Slack\n------------------------------------------------------------------------\n_111698_/A2                             1.500000    1.038290    0.461710 (MET)\n_111902_/A2                             1.500000    1.038287    0.461713 (MET)\n_111694_/Y                              1.500884    1.038104    0.462780 (MET)\n\nmax capacitance\n\nPin                                        Limit         Cap       Slack\n------------------------------------------------------------------------\n_111694_/Y                              0.128184    0.088222    0.039962 (MET)"
+}

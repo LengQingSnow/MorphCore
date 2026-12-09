@@ -1,0 +1,23 @@
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+memory.g_bank[2].u_mem/wmask[0]         0.351000    1.592654   -1.241653 (VIOLATED)
+memory.g_bank[0].u_mem/wmask[1]         0.351000    1.480913   -1.129912 (VIOLATED)
+memory.g_bank[0].u_mem/addr[3]          0.351000    0.934194   -0.583194 (VIOLATED)
+memory.g_bank[6].u_mem/din[31]          0.351000    0.501310   -0.150310 (VIOLATED)
+_087835_/B                              1.500000    1.645897   -0.145897 (VIOLATED)
+_087418_/C                              1.500000    1.645009   -0.145009 (VIOLATED)
+_086947_/B                              1.500000    1.644849   -0.144849 (VIOLATED)
+wire252/X                               1.506455    1.644824   -0.138369 (VIOLATED)
+memory.g_bank[2].u_mem/addr[3]          0.351000    0.412072   -0.061072 (VIOLATED)
+memory.g_bank[6].u_mem/din[11]          0.351000    0.392028   -0.041028 (VIOLATED)
+memory.g_bank[9].u_mem/din[5]           0.351000    0.372236   -0.021236 (VIOLATED)
+memory.g_bank[0].u_mem/addr[4]          0.351000    0.366346   -0.015346 (VIOLATED)
+
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+wire252/X                               0.130015    0.143705   -0.013690 (VIOLATED)
+

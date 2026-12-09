@@ -1,0 +1,14 @@
+frame whole-system cycles (slow minus fast)
+int4_0 15285964 15285915 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+int4_1 15285849 15285800 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+int4_2 15286451 15286402 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+int8_0 14921866 14921817 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+int8_1 14921869 14921820 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+int8_2 14921872 14921823 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+int16_0 29112223 29112174 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+int16_1 29111972 29111923 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+int16_2 29112610 29112561 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+mixed_0 14888235 14888186 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+mixed_1 14888238 14888189 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+mixed_2 14888241 14888192 -49 {'total_cycles': 0, 'command_busy_cycles': 0, 'command_memory_wait_cycles': 0, 'gemm_retired_macs': 0, 'dma_payload_bytes': 0, 'system_bus_wait_cycles': 0}
+PASS 12 frames checked against golden for both designs

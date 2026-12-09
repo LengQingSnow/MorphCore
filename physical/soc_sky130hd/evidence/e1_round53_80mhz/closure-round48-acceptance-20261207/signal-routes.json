@@ -1,0 +1,38 @@
+{
+  "net31": {
+    "length_um": {
+      "met1": 72.86,
+      "met2": 120.6,
+      "met3": 421.58,
+      "met4": 347.48
+    },
+    "wire_resistors": 31,
+    "resistance_sum_ohms": 527.871,
+    "spef_total_cap_pf": 0.172868,
+    "total_length_um": 962.52
+  },
+  "net59": {
+    "length_um": {
+      "met3": 598.2,
+      "met2": 303.36,
+      "met1": 162.34,
+      "met4": 2.04
+    },
+    "wire_resistors": 21,
+    "resistance_sum_ohms": 827.089,
+    "spef_total_cap_pf": 0.224803,
+    "total_length_um": 1065.94
+  },
+  "net64": {
+    "length_um": {
+      "met2": 4.42,
+      "met3": 590.52,
+      "met4": 32.64,
+      "met1": 1.34
+    },
+    "wire_resistors": 4,
+    "resistance_sum_ohms": 152.479,
+    "spef_total_cap_pf": 0.134109,
+    "total_length_um": 628.92
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "gold_sha256": "d93096c8c8f720bfa3679258e58ea61cd0376f141dee61f95272486473639086",
+  "gate_sha256": "27e78609e94cfdca3c660ca4bd50067c5c14aa3d5f95ff8831464736fd8c9775",
+  "library_model": "liberty",
+  "functional_library_sha256": "6f46a39f158c63347874f16f287b7de7f297d130986e5eeb0e3554b5c1bd7cd7",
+  "library_sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "top": "morphcore_soc",
+  "storage_masters": {
+    "sky130_fd_sc_hd__dfxtp_1": 2771,
+    "sky130_fd_sc_hd__edfxtp_1": 3269,
+    "sky130_fd_sc_hd__dfrtp_1": 2314,
+    "sky130_fd_sc_hd__dlxtn_1": 1,
+    "sky130_fd_sc_hd__dfstp_2": 26,
+    "sram22_256x32m4w8": 13
+  },
+  "matched_sequential_instances": 8381,
+  "matched_macros": 13,
+  "port_buses_including_storage": 30862,
+  "input_bits": 8808,
+  "output_bits": 23004,
+  "aig_cells": [
+    {
+      "$_AND_": 125390,
+      "$_NOT_": 214458
+    },
+    {
+      "$_AND_": 125390,
+      "$_NOT_": 214470
+    }
+  ],
+  "sequential_resizings_proven": [
+    {
+      "from": "sky130_fd_sc_hd__dfrtp_1",
+      "to": "sky130_fd_sc_hd__dfrtp_2",
+      "instances": 9
+    },
+    {
+      "from": "sky130_fd_sc_hd__dfxtp_1",
+      "to": "sky130_fd_sc_hd__dfxtp_2",
+      "instances": 14
+    },
+    {
+      "from": "sky130_fd_sc_hd__dfxtp_1",
+      "to": "sky130_fd_sc_hd__dfxtp_4",
+      "instances": 1
+    }
+  ],
+  "comparison": "raw",
+  "enable_gated_d_pins": 0,
+  "equivalent": true
+}

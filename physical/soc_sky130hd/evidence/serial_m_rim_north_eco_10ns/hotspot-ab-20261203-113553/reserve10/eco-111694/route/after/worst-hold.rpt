@@ -1,0 +1,102 @@
+Startpoint: rst_ni (input port clocked by core_clock)
+Endpoint: cpu.u_ibex_core.cs_registers_i.mcycle_counter_i.counter_q[57]$_DFFE_PN0P_
+          (removal check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock core_clock (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+   0.000000    0.000000 ^ input external delay
+   0.000000    0.000000 ^ rst_ni (in)
+   0.221950    0.221950 ^ input14181/X (sky130_fd_sc_hd__clkbuf_4)
+   0.235044    0.456994 ^ load_slew15137/X (sky130_fd_sc_hd__buf_12)
+   0.146700    0.603695 ^ fanout2318/X (sky130_fd_sc_hd__buf_4)
+   0.534552    1.138246 ^ hold15226/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.641332    1.779579 ^ hold15224/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.176249    1.955827 ^ hold15223/X (sky130_fd_sc_hd__buf_16)
+   0.287542    2.243369 ^ hold15225/X (sky130_fd_sc_hd__buf_16)
+   0.018141    2.261510 ^ cpu.u_ibex_core.cs_registers_i.mcycle_counter_i.counter_q[57]$_DFFE_PN0P_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+               2.261510   data arrival time
+
+   0.000000    0.000000   clock core_clock (rise edge)
+   1.798525    1.798525   clock network delay (propagated)
+   0.000000    1.798525   clock reconvergence pessimism
+               1.798525 ^ cpu.u_ibex_core.cs_registers_i.mcycle_counter_i.counter_q[57]$_DFFE_PN0P_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.412593    2.211118   library removal time
+               2.211118   data required time
+-----------------------------------------------------------------
+               2.211118   data required time
+              -2.261510   data arrival time
+-----------------------------------------------------------------
+               0.050392   slack (MET)
+
+
+Startpoint: cpu.core_clock_gate_i.en_latch$_DLATCH_N_
+            (negative level-sensitive latch clocked by core_clock)
+Endpoint: _078568_ (rising clock gating-check end-point clocked by core_clock)
+Path Group: gated clock
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   5.000000    5.000000   clock core_clock (fall edge)
+   2.094538    7.094539   clock network delay (propagated)
+   0.000000    7.094539 v cpu.core_clock_gate_i.en_latch$_DLATCH_N_/GATE_N (sky130_fd_sc_hd__dlxtn_1)
+   0.311553    7.406092 v cpu.core_clock_gate_i.en_latch$_DLATCH_N_/Q (sky130_fd_sc_hd__dlxtn_1)
+   0.001476    7.407568 v _078568_/A (sky130_fd_sc_hd__and2_1)
+               7.407568   data arrival time
+
+   5.000000    5.000000   clock core_clock (fall edge)
+   0.639557    5.639557   clock network delay (propagated)
+   0.000000    5.639557   clock reconvergence pessimism
+               5.639557 v _078568_/B (sky130_fd_sc_hd__and2_1)
+   0.000000    5.639557   clock gating hold time
+               5.639557   data required time
+-----------------------------------------------------------------
+               5.639557   data required time
+              -7.407568   data arrival time
+-----------------------------------------------------------------
+               1.768011   slack (MET)
+
+
+Startpoint: rst_ni (input port clocked by core_clock)
+Endpoint: memory.owner_q$_DFFE_PP_
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock core_clock (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v rst_ni (in)
+   0.199452    0.199452 v input14181/X (sky130_fd_sc_hd__clkbuf_4)
+   0.202814    0.402266 v load_slew15137/X (sky130_fd_sc_hd__buf_12)
+   0.264402    0.666667 v fanout2311/X (sky130_fd_sc_hd__buf_16)
+   0.185093    0.851761 v fanout2297/X (sky130_fd_sc_hd__buf_8)
+   0.158397    1.010158 ^ _058011_/Y (sky130_fd_sc_hd__a22oi_1)
+   0.557760    1.567918 ^ hold15273/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.048651    1.616569 v _058012_/Y (sky130_fd_sc_hd__nor3_1)
+   0.128988    1.745557 v place10945/X (sky130_fd_sc_hd__buf_4)
+   0.097470    1.843027 ^ _058013_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.068338    1.911365 v _058014_/Y (sky130_fd_sc_hd__inv_1)
+   0.160109    2.071474 v place10429/X (sky130_fd_sc_hd__buf_4)
+   0.000756    2.072230 v memory.owner_q$_DFFE_PP_/D (sky130_fd_sc_hd__edfxtp_1)
+               2.072230   data arrival time
+
+   0.000000    0.000000   clock core_clock (rise edge)
+   2.131172    2.131172   clock network delay (propagated)
+   0.000000    2.131172   clock reconvergence pessimism
+               2.131172 ^ memory.owner_q$_DFFE_PP_/CLK (sky130_fd_sc_hd__edfxtp_1)
+  -0.163510    1.967662   library hold time
+               1.967662   data required time
+-----------------------------------------------------------------
+               1.967662   data required time
+              -2.072230   data arrival time
+-----------------------------------------------------------------
+               0.104568   slack (MET)
+
+

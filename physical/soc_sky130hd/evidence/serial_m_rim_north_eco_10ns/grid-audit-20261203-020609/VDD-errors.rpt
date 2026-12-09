@@ -1,0 +1,90 @@
+violation type: Unconnected shape
+	srcs: net:VDD
+	bbox = (679.8800, 255.4400) - (685.4000, 255.9200) on Layer met1
+violation type: Unconnected shape
+	srcs: net:VDD
+	bbox = (969.6800, 723.2800) - (973.8200, 723.7600) on Layer met1
+violation type: Unconnected shape
+	srcs: net:VDD
+	bbox = (1017.9800, 957.2000) - (1020.7400, 957.6800) on Layer met1
+violation type: Unconnected shape
+	srcs: net:VDD
+	bbox = (1017.9800, 1773.2000) - (1023.5000, 1773.6800) on Layer met1
+violation type: Unconnected shape
+	srcs: net:VDD
+	bbox = (1017.9800, 1729.6800) - (1025.3400, 1730.1600) on Layer met1
+violation type: Unconnected shape
+	srcs: net:VDD
+	bbox = (1259.4800, 930.0000) - (1263.6200, 930.4800) on Layer met1
+violation type: Unconnected instance
+	srcs: inst:wire15322
+	bbox = (969.6800, 720.8000) - (973.8200, 723.5200) on Layer -
+violation type: Unconnected instance
+	srcs: inst:wire15323
+	bbox = (1259.4800, 927.5200) - (1263.6200, 930.2400) on Layer -
+violation type: Unconnected instance
+	srcs: inst:wire15355
+	bbox = (1017.9800, 1770.7200) - (1023.5000, 1773.4400) on Layer -
+violation type: Unconnected instance
+	srcs: inst:wire15363
+	bbox = (1017.9800, 1727.2000) - (1025.3400, 1729.9200) on Layer -
+violation type: Unconnected instance
+	srcs: inst:wire15385
+	bbox = (679.8800, 252.9600) - (685.4000, 255.6800) on Layer -
+violation type: Unconnected instance
+	srcs: inst:rebuffer15395
+	bbox = (1017.9800, 954.7200) - (1020.7400, 957.4400) on Layer -
+violation type: Shorts
+	srcs: net:VDD net:VSS
+	bbox = (1017.9800, 1773.2000) - (1023.5000, 1773.6800) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS
+	bbox = (1017.9800, 1729.6800) - (1025.3400, 1730.1600) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS
+	bbox = (679.8800, 255.4400) - (685.4000, 255.9200) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS
+	bbox = (1259.4800, 930.0000) - (1263.6200, 930.4800) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS
+	bbox = (969.6800, 723.2800) - (973.8200, 723.7600) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS
+	bbox = (1017.9800, 957.2000) - (1020.7400, 957.6800) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS
+	bbox = (972.7900, 723.2800) - (973.8200, 723.7600) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:place8119/VGND
+	bbox = (1259.4800, 930.0000) - (1262.2400, 930.4800) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:_086350_/VGND
+	bbox = (969.6800, 723.2800) - (973.8200, 723.7600) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:TAP_TAPCELL_ROW_632_4_20587/VGND
+	bbox = (1022.5800, 1729.6800) - (1023.0400, 1730.1600) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:TAP_TAPCELL_ROW_648_4_20667/VGND
+	bbox = (1022.5800, 1773.2000) - (1023.0400, 1773.6800) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:place13912/VGND
+	bbox = (684.9400, 255.4400) - (685.4000, 255.9200) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:wire15322/VGND
+	bbox = (969.6800, 720.5600) - (973.8200, 721.0400) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:wire15323/VGND
+	bbox = (1259.4800, 927.2800) - (1263.6200, 927.7600) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:wire15355/VGND
+	bbox = (1017.9800, 1770.4800) - (1023.5000, 1770.9600) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:wire15363/VGND
+	bbox = (1017.9800, 1726.9600) - (1025.3400, 1727.4400) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:wire15385/VGND
+	bbox = (679.8800, 252.7200) - (685.4000, 253.2000) on Layer met1
+violation type: Shorts
+	srcs: net:VDD net:VSS iterm:rebuffer15395/VGND
+	bbox = (1017.9800, 954.4800) - (1020.7400, 954.9600) on Layer met1

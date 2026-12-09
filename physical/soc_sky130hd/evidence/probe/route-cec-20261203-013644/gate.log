@@ -1,0 +1,51 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+
+-- Executing script file `gate.ys' --
+
+1. Executing Verilog-2005 frontend: /macro.v
+Parsing Verilog input from `/macro.v' to AST representation.
+Generating RTLIL representation for module `\sram22_256x32m4w8'.
+Successfully finished Verilog frontend.
+
+2. Executing Liberty frontend: /flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Ignoring cell sky130_fd_sc_hd__dlclkp_1 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__dlclkp_2 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__dlclkp_4 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_1 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_2 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_4 with missing function on output GCLK.
+Imported 422 cell types from liberty file.
+<suppressed ~12 debug messages>
+
+3. Executing Verilog-2005 frontend: /inputs/6_final.v
+Parsing SystemVerilog input from `/inputs/6_final.v' to AST representation.
+Generating RTLIL representation for module `\sram22_probe'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \sram22_probe
+Used module:     \sky130_fd_sc_hd__buf_16
+Used module:     \sky130_fd_sc_hd__clkbuf_4
+Used module:     \sky130_fd_sc_hd__buf_2
+Used module:     \sky130_fd_sc_hd__buf_4
+Used module:     \sky130_fd_sc_hd__dfxtp_1
+Used module:     \sky130_fd_sc_hd__edfxtp_1
+Used module:     \sky130_fd_sc_hd__clkdlybuf4s50_1
+Used module:     \sky130_fd_sc_hd__dlygate4sd3_1
+Used module:     \sky130_fd_sc_hd__clkbuf_16
+Used module:     \sky130_fd_sc_hd__clkinvlp_4
+Used module:     \sky130_fd_sc_hd__inv_6
+Used module:     \sky130_fd_sc_hd__bufinv_16
+Used module:     \sky130_fd_sc_hd__inv_8
+Used module:     \sky130_fd_sc_hd__and2_1
+Used module:     \sky130_fd_sc_hd__and3b_1
+Used module:     \sky130_fd_sc_hd__diode_2
+ERROR: Module `\sky130_fd_sc_hd__tapvpwrvgnd_1' referenced in module `\sram22_probe' in cell `\TAP_TAPCELL_ROW_9_142' is not part of the design.

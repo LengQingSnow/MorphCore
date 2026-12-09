@@ -1,0 +1,30 @@
+{
+  "round": 4,
+  "router_drc": 93,
+  "connectivity": 1,
+  "snapshot": "/out/native-snapshots/drt_iter1.odb",
+  "component_digest": "cb9e99b4ef05b9a926bf86cd2665754a77442c238121edfe7a2f019621e09d59",
+  "clock_nets": {
+    "SRAM_CLK_LEAF_6_OUT14307": {
+      "met1": 16.62
+    },
+    "SRAM_CLK_LEAF_7_OUT14308": {
+      "met1": 20.42
+    }
+  },
+  "drc_1010": false,
+  "drc_types": {
+    "Metal Spacing": 93
+  },
+  "drc_layers": {
+    "li1": 1,
+    "met1": 92
+  },
+  "drc_marker_count": 93,
+  "changed_net_count": 0,
+  "reference_round": 3,
+  "changed_clock_nets": [],
+  "changed_component_records": false,
+  "worsening_threshold": 112,
+  "decision": "continue"
+}

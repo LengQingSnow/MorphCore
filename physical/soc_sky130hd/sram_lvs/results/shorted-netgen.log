@@ -1,0 +1,242 @@
+Netgen 1.5.334 compiled on Wed Dec  2 23:27:36 HKT 2026
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Generating JSON file result
+Reading netlist file layout.spice for layout.spice physical_macro_flat
+Call to undefined subcircuit sky130_fd_pr__special_nfet_latch
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_pfet_latch
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_nfet_pass
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8_lvt
+Creating placeholder cell definition.
+Reading netlist file reference-shorted.spice for reference-shorted.spice sram22_256x32m4w8
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_nfet_pass
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_nfet_latch
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_pfet_latch
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8_lvt
+Creating placeholder cell definition.
+
+Reading setup file /home/openroad/projects/morphcore-sram-lvs/pdk/sky130A/libs.tech/netgen/sky130A_setup.tcl
+
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__nfet_01v8
+No property ad found for device sky130_fd_pr__nfet_01v8
+No property ps found for device sky130_fd_pr__nfet_01v8
+No property pd found for device sky130_fd_pr__nfet_01v8
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__nfet_01v8_lvt pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8_lvt
+No property sa found for device sky130_fd_pr__nfet_01v8_lvt
+No property sb found for device sky130_fd_pr__nfet_01v8_lvt
+No property sd found for device sky130_fd_pr__nfet_01v8_lvt
+No property nf found for device sky130_fd_pr__nfet_01v8_lvt
+No property nrd found for device sky130_fd_pr__nfet_01v8_lvt
+No property nrs found for device sky130_fd_pr__nfet_01v8_lvt
+No property area found for device sky130_fd_pr__nfet_01v8_lvt
+No property perim found for device sky130_fd_pr__nfet_01v8_lvt
+No property topography found for device sky130_fd_pr__nfet_01v8_lvt
+Model sky130_fd_pr__nfet_01v8_lvt pin 1 == 3
+No property as found for device sky130_fd_pr__nfet_01v8_lvt
+No property ad found for device sky130_fd_pr__nfet_01v8_lvt
+No property ps found for device sky130_fd_pr__nfet_01v8_lvt
+No property pd found for device sky130_fd_pr__nfet_01v8_lvt
+No property mult found for device sky130_fd_pr__nfet_01v8_lvt
+No property sa found for device sky130_fd_pr__nfet_01v8_lvt
+No property sb found for device sky130_fd_pr__nfet_01v8_lvt
+No property sd found for device sky130_fd_pr__nfet_01v8_lvt
+No property nrd found for device sky130_fd_pr__nfet_01v8_lvt
+No property nrs found for device sky130_fd_pr__nfet_01v8_lvt
+No property area found for device sky130_fd_pr__nfet_01v8_lvt
+No property perim found for device sky130_fd_pr__nfet_01v8_lvt
+No property topography found for device sky130_fd_pr__nfet_01v8_lvt
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8
+No property sa found for device sky130_fd_pr__pfet_01v8
+No property sb found for device sky130_fd_pr__pfet_01v8
+No property sd found for device sky130_fd_pr__pfet_01v8
+No property nf found for device sky130_fd_pr__pfet_01v8
+No property nrd found for device sky130_fd_pr__pfet_01v8
+No property nrs found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__pfet_01v8
+No property ad found for device sky130_fd_pr__pfet_01v8
+No property ps found for device sky130_fd_pr__pfet_01v8
+No property pd found for device sky130_fd_pr__pfet_01v8
+No property mult found for device sky130_fd_pr__pfet_01v8
+No property sa found for device sky130_fd_pr__pfet_01v8
+No property sb found for device sky130_fd_pr__pfet_01v8
+No property sd found for device sky130_fd_pr__pfet_01v8
+No property nrd found for device sky130_fd_pr__pfet_01v8
+No property nrs found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Model sky130_fd_pr__special_nfet_latch pin 1 == 3
+No property mult found for device sky130_fd_pr__special_nfet_latch
+No property sa found for device sky130_fd_pr__special_nfet_latch
+No property sb found for device sky130_fd_pr__special_nfet_latch
+No property sd found for device sky130_fd_pr__special_nfet_latch
+No property nf found for device sky130_fd_pr__special_nfet_latch
+No property nrd found for device sky130_fd_pr__special_nfet_latch
+No property nrs found for device sky130_fd_pr__special_nfet_latch
+No property area found for device sky130_fd_pr__special_nfet_latch
+No property perim found for device sky130_fd_pr__special_nfet_latch
+No property topography found for device sky130_fd_pr__special_nfet_latch
+Model sky130_fd_pr__special_nfet_latch pin 1 == 3
+No property as found for device sky130_fd_pr__special_nfet_latch
+No property ad found for device sky130_fd_pr__special_nfet_latch
+No property ps found for device sky130_fd_pr__special_nfet_latch
+No property pd found for device sky130_fd_pr__special_nfet_latch
+No property mult found for device sky130_fd_pr__special_nfet_latch
+No property sa found for device sky130_fd_pr__special_nfet_latch
+No property sb found for device sky130_fd_pr__special_nfet_latch
+No property sd found for device sky130_fd_pr__special_nfet_latch
+No property nrd found for device sky130_fd_pr__special_nfet_latch
+No property nrs found for device sky130_fd_pr__special_nfet_latch
+No property area found for device sky130_fd_pr__special_nfet_latch
+No property perim found for device sky130_fd_pr__special_nfet_latch
+No property topography found for device sky130_fd_pr__special_nfet_latch
+Model sky130_fd_pr__special_nfet_pass pin 1 == 3
+No property mult found for device sky130_fd_pr__special_nfet_pass
+No property sa found for device sky130_fd_pr__special_nfet_pass
+No property sb found for device sky130_fd_pr__special_nfet_pass
+No property sd found for device sky130_fd_pr__special_nfet_pass
+No property nf found for device sky130_fd_pr__special_nfet_pass
+No property nrd found for device sky130_fd_pr__special_nfet_pass
+No property nrs found for device sky130_fd_pr__special_nfet_pass
+No property area found for device sky130_fd_pr__special_nfet_pass
+No property perim found for device sky130_fd_pr__special_nfet_pass
+No property topography found for device sky130_fd_pr__special_nfet_pass
+Model sky130_fd_pr__special_nfet_pass pin 1 == 3
+No property as found for device sky130_fd_pr__special_nfet_pass
+No property ad found for device sky130_fd_pr__special_nfet_pass
+No property ps found for device sky130_fd_pr__special_nfet_pass
+No property pd found for device sky130_fd_pr__special_nfet_pass
+No property mult found for device sky130_fd_pr__special_nfet_pass
+No property sa found for device sky130_fd_pr__special_nfet_pass
+No property sb found for device sky130_fd_pr__special_nfet_pass
+No property sd found for device sky130_fd_pr__special_nfet_pass
+No property nrd found for device sky130_fd_pr__special_nfet_pass
+No property nrs found for device sky130_fd_pr__special_nfet_pass
+No property area found for device sky130_fd_pr__special_nfet_pass
+No property perim found for device sky130_fd_pr__special_nfet_pass
+No property topography found for device sky130_fd_pr__special_nfet_pass
+Model sky130_fd_pr__special_pfet_latch pin 1 == 3
+No property mult found for device sky130_fd_pr__special_pfet_latch
+No property sa found for device sky130_fd_pr__special_pfet_latch
+No property sb found for device sky130_fd_pr__special_pfet_latch
+No property sd found for device sky130_fd_pr__special_pfet_latch
+No property nf found for device sky130_fd_pr__special_pfet_latch
+No property nrd found for device sky130_fd_pr__special_pfet_latch
+No property nrs found for device sky130_fd_pr__special_pfet_latch
+No property area found for device sky130_fd_pr__special_pfet_latch
+No property perim found for device sky130_fd_pr__special_pfet_latch
+No property topography found for device sky130_fd_pr__special_pfet_latch
+Model sky130_fd_pr__special_pfet_latch pin 1 == 3
+No property as found for device sky130_fd_pr__special_pfet_latch
+No property ad found for device sky130_fd_pr__special_pfet_latch
+No property ps found for device sky130_fd_pr__special_pfet_latch
+No property pd found for device sky130_fd_pr__special_pfet_latch
+No property mult found for device sky130_fd_pr__special_pfet_latch
+No property sa found for device sky130_fd_pr__special_pfet_latch
+No property sb found for device sky130_fd_pr__special_pfet_latch
+No property sd found for device sky130_fd_pr__special_pfet_latch
+No property nrd found for device sky130_fd_pr__special_pfet_latch
+No property nrs found for device sky130_fd_pr__special_pfet_latch
+No property area found for device sky130_fd_pr__special_pfet_latch
+No property perim found for device sky130_fd_pr__special_pfet_latch
+No property topography found for device sky130_fd_pr__special_pfet_latch
+Comparison output logged to file shorted.log
+Logging to file "shorted.log" enabled
+Circuit sky130_fd_pr__nfet_01v8 contains no devices.
+Circuit sky130_fd_pr__pfet_01v8 contains no devices.
+Circuit sky130_fd_pr__nfet_01v8_lvt contains no devices.
+Circuit sky130_fd_pr__special_nfet_pass contains no devices.
+Circuit sky130_fd_pr__special_nfet_latch contains no devices.
+Circuit sky130_fd_pr__special_pfet_latch contains no devices.
+
+Contents of circuit 1:  Circuit: 'physical_macro_flat'
+Circuit physical_macro_flat contains 99565 device instances.
+  Class: sky130_fd_pr__special_nfet_pass instances: 21916
+  Class: sky130_fd_pr__pfet_01v8 instances: 16909
+  Class: sky130_fd_pr__nfet_01v8_lvt instances: 1317
+  Class: sky130_fd_pr__special_pfet_latch instances: 34432
+  Class: sky130_fd_pr__special_nfet_latch instances: 17785
+  Class: sky130_fd_pr__nfet_01v8 instances: 7206
+Circuit contains 19572 nets.
+Contents of circuit 2:  Circuit: 'sram22_256x32m4w8'
+Circuit sram22_256x32m4w8 contains 99149 device instances.
+  Class: sky130_fd_pr__special_nfet_pass instances: 21916
+  Class: sky130_fd_pr__pfet_01v8 instances: 16717
+  Class: sky130_fd_pr__nfet_01v8_lvt instances: 1317
+  Class: sky130_fd_pr__special_pfet_latch instances: 34432
+  Class: sky130_fd_pr__special_nfet_latch instances: 17785
+  Class: sky130_fd_pr__nfet_01v8 instances: 6982
+Circuit contains 19571 nets, and 1 disconnected pin.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'physical_macro_flat'
+Circuit physical_macro_flat contains 74092 device instances.
+  Class: sky130_fd_pr__special_nfet_pass instances: 17449
+  Class: sky130_fd_pr__pfet_01v8 instances: 2687
+  Class: sky130_fd_pr__nfet_01v8_lvt instances: 901
+  Class: sky130_fd_pr__special_pfet_latch instances: 34406
+  Class: sky130_fd_pr__special_nfet_latch instances: 17217
+  Class: sky130_fd_pr__nfet_01v8 instances: 1432
+Circuit contains 19572 nets.
+Contents of circuit 2:  Circuit: 'sram22_256x32m4w8'
+Circuit sram22_256x32m4w8 contains 74092 device instances.
+  Class: sky130_fd_pr__special_nfet_pass instances: 17449
+  Class: sky130_fd_pr__pfet_01v8 instances: 2687
+  Class: sky130_fd_pr__nfet_01v8_lvt instances: 901
+  Class: sky130_fd_pr__special_pfet_latch instances: 34406
+  Class: sky130_fd_pr__special_nfet_latch instances: 17217
+  Class: sky130_fd_pr__nfet_01v8 instances: 1432
+Circuit contains 19571 nets, and 1 disconnected pin.
+
+Circuit 1 contains 74092 devices, Circuit 2 contains 74092 devices.
+Circuit 1 contains 19572 nets,    Circuit 2 contains 19571 nets. *** MISMATCH ***
+
+
+Final result: 
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+Logging to file "shorted.log" disabled
+LVS Done.

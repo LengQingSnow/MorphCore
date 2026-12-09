@@ -1,0 +1,400 @@
+morphcore_soc: 13 SRAM copies verified; zero polygon XOR on 40 nonempty layer pairs; all 1480 master labels match.
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+sky130_fd_sc_hd__a2111o_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__a2111o_2 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__a2111oi_0 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a2111oi_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a2111oi_2 transistors and parameters match [16, 16] {}
+sky130_fd_sc_hd__a2111oi_4 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a211o_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a211o_2 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a211oi_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a211oi_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a211oi_4 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a21bo_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a21boi_0 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__a21boi_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__a21boi_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a21o_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__a21o_4 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a21oi_1 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__a21oi_2 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__a21oi_4 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__a221o_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__a221oi_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a221oi_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a221oi_4 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a222oi_1 transistors and parameters match [16, 16] {}
+sky130_fd_sc_hd__a22o_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a22o_2 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a22o_4 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a22oi_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a22oi_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a2bb2o_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a2bb2oi_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a2bb2oi_2 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a2bb2oi_4 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a311o_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__a311oi_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a311oi_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a31o_2 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__a31o_4 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__a31oi_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a31oi_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a31oi_4 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__a32o_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__a32oi_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a32oi_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a41o_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__a41oi_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a41oi_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__a41oi_4 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__and2_0 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__and2_1 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__and2_2 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__and2_4 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__and3_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__and3_2 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__and3b_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__and3b_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__and4_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__and4b_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__and4bb_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__and4bb_2 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__buf_12 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__buf_16 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__buf_2 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__buf_4 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__buf_6 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__buf_8 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__bufinv_16 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__bufinv_8 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__clkbuf_1 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__clkbuf_16 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__clkbuf_2 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__clkbuf_4 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__clkbuf_8 transistors and parameters match [7, 7] {}
+sky130_fd_sc_hd__clkdlybuf4s15_2 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__clkdlybuf4s18_1 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__clkdlybuf4s18_2 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__clkdlybuf4s25_1 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__clkdlybuf4s50_1 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__clkdlybuf4s50_2 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__clkinv_1 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__clkinv_16 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__clkinv_2 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__clkinv_4 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__clkinv_8 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__clkinvlp_4 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__conb_1 transistors and parameters match [4, 4] {}
+sky130_fd_sc_hd__dfrtp_1 transistors and parameters match [21, 21] {}
+sky130_fd_sc_hd__dfrtp_2 transistors and parameters match [21, 21] {}
+sky130_fd_sc_hd__dfstp_2 transistors and parameters match [24, 24] {}
+sky130_fd_sc_hd__dfxtp_1 transistors and parameters match [18, 18] {}
+sky130_fd_sc_hd__dfxtp_2 transistors and parameters match [18, 18] {}
+sky130_fd_sc_hd__dfxtp_4 transistors and parameters match [18, 18] {}
+sky130_fd_sc_hd__dlxtn_1 transistors and parameters match [16, 16] {}
+sky130_fd_sc_hd__dlygate4sd3_1 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__edfxtp_1 transistors and parameters match [26, 26] {}
+sky130_fd_sc_hd__inv_1 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__inv_12 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__inv_16 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__inv_2 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__inv_4 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__inv_6 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__inv_8 transistors and parameters match [6, 6] {}
+sky130_fd_sc_hd__maj3_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__maj3_2 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__mux2_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__mux2_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__mux2_4 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__mux2i_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__mux2i_2 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__mux4_2 transistors and parameters match [24, 24] {}
+sky130_fd_sc_hd__nand2_1 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__nand2_2 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__nand2_4 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__nand2b_1 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__nand2b_2 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__nand3_1 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__nand3_2 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__nand3_4 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__nand3b_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__nand4_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__nand4_4 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__nand4b_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__nand4bb_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__nor2_1 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__nor2_2 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__nor2_4 transistors and parameters match [8, 8] {}
+sky130_fd_sc_hd__nor2b_1 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__nor2b_2 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__nor2b_4 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__nor3_1 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__nor3_2 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__nor3_4 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__nor3b_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__nor3b_2 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__nor3b_4 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__nor4_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__nor4_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__nor4_4 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__nor4b_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__nor4b_2 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__nor4bb_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__nor4bb_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__nor4bb_4 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o2111a_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__o2111ai_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o2111ai_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o211a_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__o211ai_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o21a_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__o21a_4 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o21ai_0 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__o21ai_1 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__o21ai_2 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__o21ai_4 transistors and parameters match [10, 10] {}
+sky130_fd_sc_hd__o21ba_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o21ba_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o21bai_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__o21bai_4 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__o221a_2 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__o221ai_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o221ai_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o22a_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__o22ai_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o22ai_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o2bb2a_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o2bb2ai_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__o311a_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__o311ai_0 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o311ai_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o311ai_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o31a_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__o31a_2 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__o31ai_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o31ai_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o31ai_4 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__o32a_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__o32ai_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o41ai_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o41ai_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__o41ai_4 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__or2_0 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__or2_1 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__or2_2 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__or2_4 transistors and parameters match [9, 9] {}
+sky130_fd_sc_hd__or3_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__or3_4 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__or3b_1 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__or3b_2 transistors and parameters match [12, 12] {}
+sky130_fd_sc_hd__or4_1 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__or4_4 transistors and parameters match [13, 13] {}
+sky130_fd_sc_hd__or4b_1 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__or4b_2 transistors and parameters match [14, 14] {}
+sky130_fd_sc_hd__or4bb_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__tapvpwrvgnd_1 port-only physical cell None {}
+sky130_fd_sc_hd__xnor2_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__xnor2_2 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__xnor2_4 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__xnor3_1 transistors and parameters match [15, 15] {}
+sky130_fd_sc_hd__xor2_1 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__xor2_2 transistors and parameters match [11, 11] {}
+sky130_fd_sc_hd__xor3_1 transistors and parameters match [15, 15] {}
+{
+  "top": "morphcore_soc",
+  "positions_in_odb": 89852,
+  "positions_in_physical": 89852,
+  "external_port_count": 22,
+  "expected_instance_terminals": 558316,
+  "physically_assigned_terminals": 558169,
+  "distinct_intended_nets": 69022,
+  "physical_clusters": 79909,
+  "missing_cells": {},
+  "unexpected_cells": {},
+  "missing_or_ambiguous_terminals": 47,
+  "missing_by_master": {
+    "sky130_fd_sc_hd__o31a_2": {
+      "unexposed/VPB": 1
+    },
+    "sky130_fd_sc_hd__conb_1": {
+      "unexposed/LO": 10,
+      "unexposed/VGND": 10,
+      "unexposed/VNB": 10,
+      "unexposed/VPWR": 10
+    },
+    "sky130_fd_sc_hd__clkdlybuf4s18_1": {
+      "unexposed/VPB": 1
+    },
+    "sky130_fd_sc_hd__clkdlybuf4s25_1": {
+      "unexposed/VPB": 1
+    }
+  },
+  "extra_named_pins": {
+    "sky130_fd_sc_hd__conb_1/LO,VGND": 10,
+    "sky130_fd_sc_hd__conb_1/HI,VPWR": 10
+  },
+  "expected_unconnected": 391,
+  "opens": {
+    "VDD": [
+      "18446744073708301312",
+      "18446744073708301397",
+      "18446744073708301401",
+      "18446744073708301445",
+      "18446744073708301551",
+      "18446744073708301557",
+      "18446744073708301561",
+      "18446744073708301562",
+      "18446744073708301563",
+      "18446744073708301567",
+      "18446744073708301569",
+      "18446744073708301572",
+      "18446744073708301573",
+      "18446744073708301574",
+      "18446744073708301575",
+      "18446744073708301698",
+      "18446744073708301784",
+      "18446744073708301914",
+      "18446744073708302001",
+      "18446744073708302002",
+      "18446744073708302003",
+      "18446744073708302040",
+      "18446744073708302330",
+      "18446744073708302346",
+      "18446744073708302348",
+      "18446744073708302354",
+      "18446744073708302357",
+      "18446744073708302358",
+      "18446744073708302433",
+      "18446744073708302437",
+      "18446744073708302438",
+      "18446744073708302439",
+      "18446744073708302441",
+      "18446744073708302442",
+      "18446744073708302505",
+      "18446744073708302512",
+      "18446744073708302513",
+      "18446744073708302596",
+      "18446744073708302601",
+      "18446744073708302647",
+      "18446744073708302649",
+      "18446744073708302748",
+      "18446744073708302749",
+      "18446744073708302751",
+      "18446744073708302754",
+      "18446744073708302785",
+      "18446744073708302823",
+      "18446744073708302834",
+      "18446744073708302894",
+      "18446744073708302956",
+      "18446744073708302957",
+      "18446744073708302958",
+      "18446744073708302959",
+      "18446744073708302961",
+      "18446744073708302962",
+      "18446744073708302964",
+      "18446744073708302987",
+      "18446744073708302990",
+      "18446744073708302991",
+      "18446744073708302993",
+      "18446744073708302994",
+      "18446744073708302995",
+      "18446744073708302997",
+      "18446744073708303004",
+      "18446744073708303007",
+      "18446744073708303009",
+      "18446744073708303011",
+      "18446744073708303015",
+      "18446744073708303016",
+      "18446744073708303018",
+      "18446744073708303027",
+      "18446744073708303033",
+      "18446744073708303036",
+      "18446744073708303040",
+      "18446744073708303271",
+      "18446744073708303276",
+      "18446744073708303277",
+      "18446744073708303426",
+      "18446744073708303661",
+      "18446744073708303663",
+      "18446744073708303664",
+      "18446744073708303666",
+      "18446744073708303670",
+      "18446744073708303673",
+      "18446744073708303676",
+      "18446744073708303678",
+      "18446744073708303680",
+      "18446744073708303686",
+      "18446744073708303688",
+      "18446744073708303693",
+      "18446744073708303694",
+      "18446744073708303695",
+      "18446744073708303697",
+      "18446744073708303699",
+      "18446744073708303706",
+      "18446744073708303707",
+      "18446744073708303710",
+      "18446744073708303713",
+      "18446744073708303716",
+      "18446744073708303791",
+      "18446744073708303794",
+      "18446744073708303847",
+      "18446744073708303850",
+      "18446744073708303851",
+      "18446744073708303882",
+      "18446744073708303884",
+      "18446744073708303947",
+      "18446744073708303949",
+      "18446744073708303954",
+      "18446744073708303984",
+      "18446744073708303986",
+      "18446744073708303987",
+      "18446744073708303991",
+      "18446744073708303992",
+      "18446744073708303993",
+      "18446744073708303995",
+      "18446744073708303997",
+      "18446744073708303999",
+      "18446744073708304001",
+      "18446744073708304002",
+      "18446744073708304003",
+      "18446744073708304008",
+      "18446744073708304010",
+      "18446744073708304012",
+      "18446744073708304013",
+      "18446744073708304015",
+      "18446744073708304016",
+      "18446744073708304018",
+      "18446744073708304019",
+      "18446744073708304022",
+      "18446744073708304025",
+      "18446744073708304026",
+      "18446744073708304027",
+      "18446744073708304028",
+      "18446744073708304029",
+      "18446744073708304030",
+      "18446744073708304031",
+      "18446744073708304032",
+      "18446744073708304035",
+      "18446744073708304037",
+      "18446744073708304038",
+      "18446744073708304039",
+      "18446744073708304040",
+      "18446744073708304041",
+      "18446744073708304046",
+      "18446744073708304047",
+      "18446744073708304049",
+      "18446744073708304050",
+      "18446744073708304052",
+      "1844
+Traceback (most recent call last):
+  File "/mnt/e/Workspace/OpenROAD/2_MorphCore/physical/soc_sky130hd/sram_lvs/compare_boundaries.py", line 188, in <module>
+    main()
+  File "/mnt/e/Workspace/OpenROAD/2_MorphCore/physical/soc_sky130hd/sram_lvs/compare_boundaries.py", line 184, in main
+    assert not (absent or surplus or missing_names or extra or opens or shorts or discrepancies or top_devices), "Top-level physical connectivity differs"
+AssertionError: Top-level physical connectivity differs

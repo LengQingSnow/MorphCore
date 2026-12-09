@@ -1,0 +1,26 @@
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+memory.g_bank[5].u_mem/dout[10]         0.351000    0.517006   -0.166006 (VIOLATED)
+memory.g_bank[10].u_mem/din[4]          0.351000    0.371027   -0.020027 (VIOLATED)
+memory.g_bank[10].u_mem/din[0]          0.351000    0.370766   -0.019766 (VIOLATED)
+memory.g_bank[10].u_mem/din[3]          0.351000    0.370521   -0.019521 (VIOLATED)
+memory.g_bank[9].u_mem/din[4]           0.351000    0.368501   -0.017501 (VIOLATED)
+memory.g_bank[9].u_mem/din[0]           0.351000    0.368242   -0.017242 (VIOLATED)
+memory.g_bank[10].u_mem/din[1]          0.351000    0.368104   -0.017104 (VIOLATED)
+memory.g_bank[9].u_mem/din[3]           0.351000    0.368001   -0.017001 (VIOLATED)
+memory.g_bank[9].u_mem/din[1]           0.351000    0.365622   -0.014622 (VIOLATED)
+memory.g_bank[10].u_mem/din[12]         0.351000    0.364974   -0.013974 (VIOLATED)
+memory.g_bank[9].u_mem/din[12]          0.351000    0.362550   -0.011550 (VIOLATED)
+memory.g_bank[0].u_mem/din[12]          0.351000    0.361645   -0.010645 (VIOLATED)
+memory.g_bank[8].u_mem/din[4]           0.351000    0.361268   -0.010268 (VIOLATED)
+memory.g_bank[8].u_mem/din[0]           0.351000    0.361015   -0.010015 (VIOLATED)
+memory.g_bank[8].u_mem/din[3]           0.351000    0.360786   -0.009786 (VIOLATED)
+memory.g_bank[1].u_mem/din[12]          0.351000    0.360710   -0.009710 (VIOLATED)
+memory.g_bank[2].u_mem/din[12]          0.351000    0.358611   -0.007611 (VIOLATED)
+memory.g_bank[8].u_mem/din[1]           0.351000    0.358532   -0.007532 (VIOLATED)
+memory.g_bank[8].u_mem/din[12]          0.351000    0.355652   -0.004652 (VIOLATED)
+memory.g_bank[0].u_mem/din[19]          0.351000    0.351700   -0.000700 (VIOLATED)
+memory.g_bank[1].u_mem/wmask[2]         0.351000    0.351509   -0.000509 (VIOLATED)
+

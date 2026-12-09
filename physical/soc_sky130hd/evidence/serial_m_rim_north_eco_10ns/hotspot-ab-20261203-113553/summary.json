@@ -1,0 +1,186 @@
+{
+  "hotspot_xyxy_um": [
+    1000,
+    500,
+    1200,
+    700
+  ],
+  "dbu_per_um": 1000,
+  "control": {
+    "frozen_instances": 90037,
+    "global_capacity": 2205117,
+    "global_demand": 608293,
+    "global_usage_pct": 27.59,
+    "max_horizontal_overflow": 0,
+    "max_vertical_overflow": 0,
+    "total_overflow": 0,
+    "global_wirelength_um": 5455643,
+    "routed_nets": 69188,
+    "setup_ws_ns": 0.05373,
+    "hold_ws_ns": 0.049039,
+    "setup_tns_ns": 0,
+    "hold_tns_ns": 0,
+    "electrical": {
+      "max slew": {
+        "pins": 20,
+        "worst_slack": -0.730388,
+        "worst_pin": "_088002_/A2"
+      },
+      "max capacitance": {
+        "pins": 6,
+        "worst_slack": -0.038522,
+        "worst_pin": "_087999_/Y"
+      }
+    },
+    "hotspot_grid": {
+      "met1": {
+        "samples": 841,
+        "usage": 15017,
+        "capacity": 17081,
+        "overflow": 0,
+        "full_nonempty": 149
+      },
+      "met2": {
+        "samples": 841,
+        "usage": 10477,
+        "capacity": 12615,
+        "overflow": 0,
+        "full_nonempty": 131
+      },
+      "met3": {
+        "samples": 841,
+        "usage": 5420,
+        "capacity": 8526,
+        "overflow": 0,
+        "full_nonempty": 41
+      },
+      "met4": {
+        "samples": 841,
+        "usage": 4639,
+        "capacity": 6322,
+        "overflow": 0,
+        "full_nonempty": 116
+      },
+      "met5": {
+        "samples": 841,
+        "usage": 565,
+        "capacity": 1711,
+        "overflow": 0,
+        "full_nonempty": 72
+      }
+    },
+    "segment_file_nets": 69188,
+    "hotspot_layer_change_sites": {
+      "met1/met2": 4145,
+      "li1/met1": 4206,
+      "met2/met3": 447,
+      "met3/met4": 348,
+      "met4/met5": 2
+    },
+    "hotspot_segment_length_um": {
+      "met1": 79303.4,
+      "met2": 58811.3,
+      "met3": 34668.9,
+      "met4": 24249.95,
+      "met5": 896.6
+    },
+    "hotspot_nets_with_positive_length": {
+      "met1": 1050,
+      "met2": 1087,
+      "met3": 303,
+      "met4": 247,
+      "met5": 5
+    }
+  },
+  "reserve20": {
+    "frozen_instances": 90037,
+    "global_capacity": 2198063,
+    "global_demand": 613563,
+    "global_usage_pct": 27.91,
+    "max_horizontal_overflow": 0,
+    "max_vertical_overflow": 0,
+    "total_overflow": 0,
+    "global_wirelength_um": 5497602,
+    "routed_nets": 69188,
+    "setup_ws_ns": 0.061513,
+    "hold_ws_ns": 0.106342,
+    "setup_tns_ns": 0,
+    "hold_tns_ns": 0,
+    "electrical": {
+      "max slew": {
+        "pins": 67,
+        "worst_slack": -0.768246,
+        "worst_pin": "_101881_/Y"
+      },
+      "max capacitance": {
+        "pins": 17,
+        "worst_slack": -0.062658,
+        "worst_pin": "_084954_/Y"
+      }
+    },
+    "hotspot_grid": {
+      "met1": {
+        "samples": 841,
+        "usage": 15256,
+        "capacity": 17081,
+        "overflow": 0,
+        "full_nonempty": 193
+      },
+      "met2": {
+        "samples": 841,
+        "usage": 11086,
+        "capacity": 12615,
+        "overflow": 0,
+        "full_nonempty": 226
+      },
+      "met3": {
+        "samples": 841,
+        "usage": 6881,
+        "capacity": 8526,
+        "overflow": 0,
+        "full_nonempty": 163
+      },
+      "met4": {
+        "samples": 841,
+        "usage": 4367,
+        "capacity": 6322,
+        "overflow": 0,
+        "full_nonempty": 91
+      },
+      "met5": {
+        "samples": 841,
+        "usage": 1562,
+        "capacity": 1711,
+        "overflow": 0,
+        "full_nonempty": 692
+      }
+    },
+    "segment_file_nets": 69188,
+    "hotspot_layer_change_sites": {
+      "li1/met1": 4206,
+      "met1/met2": 4034,
+      "met2/met3": 997,
+      "met3/met4": 600,
+      "met4/met5": 42
+    },
+    "hotspot_segment_length_um": {
+      "met1": 57763,
+      "met2": 44198.6,
+      "met3": 44698.05,
+      "met4": 22129.4,
+      "met5": 7590.05
+    },
+    "hotspot_nets_with_positive_length": {
+      "met1": 931,
+      "met2": 997,
+      "met3": 484,
+      "met4": 296,
+      "met5": 56
+    }
+  },
+  "per_net_change_in_hotspot": {
+    "lost_upper_length": 191,
+    "gained_upper_length": 391,
+    "gained_upper_and_lost_low_length": 347
+  }
+}

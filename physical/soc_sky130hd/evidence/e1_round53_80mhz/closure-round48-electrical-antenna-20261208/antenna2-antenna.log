@@ -1,0 +1,30 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+CLOSURE_STAGE antenna2_baseline
+[INFO ANT-0002] Found 638 net violations.
+[INFO ANT-0001] Found 771 pin violations.
+CLOSURE_STAGE antenna2_diode
+[INFO GRT-0012] Found 638 antenna violations.
+Signal 11 received
+Stack trace:
+ 0# 0x000000000207E8A5 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 1# 0x0000000000042520 in /lib/x86_64-linux-gnu/libc.so.6
+ 2# 0x00000000059C32FF in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 3# 0x000000000599BEBC in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 4# 0x00000000023CD11D in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 5# 0x00000000063D6733 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 6# 0x00000000063D7DF3 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 7# 0x00000000065210FD in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 8# 0x00000000063D7867 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+ 9# 0x00000000064C8FF2 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+10# 0x00000000020839B3 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+11# 0x0000000002082E23 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+12# 0x000000000207EBB2 in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+13# 0x00000000064E43CC in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+14# 0x000000000207E75E in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
+15# 0x0000000000029D90 in /lib/x86_64-linux-gnu/libc.so.6
+16# __libc_start_main in /lib/x86_64-linux-gnu/libc.so.6
+17# 0x000000000207E22A in /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad

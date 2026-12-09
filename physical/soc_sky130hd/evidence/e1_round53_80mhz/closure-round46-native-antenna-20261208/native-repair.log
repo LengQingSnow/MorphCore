@@ -1,0 +1,19 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+CLOSURE_STAGE round46native_baseline
+[INFO ANT-0002] Found 75 net violations.
+[INFO ANT-0001] Found 82 pin violations.
+ROUND46_ANTENNA_NAMES existing=929 renamed=5 next=930
+CLOSURE_STAGE round46native_diode_repair
+[INFO GRT-0012] Found 75 antenna violations.
+[INFO DPL-0501] Legalized with 46 moves: displacement total 2563.6 u, max 149.9 u; HPWL 3709275.4 -> 3709767.4 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.49s
+[INFO GRT-0015] Inserted 143 diodes.
+ROUND46_ANTENNA_RESULT native_return=143 new_diodes=143 moved=0 affected_nets=75 routed=0
+CLOSURE_STAGE round46native_saved
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+CLOSURE_STAGE round46native_measured

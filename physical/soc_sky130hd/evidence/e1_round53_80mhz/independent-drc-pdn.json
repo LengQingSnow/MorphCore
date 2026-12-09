@@ -1,0 +1,112 @@
+{
+  "scope": "DEF VDD/VSS special routes, bbox distances; proximity is not proof of source pair.",
+  "indexed_shapes": {
+    "DRCFILL": 27575,
+    "via4_pdn_center": 32617,
+    "STRIPE": 409
+  },
+  "rules": {
+    "m3.6": {
+      "all": 1
+    },
+    "m4.2": {
+      "all": 23685,
+      "within_0.30um_of_pdn_met4_drcfill": 23653,
+      "within_1.20um_of_pdn_via4_center": 23685
+    },
+    "via4.2": {
+      "all": 23690,
+      "within_0.30um_of_pdn_met4_drcfill": 23654,
+      "within_1.20um_of_pdn_via4_center": 23686
+    }
+  },
+  "examples": {
+    "m3.6": [
+      {
+        "box_um": [
+          1718.83,
+          273.54,
+          1719.6,
+          273.86
+        ],
+        "nearest_pdn_parts_um": {}
+      }
+    ],
+    "m4.2": [
+      {
+        "box_um": [
+          1392.35,
+          962.115,
+          1392.53,
+          963.645
+        ],
+        "nearest_pdn_parts_um": {
+          "DRCFILL": 0.0,
+          "via4_pdn_center": 0.59
+        }
+      },
+      {
+        "box_um": [
+          1390.99,
+          962.115,
+          1391.17,
+          963.645
+        ],
+        "nearest_pdn_parts_um": {
+          "DRCFILL": 0.0,
+          "via4_pdn_center": 0.59
+        }
+      },
+      {
+        "box_um": [
+          1533.79,
+          962.115,
+          1533.97,
+          963.645
+        ],
+        "nearest_pdn_parts_um": {
+          "via4_pdn_center": 0.59,
+          "DRCFILL": 0.0
+        }
+      }
+    ],
+    "via4.2": [
+      {
+        "box_um": [
+          1390.8,
+          962.48,
+          1391.36,
+          963.28
+        ],
+        "nearest_pdn_parts_um": {
+          "DRCFILL": 0.0,
+          "via4_pdn_center": 0.4
+        }
+      },
+      {
+        "box_um": [
+          1533.6,
+          962.48,
+          1534.16,
+          963.28
+        ],
+        "nearest_pdn_parts_um": {
+          "via4_pdn_center": 0.4,
+          "DRCFILL": 0.0
+        }
+      },
+      {
+        "box_um": [
+          1394.88,
+          962.48,
+          1395.44,
+          963.28
+        ],
+        "nearest_pdn_parts_um": {
+          "DRCFILL": 0.0,
+          "via4_pdn_center": 0.4
+        }
+      }
+    ]
+  }
+}

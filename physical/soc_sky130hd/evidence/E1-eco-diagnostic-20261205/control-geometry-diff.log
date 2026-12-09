@@ -1,0 +1,51 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+COMPARE_CONNECTIVITY 1
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+COMPARE_CONNECTIVITY 1
+{
+  "component_def_records_before": 89852,
+  "component_def_records_after": 89852,
+  "changed_component_records": 0,
+  "net_def_records_before": 69020,
+  "net_def_records_after": 69020,
+  "nets_with_changed_planar_segment_multisets": 22,
+  "changed_net_examples": [
+    "SRAM_CLK_LEAF_6_OUT14307",
+    "SRAM_CLK_LEAF_7_OUT14308",
+    "clk_i",
+    "clk_i_regs",
+    "clknet_0_clk_i",
+    "clknet_1_0_0_clk_i_regs",
+    "clknet_1_1_0_clk_i_regs",
+    "clknet_2_0_0_clk_i_regs",
+    "clknet_2_1_0_clk_i_regs",
+    "clknet_2_2_0_clk_i_regs",
+    "clknet_2_3_0_clk_i_regs",
+    "clknet_leaf_3_clk_i",
+    "delaynet_0_core_clock",
+    "delaynet_10_core_clock",
+    "delaynet_11_core_clock",
+    "delaynet_12_core_clock",
+    "delaynet_13_core_clock",
+    "delaynet_14_core_clock",
+    "delaynet_2_core_clock",
+    "delaynet_3_core_clock"
+  ],
+  "added_nets": 0,
+  "removed_nets": 0,
+  "drc_types": {
+    "Metal Spacing": 93
+  },
+  "drc_layers": {
+    "li1": 1,
+    "met1": 92
+  }
+}

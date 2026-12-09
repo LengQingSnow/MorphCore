@@ -1,0 +1,127 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+CLOSURE_STAGE baseline
+worst slack max 1.646602
+tns max 0.000000
+worst slack min 0.088026
+tns min 0.000000
+CLOSURE_STAGE electrical_global_seed
+CLOSURE_STAGE electrical_resize
+[WARNING EST-0027] no estimated parasitics. Using wire load models.
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     69514
+     1000 |     +0.0% |       0 |       0 |             0 |     68514
+     2000 |     +0.0% |       0 |       0 |             0 |     67514
+     3000 |     +0.0% |       0 |       0 |             0 |     66514
+     4000 |     +0.0% |       0 |       0 |             0 |     65514
+     5000 |     +0.0% |       0 |       0 |             0 |     64514
+     6000 |     +0.0% |       0 |       0 |             0 |     63514
+     7000 |     +0.0% |       0 |       0 |             0 |     62514
+     8000 |     +0.0% |       1 |       0 |             0 |     61514
+     9000 |     +0.0% |       1 |       0 |             0 |     60514
+    10000 |     +0.0% |       1 |       0 |             0 |     59514
+    11000 |     +0.0% |       1 |       0 |             0 |     58514
+    12000 |     +0.0% |       1 |       0 |             0 |     57514
+    13000 |     +0.0% |       2 |       0 |             0 |     56514
+    14000 |     +0.0% |       2 |       1 |             1 |     55514
+    15000 |     +0.0% |       2 |       1 |             1 |     54514
+    16000 |     +0.0% |       5 |       2 |             3 |     53514
+    17000 |     +0.0% |       6 |       3 |             4 |     52514
+    18000 |     +0.0% |       7 |       4 |             5 |     51514
+    19000 |     +0.0% |       8 |       5 |             6 |     50514
+    20000 |     +0.0% |       8 |       6 |             7 |     49514
+    21000 |     +0.0% |       8 |       7 |             8 |     48514
+    22000 |     +0.0% |      10 |       8 |             9 |     47514
+    23000 |     +0.0% |      12 |      10 |            12 |     46514
+    24000 |     +0.0% |      12 |      10 |            12 |     45514
+    25000 |     +0.0% |      14 |      10 |            12 |     44514
+    26000 |     +0.0% |      14 |      10 |            12 |     43514
+    27000 |     +0.0% |      15 |      10 |            13 |     42514
+    28000 |     +0.0% |      16 |      10 |            13 |     41514
+    29000 |     +0.0% |      16 |      12 |            15 |     40514
+    30000 |     +0.0% |      17 |      12 |            15 |     39514
+    31000 |     +0.0% |      18 |      12 |            15 |     38514
+    32000 |     +0.0% |      18 |      16 |            19 |     37514
+    33000 |     +0.0% |      19 |      16 |            19 |     36514
+    34000 |     +0.0% |      19 |      19 |            22 |     35514
+    35000 |     +0.0% |      19 |      19 |            22 |     34514
+    36000 |     +0.0% |      20 |      21 |            24 |     33514
+    37000 |     +0.0% |      21 |      21 |            24 |     32514
+    38000 |     +0.0% |      28 |      26 |            35 |     31514
+    39000 |     +0.0% |      30 |      27 |            36 |     30514
+    40000 |     +0.0% |      30 |      27 |            36 |     29514
+    41000 |     +0.0% |      30 |      33 |            42 |     28514
+    42000 |     +0.0% |      30 |      33 |            42 |     27514
+    43000 |     +0.0% |      30 |      34 |            43 |     26514
+    44000 |     +0.0% |      31 |      34 |            43 |     25514
+    45000 |     +0.0% |      31 |      34 |            43 |     24514
+    46000 |     +0.0% |      31 |      39 |            48 |     23514
+    47000 |     +0.0% |      31 |      39 |            48 |     22514
+    48000 |     +0.0% |      32 |      39 |            48 |     21514
+    49000 |     +0.0% |      32 |      48 |            57 |     20514
+    50000 |     +0.0% |      32 |      48 |            57 |     19514
+    51000 |     +0.0% |      32 |      48 |            57 |     18514
+    52000 |     +0.0% |      33 |      57 |            65 |     17514
+    53000 |     +0.0% |      33 |      57 |            65 |     16514
+    54000 |     +0.0% |      34 |      57 |            65 |     15514
+    55000 |     +0.0% |      34 |      64 |            72 |     14514
+    56000 |     +0.0% |      34 |      64 |            72 |     13514
+    57000 |     +0.0% |      34 |      64 |            72 |     12514
+    58000 |     +0.0% |      34 |      64 |            72 |     11514
+    59000 |     +0.0% |      34 |      65 |            73 |     10514
+    60000 |     +0.0% |      34 |      65 |            73 |      9514
+    61000 |     +0.0% |      34 |      66 |            74 |      8514
+    62000 |     +0.0% |      34 |      66 |            74 |      7514
+    63000 |     +0.0% |      34 |      66 |            74 |      6514
+    64000 |     +0.0% |      34 |      66 |            74 |      5514
+    65000 |     +0.0% |      34 |      66 |            74 |      4514
+    66000 |     +0.0% |      34 |      66 |            75 |      3514
+    67000 |     +0.0% |      34 |      66 |            75 |      2514
+    68000 |     +0.0% |      35 |      66 |            79 |      1514
+    69000 |     +0.0% |      35 |      68 |            83 |       514
+    final |     +0.0% |      35 |      69 |            92 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 111 slew violations.
+[INFO RSZ-0036] Found 12 capacitance violations.
+[INFO RSZ-0039] Resized 35 instances.
+[INFO RSZ-0038] Inserted 69 buffers in 92 nets.
+[INFO RSZ-0504] Runtime: 3.05s
+worst slack max 1.646602
+tns max 0.000000
+worst slack min 0.088026
+tns min 0.000000
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 624662.85 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629379.69 um^2
+[INFO DPL-0009] Utilization: 69.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 54 sites horizontally, +/- 11 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                      93
+Diamond Move Success:             93 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.49s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                  84
+total displacement        478.7 u
+average displacement        0.0 u
+max displacement           81.7 u
+original HPWL         3705582.8 u
+legalized HPWL        3705681.9 u
+delta HPWL                    0 %
+
+ROW_SCAN scanned=90940 mismatches=0 apply=1
+ELECTRICAL_ECO_EDITED instances=111 dirty=275 removed_existing_wires=0 missing_guides=0
+CLOSURE_STAGE electrical_prepared

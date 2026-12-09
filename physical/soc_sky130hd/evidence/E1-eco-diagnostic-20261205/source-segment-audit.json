@@ -1,0 +1,180 @@
+{
+  "scope": "explicit NETS planar path-segment coordinates in DEF exported from archived ODB",
+  "planar_segments": 686090,
+  "saved_diagonal_count": 0,
+  "historical_round5_messages": 13,
+  "historical_exact_reproduced": 0,
+  "sram_count": 13,
+  "details": [
+    {
+      "net": "net13290",
+      "layer": "met2",
+      "reported_segment_dbu": [
+        693450,
+        270470,
+        693910,
+        271490
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[2\\].u_mem",
+      "nearest_sram_um": 21.09
+    },
+    {
+      "net": "net14506",
+      "layer": "met2",
+      "reported_segment_dbu": [
+        1329170,
+        941630,
+        1329630,
+        941970
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[5\\].u_mem",
+      "nearest_sram_um": 55.37
+    },
+    {
+      "net": "SRAM_CLK_LEAF_2_OUT14303",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        336510,
+        1162630,
+        347530,
+        1162290
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[11\\].u_mem",
+      "nearest_sram_um": 0.0
+    },
+    {
+      "net": "SRAM_CLK_LEAF_9_OUT14310",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1341510,
+        1642710,
+        1342970,
+        1643390
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[7\\].u_mem",
+      "nearest_sram_um": 0.0
+    },
+    {
+      "net": "net2464",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1485110,
+        1426130,
+        1486950,
+        1425790
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[6\\].u_mem",
+      "nearest_sram_um": 28.87
+    },
+    {
+      "net": "net2459",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1554110,
+        1284690,
+        1554190,
+        1284350
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[5\\].u_mem",
+      "nearest_sram_um": 121.47
+    },
+    {
+      "net": "net2464",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1519610,
+        1372070,
+        1520070,
+        1372410
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[6\\].u_mem",
+      "nearest_sram_um": 82.59
+    },
+    {
+      "net": "net2464",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1517770,
+        1429530,
+        1518230,
+        1429190
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[6\\].u_mem",
+      "nearest_sram_um": 25.47
+    },
+    {
+      "net": "net2417",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        981410,
+        749870,
+        982790,
+        750210
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[2\\].u_mem",
+      "nearest_sram_um": 286.99
+    },
+    {
+      "net": "net2459",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1693490,
+        1230290,
+        1693950,
+        1229950
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[5\\].u_mem",
+      "nearest_sram_um": 69.2677
+    },
+    {
+      "net": "net2459",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1655770,
+        1355070,
+        1661290,
+        1355410
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[6\\].u_mem",
+      "nearest_sram_um": 99.59
+    },
+    {
+      "net": "SRAM_CLK_LEAF_8_OUT14309",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1676510,
+        1642710,
+        1677390,
+        1642370
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[6\\].u_mem",
+      "nearest_sram_um": 0.0
+    },
+    {
+      "net": "net2459",
+      "layer": "met1",
+      "reported_segment_dbu": [
+        1616210,
+        1298970,
+        1620350,
+        1299310
+      ],
+      "stored_exact_segment": false,
+      "nearest_sram": "memory.g_bank\\[5\\].u_mem",
+      "nearest_sram_um": 136.09
+    }
+  ],
+  "saved_diagonal_examples": []
+}

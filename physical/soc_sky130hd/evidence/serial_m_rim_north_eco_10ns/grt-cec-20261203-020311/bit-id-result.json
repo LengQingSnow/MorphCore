@@ -1,0 +1,21 @@
+{
+  "top": "morphcore_soc",
+  "gold_json_gz_sha256": "215c3ede4be987b69425cd7fa3ee9649362793bf61f7299d6ebb1073fa99d958",
+  "gate_json_gz_sha256": "080e7df6b278811f5c86ec171a8e03e764d308d230cf414ac4606b184f83698f",
+  "enable_gated_d_pins": 0,
+  "ports": 30862,
+  "input_bits": 8808,
+  "output_bits": 23004,
+  "equivalent": true,
+  "aig_cells": [
+    {
+      "$_AND_": 125390,
+      "$_NOT_": 214458
+    },
+    {
+      "$_AND_": 125395,
+      "$_NOT_": 214467
+    }
+  ],
+  "counterexample_outputs": []
+}

@@ -1,0 +1,85 @@
+{
+  "top": "sram22_probe",
+  "positions_in_odb": 7474,
+  "positions_in_physical": 7474,
+  "via_occurrences": 11073,
+  "external_port_count": 81,
+  "expected_instance_terminals": 29250,
+  "physically_assigned_terminals": 22819,
+  "distinct_intended_nets": 346,
+  "physical_clusters": 346,
+  "missing_cells": {},
+  "unexpected_cells": {},
+  "missing_or_ambiguous_terminals": 6505,
+  "missing_examples": [
+    "FILLER_0_0/VNB",
+    "FILLER_0_8/VNB",
+    "FILLER_0_16/VNB",
+    "FILLER_0_24/VNB",
+    "FILLER_0_28/VNB",
+    "FILLER_0_31/VNB",
+    "FILLER_0_39/VNB",
+    "FILLER_0_47/VNB",
+    "FILLER_0_55/VNB",
+    "FILLER_0_59/VNB"
+  ],
+  "missing_by_master": {
+    "sky130_fd_sc_hd__inv_6": {
+      "unexposed/Y": 4
+    },
+    "sky130_fd_sc_hd__inv_8": {
+      "unexposed/Y": 1
+    },
+    "sky130_fd_sc_hd__bufinv_16": {
+      "unexposed/Y": 1
+    },
+    "sky130_fd_sc_hd__clkinvlp_4": {
+      "unexposed/Y": 1
+    },
+    "sky130_fd_sc_hd__fill_8": {
+      "unexposed/VNB": 4644
+    },
+    "sky130_fd_sc_hd__fill_4": {
+      "unexposed/VNB": 681
+    },
+    "sky130_fd_sc_hd__fill_2": {
+      "unexposed/VNB": 618
+    },
+    "sky130_fd_sc_hd__fill_1": {
+      "unexposed/VNB": 562
+    }
+  },
+  "extra_named_pins": {},
+  "expected_unconnected": 7,
+  "unexpectedly_connected": [],
+  "opens": {},
+  "shorts": {},
+  "short_examples": {},
+  "changed_oracle_pin": [],
+  "instances_by_master": {
+    "sky130_fd_sc_hd__and3b_1": 1,
+    "sky130_fd_sc_hd__and2_1": 2,
+    "sky130_fd_sc_hd__dfxtp_1": 48,
+    "sky130_fd_sc_hd__edfxtp_1": 32,
+    "sram22_256x32m4w8": 1,
+    "sky130_fd_sc_hd__buf_16": 5,
+    "sky130_fd_sc_hd__dlygate4sd3_1": 42,
+    "sky130_fd_sc_hd__tapvpwrvgnd_1": 693,
+    "sky130_fd_sc_hd__clkdlybuf4s50_1": 80,
+    "sky130_fd_sc_hd__buf_4": 2,
+    "sky130_fd_sc_hd__buf_2": 34,
+    "sky130_fd_sc_hd__clkbuf_16": 13,
+    "sky130_fd_sc_hd__inv_6": 4,
+    "sky130_fd_sc_hd__inv_8": 1,
+    "sky130_fd_sc_hd__bufinv_16": 1,
+    "sky130_fd_sc_hd__clkinvlp_4": 1,
+    "sky130_fd_sc_hd__clkinv_4": 1,
+    "sky130_fd_sc_hd__clkinv_16": 1,
+    "sky130_fd_sc_hd__clkbuf_4": 3,
+    "sky130_fd_sc_hd__diode_2": 4,
+    "sky130_fd_sc_hd__fill_8": 4644,
+    "sky130_fd_sc_hd__fill_4": 681,
+    "sky130_fd_sc_hd__fill_2": 618,
+    "sky130_fd_sc_hd__fill_1": 562
+  }
+}

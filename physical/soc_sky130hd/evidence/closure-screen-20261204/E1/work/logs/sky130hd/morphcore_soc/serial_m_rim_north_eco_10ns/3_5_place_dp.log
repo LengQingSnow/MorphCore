@@ -1,0 +1,44 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 3 thread(s).
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 598176.20 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629379.69 um^2
+[INFO DPL-0009] Utilization: 69.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 202 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                   67742
+Diamond Move Success:          67742 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.57s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves               67742
+total displacement     151176.4 u
+average displacement        1.7 u
+max displacement          147.7 u
+original HPWL         3504256.3 u
+legalized HPWL        3608273.3 u
+delta HPWL                    3 %
+
+[INFO DPL-0020] Mirrored 24383 instances
+[INFO DPL-0021] HPWL before          3608273.3 u
+[INFO DPL-0022] HPWL after           3572284.4 u
+[INFO DPL-0023] HPWL delta               -1.0 %
+[INFO FLW-0012] Placement violations .
+Report metrics stage 3, detailed place...
+
+==========================================================================
+detailed place report_design_area
+--------------------------------------------------------------------------
+Design area 2227556 um^2 69% utilization.
+Elapsed time: 0:25.70[h:]min:sec. CPU time: user 17.72 sys 0.41 (70%). Peak memory: 776764KB.

@@ -1,0 +1,7 @@
+make: Entering directory '/work/eval6/obj_dir'
+g++  -I.  -MMD -I/usr/local/share/verilator/include -I/usr/local/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable      -Os  -c -o serial_trace.o /work/serial_trace.cc
+g++    serial_trace.o verilated.o verilated_saif_c.o verilated_threads.o Vsoc_ab_probe__ALL.a    -pthread -lpthread -latomic   -o Vsoc_ab_probe
+make: Leaving directory '/work/eval6/obj_dir'
+- V e r i l a t i o n   R e p o r t: Verilator 5.040 2025-08-30 rev v5.040 (mod)
+- Verilator: Built from 0.000 MB sources in 0 modules, into 0.000 MB in 0 C++ files needing 0.000 MB
+- Verilator: Walltime 1.077 s (elab=0.000, cvt=0.000, bld=1.053); cpu 0.008 s on 2 threads; alloced 29.262 MB

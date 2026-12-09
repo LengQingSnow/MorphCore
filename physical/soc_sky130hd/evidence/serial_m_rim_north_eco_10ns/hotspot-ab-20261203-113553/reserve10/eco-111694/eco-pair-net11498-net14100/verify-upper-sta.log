@@ -1,0 +1,21 @@
+Violating slew pins 382 -> 382; added 0; cleared 0
+Violating cap pins 93 -> 93; added 0; cleared 0
+Worst setup through net14100 1.4986989 -> 1.4727029 ns
+Worst hold through net14100 4.3089757 -> 4.3495369 ns
+sta-before
+Found 408 unannotated drivers.
+Found 0 partially unannotated drivers.
+worst slack max -0.4004379
+worst slack min -0.0419000
+tns max -55.6849709
+tns min -0.3061873
+Worst minimum-path check: 0.4112353    2.2958503   library removal time
+sta-upper
+Found 408 unannotated drivers.
+Found 0 partially unannotated drivers.
+worst slack max -0.4000773
+worst slack min -0.0419000
+tns max -55.6853294
+tns min -0.3061873
+Worst minimum-path check: 0.4112353    2.2958503   library removal time
+COMPARISON_COMPLETE

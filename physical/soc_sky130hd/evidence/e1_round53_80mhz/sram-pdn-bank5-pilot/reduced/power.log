@@ -1,0 +1,19 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+[INFO ODB-0227] LEF file: /orfs-flow/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /morphcore/experiments/sram22_1k_finish/macro/sram22_256x32m4w8.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /trial/probe.def
+[INFO ODB-0128] Design: sram_pdn_probe
+[INFO ODB-0130]     Created 2 pins.
+[INFO ODB-0131]     Created 1 components and 82 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 2 connections.
+[INFO ODB-0134] Finished DEF file: /trial/probe.def
+MACRO_RAIL vdd VDD
+[INFO PSM-0040] All shapes on net VDD are connected.
+POWER_RESULT VDD code=0 value=1
+MACRO_RAIL vss VSS
+[INFO PSM-0040] All shapes on net VSS are connected.
+POWER_RESULT VSS code=0 value=1

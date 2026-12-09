@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="258" viewBox="0 0 560 258" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="560" height="258" fill="#FAF9F5" rx="6"/>
+<text x="17" y="24" font-size="15" fill="#3D3929" text-anchor="start" font-weight="bold">Single PE · Cell Area</text>
+<text x="543" y="24" font-size="10" fill="#73726C" text-anchor="end">SKY130HD · 10 ns · finish</text>
+<path d="M90.0 44 V184" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<text x="90.0" y="199" font-size="10" fill="#73726C" text-anchor="middle">0k</text>
+<path d="M197.5 44 V184" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<text x="197.5" y="199" font-size="10" fill="#73726C" text-anchor="middle">5k</text>
+<path d="M305.0 44 V184" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<text x="305.0" y="199" font-size="10" fill="#73726C" text-anchor="middle">10k</text>
+<path d="M412.5 44 V184" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<text x="412.5" y="199" font-size="10" fill="#73726C" text-anchor="middle">15k</text>
+<path d="M520.0 44 V184" stroke="#C8C4B8" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<text x="520.0" y="199" font-size="10" fill="#73726C" text-anchor="middle">20k</text>
+<text x="78" y="72" font-size="12" fill="#3D3929" text-anchor="end" font-weight="bold">Original</text>
+<rect x="90" y="52" width="379.0063" height="29" fill="#B4AFA4" rx="3"/>
+<text x="479.0063" y="71" font-size="11" fill="#3D3929" text-anchor="start">17,628.2</text>
+<text x="78" y="120" font-size="12" fill="#3D3929" text-anchor="end" font-weight="bold">eval5</text>
+<rect x="90" y="100" width="240.5205" height="29" fill="#8399B1" rx="3"/>
+<text x="340.52049999999997" y="119" font-size="11" fill="#3D3929" text-anchor="start">11,187</text>
+<text x="78" y="168" font-size="12" fill="#3D3929" text-anchor="end" font-weight="bold">eval6</text>
+<rect x="90" y="148" width="186.072825" height="29" fill="#D97757" rx="3"/>
+<text x="286.07282499999997" y="167" font-size="11" fill="#3D3929" text-anchor="start">8,654.55</text>
+<text x="305" y="217" font-size="10" fill="#73726C" text-anchor="middle">Standard Cell Area (µm²)</text>
+<text x="17" y="243" font-size="11" fill="#73726C" text-anchor="start">eval6 vs. original</text>
+<text x="543" y="243" font-size="20" fill="#A45339" text-anchor="end" font-weight="bold">−50.91%</text>
+</svg>

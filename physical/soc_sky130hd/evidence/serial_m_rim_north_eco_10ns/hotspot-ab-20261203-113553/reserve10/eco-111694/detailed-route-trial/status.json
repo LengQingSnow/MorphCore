@@ -1,0 +1,73 @@
+{
+  "state": "exited",
+  "reason": "openroad_exit",
+  "elapsed_s": 6992.5,
+  "openroad_exit_code": 0,
+  "decision": {
+    "continue_to_round_5": true,
+    "iteration_1": {
+      "start_s": 1367.8,
+      "violations": 106073,
+      "wall": "00:16:59",
+      "peak_mb": 3775.8,
+      "observed_s": 2387.7,
+      "baseline_violations": 113841
+    },
+    "iteration_0": {
+      "start_s": 214.1,
+      "violations": 154536,
+      "wall": "00:19:13",
+      "peak_mb": 3671.9,
+      "observed_s": 1367.7,
+      "baseline_violations": 162672
+    },
+    "rule": "Round 1 must beat 113841 violations"
+  },
+  "iterations": {
+    "0": {
+      "start_s": 214.1,
+      "violations": 154536,
+      "wall": "00:19:13",
+      "peak_mb": 3671.9,
+      "observed_s": 1367.7,
+      "baseline_violations": 162672
+    },
+    "1": {
+      "start_s": 1367.8,
+      "violations": 106073,
+      "wall": "00:16:59",
+      "peak_mb": 3775.8,
+      "observed_s": 2387.7,
+      "baseline_violations": 113841
+    },
+    "2": {
+      "start_s": 2387.9,
+      "violations": 100569,
+      "wall": "00:15:39",
+      "peak_mb": 3775.8,
+      "observed_s": 3327.3
+    },
+    "3": {
+      "start_s": 3327.4,
+      "violations": 42782,
+      "wall": "00:29:57",
+      "peak_mb": 3775.8,
+      "observed_s": 5125.2
+    },
+    "4": {
+      "start_s": 5125.4,
+      "violations": 26612,
+      "wall": "00:17:59",
+      "peak_mb": 3775.8,
+      "observed_s": 6204.5
+    },
+    "5": {
+      "start_s": 6204.7,
+      "violations": 21863,
+      "wall": "00:12:54",
+      "peak_mb": 3775.8,
+      "observed_s": 6979.6,
+      "baseline_violations": 30985
+    }
+  }
+}

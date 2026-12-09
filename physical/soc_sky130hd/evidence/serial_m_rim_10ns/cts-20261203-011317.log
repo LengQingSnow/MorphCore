@@ -1,0 +1,851 @@
+Running cts.tcl, stage 4_1_cts
+clock_tree_synthesis -sink_clustering_enable -balance_levels
+[WARNING CTS-0132] -balance_levels is obsolete.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk_i" found for clock "core_clock".
+[INFO CTS-0011]  Clock net "clk_i" for macros has 14 sinks.
+[INFO CTS-0011]  Clock net "clk_i_regs" for registers has 6410 sinks.
+[INFO CTS-0010]  Clock net "cpu.clk" has 1971 sinks.
+[INFO CTS-0008] TritonCTS found 3 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i.
+[INFO CTS-0028]  Total number of sinks: 14.
+[INFO CTS-0029]  Macro  sinks will be clustered in groups of up to 4 and with maximum cluster diameter of 845.8 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 4 and clustering diameter of 846.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 5.
+[INFO CTS-0024]  Normalized sink region: [(24.7412, 16.7382), (123.271, 113.415)].
+[INFO CTS-0025]     Width:  98.5294.
+[INFO CTS-0026]     Height: 96.6765.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 3
+    Sub-region size: 49.2647 X 96.6765
+[INFO CTS-0034]     Segment length (rounded): 24.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 5.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i_regs.
+[INFO CTS-0028]  Total number of sinks: 6410.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 14 and max clustering diameter of 162.
+[INFO CTS-0019]  Total number of sinks after clustering: 673.
+[INFO CTS-0024]  Normalized sink region: [(1.15012, 1.4), (124.183, 139.704)].
+[INFO CTS-0025]     Width:  123.0330.
+[INFO CTS-0026]     Height: 138.3044.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 337
+    Sub-region size: 123.0330 X 69.1522
+[INFO CTS-0034]     Segment length (rounded): 34.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 169
+    Sub-region size: 61.5165 X 69.1522
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 85
+    Sub-region size: 61.5165 X 34.5761
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 43
+    Sub-region size: 30.7582 X 34.5761
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 22
+    Sub-region size: 30.7582 X 17.2881
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 15.3791 X 17.2881
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 673.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net cpu.clk.
+[INFO CTS-0028]  Total number of sinks: 1971.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 14 and max clustering diameter of 331.
+[INFO CTS-0019]  Total number of sinks after clustering: 201.
+[INFO CTS-0024]  Normalized sink region: [(68.6283, 44.1207), (125.345, 139.433)].
+[INFO CTS-0025]     Width:  56.7167.
+[INFO CTS-0026]     Height: 95.3121.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 101
+    Sub-region size: 56.7167 X 47.6560
+[INFO CTS-0034]     Segment length (rounded): 24.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 51
+    Sub-region size: 28.3583 X 47.6560
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 26
+    Sub-region size: 28.3583 X 23.8280
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 13
+    Sub-region size: 14.1792 X 23.8280
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 201.
+[INFO CTS-0018]     Created 8 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 8 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:3, 3:3, 4:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 752 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 6.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 6.
+[INFO CTS-0015]     Created 752 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:9, 3:7, 4:9, 5:24, 6:19, 7:48, 8:66, 9:118, 10:174, 11:140, 12:76, 13:34, 14:3, 15:3, 16:2, 18:2, 19:2, 21:1..
+[INFO CTS-0017]     Max level of the clock tree: 6.
+[INFO CTS-0018]     Created 222 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 222 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:3, 4:1, 5:2, 6:11, 7:13, 8:19, 9:36, 10:41, 11:39, 12:30, 13:12, 14:5, 15:1, 17:2, 18:1, 24:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk_i"
+[INFO CTS-0099]  Sinks 14
+[INFO CTS-0100]  Leaf buffers 5
+[INFO CTS-0101]  Average sink wire length 2753.34 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0207]  Dummy loads inserted 4
+[INFO CTS-0098] Clock net "clk_i_regs"
+[INFO CTS-0099]  Sinks 7061
+[INFO CTS-0100]  Leaf buffers 673
+[INFO CTS-0101]  Average sink wire length 1232.17 um
+[INFO CTS-0102]  Path depth 5 - 6
+[INFO CTS-0207]  Dummy loads inserted 651
+[INFO CTS-0098] Clock net "cpu.clk"
+[INFO CTS-0099]  Sinks 2160
+[INFO CTS-0100]  Leaf buffers 201
+[INFO CTS-0101]  Average sink wire length 743.92 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Dummy loads inserted 189
+[INFO CTS-0033] Balancing latency for clock core_clock
+[INFO CTS-0036]  inserted 16 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 16
+[INFO CTS-0500] Runtime: 5.15s
+[INFO RSZ-0058] Using max wire length 2242um.
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 626444.56 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629379.69 um^2
+[INFO DPL-0009] Utilization: 69.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 202 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                    1845
+Diamond Move Success:           1845 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.73s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                1844
+total displacement      10388.3 u
+average displacement        0.1 u
+max displacement           31.6 u
+original HPWL         3737780.0 u
+legalized HPWL        3738614.1 u
+delta HPWL                    0 %
+
+repair_timing -verbose -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 368 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 368 out of 368 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -1.448 |     -376.9 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+      10* |       0 |       9 |        0 |      0 |     0 |    +0.0% |   -1.072 |     -254.6 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+      20* |       0 |      19 |        0 |      0 |     0 |    +0.0% |   -0.809 |     -176.7 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+      30* |       0 |      27 |        1 |      0 |     1 |    +0.0% |   -0.701 |     -138.4 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[0\]$_DFFE_PP_/DE
+      40* |       0 |      33 |        2 |      0 |     4 |    +0.0% |   -0.556 |     -104.1 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+      50* |       0 |      39 |        5 |      0 |     5 |    +0.0% |   -0.454 |      -73.7 |    368 | cpu.u_ibex_core.if_stage_i.instr_rdata_alu_id_o\[22\]$_DFFE_PP_/D
+      60* |       0 |      47 |        5 |      0 |     7 |    +0.0% |   -0.369 |      -56.2 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+      70* |       0 |      52 |        8 |      0 |    10 |    +0.0% |   -0.344 |      -51.4 |    368 | cpu.u_ibex_core.if_stage_i.illegal_c_insn_id_o$_DFFE_PP_/D
+      80* |       0 |      59 |        9 |      0 |    12 |    +0.0% |   -0.291 |      -43.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[0\]$_DFFE_PP_/DE
+      90* |       0 |      65 |        9 |      0 |    16 |    +0.0% |   -0.199 |      -25.9 |    368 | wait_q\[31\]$_SDFFE_PN0P_/D
+     100* |       0 |      74 |       10 |      0 |    16 |    +0.0% |   -0.187 |      -17.5 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     110* |       0 |      82 |       11 |      0 |    17 |    +0.0% |   -0.158 |      -13.2 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     120* |       0 |      92 |       11 |      0 |    17 |    +0.0% |   -0.144 |      -11.7 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     130* |       0 |     100 |       12 |      0 |    18 |    +0.0% |   -0.125 |       -9.2 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[0\]$_DFFE_PP_/DE
+     140* |       0 |     107 |       12 |      1 |    20 |    +0.0% |   -0.122 |       -7.6 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[0\]$_DFFE_PP_/DE
+     150* |       0 |     114 |       14 |      1 |    21 |    +0.0% |   -0.059 |       -1.7 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     160* |       0 |     122 |       14 |      1 |    23 |    +0.0% |   -0.034 |       -0.7 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     170* |       0 |     130 |       14 |      2 |    24 |    +0.0% |   -0.092 |       -2.5 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     180* |       0 |     137 |       14 |      3 |    26 |    +0.0% |   -0.075 |       -2.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     190* |       0 |     144 |       14 |      3 |    29 |    +0.0% |   -0.127 |       -3.7 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     200* |       0 |     146 |       15 |      3 |    36 |    +0.0% |   -0.067 |       -1.7 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     210* |       0 |     152 |       17 |      3 |    38 |    +0.0% |   -0.020 |       -0.2 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     217* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     218* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     219* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     220* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     220* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     221* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     222* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     223* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     224* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     225* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     226* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     227* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     228* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     229* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     230* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     230* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     231* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     232* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     233* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     234* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     235* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     236* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     237* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     238* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     239* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     240* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     240* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     241* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     242* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     243* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     244* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     245* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     246* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     247* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     248* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     249* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     250* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     250* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     251* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     252* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     253* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     254* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     255* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     256* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     257* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     258* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     259* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     260* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     260* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     261* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     262* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     263* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     264* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     265* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     266* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     267* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     268* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     269* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     270* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     270* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     271* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     272* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     273* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     274* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     275* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     276* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     277* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     278* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     279* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     280* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     280* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     281* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     282* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     283* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     284* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     285* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     286* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     287* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     288* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     289* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     290* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     290* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     291* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     292* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     293* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     294* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     295* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     296* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     297* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     298* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     299* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     300* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     300* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     301* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     302* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     303* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     304* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     305* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     306* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     307* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     308* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     309* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     310* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     310* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     311* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     312* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     313* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     314* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     315* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     316* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     317* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     318* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     319* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     320* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     320* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     321* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     322* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     323* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     324* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     325* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     326* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     327* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     328* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     329* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     330* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     330* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     331* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     332* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     333* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     334* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     335* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     336* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     337* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     338* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     339* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     340* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     340* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     341* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     342* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     343* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     344* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     345* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     346* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     347* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     348* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     349* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     350* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     350* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     351* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     352* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     353* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     354* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     355* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     356* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     357* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     358* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     359* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     360* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     360* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     361* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     362* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     363* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     364* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     365* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     366* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     367* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     368* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     369* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     370* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     370* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     371* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     372* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     373* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     374* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     375* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     376* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     377* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     378* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     379* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     380* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     380* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     381* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     382* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     383* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     384* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     385* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     386* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     387* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     388* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     389* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     390* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     390* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     391* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     392* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     393* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     394* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     395* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     396* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     397* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     398* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     399* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     400* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     400* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     401* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     402* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     403* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     404* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     405* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     406* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     407* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     408* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     409* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     410* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     410* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     411* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     412* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     413* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     414* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     415* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     416* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     417* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     418* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     419* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     420* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     420* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     421* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     422* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     423* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     424* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     425* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     426* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     427* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     428* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     429* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     430* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     430* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     431* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     432* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     433* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     434* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     435* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     436* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     437* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     438* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     439* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     440* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     440* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     441* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     442* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     443* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     444* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     445* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     446* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     447* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     448* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     449* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     450* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     450* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     451* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     452* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     453* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     454* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     455* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     456* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     457* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     458* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     459* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     460* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     460* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     461* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     462* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     463* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     464* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     465* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     466* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     467* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     468* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     469* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     470* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     470* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     471* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     472* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     473* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     474* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     475* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     476* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     477* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     478* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     479* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     480* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     480* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     481* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     482* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     483* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     484* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     485* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     486* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     487* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     488* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     489* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     490* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     490* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     491* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     492* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     493* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     494* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     495* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     496* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     497* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     498* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     499* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     500* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     500* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     501* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     502* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     503* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     504* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     505* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     506* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     507* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     508* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     509* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     510* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     510* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     511* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     512* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     513* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     514* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     515* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     516* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     517* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     518* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     519* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     520* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     520* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     521* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     522* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     523* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     524* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     525* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     526* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     527* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     528* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     529* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     530* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     530* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     531* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     532* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     533* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     534* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     535* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     536* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     537* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     538* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     539* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     540* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     540* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     541* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     542* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     543* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     544* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     545* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     546* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     547* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     548* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     549* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     550* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     550* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     551* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     552* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     553* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     554* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     555* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     556* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     557* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     558* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     559* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     560* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     560* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     561* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     562* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     563* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     564* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     565* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     566* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     567* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     568* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     569* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     570* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     570* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     571* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     572* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     573* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     574* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     575* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     576* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     577* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     578* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     579* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     580* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     580* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     581* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     582* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     583* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     584* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+     584* |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |    368 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+    final |       0 |     156 |       19 |      3 |    39 |    +0.0% |    0.001 |        0.0 |      0 | cpu.u_ibex_core.if_stage_i.gen_prefetch_buffer.prefetch_buffer_i.fifo_i.err_q\[1\]$_DFFE_PP_/DE
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 19 buffers.
+[INFO RSZ-0051] Resized 156 instances: 156 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 39 instances.
+[INFO RSZ-0049] Cloned 3 instances.
+[INFO RSZ-0505] Runtime: 18.28s
+[INFO RSZ-0046] Found 1860 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -2.449 | -1405.946 | io.gpio_meta[7]$_DFF_PN0_/RESET_B
+       10 |       1 |       5 |            0 |    +0.0% |  -2.251 | -1248.376 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+       20 |       1 |       7 |            0 |    +0.0% |  -2.251 | -1247.286 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+       30 |       4 |      20 |            0 |    +0.0% |  -2.251 | -764.185 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+       40 |       5 |      25 |            0 |    +0.0% |  -2.251 | -512.162 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+       50 |       5 |      25 |            0 |    +0.0% |  -2.251 | -512.162 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+       60 |       5 |      25 |            0 |    +0.0% |  -2.251 | -512.162 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+       70 |       5 |      25 |            0 |    +0.0% |  -2.251 | -512.162 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+       80 |       5 |      25 |            0 |    +0.0% |  -2.251 | -512.162 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+       90 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      100 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      110 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      120 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      130 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      140 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      150 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      160 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      170 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      180 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      190 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      200 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      210 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      220 |       6 |      29 |            0 |    +0.0% |  -2.251 | -339.788 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      230 |       6 |      37 |            0 |    +0.0% |  -2.251 | -335.675 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      240 |       8 |      42 |            0 |    +0.0% |  -2.251 | -279.094 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      250 |       8 |      42 |            0 |    +0.0% |  -2.251 | -279.094 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      260 |       8 |      42 |            0 |    +0.0% |  -2.251 | -279.094 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      270 |       8 |      42 |            0 |    +0.0% |  -2.251 | -279.094 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      280 |       8 |      42 |            0 |    +0.0% |  -2.251 | -279.094 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      290 |       8 |      42 |            0 |    +0.0% |  -2.251 | -279.094 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      300 |       8 |      42 |            0 |    +0.0% |  -2.251 | -279.094 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      310 |      10 |      46 |            0 |    +0.0% |  -2.251 | -243.671 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      320 |      10 |      46 |            0 |    +0.0% |  -2.251 | -243.671 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      330 |      10 |      46 |            0 |    +0.0% |  -2.251 | -243.671 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      340 |      10 |      46 |            0 |    +0.0% |  -2.251 | -243.671 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      350 |      10 |      46 |            0 |    +0.0% |  -2.251 | -243.671 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      360 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      370 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      380 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      390 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      400 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      410 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      420 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      430 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      440 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      450 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      460 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      470 |      12 |      51 |            0 |    +0.0% |  -2.251 | -199.936 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      480 |      13 |      52 |            0 |    +0.0% |  -2.251 | -215.017 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      490 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      500 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      510 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      520 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      530 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      540 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      550 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      560 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      570 |      14 |      56 |            0 |    +0.0% |  -2.251 | -147.325 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      580 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      590 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      600 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      610 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      620 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      630 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      640 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      650 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      660 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      670 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      680 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      690 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      700 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      710 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      720 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      730 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      740 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      750 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      760 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      770 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      780 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      790 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      800 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      810 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      820 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      830 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      840 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      850 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      860 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      870 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      880 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      890 |      14 |      64 |            0 |    +0.0% |  -2.251 | -138.467 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      900 |      14 |      66 |            0 |    +0.0% |  -2.251 | -138.071 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      910 |      14 |      66 |            0 |    +0.0% |  -2.251 | -138.071 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      920 |      14 |      66 |            0 |    +0.0% |  -2.251 | -138.071 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      930 |      14 |      66 |            0 |    +0.0% |  -2.251 | -138.071 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      940 |      14 |      66 |            0 |    +0.0% |  -2.251 | -138.071 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      950 |      14 |      66 |            0 |    +0.0% |  -2.251 | -138.071 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      960 |      14 |      66 |            0 |    +0.0% |  -2.251 | -138.071 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      970 |      14 |      68 |            0 |    +0.0% |  -2.251 | -131.615 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      980 |      15 |      72 |            0 |    +0.0% |  -2.251 | -94.445 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+      990 |      15 |      76 |            0 |    +0.0% |  -2.251 | -83.739 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1000 |      15 |      76 |            0 |    +0.0% |  -2.251 | -83.739 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1010 |      15 |      76 |            0 |    +0.0% |  -2.251 | -83.739 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1020 |      15 |      76 |            0 |    +0.0% |  -2.251 | -83.739 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1030 |      15 |      78 |            0 |    +0.0% |  -2.251 | -64.263 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1040 |      15 |      78 |            0 |    +0.0% |  -2.251 | -64.263 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1050 |      15 |      80 |            0 |    +0.0% |  -2.251 | -48.761 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1060 |      15 |      80 |            0 |    +0.0% |  -2.251 | -48.761 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1070 |      15 |      80 |            0 |    +0.0% |  -2.251 | -48.761 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1080 |      15 |      80 |            0 |    +0.0% |  -2.251 | -48.761 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1090 |      15 |      80 |            0 |    +0.0% |  -2.251 | -48.761 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1100 |      15 |      82 |            0 |    +0.0% |  -2.251 | -48.419 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1110 |      15 |      82 |            0 |    +0.0% |  -2.251 | -48.419 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1120 |      15 |      87 |            0 |    +0.0% |  -2.251 | -46.238 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1130 |      15 |      87 |            0 |    +0.0% |  -2.251 | -46.238 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1140 |      15 |      89 |            0 |    +0.1% |  -2.251 | -43.288 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1150 |      15 |      89 |            0 |    +0.1% |  -2.251 | -43.288 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1160 |      15 |      89 |            0 |    +0.1% |  -2.251 | -43.288 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1170 |      16 |      98 |            0 |    +0.1% |  -2.119 | -58.390 | io.tx_count[8]$_DFFE_PN0P_/RESET_B
+     1180 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1190 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1200 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1210 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1220 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1230 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1240 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1250 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1260 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1270 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1280 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1290 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1300 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1310 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1320 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1330 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1340 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1350 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1360 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1370 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1380 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1390 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1400 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1410 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1420 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1430 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1440 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1450 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1460 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1470 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1480 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1490 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1500 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1510 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1520 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1530 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1540 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1550 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1560 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1570 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1580 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1590 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1600 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1610 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1620 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1630 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1640 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1650 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1660 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1670 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1680 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1690 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1700 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1710 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1720 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1730 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1740 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1750 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1760 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1770 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1780 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1790 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1800 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1810 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1820 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1830 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1840 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1850 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+     1860 |      16 |     104 |            0 |    +0.1% |  -0.949 |  -2.868 | io.gpio_meta[7]$_DFF_PN0_/D
+    final |      16 |     115 |            0 |    +0.1% |   0.004 |   0.000 | memory.g_bank[5].u_mem/din[8]
+--------------------------------------------------------------------------------------
+[INFO RSZ-0132] Resized 16 instances.
+[INFO RSZ-0032] Inserted 115 hold buffers.
+[INFO RSZ-0506] Runtime: 5.62s
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 628864.38 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629379.69 um^2
+[INFO DPL-0009] Utilization: 70.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 202 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                     268
+Diamond Move Success:            268 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.58s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                 212
+total displacement        993.8 u
+average displacement        0.0 u
+max displacement           82.3 u
+original HPWL         3742698.0 u
+legalized HPWL        3743285.4 u
+delta HPWL                    0 %
+
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 2258244 um^2 70% utilization.
+Elapsed time: 1:10.36[h:]min:sec. CPU time: user 62.02 sys 1.40 (90%). Peak memory: 808264KB.
+cp /work/results/sky130hd/morphcore_soc/serial_m_rim_10ns/4_1_cts.odb /work/results/sky130hd/morphcore_soc/serial_m_rim_10ns/4_cts.odb

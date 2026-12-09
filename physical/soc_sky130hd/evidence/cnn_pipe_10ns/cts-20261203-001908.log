@@ -1,0 +1,1024 @@
+Running cts.tcl, stage 4_1_cts
+clock_tree_synthesis -sink_clustering_enable -balance_levels
+[WARNING CTS-0132] -balance_levels is obsolete.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk_i" found for clock "core_clock".
+[INFO CTS-0011]  Clock net "clk_i" for macros has 14 sinks.
+[INFO CTS-0011]  Clock net "clk_i_regs" for registers has 6255 sinks.
+[INFO CTS-0010]  Clock net "cpu.clk" has 1901 sinks.
+[INFO CTS-0008] TritonCTS found 3 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i.
+[INFO CTS-0028]  Total number of sinks: 14.
+[INFO CTS-0029]  Macro  sinks will be clustered in groups of up to 4 and with maximum cluster diameter of 845.8 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 4 and clustering diameter of 846.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 5.
+[INFO CTS-0024]  Normalized sink region: [(35.3529, 29.851), (117.021, 120.047)].
+[INFO CTS-0025]     Width:  81.6677.
+[INFO CTS-0026]     Height: 90.1961.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 3
+    Sub-region size: 81.6677 X 45.0980
+[INFO CTS-0034]     Segment length (rounded): 22.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 5.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i_regs.
+[INFO CTS-0028]  Total number of sinks: 6255.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 14 and max clustering diameter of 350.
+[INFO CTS-0019]  Total number of sinks after clustering: 642.
+[INFO CTS-0024]  Normalized sink region: [(3.60139, 1.96), (124.949, 139.867)].
+[INFO CTS-0025]     Width:  121.3473.
+[INFO CTS-0026]     Height: 137.9067.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 321
+    Sub-region size: 121.3473 X 68.9533
+[INFO CTS-0034]     Segment length (rounded): 34.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 161
+    Sub-region size: 60.6737 X 68.9533
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 81
+    Sub-region size: 60.6737 X 34.4767
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 41
+    Sub-region size: 30.3368 X 34.4767
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 21
+    Sub-region size: 30.3368 X 17.2383
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 15.1684 X 17.2383
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 642.
+[INFO CTS-0201] 13 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net cpu.clk.
+[INFO CTS-0028]  Total number of sinks: 1901.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 14 and max clustering diameter of 278.
+[INFO CTS-0019]  Total number of sinks after clustering: 230.
+[INFO CTS-0024]  Normalized sink region: [(0.970772, 1.5012), (91.1805, 109.701)].
+[INFO CTS-0025]     Width:  90.2097.
+[INFO CTS-0026]     Height: 108.2003.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 115
+    Sub-region size: 90.2097 X 54.1001
+[INFO CTS-0034]     Segment length (rounded): 28.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 58
+    Sub-region size: 45.1049 X 54.1001
+[INFO CTS-0034]     Segment length (rounded): 22.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 29
+    Sub-region size: 45.1049 X 27.0501
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 15
+    Sub-region size: 22.5524 X 27.0501
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 8
+    Sub-region size: 22.5524 X 13.5250
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (2241.956 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 230.
+[INFO CTS-0018]     Created 8 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 8 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:3, 3:3, 4:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 721 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 6.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 6.
+[INFO CTS-0015]     Created 721 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:8, 3:3, 4:10, 5:12, 6:26, 7:39, 8:76, 9:104, 10:138, 11:153, 12:84, 13:37, 14:7, 15:2, 16:3, 17:2, 18:1, 19:1..
+[INFO CTS-0017]     Max level of the clock tree: 6.
+[INFO CTS-0018]     Created 273 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 5.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 5.
+[INFO CTS-0015]     Created 273 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:6, 3:4, 4:9, 5:13, 6:26, 7:42, 8:36, 9:54, 10:29, 11:29, 12:10, 13:3, 14:1..
+[INFO CTS-0017]     Max level of the clock tree: 5.
+[INFO CTS-0098] Clock net "clk_i"
+[INFO CTS-0099]  Sinks 14
+[INFO CTS-0100]  Leaf buffers 5
+[INFO CTS-0101]  Average sink wire length 2905.94 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0207]  Dummy loads inserted 3
+[INFO CTS-0098] Clock net "clk_i_regs"
+[INFO CTS-0099]  Sinks 6881
+[INFO CTS-0100]  Leaf buffers 642
+[INFO CTS-0101]  Average sink wire length 1376.37 um
+[INFO CTS-0102]  Path depth 5 - 6
+[INFO CTS-0207]  Dummy loads inserted 626
+[INFO CTS-0098] Clock net "cpu.clk"
+[INFO CTS-0099]  Sinks 2107
+[INFO CTS-0100]  Leaf buffers 230
+[INFO CTS-0101]  Average sink wire length 1348.51 um
+[INFO CTS-0102]  Path depth 4 - 5
+[INFO CTS-0207]  Dummy loads inserted 206
+[INFO CTS-0033] Balancing latency for clock core_clock
+[INFO CTS-0036]  inserted 15 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 15
+[INFO CTS-0500] Runtime: 3.74s
+[INFO RSZ-0058] Using max wire length 2242um.
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 634181.98 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629483.54 um^2
+[INFO DPL-0009] Utilization: 70.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 202 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                    1854
+Diamond Move Success:           1854 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.51s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                1854
+total displacement      10700.8 u
+average displacement        0.1 u
+max displacement          147.3 u
+original HPWL         4555966.3 u
+legalized HPWL        4557025.1 u
+delta HPWL                    0 %
+
+repair_timing -verbose -repair_tns 100
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 1314 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 1314 out of 1314 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -5.854 |    -4390.1 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[10\].rf_reg_q\[30\]$_DFFE_PN0P_/D
+      10* |       0 |       7 |        0 |      0 |     2 |    +0.0% |   -5.419 |    -4050.2 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[10\].rf_reg_q\[30\]$_DFFE_PN0P_/D
+      20* |       0 |      15 |        3 |      0 |     3 |    +0.0% |   -5.187 |    -3870.9 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[10\].rf_reg_q\[30\]$_DFFE_PN0P_/D
+      30* |       0 |      24 |        4 |      0 |     3 |    +0.0% |   -5.073 |    -3815.3 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[10\].rf_reg_q\[30\]$_DFFE_PN0P_/D
+      40* |       0 |      30 |        5 |      1 |     5 |    +0.0% |   -4.618 |    -3729.7 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[24\].rf_reg_q\[30\]$_DFFE_PN0P_/D
+      50* |       0 |      34 |        9 |      1 |     8 |    +0.0% |   -4.480 |    -3689.9 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+      60* |       0 |      44 |        9 |      1 |     8 |    +0.0% |   -4.405 |    -3587.4 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[24\].rf_reg_q\[30\]$_DFFE_PN0P_/D
+      70* |       0 |      52 |        9 |      2 |     9 |    +0.0% |   -5.370 |    -3604.3 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[17\].rf_reg_q\[29\]$_DFFE_PN0P_/D
+      80* |       0 |      58 |       11 |      2 |    11 |    +0.0% |   -4.355 |    -3575.6 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+      90* |       0 |      65 |       13 |      2 |    13 |    +0.0% |   -4.365 |    -3576.0 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[20\].rf_reg_q\[29\]$_DFFE_PN0P_/D
+     100* |       0 |      72 |       18 |      2 |    14 |    +0.0% |   -4.328 |    -3540.6 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[11\].rf_reg_q\[29\]$_DFFE_PN0P_/D
+     110* |       0 |      75 |       22 |      3 |    17 |    +0.0% |   -4.296 |    -3531.7 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     120* |       0 |      83 |       24 |      3 |    18 |    +0.0% |   -4.290 |    -3514.7 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     130* |       0 |      89 |       27 |      3 |    19 |    +0.0% |   -4.276 |    -3485.4 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     140* |       0 |      96 |       29 |      4 |    20 |    +0.0% |   -4.284 |    -3493.4 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     150* |       0 |     100 |       29 |      4 |    26 |    +0.0% |   -4.313 |    -3467.8 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     160* |       0 |     106 |       35 |      4 |    26 |    +0.0% |   -4.314 |    -3497.1 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     170* |       0 |     111 |       37 |      4 |    29 |    +0.0% |   -4.221 |    -3451.9 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     180* |       0 |     117 |       37 |      4 |    33 |    +0.0% |   -4.192 |    -3340.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[31\]$_DFFE_PP_/D
+     190* |       0 |     122 |       37 |      4 |    38 |    +0.0% |   -4.164 |    -3366.2 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     200* |       1 |     125 |       40 |      4 |    41 |    +0.0% |   -4.101 |    -3309.9 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     210* |       1 |     131 |       40 |      4 |    45 |    +0.0% |   -4.092 |    -3308.2 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     220* |       1 |     135 |       44 |      4 |    47 |    +0.0% |   -4.103 |    -3303.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     230* |       1 |     141 |       47 |      4 |    50 |    +0.1% |   -4.052 |    -3302.7 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     240* |       1 |     148 |       50 |      4 |    51 |    +0.1% |   -4.031 |    -3273.6 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     250* |       1 |     151 |       50 |      4 |    58 |    +0.1% |   -4.089 |    -3274.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     260* |       1 |     156 |       51 |      4 |    62 |    +0.1% |   -4.029 |    -3260.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     270* |       2 |     160 |       55 |      4 |    64 |    +0.1% |   -4.034 |    -3274.3 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     280* |       2 |     167 |       56 |      4 |    66 |    +0.1% |   -4.018 |    -3255.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     290* |       2 |     171 |       58 |      4 |    71 |    +0.1% |   -4.022 |    -3255.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     300* |       2 |     174 |       58 |      4 |    78 |    +0.1% |   -4.056 |    -3255.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     310* |       2 |     178 |       59 |      4 |    83 |    +0.1% |   -4.087 |    -3256.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     320* |       2 |     179 |       60 |      4 |    91 |    +0.1% |   -4.119 |    -3256.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     330* |       3 |     186 |       60 |      4 |    93 |    +0.1% |   -4.009 |    -3255.8 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     340* |       4 |     190 |       62 |      4 |    96 |    +0.1% |   -4.001 |    -3241.3 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     350* |       5 |     194 |       62 |      4 |   101 |    +0.1% |   -4.018 |    -3215.6 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     360* |       5 |     196 |       66 |      4 |   105 |    +0.1% |   -4.012 |    -3206.1 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     370* |       5 |     202 |       70 |      4 |   107 |    +0.1% |   -3.980 |    -3200.9 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     380* |       5 |     205 |       72 |      4 |   112 |    +0.1% |   -4.078 |    -3173.9 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     390* |       5 |     209 |       74 |      4 |   116 |    +0.1% |   -3.982 |    -3173.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     400* |       5 |     214 |       78 |      4 |   118 |    +0.1% |   -3.948 |    -3172.6 |   1314 | cpu.u_ibex_core.id_stage_i.imd_val_q\[67\]$_DFFE_PN0P_/D
+     401* |       5 |     214 |       79 |      4 |   118 |    +0.1% |   -3.947 |    -3182.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     410* |       5 |     220 |       79 |      4 |   120 |    +0.1% |   -3.947 |    -3141.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     420* |       5 |     226 |       81 |      4 |   122 |    +0.1% |   -3.947 |    -3141.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     430* |       5 |     232 |       83 |      4 |   124 |    +0.1% |   -3.947 |    -3122.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     440* |       5 |     237 |       86 |      4 |   127 |    +0.1% |   -3.947 |    -3114.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     450* |       6 |     240 |       88 |      4 |   131 |    +0.1% |   -3.947 |    -3111.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     460* |       6 |     246 |       90 |      4 |   133 |    +0.1% |   -3.947 |    -3101.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     470* |       6 |     253 |       92 |      4 |   135 |    +0.1% |   -3.947 |    -3112.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     480* |       6 |     257 |       92 |      4 |   141 |    +0.1% |   -3.962 |    -3157.1 |   1314 | cpu.gen_regfile_ff.register_file_i.g_plain_rf.g_rf_flops\[10\].rf_reg_q\[30\]$_DFFE_PN0P_/D
+     490* |       7 |     264 |       94 |      4 |   141 |    +0.1% |   -3.947 |    -3104.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     500* |       7 |     270 |       95 |      4 |   144 |    +0.1% |   -3.947 |    -3093.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     507* |       6 |     245 |       89 |      4 |   132 |    +0.1% |   -3.947 |    -3095.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     510* |       6 |     246 |       90 |      4 |   132 |    +0.1% |   -3.947 |    -3101.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     520* |       6 |     254 |       92 |      4 |   133 |    +0.1% |   -3.947 |    -3097.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     530* |       6 |     262 |       93 |      4 |   134 |    +0.1% |   -3.947 |    -3090.9 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     540* |       7 |     267 |       95 |      4 |   136 |    +0.1% |   -3.947 |    -3089.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     544* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     550* |       7 |     268 |       95 |      4 |   136 |    +0.1% |   -3.947 |    -3089.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     550* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     556* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     560* |       7 |     267 |       95 |      4 |   135 |    +0.1% |   -3.947 |    -3089.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     562* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     568* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     570* |       7 |     265 |       95 |      4 |   135 |    +0.1% |   -3.947 |    -3089.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     574* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     580* |       7 |     268 |       95 |      4 |   136 |    +0.1% |   -3.947 |    -3089.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     580* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     586* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     590* |       7 |     267 |       95 |      4 |   135 |    +0.1% |   -3.947 |    -3089.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     592* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     598* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     600* |       7 |     265 |       95 |      4 |   135 |    +0.1% |   -3.947 |    -3089.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     604* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     610* |       7 |     268 |       95 |      4 |   136 |    +0.1% |   -3.947 |    -3089.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     610* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     616* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     620* |       7 |     267 |       95 |      4 |   135 |    +0.1% |   -3.947 |    -3089.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     622* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     629* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     630* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     637* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     640* |       7 |     265 |       95 |      5 |   135 |    +0.1% |   -3.947 |    -3089.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     644* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     650* |       7 |     268 |       95 |      5 |   135 |    +0.1% |   -3.947 |    -3089.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     651* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     658* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     660* |       7 |     265 |       95 |      4 |   135 |    +0.1% |   -3.947 |    -3089.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     665* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     670* |       7 |     267 |       95 |      5 |   135 |    +0.1% |   -3.947 |    -3089.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     673* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     680* |       7 |     268 |       95 |      5 |   136 |    +0.1% |   -3.947 |    -3089.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     680* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     687* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     690* |       7 |     265 |       95 |      5 |   135 |    +0.1% |   -3.947 |    -3089.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     694* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     700* |       7 |     268 |       95 |      5 |   135 |    +0.1% |   -3.947 |    -3089.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     702* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     710* |       7 |     269 |       95 |      5 |   136 |    +0.1% |   -3.947 |    -3089.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     710* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     718* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     720* |       7 |     265 |       95 |      4 |   135 |    +0.1% |   -3.947 |    -3089.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     726* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     730* |       7 |     266 |       95 |      5 |   135 |    +0.1% |   -3.947 |    -3089.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     734* |       7 |     265 |       94 |      4 |   135 |    +0.1% |   -3.947 |    -3082.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     740* |       7 |     267 |       95 |      4 |   137 |    +0.1% |   -3.947 |    -3090.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     750* |       7 |     276 |       95 |      4 |   138 |    +0.1% |   -3.947 |    -3094.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     760* |       7 |     283 |       96 |      4 |   140 |    +0.1% |   -3.947 |    -3083.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     768* |       7 |     286 |       97 |      4 |   143 |    +0.1% |   -3.947 |    -3079.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     770* |       7 |     287 |       97 |      4 |   143 |    +0.1% |   -3.947 |    -3079.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     771* |       7 |     287 |       97 |      4 |   144 |    +0.1% |   -3.947 |    -3079.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     774* |       7 |     288 |       97 |      4 |   145 |    +0.1% |   -3.947 |    -3078.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     780* |       7 |     290 |       98 |      5 |   146 |    +0.1% |   -3.947 |    -3078.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     790* |       7 |     297 |       98 |      6 |   148 |    +0.1% |   -3.947 |    -3075.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     792* |       7 |     297 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     795* |       7 |     298 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     798* |       7 |     299 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     800* |       7 |     300 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     801* |       7 |     300 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     804* |       7 |     301 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     807* |       7 |     302 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     810* |       7 |     303 |       99 |      6 |   150 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     810* |       7 |     303 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     813* |       7 |     304 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     816* |       7 |     305 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     819* |       7 |     306 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     820* |       7 |     306 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     822* |       7 |     307 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     825* |       7 |     308 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     828* |       7 |     309 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     830* |       7 |     310 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     831* |       7 |     310 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     834* |       7 |     311 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     837* |       7 |     312 |       99 |      6 |   149 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     840* |       7 |     313 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     841* |       7 |     313 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     844* |       7 |     314 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     847* |       7 |     315 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     850* |       7 |     317 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     851* |       7 |     317 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     854* |       7 |     318 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     857* |       7 |     319 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     860* |       7 |     320 |       99 |      7 |   150 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     860* |       7 |     320 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     863* |       7 |     321 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     866* |       7 |     322 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     869* |       7 |     323 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     870* |       7 |     323 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     872* |       7 |     324 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     875* |       7 |     325 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.9 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     878* |       7 |     326 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.9 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     880* |       7 |     327 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.9 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     881* |       7 |     327 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.9 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     885* |       7 |     329 |       99 |      7 |   149 |    +0.1% |   -3.947 |    -3074.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     889* |       7 |     330 |       99 |      8 |   150 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     890* |       7 |     330 |       99 |      8 |   150 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     892* |       7 |     331 |       99 |      8 |   150 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     895* |       7 |     332 |       99 |      8 |   150 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     898* |       7 |     333 |       99 |      8 |   150 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     900* |       7 |     334 |       99 |      8 |   150 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     901* |       7 |     334 |       99 |      8 |   150 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     904* |       7 |     335 |       99 |      8 |   150 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     908* |       7 |     337 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     910* |       7 |     338 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     911* |       7 |     338 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     914* |       7 |     339 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     917* |       7 |     340 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     920* |       7 |     341 |       99 |      8 |   152 |    +0.1% |   -3.947 |    -3075.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     920* |       7 |     341 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     923* |       7 |     342 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     926* |       7 |     343 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     929* |       7 |     344 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     930* |       7 |     344 |       99 |      8 |   151 |    +0.1% |   -3.947 |    -3075.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     935* |       7 |     347 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     938* |       7 |     348 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     940* |       7 |     349 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     941* |       7 |     349 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     944* |       7 |     350 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     947* |       7 |     351 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     950* |       7 |     352 |       99 |      9 |   152 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     950* |       7 |     352 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     953* |       7 |     353 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     956* |       7 |     354 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     959* |       7 |     355 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     960* |       7 |     355 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     962* |       7 |     356 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     965* |       7 |     357 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     968* |       7 |     358 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     970* |       7 |     359 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     971* |       7 |     359 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     974* |       7 |     360 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     977* |       7 |     361 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3074.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     980* |       7 |     363 |       99 |      9 |   151 |    +0.1% |   -3.947 |    -3070.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+     990* |       7 |     368 |      102 |     11 |   152 |    +0.1% |   -3.947 |    -3071.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1000* |       8 |     374 |      102 |     11 |   155 |    +0.1% |   -3.947 |    -3064.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1005* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1007* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1009* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1010* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1011* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1013* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1015* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1017* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1019* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1020* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1021* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1023* |       8 |     377 |      102 |     11 |   157 |    +0.1% |   -3.947 |    -3062.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1030* |       8 |     378 |      103 |     12 |   160 |    +0.1% |   -3.947 |    -3066.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1040* |       8 |     386 |      103 |     13 |   161 |    +0.1% |   -3.947 |    -3063.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1040* |       8 |     386 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1042* |       8 |     386 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1046* |       8 |     388 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1049* |       8 |     389 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1050* |       8 |     389 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1051* |       8 |     390 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1053* |       8 |     391 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1056* |       8 |     392 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1059* |       8 |     393 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1060* |       8 |     393 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1062* |       8 |     394 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1065* |       8 |     395 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1068* |       8 |     396 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1070* |       8 |     397 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1071* |       8 |     397 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1074* |       8 |     398 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1077* |       8 |     399 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1080* |       8 |     400 |      103 |     13 |   161 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1080* |       8 |     400 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1083* |       8 |     401 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1086* |       8 |     402 |      103 |     13 |   160 |    +0.1% |   -3.947 |    -3063.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1090* |       8 |     404 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1092* |       8 |     405 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1095* |       8 |     406 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1098* |       8 |     407 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1100* |       8 |     408 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1101* |       8 |     408 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1104* |       8 |     409 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1107* |       8 |     410 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1110* |       8 |     411 |      103 |     14 |   161 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1110* |       8 |     411 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1113* |       8 |     412 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1115* |       8 |     412 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1118* |       8 |     413 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1120* |       8 |     414 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1121* |       8 |     414 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1124* |       8 |     415 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1127* |       8 |     416 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1129* |       8 |     416 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1130* |       8 |     416 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1132* |       8 |     417 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1135* |       8 |     418 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1137* |       8 |     418 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1139* |       8 |     418 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1140* |       8 |     418 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1141* |       8 |     418 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1143* |       8 |     418 |      103 |     14 |   160 |    +0.1% |   -3.947 |    -3063.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1150* |       9 |     421 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1150* |       9 |     421 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1152* |       9 |     421 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1154* |       9 |     421 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1156* |       9 |     421 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1158* |       9 |     421 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1160* |       9 |     421 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1160* |       9 |     421 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1162* |       9 |     421 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1166* |       9 |     423 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1168* |       9 |     423 |      103 |     15 |   160 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1170* |       9 |     423 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1170* |       9 |     423 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1172* |       9 |     423 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1174* |       9 |     423 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1176* |       9 |     423 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1178* |       9 |     423 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1180* |       9 |     423 |      103 |     15 |   162 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1180* |       9 |     423 |      103 |     15 |   161 |    +0.1% |   -3.947 |    -3062.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1190* |       9 |     431 |      103 |     15 |   162 |    +0.1% |   -3.947 |    -3048.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1200* |       9 |     437 |      103 |     15 |   166 |    +0.1% |   -3.947 |    -3044.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1210* |       9 |     442 |      105 |     15 |   169 |    +0.1% |   -3.947 |    -3047.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1210* |       9 |     437 |      103 |     15 |   166 |    +0.1% |   -3.947 |    -3044.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1220* |       9 |     440 |      106 |     17 |   168 |    +0.1% |   -3.947 |    -3049.9 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1228* |       9 |     445 |      107 |     17 |   170 |    +0.1% |   -3.947 |    -3045.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1230* |       9 |     446 |      107 |     17 |   170 |    +0.1% |   -3.947 |    -3045.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1231* |       9 |     446 |      107 |     17 |   170 |    +0.1% |   -3.947 |    -3045.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1240* |       9 |     452 |      108 |     18 |   170 |    +0.1% |   -3.947 |    -3049.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1241* |       9 |     448 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1244* |       9 |     449 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1247* |       9 |     450 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1250* |       9 |     451 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3045.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1250* |       9 |     451 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1253* |       9 |     452 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1256* |       9 |     453 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1260* |       9 |     456 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1262* |       9 |     457 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1270* |       9 |     461 |      109 |     18 |   171 |    +0.1% |   -3.947 |    -3047.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1272* |       9 |     458 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1280* |       9 |     462 |      109 |     18 |   171 |    +0.1% |   -3.947 |    -3047.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1280* |       9 |     458 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1283* |       9 |     459 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1286* |       9 |     460 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1289* |       9 |     461 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1290* |       9 |     461 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1292* |       9 |     462 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1295* |       9 |     463 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1298* |       9 |     464 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1300* |       9 |     464 |      108 |     18 |   170 |    +0.1% |   -3.947 |    -3048.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1300* |       9 |     464 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1308* |       9 |     464 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1310* |       9 |     465 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1320* |       9 |     472 |      109 |     18 |   171 |    +0.1% |   -3.947 |    -3047.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1320* |       9 |     466 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1328* |       9 |     466 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1330* |       9 |     466 |      108 |     18 |   170 |    +0.1% |   -3.947 |    -3048.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1336* |       9 |     466 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1340* |       9 |     467 |      109 |     18 |   170 |    +0.1% |   -3.947 |    -3047.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1344* |       9 |     466 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1350* |       9 |     469 |      109 |     18 |   170 |    +0.1% |   -3.947 |    -3047.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1352* |       9 |     466 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1360* |       9 |     470 |      109 |     18 |   171 |    +0.1% |   -3.947 |    -3047.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1360* |       9 |     466 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1367* |       9 |     466 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3045.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1370* |       9 |     468 |      107 |     18 |   170 |    +0.1% |   -3.947 |    -3003.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1380* |       9 |     474 |      108 |     18 |   173 |    +0.1% |   -3.947 |    -3003.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1380* |       9 |     471 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1387* |       9 |     471 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1390* |       9 |     472 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3006.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1395* |       9 |     471 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1398* |       9 |     472 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1400* |       9 |     473 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1409* |       9 |     473 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1410* |       9 |     473 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1412* |       9 |     474 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1420* |       9 |     479 |      109 |     18 |   171 |    +0.2% |   -3.947 |    -3005.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1421* |       9 |     474 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1429* |       9 |     474 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1430* |       9 |     474 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1437* |       9 |     474 |      107 |     18 |   171 |    +0.1% |   -3.947 |    -3003.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1440* |       9 |     475 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3002.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1447* |       9 |     476 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3002.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1450* |       9 |     477 |      109 |     18 |   171 |    +0.2% |   -3.947 |    -3005.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1453* |       9 |     476 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3002.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1459* |       9 |     476 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3002.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1460* |       9 |     476 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3002.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1467* |       9 |     477 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3002.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1470* |       9 |     478 |      109 |     18 |   171 |    +0.2% |   -3.947 |    -3005.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1473* |       9 |     477 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3002.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1480* |       9 |     480 |      109 |     19 |   172 |    +0.2% |   -3.947 |    -3008.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1490* |       9 |     486 |      109 |     20 |   175 |    +0.2% |   -3.947 |    -3007.1 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1492* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1498* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1500* |       9 |     478 |      109 |     18 |   171 |    +0.2% |   -3.947 |    -3004.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1500* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1510* |       9 |     484 |      109 |     20 |   171 |    +0.2% |   -3.947 |    -3007.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1516* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1520* |       9 |     480 |      108 |     19 |   171 |    +0.2% |   -3.947 |    -3007.2 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1530* |       9 |     487 |      109 |     20 |   172 |    +0.2% |   -3.947 |    -3005.8 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1530* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1536* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1540* |       9 |     479 |      109 |     18 |   172 |    +0.2% |   -3.947 |    -3004.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1542* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1550* |       9 |     482 |      109 |     20 |   171 |    +0.2% |   -3.947 |    -3008.3 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1556* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1560* |       9 |     479 |      109 |     18 |   172 |    +0.2% |   -3.947 |    -3004.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1562* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1568* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1570* |       9 |     478 |      108 |     19 |   171 |    +0.2% |   -3.947 |    -3018.6 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1580* |       9 |     486 |      109 |     20 |   171 |    +0.2% |   -3.947 |    -3006.5 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1583* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1590* |       9 |     481 |      109 |     20 |   171 |    +0.2% |   -3.947 |    -3009.4 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1600* |       9 |     490 |      109 |     20 |   172 |    +0.2% |   -3.947 |    -3005.0 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1600* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1600* |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1314 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1600+ |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1601+ |       9 |     478 |      108 |     18 |   171 |    +0.1% |   -3.947 |    -3001.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1606+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1607+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1608+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1609+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1610+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1610+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1611+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1612+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1613+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1614+ |       9 |     480 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1618+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1619+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1620+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1620+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1621+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1622+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1623+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1624+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1625+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1626+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1627+ |       9 |     483 |      108 |     18 |   173 |    +0.2% |   -3.947 |    -3000.3 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1630+ |       9 |     483 |      108 |     18 |   175 |    +0.2% |   -3.947 |    -2977.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1630+ |       9 |     483 |      108 |     18 |   175 |    +0.2% |   -3.947 |    -2977.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1635+ |       9 |     485 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2915.1 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1640+ |       9 |     489 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2892.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1641+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1642+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1643+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1644+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1645+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1646+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1647+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1648+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1649+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1650+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1650+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1651+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1652+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1653+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1654+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1655+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1656+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1657+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1658+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1659+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1660+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1660+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1661+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1662+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1663+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1664+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1665+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1666+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1667+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1668+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1669+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1670+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1670+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1671+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1672+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1673+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1674+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1675+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1676+ |       9 |     490 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2878.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1678+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1679+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1680+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1680+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1681+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1682+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1683+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1684+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1685+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1686+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1687+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1688+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1689+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1690+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1690+ |       9 |     491 |      108 |     18 |   177 |    +0.2% |   -3.947 |    -2875.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1692+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1693+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1694+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1695+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1696+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1697+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1698+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1699+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1700+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1701+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1702+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1703+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1704+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1705+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1706+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1707+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1708+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1709+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1710+ |       9 |     491 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2875.6 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1711+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1712+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1713+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1714+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1715+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1716+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1717+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1718+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1719+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1720+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1720+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1721+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1722+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1723+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1724+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1725+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1726+ |       9 |     492 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.7 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1728+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1729+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1730+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1730+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1731+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1732+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1733+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1734+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1735+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1736+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1737+ |       9 |     493 |      108 |     18 |   178 |    +0.2% |   -3.947 |    -2873.5 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1739+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1740+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1740+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1741+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1742+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1743+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1744+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1745+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1746+ |       9 |     493 |      108 |     18 |   179 |    +0.2% |   -3.947 |    -2873.4 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1748+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1749+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1750+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1750+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1751+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1752+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1753+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1754+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1755+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1756+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1757+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1758+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1759+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1760+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1760+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1761+ |       9 |     493 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2873.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1763+ |       9 |     494 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2866.1 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1766+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1767+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1768+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1769+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1770+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1770+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1771+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1772+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1773+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1774+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1775+ |       9 |     496 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.9 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1777+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1778+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1779+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1780+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1780+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1781+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1782+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1783+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1784+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1785+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1786+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1787+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1788+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1789+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1790+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1790+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1791+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1792+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1793+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1794+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1795+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1796+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1797+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1798+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1799+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    1800+ |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1212 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+    final |       9 |     497 |      108 |     18 |   180 |    +0.2% |   -3.947 |    -2860.0 |   1208 | npu.cmd.u_engine.u_pool.address_q\[30\]$_DFFE_PP_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0059] Removed 9 buffers.
+[INFO RSZ-0040] Inserted 108 buffers.
+[INFO RSZ-0051] Resized 497 instances: 497 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 180 instances.
+[INFO RSZ-0049] Cloned 18 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 40.75s
+[INFO RSZ-0046] Found 2080 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -7.252 | -1599.259 | memory.g_bank[0].u_mem/rstb
+       10 |      14 |      39 |            0 |    +0.0% |  -5.666 | -1036.536 | memory.g_bank[6].u_mem/rstb
+       20 |      19 |      63 |            0 |    +0.0% |  -5.155 | -935.126 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+       30 |      19 |      63 |            0 |    +0.0% |  -5.155 | -935.126 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+       40 |      19 |      63 |            0 |    +0.0% |  -5.155 | -935.126 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+       50 |      19 |      63 |            0 |    +0.0% |  -5.155 | -935.126 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+       60 |      19 |      63 |            0 |    +0.0% |  -5.155 | -935.126 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+       70 |      19 |      68 |            0 |    +0.0% |  -5.155 | -883.072 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+       80 |      19 |      72 |            0 |    +0.0% |  -5.155 | -821.767 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+       90 |      20 |      82 |            0 |    +0.1% |  -5.155 | -599.034 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      100 |      20 |      82 |            0 |    +0.1% |  -5.155 | -599.034 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      110 |      20 |      84 |            0 |    +0.1% |  -5.155 | -597.996 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      120 |      20 |      84 |            0 |    +0.1% |  -5.155 | -597.996 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      130 |      20 |      86 |            0 |    +0.1% |  -5.155 | -596.974 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      140 |      20 |      94 |            0 |    +0.1% |  -5.155 | -592.886 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      150 |      22 |     100 |            0 |    +0.1% |  -5.155 | -453.198 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      160 |      22 |     100 |            0 |    +0.1% |  -5.155 | -453.198 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      170 |      22 |     100 |            0 |    +0.1% |  -5.155 | -453.198 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      180 |      22 |     100 |            0 |    +0.1% |  -5.155 | -453.198 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      190 |      22 |     100 |            0 |    +0.1% |  -5.155 | -453.198 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      200 |      22 |     100 |            0 |    +0.1% |  -5.155 | -453.198 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      210 |      24 |     106 |            0 |    +0.1% |  -5.155 | -337.988 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      220 |      24 |     106 |            0 |    +0.1% |  -5.155 | -337.988 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      230 |      24 |     106 |            0 |    +0.1% |  -5.155 | -337.988 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      240 |      24 |     106 |            0 |    +0.1% |  -5.155 | -337.988 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      250 |      24 |     106 |            0 |    +0.1% |  -5.155 | -337.988 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      260 |      26 |     110 |            0 |    +0.1% |  -5.155 | -357.646 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      270 |      26 |     113 |            0 |    +0.1% |  -5.155 | -261.940 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      280 |      26 |     113 |            0 |    +0.1% |  -5.155 | -261.940 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      290 |      26 |     114 |            0 |    +0.1% |  -5.155 | -261.862 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      300 |      26 |     114 |            0 |    +0.1% |  -5.155 | -261.862 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      310 |      26 |     117 |            0 |    +0.1% |  -5.155 | -257.391 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      320 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      330 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      340 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      350 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      360 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      370 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      380 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      390 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      400 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      410 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      420 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      430 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      440 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      450 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      460 |      26 |     120 |            0 |    +0.1% |  -5.155 | -255.226 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      470 |      26 |     124 |            0 |    +0.1% |  -5.155 | -252.869 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      480 |      27 |     126 |            0 |    +0.1% |  -5.155 | -251.101 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      490 |      27 |     130 |            0 |    +0.1% |  -5.155 | -246.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      500 |      27 |     130 |            0 |    +0.1% |  -5.155 | -246.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      510 |      27 |     130 |            0 |    +0.1% |  -5.155 | -246.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      520 |      27 |     130 |            0 |    +0.1% |  -5.155 | -246.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      530 |      27 |     130 |            0 |    +0.1% |  -5.155 | -246.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      540 |      27 |     141 |            0 |    +0.1% |  -5.155 | -221.833 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      550 |      27 |     142 |            0 |    +0.1% |  -5.155 | -221.291 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      560 |      27 |     148 |            0 |    +0.1% |  -5.155 | -206.458 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      570 |      27 |     149 |            0 |    +0.1% |  -5.155 | -197.394 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      580 |      27 |     149 |            0 |    +0.1% |  -5.155 | -197.394 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      590 |      29 |     153 |            0 |    +0.1% |  -5.155 | -162.884 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      600 |      29 |     157 |            0 |    +0.1% |  -5.155 | -156.306 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      610 |      29 |     157 |            0 |    +0.1% |  -5.155 | -156.306 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      620 |      29 |     158 |            0 |    +0.1% |  -5.155 | -155.760 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      630 |      29 |     158 |            0 |    +0.1% |  -5.155 | -155.760 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      640 |      29 |     158 |            0 |    +0.1% |  -5.155 | -155.760 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      650 |      29 |     158 |            0 |    +0.1% |  -5.155 | -155.760 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      660 |      29 |     158 |            0 |    +0.1% |  -5.155 | -155.760 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      670 |      29 |     159 |            0 |    +0.1% |  -5.155 | -154.867 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      680 |      29 |     159 |            0 |    +0.1% |  -5.155 | -154.867 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      690 |      29 |     162 |            0 |    +0.1% |  -5.155 | -103.471 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      700 |      29 |     164 |            0 |    +0.1% |  -5.155 | -102.389 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      710 |      29 |     165 |            0 |    +0.1% |  -5.155 | -102.389 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      720 |      29 |     167 |            0 |    +0.1% |  -5.155 | -101.303 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      730 |      29 |     168 |            0 |    +0.1% |  -5.155 | -100.762 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      740 |      29 |     171 |            0 |    +0.1% |  -5.155 | -97.453 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      750 |      29 |     175 |            0 |    +0.1% |  -5.155 | -95.300 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      760 |      29 |     184 |            0 |    +0.1% |  -5.155 | -90.428 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      770 |      29 |     186 |            0 |    +0.1% |  -5.155 | -89.346 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      780 |      29 |     190 |            0 |    +0.1% |  -5.155 | -86.676 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      790 |      29 |     190 |            0 |    +0.1% |  -5.155 | -86.676 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      800 |      29 |     192 |            0 |    +0.1% |  -5.155 | -85.970 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      810 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      820 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      830 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      840 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      850 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      860 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      870 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      880 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      890 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      900 |      29 |     194 |            0 |    +0.1% |  -5.155 | -84.793 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      910 |      29 |     196 |            0 |    +0.1% |  -5.155 | -84.601 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      920 |      29 |     196 |            0 |    +0.1% |  -5.155 | -84.601 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      930 |      29 |     196 |            0 |    +0.1% |  -5.155 | -84.601 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      940 |      29 |     196 |            0 |    +0.1% |  -5.155 | -84.601 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      950 |      30 |     199 |            0 |    +0.1% |  -5.155 | -81.487 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      960 |      30 |     200 |            0 |    +0.1% |  -5.155 | -79.221 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      970 |      30 |     201 |            0 |    +0.1% |  -5.155 | -79.172 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      980 |      30 |     201 |            0 |    +0.1% |  -5.155 | -79.172 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+      990 |      30 |     201 |            0 |    +0.1% |  -5.155 | -79.172 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1000 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1010 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1020 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1030 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1040 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1050 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1060 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1070 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1080 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1090 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1100 |      30 |     202 |            0 |    +0.1% |  -5.155 | -78.128 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1110 |      30 |     204 |            0 |    +0.1% |  -5.155 | -77.901 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1120 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1130 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1140 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1150 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1160 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1170 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1180 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1190 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1200 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1210 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1220 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1230 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1240 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1250 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1260 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1270 |      30 |     205 |            0 |    +0.1% |  -5.155 | -77.179 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1280 |      30 |     208 |            0 |    +0.1% |  -5.155 | -75.768 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1290 |      31 |     210 |            0 |    +0.1% |  -5.155 | -79.831 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1300 |      31 |     211 |            0 |    +0.1% |  -5.155 | -70.807 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1310 |      31 |     213 |            0 |    +0.1% |  -5.155 | -69.131 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1320 |      31 |     213 |            0 |    +0.1% |  -5.155 | -69.131 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1330 |      31 |     215 |            0 |    +0.1% |  -5.155 | -68.510 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1340 |      31 |     215 |            0 |    +0.1% |  -5.155 | -68.510 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1350 |      31 |     215 |            0 |    +0.1% |  -5.155 | -68.510 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1360 |      31 |     217 |            0 |    +0.1% |  -5.155 | -65.438 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1370 |      31 |     217 |            0 |    +0.1% |  -5.155 | -65.438 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1380 |      31 |     217 |            0 |    +0.1% |  -5.155 | -65.438 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1390 |      31 |     217 |            0 |    +0.1% |  -5.155 | -65.438 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1400 |      32 |     221 |            0 |    +0.1% |  -5.155 | -59.464 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1410 |      32 |     222 |            0 |    +0.1% |  -5.155 | -59.463 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1420 |      32 |     223 |            0 |    +0.1% |  -5.155 | -59.080 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1430 |      32 |     223 |            0 |    +0.1% |  -5.155 | -59.080 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1440 |      32 |     223 |            0 |    +0.1% |  -5.155 | -59.080 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1450 |      32 |     223 |            0 |    +0.1% |  -5.155 | -59.080 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1460 |      32 |     223 |            0 |    +0.1% |  -5.155 | -59.080 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1470 |      32 |     223 |            0 |    +0.1% |  -5.155 | -59.080 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1480 |      32 |     225 |            0 |    +0.1% |  -5.155 | -58.839 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1490 |      32 |     228 |            0 |    +0.1% |  -5.155 | -58.608 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1500 |      32 |     228 |            0 |    +0.1% |  -5.155 | -58.608 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1510 |      32 |     229 |            0 |    +0.1% |  -5.155 | -58.396 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1520 |      32 |     229 |            0 |    +0.1% |  -5.155 | -58.396 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1530 |      32 |     229 |            0 |    +0.1% |  -5.155 | -58.396 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1540 |      32 |     229 |            0 |    +0.1% |  -5.155 | -58.396 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1550 |      32 |     229 |            0 |    +0.1% |  -5.155 | -58.396 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1560 |      32 |     230 |            0 |    +0.1% |  -5.155 | -57.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1570 |      32 |     230 |            0 |    +0.1% |  -5.155 | -57.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1580 |      32 |     230 |            0 |    +0.1% |  -5.155 | -57.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1590 |      32 |     230 |            0 |    +0.1% |  -5.155 | -57.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1600 |      32 |     230 |            0 |    +0.1% |  -5.155 | -57.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1610 |      32 |     230 |            0 |    +0.1% |  -5.155 | -57.904 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1620 |      32 |     231 |            0 |    +0.1% |  -5.155 | -57.269 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1630 |      32 |     231 |            0 |    +0.1% |  -5.155 | -57.269 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1640 |      32 |     231 |            0 |    +0.1% |  -5.155 | -57.269 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1650 |      32 |     231 |            0 |    +0.1% |  -5.155 | -57.269 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1660 |      32 |     232 |            0 |    +0.1% |  -5.155 | -57.139 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1670 |      32 |     232 |            0 |    +0.1% |  -5.155 | -57.139 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1680 |      32 |     232 |            0 |    +0.1% |  -5.155 | -57.139 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1690 |      32 |     232 |            0 |    +0.1% |  -5.155 | -57.139 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1700 |      32 |     233 |            0 |    +0.1% |  -5.155 | -56.603 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1710 |      32 |     234 |            0 |    +0.1% |  -5.155 | -56.201 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1720 |      32 |     235 |            0 |    +0.1% |  -5.155 | -56.079 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1730 |      32 |     235 |            0 |    +0.1% |  -5.155 | -56.079 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1740 |      33 |     236 |            0 |    +0.1% |  -5.155 | -56.060 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1750 |      34 |     238 |            0 |    +0.1% |  -4.966 | -56.471 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1760 |      34 |     239 |            0 |    +0.1% |  -4.966 | -56.395 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1770 |      34 |     239 |            0 |    +0.1% |  -4.966 | -56.395 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1780 |      34 |     240 |            0 |    +0.1% |  -4.966 | -54.099 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1790 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1800 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1810 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1820 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1830 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1840 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1850 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1860 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1870 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1880 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1890 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1900 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1910 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1920 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1930 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1940 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1950 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1960 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1970 |      34 |     241 |            0 |    +0.1% |  -4.966 | -54.027 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1980 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     1990 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2000 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2010 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2020 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2030 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2040 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2050 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2060 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2070 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2080 |      34 |     242 |            0 |    +0.1% |  -4.966 | -53.997 | npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/rstb
+     2090 |      38 |     266 |            0 |    +0.1% |  -1.940 | -14.480 | memory.g_bank[9].u_mem/rstb
+     2100 |      38 |     279 |            0 |    +0.1% |  -1.940 |  -8.552 | memory.g_bank[9].u_mem/rstb
+     2110 |      39 |     300 |            0 |    +0.2% |  -1.940 |  -2.193 | memory.g_bank[9].u_mem/rstb
+     2120 |      40 |     303 |            0 |    +0.2% |  -1.940 |  -1.990 | memory.g_bank[9].u_mem/rstb
+     2130 |      41 |     307 |            0 |    +0.2% |  -1.806 |  -2.404 | memory.g_bank[9].u_mem/rstb
+     2140 |      41 |     314 |            0 |    +0.2% |  -0.077 |  -0.349 | dvalid[0]$_DFF_P_/D
+     2150 |      41 |     314 |            0 |    +0.2% |  -0.077 |  -0.349 | dvalid[0]$_DFF_P_/D
+     2160 |      41 |     314 |            0 |    +0.2% |  -0.077 |  -0.349 | dvalid[0]$_DFF_P_/D
+     2170 |      41 |     314 |            0 |    +0.2% |  -0.077 |  -0.349 | dvalid[0]$_DFF_P_/D
+     2170 |      41 |     314 |            0 |    +0.2% |  -0.077 |  -0.349 | dvalid[0]$_DFF_P_/D
+    final |      41 |     315 |            0 |    +0.2% |   0.025 |   0.000 | fabric.d_addr_o[7]$_DFFE_PN0P_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0132] Resized 41 instances.
+[INFO RSZ-0032] Inserted 315 hold buffers.
+[INFO RSZ-0506] Runtime: 7.34s
+[INFO DPL-0006] Core area: 3226982.43 um^2
+[INFO DPL-0007] Movable instances area: 641423.93 um^2
+[INFO DPL-0008] Fixed instances area within core: 1629483.54 um^2
+[INFO DPL-0009] Utilization: 70.4%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 202 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                     717
+Diamond Move Success:            717 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO DPL-0500] Runtime: 0.55s
+Detailed Placement Analysis
+---------------------------------
+legalizer            diamond search
+total moves                 615
+total displacement       4374.7 u
+average displacement        0.1 u
+max displacement          141.1 u
+original HPWL         4584095.1 u
+legalized HPWL        4586704.3 u
+delta HPWL                    0 %
+
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 2270908 um^2 70% utilization.
+Elapsed time: 1:32.44[h:]min:sec. CPU time: user 84.65 sys 0.58 (92%). Peak memory: 780840KB.
+cp /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/4_1_cts.odb /work/results/sky130hd/morphcore_soc/cnn_pipe_10ns/4_cts.odb

@@ -1,0 +1,26 @@
+{
+  "top": "sram22_probe",
+  "gold_json_gz_sha256": "87b42418f80e6d7075cf2b2ffe791313a938694da7082e9f7f7eb9d38972f9eb",
+  "gate_json_gz_sha256": "c126ab2580197f19f4208e0e7a68a81ce9549f0f79191ad20cfe11f429062ae8",
+  "enable_gated_d_pins": 0,
+  "ports": 289,
+  "input_bits": 160,
+  "output_bits": 273,
+  "equivalent": false,
+  "aig_cells": [
+    {
+      "$_AND_": 4,
+      "$_NOT_": 1
+    },
+    {
+      "$_NOT_": 2,
+      "$_AND_": 4
+    }
+  ],
+  "counterexample_outputs": [
+    [
+      "rsp_valid",
+      0
+    ]
+  ]
+}

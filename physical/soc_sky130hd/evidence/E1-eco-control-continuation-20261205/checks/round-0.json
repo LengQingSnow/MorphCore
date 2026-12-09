@@ -1,0 +1,20 @@
+{
+  "round": 0,
+  "router_drc": 0,
+  "connectivity": 1,
+  "snapshot": "/baseline/round-53.odb",
+  "component_digest": "cb9e99b4ef05b9a926bf86cd2665754a77442c238121edfe7a2f019621e09d59",
+  "clock_nets": {
+    "SRAM_CLK_LEAF_6_OUT14307": {
+      "met1": 12.86
+    },
+    "SRAM_CLK_LEAF_7_OUT14308": {
+      "met1": 17.69
+    }
+  },
+  "drc_1010": false,
+  "drc_types": {},
+  "drc_layers": {},
+  "drc_marker_count": 0,
+  "decision": "continue"
+}

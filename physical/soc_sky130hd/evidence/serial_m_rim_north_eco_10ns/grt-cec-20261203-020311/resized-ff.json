@@ -1,0 +1,17 @@
+[
+  {
+    "from": "sky130_fd_sc_hd__dfrtp_1",
+    "to": "sky130_fd_sc_hd__dfrtp_2",
+    "instances": 2
+  },
+  {
+    "from": "sky130_fd_sc_hd__dfxtp_1",
+    "to": "sky130_fd_sc_hd__dfxtp_2",
+    "instances": 20
+  },
+  {
+    "from": "sky130_fd_sc_hd__dfxtp_1",
+    "to": "sky130_fd_sc_hd__dfxtp_4",
+    "instances": 2
+  }
+]

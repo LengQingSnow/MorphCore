@@ -1,0 +1,29 @@
+{
+  "top": "sram22_probe",
+  "instance": "u_mem",
+  "targets": [
+    "din[0]",
+    "din[1]"
+  ],
+  "target_nets": [
+    "net184",
+    "net173"
+  ],
+  "dbu_um": 0.001,
+  "master_transform": "r90 339640,48000",
+  "points_dbu": [
+    [
+      326465,
+      262280
+    ],
+    [
+      326465,
+      268380
+    ]
+  ],
+  "layer": [
+    68,
+    20
+  ],
+  "width_dbu": 200
+}

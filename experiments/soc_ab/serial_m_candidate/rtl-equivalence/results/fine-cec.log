@@ -1,0 +1,6 @@
+State relation {'direct state': 8448, 'explicit constant': 6, 'replicated PE control': 45} target unique 8381
+Storage inventory
+{'$_DLATCH_N_': 1, '$_DFF_PN0_': 140, '$_SDFFCE_PP0P_': 159, '$_DFF_PN1_': 6, '$_DFF_P_': 391, '$_SDFF_PP0_': 116, '$_SDFFCE_PN0P_': 334, '$_SDFF_PN0_': 144, '$_DFFE_PP_': 2524, '$_SDFFE_PP0P_': 454, '$_DFFE_PN0P_': 2176, '$_DFFE_PN1P_': 20, '$_SDFFCE_PN1P_': 5, '$_SDFFCE_PP1P_': 4, '$_SDFFE_PN0P_': 1713, '$_DFFE_PN_': 308, '$_SDFF_PP1_': 3, '$_DFF_N_': 1}
+{'$_SDFF_PN0_': 114, '$_SDFFCE_PP0P_': 155, '$_DFF_PN0_': 105, '$_DLATCH_N_': 1, '$_DFFE_PN0P_': 2209, '$_DFFE_PN1P_': 21, '$_DFF_PN1_': 5, '$_DFFE_PP_': 2511, '$_SDFFCE_PN0P_': 334, '$_SDFFE_PN0P_': 1695, '$_DFF_P_': 388, '$_SDFFE_PP0P_': 454, '$_SDFFCE_PP1P_': 4, '$_SDFFCE_PN1P_': 5, '$_SDFF_PP0_': 116, '$_DFFE_PN_': 260, '$_DFF_N_': 1, '$_SDFF_PP1_': 3}
+Inputs: 8808 outputs: 26124
+Networks are equivalent.  Time =    39.48 sec

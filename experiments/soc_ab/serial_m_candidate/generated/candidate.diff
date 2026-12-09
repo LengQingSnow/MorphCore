@@ -1,0 +1,10 @@
+--- prefetch/morphcore_soc.v
++++ serial_m/morphcore_soc.v
+@@ -24232,6 +24232,7 @@
+ 	ibex_top #(
+ 		.WritebackStage(1'b1),
+ 		.BranchTargetALU(1'b1),
++		.RV32M(32'sd1),
+ 		.BaseIsa(32'sd0),
+ 		.RV32ZC(32'sd0)
+ 	) cpu(

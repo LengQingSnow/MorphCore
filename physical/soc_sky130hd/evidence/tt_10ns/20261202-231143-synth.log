@@ -1,0 +1,35 @@
+/orfs-flow/flow/util/preprocessLib.py -i /orfs-flow/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -o /work/objects/sky130hd/morphcore_soc/tt_10ns/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Opening file for replace: /orfs-flow/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Commented 0 lines containing "original_pin"
+Replaced malformed functions 0
+Writing replaced file: /work/objects/sky130hd/morphcore_soc/tt_10ns/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+/orfs-flow/flow/util/preprocessLib.py -i /morphcore/experiments/sram22_1k_finish/macro/sram22_256x32m4w8_tt_025C_1v80.lib -o /work/objects/sky130hd/morphcore_soc/tt_10ns/lib/sram22_256x32m4w8_tt_025C_1v80.lib
+Opening file for replace: /morphcore/experiments/sram22_1k_finish/macro/sram22_256x32m4w8_tt_025C_1v80.lib
+Commented 0 lines containing "original_pin"
+Replaced malformed functions 0
+Writing replaced file: /work/objects/sky130hd/morphcore_soc/tt_10ns/lib/sram22_256x32m4w8_tt_025C_1v80.lib
+mkdir -p /work/results/sky130hd/morphcore_soc/tt_10ns/
+echo 10.0 > /work/results/sky130hd/morphcore_soc/tt_10ns/clock_period.txt
+mkdir -p /work/results/sky130hd/morphcore_soc/tt_10ns /work/logs/sky130hd/morphcore_soc/tt_10ns /work/reports/sky130hd/morphcore_soc/tt_10ns /work/objects/sky130hd/morphcore_soc/tt_10ns
+# NOTE! YOSYS_FLAGS is omitted here because "-v 3" silences helpful error messages
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /OpenROAD-flow-scripts/tools/install/yosys/bin/yosys -c /orfs-flow/flow/scripts/synth_canonicalize.tcl) 2>&1 | tee /work/logs/sky130hd/morphcore_soc/tt_10ns/1_1_yosys_canonicalize.log
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+[TCL: yosys -import] Command name collision: found pre-existing command `cd' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `eval' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `exec' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `read' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `trace' -> skip.
+
+1. Executing Verilog-2005 frontend: /morphcore/experiments/soc_system/generated/morphcore_soc.v
+Parsing SystemVerilog input from `/morphcore/experiments/soc_system/generated/morphcore_soc.v' to AST representation.
+/morphcore/experiments/soc_system/generated/morphcore_soc.v:24140: ERROR: syntax error, unexpected TOK_DEFAULT
+Command exited with non-zero status 1
+Elapsed time: 0:00.21[h:]min:sec. CPU time: user 0.12 sys 0.01 (68%). Peak memory: 68720KB.
+make[1]: *** [Makefile:502: do-yosys-canonicalize] Error 1
+make: *** [Makefile:505: /work/results/sky130hd/morphcore_soc/tt_10ns/1_synth.rtlil] Error 2

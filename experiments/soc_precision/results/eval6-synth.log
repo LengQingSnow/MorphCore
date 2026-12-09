@@ -1,0 +1,1294 @@
+
+-- Running command `
+      read_liberty -lib -ignore_miss_dir -ignore_miss_func /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+      read_verilog -sv /src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv /src/rtl/npu/precision_dot_mmio.sv
+      synth -top precision_dot_mmio -flatten -noabc
+      dfflibmap -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+      abc -D 10000 -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+      delete t:$scopeinfo
+      clean
+      check -assert
+      stat -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+      write_verilog -noattr -noexpr -nohex -simple-lhs mapped.v
+    ' --
+
+1. Executing Liberty frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv
+Parsing SystemVerilog input from `/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv' to AST representation.
+Generating RTLIL representation for module `\compute_brick'.
+Generating RTLIL representation for module `\reconfigurable_pe_multicycle'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /src/rtl/npu/precision_dot_mmio.sv
+Parsing SystemVerilog input from `/src/rtl/npu/precision_dot_mmio.sv' to AST representation.
+Generating RTLIL representation for module `\precision_dot_mmio'.
+Successfully finished Verilog frontend.
+
+4. Executing SYNTH pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \precision_dot_mmio
+Used module:     \reconfigurable_pe_multicycle
+Used module:         \compute_brick
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \precision_dot_mmio
+Used module:     \reconfigurable_pe_multicycle
+Used module:         \compute_brick
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 8 switch rules as full_case in process $proc$/src/rtl/npu/precision_dot_mmio.sv:41$301 in module precision_dot_mmio.
+Marked 1 switch rules as full_case in process $proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194 in module reconfigurable_pe_multicycle.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 5 redundant assignments.
+Promoted 55 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~16 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+     1/9: $0\rdata_o[31:0]
+     2/9: $0\err_o[0:0]
+     3/9: $0\valid_o[0:0]
+     4/9: $0\terms_q[31:0]
+     5/9: $0\accumulator_q[63:0]
+     6/9: $0\limb_q[1:0]
+     7/9: $0\mode_q[1:0]
+     8/9: $0\state_q[1:0]
+     9/9: $0\carry_q[0:0]
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$269'.
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$261'.
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$253'.
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:77$252'.
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$251'.
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$250'.
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$249'.
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$248'.
+Creating decoders for process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+     1/8: $0\out_valid[0:0]
+     2/8: $0\busy_q[0:0]
+     3/8: $0\b_q[15:0]
+     4/8: $0\zero_q[0:0]
+     5/8: $0\dot_q[0:0]
+     6/8: $0\byte_q[0:0]
+     7/8: $0\word_q[0:0]
+     8/8: $0\result[31:0]
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$165'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$159'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$153'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$147'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$141'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$135'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$129'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$123'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$117'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$111'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$105'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$99'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$93'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$87'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$81'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$75'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:26$63'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:25$51'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:24$39'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:23$32'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:22$25'.
+Creating decoders for process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:21$18'.
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\reconfigurable_pe_multicycle.\t[3]' from process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$269'.
+No latch inferred for signal `\reconfigurable_pe_multicycle.\t[2]' from process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$261'.
+No latch inferred for signal `\reconfigurable_pe_multicycle.\t[1]' from process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$253'.
+No latch inferred for signal `\reconfigurable_pe_multicycle.\t[0]' from process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:77$252'.
+No latch inferred for signal `\reconfigurable_pe_multicycle.\p[3]' from process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$251'.
+No latch inferred for signal `\reconfigurable_pe_multicycle.\p[2]' from process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$250'.
+No latch inferred for signal `\reconfigurable_pe_multicycle.\p[1]' from process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$249'.
+No latch inferred for signal `\reconfigurable_pe_multicycle.\p[0]' from process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$248'.
+No latch inferred for signal `\compute_brick.\pp[3] [3]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$165'.
+No latch inferred for signal `\compute_brick.\pp[3] [2]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$159'.
+No latch inferred for signal `\compute_brick.\pp[3] [1]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$153'.
+No latch inferred for signal `\compute_brick.\pp[3] [0]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$147'.
+No latch inferred for signal `\compute_brick.\pp[2] [3]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$141'.
+No latch inferred for signal `\compute_brick.\pp[2] [2]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$135'.
+No latch inferred for signal `\compute_brick.\pp[2] [1]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$129'.
+No latch inferred for signal `\compute_brick.\pp[2] [0]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$123'.
+No latch inferred for signal `\compute_brick.\pp[1] [3]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$117'.
+No latch inferred for signal `\compute_brick.\pp[1] [2]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$111'.
+No latch inferred for signal `\compute_brick.\pp[1] [1]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$105'.
+No latch inferred for signal `\compute_brick.\pp[1] [0]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$99'.
+No latch inferred for signal `\compute_brick.\pp[0] [3]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$93'.
+No latch inferred for signal `\compute_brick.\pp[0] [2]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$87'.
+No latch inferred for signal `\compute_brick.\pp[0] [1]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$81'.
+No latch inferred for signal `\compute_brick.\pp[0] [0]' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$75'.
+No latch inferred for signal `\compute_brick.\fa$func$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:26$10.$result' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:26$63'.
+No latch inferred for signal `\compute_brick.\fa$func$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:25$9.$result' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:25$51'.
+No latch inferred for signal `\compute_brick.\fa$func$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:24$8.$result' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:24$39'.
+No latch inferred for signal `\compute_brick.\ha$func$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:23$7.$result' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:23$32'.
+No latch inferred for signal `\compute_brick.\ha$func$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:22$6.$result' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:22$25'.
+No latch inferred for signal `\compute_brick.\ha$func$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:21$5.$result' from process `\compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:21$18'.
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\precision_dot_mmio.\carry_q' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$451' with positive edge clock.
+Creating register for signal `\precision_dot_mmio.\valid_o' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$452' with positive edge clock.
+Creating register for signal `\precision_dot_mmio.\err_o' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$453' with positive edge clock.
+Creating register for signal `\precision_dot_mmio.\rdata_o' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$454' with positive edge clock.
+Creating register for signal `\precision_dot_mmio.\state_q' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$455' with positive edge clock.
+Creating register for signal `\precision_dot_mmio.\mode_q' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$456' with positive edge clock.
+Creating register for signal `\precision_dot_mmio.\limb_q' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$457' with positive edge clock.
+Creating register for signal `\precision_dot_mmio.\accumulator_q' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$458' with positive edge clock.
+Creating register for signal `\precision_dot_mmio.\terms_q' using process `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+  created $dff cell `$procdff$459' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\out_valid' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$460' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\result' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$461' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\busy_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$462' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\word_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$463' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\byte_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$464' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\dot_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$465' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\zero_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$466' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\phase_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$467' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\a_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$468' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\b_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$469' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\carry_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$470' with positive edge clock.
+Creating register for signal `\reconfigurable_pe_multicycle.\low_q' using process `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+  created $dff cell `$procdff$471' with positive edge clock.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 13 empty switches in `\precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+Removing empty process `precision_dot_mmio.$proc$/src/rtl/npu/precision_dot_mmio.sv:41$301'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$269'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$261'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$253'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:77$252'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$251'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$250'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$249'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:62$248'.
+Found and cleaned up 3 empty switches in `\reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+Removing empty process `reconfigurable_pe_multicycle.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:86$194'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$165'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$159'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$153'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$147'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$141'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$135'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$129'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$123'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$117'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$111'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$105'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$99'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$93'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$87'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$81'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:9$75'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:26$63'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:25$51'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:24$39'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:23$32'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:22$25'.
+Removing empty process `compute_brick.$proc$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:21$18'.
+Cleaned up 16 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+<suppressed ~19 debug messages>
+Optimizing module reconfigurable_pe_multicycle.
+<suppressed ~34 debug messages>
+Optimizing module compute_brick.
+<suppressed ~56 debug messages>
+
+4.3. Executing CHECK pass (checking for obvious problems).
+Checking module precision_dot_mmio...
+Checking module reconfigurable_pe_multicycle...
+Checking module compute_brick...
+Found and reported 0 problems.
+
+4.4. Executing FLATTEN pass (flatten design).
+Deleting now unused module reconfigurable_pe_multicycle.
+Deleting now unused module compute_brick.
+<suppressed ~5 debug messages>
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 4 unused cells and 693 unused wires.
+<suppressed ~5 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module precision_dot_mmio...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 382 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 361 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 358 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 357 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+<suppressed ~75 debug messages>
+Removed a total of 25 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~80 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+    New ctrl vector for $pmux cell $procmux$337: { $procmux$338_CMP $procmux$342_CMP $procmux$346_CMP $auto$opt_reduce.cc:137:opt_pmux$478 }
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 1 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 358 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 356 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+4.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 0 unused cells and 25 unused wires.
+<suppressed ~1 debug messages>
+
+4.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~82 debug messages>
+
+4.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+    New ctrl vector for $pmux cell $procmux$337: { $auto$opt_reduce.cc:137:opt_pmux$478 $auto$opt_reduce.cc:137:opt_pmux$480 }
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 1 changes.
+
+4.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 357 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~78 debug messages>
+
+4.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 0 changes.
+
+4.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 357 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.8.23. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing FSM pass (extract and optimize FSM).
+
+4.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register precision_dot_mmio.state_q.
+
+4.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\state_q' from module `\precision_dot_mmio'.
+  found $dff cell for state register: $procdff$455
+  root of input selection tree: $0\state_q[1:0]
+  found reset state: 2'00 (guessed from mux tree)
+  found ctrl input: \rst_ni
+  found state code: 2'00
+  found ctrl input: $procmux$366_CMP
+  found ctrl input: $procmux$389_CMP
+  found ctrl input: \idle
+  found ctrl input: $eq$/src/rtl/npu/precision_dot_mmio.sv:86$307_Y
+  found ctrl input: \u_pe.out_valid
+  found state code: 2'10
+  found ctrl input: \clear
+  found ctrl input: \issue
+  found state code: 2'01
+  found ctrl output: \idle
+  found ctrl output: $procmux$366_CMP
+  found ctrl output: $procmux$389_CMP
+  ctrl inputs: { \u_pe.out_valid $eq$/src/rtl/npu/precision_dot_mmio.sv:86$307_Y \issue \clear \rst_ni }
+  ctrl outputs: { $procmux$389_CMP $procmux$366_CMP $0\state_q[1:0] \idle }
+  transition:       2'00 5'----0 ->       2'00 5'00001
+  transition:       2'00 5'--001 ->       2'00 5'00001
+  transition:       2'00 5'--101 ->       2'01 5'00011
+  transition:       2'00 5'---11 ->       2'00 5'00001
+  transition:       2'10 5'----0 ->       2'00 5'01000
+  transition:       2'10 5'-0--1 ->       2'10 5'01100
+  transition:       2'10 5'-1--1 ->       2'00 5'01000
+  transition:       2'01 5'----0 ->       2'00 5'10000
+  transition:       2'01 5'0---1 ->       2'01 5'10010
+  transition:       2'01 5'1---1 ->       2'10 5'10100
+
+4.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state_q$481' from module `\precision_dot_mmio'.
+
+4.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 10 unused cells and 10 unused wires.
+<suppressed ~11 debug messages>
+
+4.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state_q$481' from module `\precision_dot_mmio'.
+  Removing unused output signal $0\state_q[1:0] [0].
+  Removing unused output signal $0\state_q[1:0] [1].
+
+4.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\state_q$481' from module `\precision_dot_mmio' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  00 -> --1
+  10 -> -1-
+  01 -> 1--
+
+4.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\state_q$481' from module `precision_dot_mmio':
+-------------------------------------
+
+  Information on FSM $fsm$\state_q$481 (\state_q):
+
+  Number of input signals:    5
+  Number of output signals:   3
+  Number of state bits:       3
+
+  Input signals:
+    0: \rst_ni
+    1: \clear
+    2: \issue
+    3: $eq$/src/rtl/npu/precision_dot_mmio.sv:86$307_Y
+    4: \u_pe.out_valid
+
+  Output signals:
+    0: \idle
+    1: $procmux$366_CMP
+    2: $procmux$389_CMP
+
+  State encoding:
+    0:      3'--1  <RESET STATE>
+    1:      3'-1-
+    2:      3'1--
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 5'----0   ->     0 3'001
+      1:     0 5'--001   ->     0 3'001
+      2:     0 5'---11   ->     0 3'001
+      3:     0 5'--101   ->     2 3'001
+      4:     1 5'----0   ->     0 3'010
+      5:     1 5'-1--1   ->     0 3'010
+      6:     1 5'-0--1   ->     1 3'010
+      7:     2 5'----0   ->     0 3'100
+      8:     2 5'1---1   ->     1 3'100
+      9:     2 5'0---1   ->     2 3'100
+
+-------------------------------------
+
+4.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\state_q$481' from module `\precision_dot_mmio'.
+
+4.10. Executing OPT pass (performing simple optimizations).
+
+4.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+<suppressed ~1 debug messages>
+
+4.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 366 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~71 debug messages>
+
+4.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 0 changes.
+
+4.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 366 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\u_pe.$procdff$465 ($dff) from module precision_dot_mmio (D = $flatten\u_pe.$eq$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:93$199_Y, Q = \u_pe.dot_q).
+Adding EN signal on $flatten\u_pe.$procdff$464 ($dff) from module precision_dot_mmio (D = \u_pe.byte_in, Q = \u_pe.byte_q).
+Adding SRST signal on $procdff$451 ($dff) from module precision_dot_mmio (D = $procmux$422_Y, Q = \carry_q, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$525 ($sdff) from module precision_dot_mmio (D = $procmux$422_Y, Q = \carry_q).
+Adding SRST signal on $procdff$452 ($dff) from module precision_dot_mmio (D = \accepted, Q = \valid_o, rval = 1'0).
+Adding SRST signal on $procdff$453 ($dff) from module precision_dot_mmio (D = $procmux$352_Y, Q = \err_o, rval = 1'0).
+Adding SRST signal on $procdff$454 ($dff) from module precision_dot_mmio (D = $procmux$313_Y, Q = \rdata_o, rval = 0).
+Adding EN signal on $flatten\u_pe.$procdff$463 ($dff) from module precision_dot_mmio (D = \u_pe.word_in, Q = \u_pe.word_q).
+Adding SRST signal on $procdff$456 ($dff) from module precision_dot_mmio (D = $procmux$399_Y, Q = \mode_q, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$545 ($sdff) from module precision_dot_mmio (D = \wdata_i [1:0], Q = \mode_q).
+Adding SRST signal on $procdff$457 ($dff) from module precision_dot_mmio (D = $procmux$385_Y, Q = \limb_q, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$549 ($sdff) from module precision_dot_mmio (D = $procmux$385_Y, Q = \limb_q).
+Adding SRST signal on $procdff$458 ($dff) from module precision_dot_mmio (D = $procmux$375_Y, Q = \accumulator_q, rval = 64'0000000000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$557 ($sdff) from module precision_dot_mmio (D = $procmux$375_Y, Q = \accumulator_q).
+Adding SRST signal on $procdff$459 ($dff) from module precision_dot_mmio (D = $procmux$365_Y, Q = \terms_q, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$565 ($sdff) from module precision_dot_mmio (D = $procmux$365_Y, Q = \terms_q).
+Adding SRST signal on $flatten\u_pe.$procdff$468 ($dff) from module precision_dot_mmio (D = $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:88$195_Y [7:4], Q = \u_pe.a_q [15:12], rval = 4'0000).
+Adding EN signal on $flatten\u_pe.$procdff$469 ($dff) from module precision_dot_mmio (D = $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:90$198_Y, Q = \u_pe.b_q).
+Adding EN signal on $flatten\u_pe.$procdff$466 ($dff) from module precision_dot_mmio (D = $flatten\u_pe.$eq$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:94$200_Y, Q = \u_pe.zero_q).
+Adding SRST signal on $flatten\u_pe.$procdff$460 ($dff) from module precision_dot_mmio (D = \u_pe.finish, Q = \u_pe.out_valid, rval = 1'0).
+Adding SRST signal on $flatten\u_pe.$procdff$461 ($dff) from module precision_dot_mmio (D = $flatten\u_pe.$procmux$446_Y, Q = \u_pe.result, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$580 ($sdff) from module precision_dot_mmio (D = $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:109$212_Y, Q = \u_pe.result).
+Adding SRST signal on $flatten\u_pe.$procdff$462 ($dff) from module precision_dot_mmio (D = $flatten\u_pe.$or$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:106$206_Y, Q = \u_pe.busy_q, rval = 1'0).
+
+4.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 22 unused cells and 27 unused wires.
+<suppressed ~23 debug messages>
+
+4.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+<suppressed ~4 debug messages>
+
+4.10.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+4.10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 0 changes.
+
+4.10.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 363 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 358 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 357 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+4.10.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+4.10.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.10.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+4.10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 0 changes.
+
+4.10.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 357 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.10.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.10.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.10.23. Finished fast OPT passes. (There is nothing left to do.)
+
+4.11. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell precision_dot_mmio.$auto$opt_dff.cc:320:make_patterns_logic$572 ($ne).
+Removed top 1 bits (of 2) from port B of cell precision_dot_mmio.$auto$opt_dff.cc:320:make_patterns_logic$562 ($ne).
+Removed top 1 bits (of 2) from port B of cell precision_dot_mmio.$auto$opt_dff.cc:320:make_patterns_logic$530 ($ne).
+Removed top 1 bits (of 2) from port B of cell precision_dot_mmio.$auto$fsm_map.cc:77:implement_pattern_cache$519 ($eq).
+Removed top 1 bits (of 2) from port B of cell precision_dot_mmio.$auto$fsm_map.cc:77:implement_pattern_cache$506 ($eq).
+Removed top 2 bits (of 3) from port B of cell precision_dot_mmio.$auto$fsm_map.cc:77:implement_pattern_cache$493 ($eq).
+Removed top 30 bits (of 32) from port B of cell precision_dot_mmio.$lt$/src/rtl/npu/precision_dot_mmio.sv:26$285 ($lt).
+Removed top 29 bits (of 32) from port B of cell precision_dot_mmio.$eq$/src/rtl/npu/precision_dot_mmio.sv:27$289 ($eq).
+Removed top 1 bits (of 2) from port B of cell precision_dot_mmio.$eq$/src/rtl/npu/precision_dot_mmio.sv:38$296 ($eq).
+Removed top 1 bits (of 16) from mux cell precision_dot_mmio.$ternary$/src/rtl/npu/precision_dot_mmio.sv:38$297 ($mux).
+Removed top 1 bits (of 17) from port A of cell precision_dot_mmio.$add$/src/rtl/npu/precision_dot_mmio.sv:39$299 ($add).
+Removed top 1 bits (of 17) from port B of cell precision_dot_mmio.$add$/src/rtl/npu/precision_dot_mmio.sv:39$299 ($add).
+Removed top 16 bits (of 17) from port B of cell precision_dot_mmio.$add$/src/rtl/npu/precision_dot_mmio.sv:39$300 ($add).
+Removed top 27 bits (of 32) from port B of cell precision_dot_mmio.$procmux$338_CMP0 ($eq).
+Removed top 27 bits (of 32) from port B of cell precision_dot_mmio.$procmux$342_CMP0 ($eq).
+Removed top 28 bits (of 32) from port B of cell precision_dot_mmio.$procmux$346_CMP0 ($eq).
+Removed top 28 bits (of 32) from port B of cell precision_dot_mmio.$procmux$347_CMP0 ($eq).
+Removed top 4 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$and$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:80$272 ($and).
+Removed top 12 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$and$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$270 ($and).
+Removed top 4 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$and$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:81$267 ($and).
+Removed top 8 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$and$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:80$264 ($and).
+Removed top 12 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$and$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$262 ($and).
+Removed top 8 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$and$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:81$259 ($and).
+Removed top 8 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$and$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:80$256 ($and).
+Removed top 12 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$and$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:79$254 ($and).
+Removed top 1 bits (of 8) from port A of cell precision_dot_mmio.$flatten\u_pe.\g_brick[3].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+Removed top 1 bits (of 8) from port B of cell precision_dot_mmio.$flatten\u_pe.\g_brick[3].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+Removed top 1 bits (of 8) from port A of cell precision_dot_mmio.$flatten\u_pe.\g_brick[2].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+Removed top 1 bits (of 8) from port B of cell precision_dot_mmio.$flatten\u_pe.\g_brick[2].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+Removed top 1 bits (of 8) from port A of cell precision_dot_mmio.$flatten\u_pe.\g_brick[1].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+Removed top 1 bits (of 8) from port B of cell precision_dot_mmio.$flatten\u_pe.\g_brick[1].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+Removed top 1 bits (of 8) from port A of cell precision_dot_mmio.$flatten\u_pe.\g_brick[0].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+Removed top 1 bits (of 8) from port B of cell precision_dot_mmio.$flatten\u_pe.\g_brick[0].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+Removed top 4 bits (of 16) from mux cell precision_dot_mmio.$flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:87$196 ($mux).
+Removed top 11 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$193 ($add).
+Removed top 4 bits (of 20) from port B of cell precision_dot_mmio.$flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$192 ($add).
+Removed top 12 bits (of 20) from port A of cell precision_dot_mmio.$flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$189 ($add).
+Removed top 1 bits (of 2) from port B of cell precision_dot_mmio.$flatten\u_pe.$eq$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:49$180 ($eq).
+Removed top 4 bits (of 16) from wire precision_dot_mmio.$flatten\u_pe.$0\a_q[15:0].
+
+4.12. Executing PEEPOPT pass (run peephole optimizers).
+
+4.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+4.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module precision_dot_mmio:
+  creating $macc model for $flatten\u_pe.\g_brick[0].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+  creating $macc model for $flatten\u_pe.\g_brick[1].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+  creating $macc model for $flatten\u_pe.\g_brick[2].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+  creating $macc model for $flatten\u_pe.\g_brick[3].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 ($add).
+  creating $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$189 ($add).
+  creating $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$190 ($add).
+  creating $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$191 ($add).
+  creating $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$192 ($add).
+  creating $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$193 ($add).
+  creating $macc model for $add$/src/rtl/npu/precision_dot_mmio.sv:87$308 ($add).
+  creating $macc model for $add$/src/rtl/npu/precision_dot_mmio.sv:85$306 ($add).
+  creating $macc model for $add$/src/rtl/npu/precision_dot_mmio.sv:39$300 ($add).
+  creating $macc model for $add$/src/rtl/npu/precision_dot_mmio.sv:39$299 ($add).
+  merging $macc model for $add$/src/rtl/npu/precision_dot_mmio.sv:39$299 into $add$/src/rtl/npu/precision_dot_mmio.sv:39$300.
+  merging $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$192 into $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$193.
+  merging $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$191 into $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$193.
+  merging $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$190 into $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$193.
+  merging $macc model for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$189 into $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$193.
+  merging $macc model for $flatten\u_pe.\g_brick[0].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17 into $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$193.
+  creating $alu model for $macc $add$/src/rtl/npu/precision_dot_mmio.sv:87$308.
+  creating $alu model for $macc $add$/src/rtl/npu/precision_dot_mmio.sv:85$306.
+  creating $alu model for $macc $add$/src/rtl/npu/precision_dot_mmio.sv:39$300.
+  creating $alu model for $macc $flatten\u_pe.\g_brick[3].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17.
+  creating $alu model for $macc $flatten\u_pe.\g_brick[2].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17.
+  creating $alu model for $macc $flatten\u_pe.\g_brick[1].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17.
+  creating $macc cell for $flatten\u_pe.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:84$193: $auto$alumacc.cc:399:replace_macc$584
+  creating $alu model for $lt$/src/rtl/npu/precision_dot_mmio.sv:26$285 ($lt): new $alu
+  creating $alu cell for $lt$/src/rtl/npu/precision_dot_mmio.sv:26$285: $auto$alumacc.cc:548:replace_alu$586
+  creating $alu cell for $flatten\u_pe.\g_brick[1].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17: $auto$alumacc.cc:548:replace_alu$591
+  creating $alu cell for $flatten\u_pe.\g_brick[2].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17: $auto$alumacc.cc:548:replace_alu$594
+  creating $alu cell for $flatten\u_pe.\g_brick[3].u_brick.$add$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:29$17: $auto$alumacc.cc:548:replace_alu$597
+  creating $alu cell for $add$/src/rtl/npu/precision_dot_mmio.sv:39$300: $auto$alumacc.cc:548:replace_alu$600
+  creating $alu cell for $add$/src/rtl/npu/precision_dot_mmio.sv:85$306: $auto$alumacc.cc:548:replace_alu$603
+  creating $alu cell for $add$/src/rtl/npu/precision_dot_mmio.sv:87$308: $auto$alumacc.cc:548:replace_alu$606
+  created 7 $alu and 1 $macc cells.
+
+4.15. Executing SHARE pass (SAT-based resource sharing).
+
+4.16. Executing OPT pass (performing simple optimizations).
+
+4.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 358 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+4.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 0 changes.
+
+4.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 358 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 6 unused cells and 8 unused wires.
+<suppressed ~9 debug messages>
+
+4.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+4.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 0 changes.
+
+4.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 352 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+4.17. Executing MEMORY pass.
+
+4.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+4.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+4.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+4.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.19. Executing OPT pass (performing simple optimizations).
+
+4.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+<suppressed ~142 debug messages>
+
+4.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 346 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 0 unused cells and 44 unused wires.
+<suppressed ~1 debug messages>
+
+4.19.5. Finished fast OPT passes.
+
+4.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+4.21. Executing OPT pass (performing simple optimizations).
+
+4.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+<suppressed ~1 debug messages>
+
+4.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 346 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~33 debug messages>
+
+4.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+    Consolidated identical input bits for $mux cell $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210:
+      Old ports: A={ $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y \u_pe.row [8:0] }, B={ $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y \u_pe.row [14:0] }, Y=$flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y
+      New ports: A={ $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:112$209_Y }, B={ $flatten\u_pe.$not$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$208_Y \u_pe.row [14:9] }, Y=$flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15:9]
+      New connections: { $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [31:16] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [8:0] } = { $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:111$210_Y [15] \u_pe.row [8:0] }
+    Consolidated identical input bits for $mux cell $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:90$198:
+      Old ports: A=\wdata_i [31:16], B={ \wdata_i [23:20] \wdata_i [23:16] \wdata_i [19:16] }, Y=$flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:90$198_Y
+      New ports: A=\wdata_i [31:20], B={ \wdata_i [23:20] \wdata_i [23:16] }, Y=$flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:90$198_Y [15:4]
+      New connections: $flatten\u_pe.$ternary$/src/experiments/rtl_agent/sky130_pe_finish_20261129_123031/rtl/eval6.sv:90$198_Y [3:0] = \wdata_i [19:16]
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 2 changes.
+
+4.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 346 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.21.6. Executing OPT_SHARE pass.
+
+4.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.21.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.21.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \precision_dot_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~33 debug messages>
+
+4.21.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \precision_dot_mmio.
+Performed a total of 0 changes.
+
+4.21.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 346 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Removed a total of 0 cells.
+
+4.21.14. Executing OPT_SHARE pass.
+
+4.21.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+
+4.21.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.21.18. Finished fast OPT passes. (There is nothing left to do.)
+
+4.22. Executing TECHMAP pass (map to technology primitives).
+
+4.22.1. Executing Verilog-2005 frontend: /OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+4.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using template $paramod$081ba1a4a7201ecdb44563d3c3bd7013d1ebf4eb\_90_alu for cells of type $alu.
+Using template $paramod$12f939b61a2dcd484d76a40e620bc076ddd034fe\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$a586fc170a813ff4ac6151d914901763ae218e46\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add { \u_pe.g_brick[0].u_brick.ps [6] \u_pe.g_brick[0].u_brick.s5 \u_pe.g_brick[0].u_brick.s4 \u_pe.g_brick[0].u_brick.s3 \u_pe.g_brick[0].u_brick.s2 \u_pe.g_brick[0].u_brick.ps [1:0] } (7 bits, unsigned)
+  add { \u_pe.byte_q 1'0 \u_pe.dot_q 1'0 \u_pe.bias [4] 4'0000 } (9 bits, unsigned)
+  add \u_pe.c [15:0] (16 bits, unsigned)
+  add \u_pe.t[3] (20 bits, unsigned)
+  add { 4'0000 \u_pe.t[2] [15:0] } (20 bits, unsigned)
+  add { 8'00000000 \u_pe.t[1] [11:0] } (20 bits, unsigned)
+  add { \u_pe.g_brick[0].u_brick.c6 \u_pe.g_brick[0].u_brick.c5 \u_pe.g_brick[0].u_brick.c4 \u_pe.g_brick[0].u_brick.h3 \u_pe.g_brick[0].u_brick.pc [2:1] 1'0 } (7 bits, unsigned)
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001100 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010100 for cells of type $fa.
+Using template $paramod$6fc37af1c109ae54e8aed83fcd995c12d378ce93\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010100 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1835 debug messages>
+
+4.23. Executing OPT pass (performing simple optimizations).
+
+4.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+<suppressed ~1367 debug messages>
+
+4.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 2438 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 2343 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 2306 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 2289 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 2284 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+<suppressed ~462 debug messages>
+Removed a total of 154 cells.
+
+4.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$1103 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$2014, Q = \rdata_o [31], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1072 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1456, Q = \rdata_o [0], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1073 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1474, Q = \rdata_o [1], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1074 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1492, Q = \rdata_o [2], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1075 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1510, Q = \rdata_o [3], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1076 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1528, Q = \rdata_o [4], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1077 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1546, Q = \rdata_o [5], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1078 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1564, Q = \rdata_o [6], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1079 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1582, Q = \rdata_o [7], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1080 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1600, Q = \rdata_o [8], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1081 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1618, Q = \rdata_o [9], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1082 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1636, Q = \rdata_o [10], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1083 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1654, Q = \rdata_o [11], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1084 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1672, Q = \rdata_o [12], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1085 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1690, Q = \rdata_o [13], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1086 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1708, Q = \rdata_o [14], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1087 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1726, Q = \rdata_o [15], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1088 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1744, Q = \rdata_o [16], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1089 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1762, Q = \rdata_o [17], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1090 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1780, Q = \rdata_o [18], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1091 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1798, Q = \rdata_o [19], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1092 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1816, Q = \rdata_o [20], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1093 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1834, Q = \rdata_o [21], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1094 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1852, Q = \rdata_o [22], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1095 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1870, Q = \rdata_o [23], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1096 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1888, Q = \rdata_o [24], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1097 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1906, Q = \rdata_o [25], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1098 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1924, Q = \rdata_o [26], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1099 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1942, Q = \rdata_o [27], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1100 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1960, Q = \rdata_o [28], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1101 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1978, Q = \rdata_o [29], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1102 ($_SDFF_PP0_) from module precision_dot_mmio (D = $auto$simplemap.cc:189:logic_reduce$1996, Q = \rdata_o [30], rval = 1'0).
+
+4.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 216 unused cells and 766 unused wires.
+<suppressed ~217 debug messages>
+
+4.23.5. Rerunning OPT passes. (Removed registers in this run.)
+
+4.23.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module precision_dot_mmio.
+
+4.23.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\precision_dot_mmio'.
+Computing hashes of 2132 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 2101 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+Computing hashes of 2070 cells of `\precision_dot_mmio'.
+Finding duplicate cells in `\precision_dot_mmio'.
+<suppressed ~186 debug messages>
+Removed a total of 62 cells.
+
+4.23.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.23.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \precision_dot_mmio..
+Removed 0 unused cells and 62 unused wires.
+<suppressed ~1 debug messages>
+
+4.23.10. Finished fast OPT passes.
+
+4.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `precision_dot_mmio'. Setting top module to precision_dot_mmio.
+
+4.24.1. Analyzing design hierarchy..
+Top module:  \precision_dot_mmio
+
+4.24.2. Analyzing design hierarchy..
+Top module:  \precision_dot_mmio
+Removed 0 unused modules.
+
+4.25. Printing statistics.
+
+=== precision_dot_mmio ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      873 wires
+     2904 wire bits
+      224 public wires
+      938 public wire bits
+       11 ports
+      107 port bits
+     2070 cells
+      736   $_AND_
+       20   $_DFFE_PN_
+       46   $_DFF_P_
+      342   $_MUX_
+       73   $_NOT_
+      359   $_OR_
+      133   $_SDFFE_PN0P_
+        4   $_SDFF_PN0_
+       36   $_SDFF_PP0_
+      316   $_XOR_
+        5   $scopeinfo
+
+4.26. Executing CHECK pass (checking for obvious problems).
+Checking module precision_dot_mmio...
+Found and reported 0 problems.
+
+5. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+5.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\precision_dot_mmio':
+  mapped 20 $_DFFE_PP_ cells to \sky130_fd_sc_hd__edfxtp_1 cells.
+  mapped 219 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+6. Executing ABC pass (technology mapping using ABC).
+
+6.1. Extracting gate netlist of module `\precision_dot_mmio' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache/yosys_merged_435ef072.scl (1 files)
+
+6.1.1. Executed ABC.
+Extracted 2152 gates and 2430 wires to a netlist network with 276 inputs and 248 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled 0 0)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache/yosys_merged_435ef072.scl 
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 10000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 10000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+6.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:       87
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a222oi_1 cells:       32
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:       82
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:       40
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__and4_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:       53
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso1p_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:       46
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:      214
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      213
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:       96
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31a_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:      133
+ABC RESULTS:   sky130_fd_sc_hd__xnor3_1 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:       68
+ABC RESULTS:   sky130_fd_sc_hd__xor3_1 cells:        8
+ABC RESULTS:        internal signals:     1906
+ABC RESULTS:           input signals:      276
+ABC RESULTS:          output signals:      248
+Removing temp directory.
+Removing global temp directory.
+Removed 0 unused cells and 1370 unused wires.
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module precision_dot_mmio...
+Found and reported 0 problems.
+
+8. Printing statistics.
+
+=== precision_dot_mmio ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1428        - wires
+     1953        - wire bits
+      128        - public wires
+      653        - public wire bits
+       11        - ports
+      107        - port bits
+     1562 1.33E+04 cells
+        4   30.029   sky130_fd_sc_hd__a211oi_1
+        7    52.55   sky130_fd_sc_hd__a21boi_0
+        5   37.536   sky130_fd_sc_hd__a21o_1
+       87  435.418   sky130_fd_sc_hd__a21oi_1
+        9   90.086   sky130_fd_sc_hd__a221o_1
+        3   26.275   sky130_fd_sc_hd__a221oi_1
+       32  320.307   sky130_fd_sc_hd__a222oi_1
+        1    8.758   sky130_fd_sc_hd__a22o_1
+       82   615.59   sky130_fd_sc_hd__a22oi_1
+        2   17.517   sky130_fd_sc_hd__a2bb2oi_1
+        1    8.758   sky130_fd_sc_hd__a311oi_1
+        8   50.048   sky130_fd_sc_hd__a31oi_1
+        5   43.792   sky130_fd_sc_hd__a32oi_1
+        3   26.275   sky130_fd_sc_hd__a41oi_1
+       40   250.24   sky130_fd_sc_hd__and2_0
+       18  112.608   sky130_fd_sc_hd__and3_1
+        3   26.275   sky130_fd_sc_hd__and4_1
+       53  198.941   sky130_fd_sc_hd__clkinv_1
+      219 4.38E+03   sky130_fd_sc_hd__dfxtp_1
+       20  600.576   sky130_fd_sc_hd__edfxtp_1
+       13   81.328   sky130_fd_sc_hd__lpflow_inputiso1p_1
+       17  106.352   sky130_fd_sc_hd__lpflow_isobufsrc_1
+       46  460.442   sky130_fd_sc_hd__maj3_1
+       21  236.477   sky130_fd_sc_hd__mux2_1
+        4   40.038   sky130_fd_sc_hd__mux2i_1
+      214   803.27   sky130_fd_sc_hd__nand2_1
+       11   68.816   sky130_fd_sc_hd__nand2b_1
+       18   90.086   sky130_fd_sc_hd__nand3_1
+       16  100.096   sky130_fd_sc_hd__nand4_1
+        1    8.758   sky130_fd_sc_hd__nand4b_1
+      213  799.517   sky130_fd_sc_hd__nor2_1
+       10    62.56   sky130_fd_sc_hd__nor2b_1
+       21  105.101   sky130_fd_sc_hd__nor3_1
+       11   68.816   sky130_fd_sc_hd__nor4_1
+        1    10.01   sky130_fd_sc_hd__o211a_1
+        4   30.029   sky130_fd_sc_hd__o21a_1
+       96  480.461   sky130_fd_sc_hd__o21ai_0
+        6   45.043   sky130_fd_sc_hd__o21bai_1
+        2   17.517   sky130_fd_sc_hd__o221ai_1
+        1    6.256   sky130_fd_sc_hd__o22ai_1
+        2   17.517   sky130_fd_sc_hd__o31a_1
+        1    7.507   sky130_fd_sc_hd__o31ai_1
+        1    6.256   sky130_fd_sc_hd__or3_1
+        5   37.536   sky130_fd_sc_hd__or4_1
+      133 1.16E+03   sky130_fd_sc_hd__xnor2_1
+       16  360.346   sky130_fd_sc_hd__xnor3_1
+       68  595.571   sky130_fd_sc_hd__xor2_1
+        8  190.182   sky130_fd_sc_hd__xor3_1
+
+   Chip area for module '\precision_dot_mmio': 13336.540800
+     of which used for sequential elements: 4984.780800 (37.38%)
+
+9. Executing Verilog backend.
+Dumping module `\precision_dot_mmio'.

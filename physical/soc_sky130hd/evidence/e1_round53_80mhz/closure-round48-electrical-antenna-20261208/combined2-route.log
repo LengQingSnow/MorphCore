@@ -1,0 +1,3373 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+CLOSURE_ROUTE_INPUT combined2 retained=68525 unrouted=713
+CLOSURE_STAGE combined2_detail
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     442
+Number of vias:       122
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   morphcore_soc
+Die area:                 ( 0 0 ) ( 1720000 1920000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     91992
+Number of terminals:      22
+Number of snets:          2
+Number of nets:           69238
+
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[0\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[0\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[10]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/dout[27]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[6]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[7] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[16]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/din[23]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[24] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[10\].u_mem/wmask[2]
+[WARNING DRT-0418] Term memory.g_bank\[10\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[11\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[11\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[1\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[1\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[3\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[3\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[14]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/dout[31]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[10]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/din[27]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/wmask[1]
+[WARNING DRT-0418] Term memory.g_bank\[4\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[4\].u_mem/wmask[3]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[11]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/dout[28]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[7]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/din[24]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[5\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/wmask[2] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[5\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[10]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/dout[27]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[6]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[7] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[16]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/din[23]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[24] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[6\].u_mem/wmask[2]
+[WARNING DRT-0418] Term memory.g_bank\[6\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[10]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/dout[27]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[6]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[7] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[16]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/din[23]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[24] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[7\].u_mem/wmask[2]
+[WARNING DRT-0418] Term memory.g_bank\[7\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[10]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[15] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/dout[27]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/dout[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[0]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[1]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[2]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[3]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[6]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[7] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[8] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[9] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[10] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[11] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[16]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[17]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[18]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[19]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[20]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/din[23]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[24] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[25] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[26] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[27] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[28] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/wmask[0]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/wmask[1] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term memory.g_bank\[9\].u_mem/wmask[2]
+[WARNING DRT-0418] Term memory.g_bank\[9\].u_mem/wmask[3] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[0] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[1] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[2] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[3] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[4] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[5] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[6] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[7] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[11]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[12]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[13]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[14]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[15]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[16] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[17] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[18] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[19] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[20] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[21] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[22] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[23] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[24] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[28]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[29]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[30]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/dout[31]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[0] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[1] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[2] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[3] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[4]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[5]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[6]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[7]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[8]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[9]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[10]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[11]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[12] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[13] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[14] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[15] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[16] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[17] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[18] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[19] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[20] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[21]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[22]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[23]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[24]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[25]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[26]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[27]
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[28]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[29] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[30] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/din[31] has no pins on routing grid
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/wmask[0] has no pins on routing grid
+[WARNING DRT-0419] No routing tracks pass through the center of Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/wmask[1]
+[WARNING DRT-0418] Term npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem/wmask[2] has no pins on routing grid
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 418.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 1992163.
+[INFO DRT-0033] mcon shape region query size = 1118984.
+[INFO DRT-0033] met1 shape region query size = 315625.
+[INFO DRT-0033] via shape region query size = 106695.
+[INFO DRT-0033] met2 shape region query size = 110590.
+[INFO DRT-0033] via2 shape region query size = 221635.
+[INFO DRT-0033] met3 shape region query size = 149415.
+[INFO DRT-0033] via3 shape region query size = 221613.
+[INFO DRT-0033] met4 shape region query size = 110402.
+[INFO DRT-0033] via4 shape region query size = 32722.
+[INFO DRT-0033] met5 shape region query size = 33157.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0076]   Complete 3000 pins.
+[INFO DRT-0076]   Complete 4000 pins.
+[INFO DRT-0078]   Complete 4254 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0079]   Complete 400 unique inst patterns.
+[INFO DRT-0081]   Complete 406 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0084]   Complete 46315 groups.
+#scanned instances     = 91992
+#unique  instances     = 418
+#stdCellGenAp          = 12907
+#stdCellValidPlanarAp  = 126
+#stdCellValidViaAp     = 9511
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 239669
+#instTermValidViaApCnt = 0
+#macroGenAp            = 3560
+#macroValidPlanarAp    = 3056
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:09:07, elapsed time = 00:02:18, memory = 873.94 (MB), peak = 875.68 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+
+[INFO DRT-0157] Number of guides:     570329
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 249 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 278 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0026]   Complete 300000 origin guides.
+[INFO DRT-0026]   Complete 400000 origin guides.
+[INFO DRT-0026]   Complete 500000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 194939.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 173414.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 89543.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 7295.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 3570.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 139.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1076.87 (MB), peak = 1076.15 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 288052 vertical wires in 5 frboxes and 180848 horizontal wires in 6 frboxes.
+[INFO DRT-0186] Done with 56101 vertical wires in 5 frboxes and 81063 horizontal wires in 6 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:31, elapsed time = 00:00:11, memory = 1543.66 (MB), peak = 1867.72 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1543.77 (MB), peak = 1867.72 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:13, memory = 2422.84 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:47, memory = 3874.45 (MB).
+    Completing 30% with 16624 violations.
+    elapsed time = 00:01:08, memory = 2460.70 (MB).
+    Completing 40% with 16624 violations.
+    elapsed time = 00:01:31, memory = 3379.93 (MB).
+    Completing 50% with 16624 violations.
+    elapsed time = 00:01:59, memory = 4285.64 (MB).
+    Completing 60% with 32839 violations.
+    elapsed time = 00:02:11, memory = 2668.89 (MB).
+    Completing 70% with 32839 violations.
+    elapsed time = 00:02:36, memory = 3768.37 (MB).
+    Completing 80% with 48608 violations.
+    elapsed time = 00:03:05, memory = 3040.28 (MB).
+    Completing 90% with 48608 violations.
+    elapsed time = 00:03:24, memory = 3178.27 (MB).
+    Completing 100% with 65168 violations.
+    elapsed time = 00:04:08, memory = 2968.92 (MB).
+[INFO DRT-0199]   Number of violations = 67593.
+Viol/Layer         li1   mcon   met1    via   met2   via2   met3   via3   met4
+Cut Spacing          0      3      0      2      0      3      0      0      0
+Metal Spacing        6      0   1706      0   5030      0    215      0     75
+Min Hole             0      0      2      0      0      0      0      0      0
+Recheck              4      0    869      0   1271      0    219      0     62
+Short                0      0  23857     30  33078      8    751      2    400
+[INFO DRT-0267] cpu time = 00:15:48, elapsed time = 00:04:08, memory = 2752.92 (MB), peak = 4374.29 (MB)
+Total wire length = 4526432 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1475693 um.
+Total wire length on LAYER met2 = 1784781 um.
+Total wire length on LAYER met3 = 734622 um.
+Total wire length on LAYER met4 = 529205 um.
+Total wire length on LAYER met5 = 2129 um.
+Total number of vias = 632847.
+Up-via summary (total 632847):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241584
+           met1    313753
+           met2     59942
+           met3     17340
+           met4       228
+-------------------------
+               632847
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 67593 violations.
+    elapsed time = 00:00:08, memory = 2673.53 (MB).
+    Completing 20% with 67593 violations.
+    elapsed time = 00:00:32, memory = 3857.98 (MB).
+    Completing 30% with 62894 violations.
+    elapsed time = 00:00:46, memory = 3157.93 (MB).
+    Completing 40% with 62894 violations.
+    elapsed time = 00:01:01, memory = 3160.68 (MB).
+    Completing 50% with 62894 violations.
+    elapsed time = 00:01:20, memory = 4143.80 (MB).
+    Completing 60% with 58367 violations.
+    elapsed time = 00:01:29, memory = 3103.48 (MB).
+    Completing 70% with 58367 violations.
+    elapsed time = 00:01:47, memory = 3719.74 (MB).
+    Completing 80% with 53841 violations.
+    elapsed time = 00:02:08, memory = 3209.99 (MB).
+    Completing 90% with 53841 violations.
+    elapsed time = 00:02:20, memory = 3216.20 (MB).
+    Completing 100% with 48967 violations.
+    elapsed time = 00:02:53, memory = 3289.36 (MB).
+[INFO DRT-0199]   Number of violations = 48971.
+Viol/Layer         li1   mcon   met1    via   met2   met3   met4
+Cut Spacing          0      1      0      0      0      0      0
+Metal Spacing        6      0   1789      0   5930     92     36
+Recheck              0      0      0      0      3      1      0
+Short                0      0  20265      7  20232    343    266
+[INFO DRT-0267] cpu time = 00:10:57, elapsed time = 00:02:54, memory = 3099.67 (MB), peak = 4374.29 (MB)
+Total wire length = 4519854 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1469301 um.
+Total wire length on LAYER met2 = 1774206 um.
+Total wire length on LAYER met3 = 737622 um.
+Total wire length on LAYER met4 = 536594 um.
+Total wire length on LAYER met5 = 2129 um.
+Total number of vias = 630776.
+Up-via summary (total 630776):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    312298
+           met2     59465
+           met3     17215
+           met4       228
+-------------------------
+               630776
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 48971 violations.
+    elapsed time = 00:00:07, memory = 2942.44 (MB).
+    Completing 20% with 48971 violations.
+    elapsed time = 00:00:23, memory = 3370.47 (MB).
+    Completing 30% with 48249 violations.
+    elapsed time = 00:00:34, memory = 3307.87 (MB).
+    Completing 40% with 48249 violations.
+    elapsed time = 00:00:48, memory = 3316.61 (MB).
+    Completing 50% with 48249 violations.
+    elapsed time = 00:01:04, memory = 3690.19 (MB).
+    Completing 60% with 47526 violations.
+    elapsed time = 00:01:15, memory = 3399.70 (MB).
+    Completing 70% with 47526 violations.
+    elapsed time = 00:01:30, memory = 3424.27 (MB).
+    Completing 80% with 46821 violations.
+    elapsed time = 00:01:51, memory = 3358.55 (MB).
+    Completing 90% with 46821 violations.
+    elapsed time = 00:02:01, memory = 3373.40 (MB).
+    Completing 100% with 45782 violations.
+    elapsed time = 00:02:24, memory = 3439.60 (MB).
+[INFO DRT-0199]   Number of violations = 45782.
+Viol/Layer         li1   mcon   met1    via   met2   via2   met3   met4
+Cut Spacing          0      1      0      0      0      1      0      0
+Metal Spacing        6      0   1839      0   5796      0     72     36
+Short                0      0  18408      5  19096      1    304    217
+[INFO DRT-0267] cpu time = 00:09:10, elapsed time = 00:02:26, memory = 3297.60 (MB), peak = 4374.29 (MB)
+Total wire length = 4517893 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1467407 um.
+Total wire length on LAYER met2 = 1771765 um.
+Total wire length on LAYER met3 = 738021 um.
+Total wire length on LAYER met4 = 538568 um.
+Total wire length on LAYER met5 = 2129 um.
+Total number of vias = 629977.
+Up-via summary (total 629977):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241566
+           met1    311824
+           met2     59258
+           met3     17101
+           met4       228
+-------------------------
+               629977
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 45782 violations.
+    elapsed time = 00:00:29, memory = 3179.39 (MB).
+    Completing 20% with 45782 violations.
+    elapsed time = 00:01:24, memory = 3472.03 (MB).
+    Completing 30% with 39359 violations.
+    elapsed time = 00:02:18, memory = 3552.33 (MB).
+    Completing 40% with 39359 violations.
+    elapsed time = 00:02:59, memory = 3562.91 (MB).
+    Completing 50% with 39359 violations.
+    elapsed time = 00:04:12, memory = 3802.87 (MB).
+    Completing 60% with 32590 violations.
+    elapsed time = 00:04:33, memory = 3520.97 (MB).
+    Completing 70% with 32590 violations.
+    elapsed time = 00:05:23, memory = 3526.66 (MB).
+    Completing 80% with 25025 violations.
+    elapsed time = 00:06:18, memory = 3649.40 (MB).
+    Completing 90% with 25025 violations.
+    elapsed time = 00:07:00, memory = 3660.59 (MB).
+    Completing 100% with 17183 violations.
+    elapsed time = 00:08:41, memory = 3594.59 (MB).
+[INFO DRT-0199]   Number of violations = 17183.
+Viol/Layer        mcon   met1    via   met2   via2   met3   met4
+Cut Spacing          6      0     18      0      1      0      0
+Metal Spacing        0   1969      0   2065      0    280     24
+Min Hole             0      7      0      4      0      0      0
+NS Metal             0      1      0      1      0      0      0
+Short                0   6534      8   5837      3    392     33
+[INFO DRT-0267] cpu time = 00:33:28, elapsed time = 00:08:43, memory = 3544.59 (MB), peak = 4374.29 (MB)
+Total wire length = 4527029 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1432654 um.
+Total wire length on LAYER met2 = 1736363 um.
+Total wire length on LAYER met3 = 784220 um.
+Total wire length on LAYER met4 = 571662 um.
+Total wire length on LAYER met5 = 2129 um.
+Total number of vias = 643617.
+Up-via summary (total 643617):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241558
+           met1    316192
+           met2     65817
+           met3     19824
+           met4       226
+-------------------------
+               643617
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 4th optimization iteration.
+    Completing 10% with 17183 violations.
+    elapsed time = 00:00:03, memory = 3512.41 (MB).
+    Completing 20% with 17183 violations.
+    elapsed time = 00:00:26, memory = 3540.82 (MB).
+    Completing 30% with 14262 violations.
+    elapsed time = 00:00:47, memory = 3454.64 (MB).
+    Completing 40% with 14262 violations.
+    elapsed time = 00:00:54, memory = 3469.90 (MB).
+    Completing 50% with 14262 violations.
+    elapsed time = 00:01:29, memory = 3425.11 (MB).
+    Completing 60% with 11508 violations.
+    elapsed time = 00:01:32, memory = 3424.36 (MB).
+    Completing 70% with 11508 violations.
+    elapsed time = 00:01:46, memory = 3439.50 (MB).
+    Completing 80% with 9206 violations.
+    elapsed time = 00:02:25, memory = 3406.38 (MB).
+    Completing 90% with 9206 violations.
+    elapsed time = 00:02:31, memory = 3438.38 (MB).
+    Completing 100% with 6450 violations.
+    elapsed time = 00:03:31, memory = 3391.32 (MB).
+[INFO DRT-0199]   Number of violations = 6450.
+Viol/Layer        mcon   met1    via   met2   via2   met3   met4
+Cut Spacing          3      0      1      0      0      0      0
+Metal Spacing        0    767      0    644      0    116      5
+Min Hole             0      3      0      2      0      0      0
+NS Metal             0      1      0      0      0      0      0
+Short                0   2589      1   2117      1    191      9
+[INFO DRT-0267] cpu time = 00:13:07, elapsed time = 00:03:32, memory = 3387.32 (MB), peak = 4374.29 (MB)
+Total wire length = 4525808 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1425979 um.
+Total wire length on LAYER met2 = 1730463 um.
+Total wire length on LAYER met3 = 790425 um.
+Total wire length on LAYER met4 = 576800 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644338.
+Up-via summary (total 644338):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241574
+           met1    316300
+           met2     66098
+           met3     20140
+           met4       226
+-------------------------
+               644338
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 5th optimization iteration.
+    Completing 10% with 6450 violations.
+    elapsed time = 00:00:00, memory = 3343.32 (MB).
+    Completing 20% with 6450 violations.
+    elapsed time = 00:00:16, memory = 3364.33 (MB).
+    Completing 30% with 6215 violations.
+    elapsed time = 00:00:26, memory = 3338.83 (MB).
+    Completing 40% with 6215 violations.
+    elapsed time = 00:00:27, memory = 3366.45 (MB).
+    Completing 50% with 6215 violations.
+    elapsed time = 00:01:00, memory = 3340.92 (MB).
+    Completing 60% with 5845 violations.
+    elapsed time = 00:01:00, memory = 3338.92 (MB).
+    Completing 70% with 5845 violations.
+    elapsed time = 00:01:18, memory = 3364.09 (MB).
+    Completing 80% with 4914 violations.
+    elapsed time = 00:01:47, memory = 3331.68 (MB).
+    Completing 90% with 4914 violations.
+    elapsed time = 00:01:48, memory = 3341.34 (MB).
+    Completing 100% with 4231 violations.
+    elapsed time = 00:02:29, memory = 3327.20 (MB).
+[INFO DRT-0199]   Number of violations = 4231.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing          3      0      0      0      0      0
+Metal Spacing        0    523      0    400    100      4
+Min Hole             0      0      0      2      0      0
+Short                0   1829      1   1221    140      8
+[INFO DRT-0267] cpu time = 00:08:53, elapsed time = 00:02:30, memory = 3325.20 (MB), peak = 4374.29 (MB)
+Total wire length = 4525309 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1424677 um.
+Total wire length on LAYER met2 = 1729460 um.
+Total wire length on LAYER met3 = 791424 um.
+Total wire length on LAYER met4 = 577608 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644372.
+Up-via summary (total 644372):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241578
+           met1    316267
+           met2     66091
+           met3     20210
+           met4       226
+-------------------------
+               644372
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 6th optimization iteration.
+    Completing 10% with 4231 violations.
+    elapsed time = 00:00:00, memory = 3311.26 (MB).
+    Completing 20% with 4231 violations.
+    elapsed time = 00:00:19, memory = 3339.81 (MB).
+    Completing 30% with 4094 violations.
+    elapsed time = 00:00:40, memory = 3317.59 (MB).
+    Completing 40% with 4094 violations.
+    elapsed time = 00:00:40, memory = 3317.59 (MB).
+    Completing 50% with 4094 violations.
+    elapsed time = 00:01:03, memory = 3317.41 (MB).
+    Completing 60% with 3846 violations.
+    elapsed time = 00:01:03, memory = 3317.41 (MB).
+    Completing 70% with 3846 violations.
+    elapsed time = 00:01:09, memory = 3352.04 (MB).
+    Completing 80% with 3481 violations.
+    elapsed time = 00:01:41, memory = 3314.07 (MB).
+    Completing 90% with 3481 violations.
+    elapsed time = 00:01:42, memory = 3311.95 (MB).
+    Completing 100% with 3099 violations.
+    elapsed time = 00:02:14, memory = 3312.13 (MB).
+[INFO DRT-0199]   Number of violations = 3099.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          3      0      0      0      0
+Metal Spacing        0    366    276     80      2
+Min Hole             0      0      2      0      0
+Short                0   1324    852    178     16
+[INFO DRT-0267] cpu time = 00:07:16, elapsed time = 00:02:14, memory = 3312.13 (MB), peak = 4374.29 (MB)
+Total wire length = 4525146 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1424237 um.
+Total wire length on LAYER met2 = 1729175 um.
+Total wire length on LAYER met3 = 791637 um.
+Total wire length on LAYER met4 = 577958 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644490.
+Up-via summary (total 644490):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241565
+           met1    316364
+           met2     66108
+           met3     20227
+           met4       226
+-------------------------
+               644490
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 7th optimization iteration.
+    Completing 10% with 3099 violations.
+    elapsed time = 00:00:00, memory = 3310.13 (MB).
+    Completing 20% with 3099 violations.
+    elapsed time = 00:00:03, memory = 3338.74 (MB).
+    Completing 30% with 2973 violations.
+    elapsed time = 00:00:19, memory = 3311.39 (MB).
+    Completing 40% with 2973 violations.
+    elapsed time = 00:00:19, memory = 3311.39 (MB).
+    Completing 50% with 2973 violations.
+    elapsed time = 00:00:37, memory = 3333.42 (MB).
+    Completing 60% with 2951 violations.
+    elapsed time = 00:00:50, memory = 3303.77 (MB).
+    Completing 70% with 2951 violations.
+    elapsed time = 00:00:54, memory = 3333.08 (MB).
+    Completing 80% with 2802 violations.
+    elapsed time = 00:01:41, memory = 3307.96 (MB).
+    Completing 90% with 2802 violations.
+    elapsed time = 00:01:41, memory = 3307.96 (MB).
+    Completing 100% with 2693 violations.
+    elapsed time = 00:02:07, memory = 3304.78 (MB).
+[INFO DRT-0199]   Number of violations = 2693.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          3      0      0      0      0
+Metal Spacing        0    312    227     69      2
+Min Hole             0      0      1      0      0
+Short                0   1149    759    157     14
+[INFO DRT-0267] cpu time = 00:06:35, elapsed time = 00:02:07, memory = 3302.79 (MB), peak = 4374.29 (MB)
+Total wire length = 4525107 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1424109 um.
+Total wire length on LAYER met2 = 1729041 um.
+Total wire length on LAYER met3 = 791714 um.
+Total wire length on LAYER met4 = 578103 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644535.
+Up-via summary (total 644535):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241560
+           met1    316418
+           met2     66111
+           met3     20220
+           met4       226
+-------------------------
+               644535
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 8th optimization iteration.
+    Completing 10% with 2693 violations.
+    elapsed time = 00:00:00, memory = 3296.79 (MB).
+    Completing 20% with 2693 violations.
+    elapsed time = 00:00:04, memory = 3374.02 (MB).
+    Completing 30% with 2655 violations.
+    elapsed time = 00:00:30, memory = 3325.35 (MB).
+    Completing 40% with 2655 violations.
+    elapsed time = 00:00:30, memory = 3335.63 (MB).
+    Completing 50% with 2655 violations.
+    elapsed time = 00:00:41, memory = 3384.47 (MB).
+    Completing 60% with 2109 violations.
+    elapsed time = 00:01:13, memory = 3345.18 (MB).
+    Completing 70% with 2109 violations.
+    elapsed time = 00:01:13, memory = 3345.18 (MB).
+    Completing 80% with 2027 violations.
+    elapsed time = 00:01:31, memory = 3365.07 (MB).
+    Completing 90% with 2027 violations.
+    elapsed time = 00:01:31, memory = 3365.07 (MB).
+    Completing 100% with 1869 violations.
+    elapsed time = 00:02:10, memory = 3397.64 (MB).
+[INFO DRT-0199]   Number of violations = 1869.
+Viol/Layer        met1   met2   met3   met4
+Metal Spacing      224    169     32      4
+Min Hole             0      2      0      0
+Short              868    461     96     13
+[INFO DRT-0267] cpu time = 00:06:07, elapsed time = 00:02:10, memory = 3397.64 (MB), peak = 4374.29 (MB)
+Total wire length = 4524738 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1423845 um.
+Total wire length on LAYER met2 = 1728641 um.
+Total wire length on LAYER met3 = 791725 um.
+Total wire length on LAYER met4 = 578386 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644477.
+Up-via summary (total 644477):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241567
+           met1    316419
+           met2     66037
+           met3     20228
+           met4       226
+-------------------------
+               644477
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 9th optimization iteration.
+    Completing 10% with 1869 violations.
+    elapsed time = 00:00:00, memory = 3395.64 (MB).
+    Completing 20% with 1869 violations.
+    elapsed time = 00:00:08, memory = 3649.39 (MB).
+    Completing 30% with 1818 violations.
+    elapsed time = 00:00:59, memory = 3602.63 (MB).
+    Completing 40% with 1818 violations.
+    elapsed time = 00:00:59, memory = 3602.63 (MB).
+    Completing 50% with 1818 violations.
+    elapsed time = 00:02:08, memory = 3592.74 (MB).
+    Completing 60% with 1433 violations.
+    elapsed time = 00:02:08, memory = 3592.74 (MB).
+    Completing 70% with 1433 violations.
+    elapsed time = 00:02:08, memory = 3592.74 (MB).
+    Completing 80% with 1397 violations.
+    elapsed time = 00:02:36, memory = 3600.46 (MB).
+    Completing 90% with 1397 violations.
+    elapsed time = 00:02:36, memory = 3600.46 (MB).
+    Completing 100% with 1373 violations.
+    elapsed time = 00:03:26, memory = 3595.09 (MB).
+[INFO DRT-0199]   Number of violations = 1373.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          2      0      0      0      0
+Metal Spacing        0    162    114     29      0
+Short                0    696    327     20     23
+[INFO DRT-0267] cpu time = 00:08:40, elapsed time = 00:03:27, memory = 3595.09 (MB), peak = 4374.29 (MB)
+Total wire length = 4524387 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1423606 um.
+Total wire length on LAYER met2 = 1728424 um.
+Total wire length on LAYER met3 = 791841 um.
+Total wire length on LAYER met4 = 578377 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644255.
+Up-via summary (total 644255):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241567
+           met1    316361
+           met2     65915
+           met3     20186
+           met4       226
+-------------------------
+               644255
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 10th optimization iteration.
+    Completing 10% with 1373 violations.
+    elapsed time = 00:00:00, memory = 3593.09 (MB).
+    Completing 20% with 1373 violations.
+    elapsed time = 00:00:00, memory = 3623.18 (MB).
+    Completing 30% with 1222 violations.
+    elapsed time = 00:01:21, memory = 3766.55 (MB).
+    Completing 40% with 1222 violations.
+    elapsed time = 00:01:21, memory = 3766.55 (MB).
+    Completing 50% with 1222 violations.
+    elapsed time = 00:02:41, memory = 3828.41 (MB).
+    Completing 60% with 1151 violations.
+    elapsed time = 00:02:41, memory = 3828.41 (MB).
+    Completing 70% with 1151 violations.
+    elapsed time = 00:02:41, memory = 3828.41 (MB).
+    Completing 80% with 960 violations.
+    elapsed time = 00:03:36, memory = 3826.10 (MB).
+    Completing 90% with 960 violations.
+    elapsed time = 00:03:36, memory = 3826.10 (MB).
+    Completing 100% with 595 violations.
+    elapsed time = 00:04:18, memory = 3826.10 (MB).
+[INFO DRT-0199]   Number of violations = 595.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          1      0      0      0      0
+Metal Spacing        0    107     34     10      0
+Short                0    344     85      6      8
+[INFO DRT-0267] cpu time = 00:06:57, elapsed time = 00:04:18, memory = 3826.10 (MB), peak = 4374.29 (MB)
+Total wire length = 4524634 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1423452 um.
+Total wire length on LAYER met2 = 1728244 um.
+Total wire length on LAYER met3 = 792317 um.
+Total wire length on LAYER met4 = 578480 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644439.
+Up-via summary (total 644439):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241565
+           met1    316435
+           met2     66000
+           met3     20213
+           met4       226
+-------------------------
+               644439
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 11th optimization iteration.
+    Completing 10% with 595 violations.
+    elapsed time = 00:00:00, memory = 3824.10 (MB).
+    Completing 20% with 595 violations.
+    elapsed time = 00:00:00, memory = 3824.10 (MB).
+    Completing 30% with 568 violations.
+    elapsed time = 00:00:47, memory = 3837.15 (MB).
+    Completing 40% with 568 violations.
+    elapsed time = 00:00:47, memory = 3837.15 (MB).
+    Completing 50% with 568 violations.
+    elapsed time = 00:00:48, memory = 3875.25 (MB).
+    Completing 60% with 557 violations.
+    elapsed time = 00:01:01, memory = 3834.82 (MB).
+    Completing 70% with 557 violations.
+    elapsed time = 00:01:01, memory = 3834.82 (MB).
+    Completing 80% with 487 violations.
+    elapsed time = 00:01:52, memory = 4021.93 (MB).
+    Completing 90% with 487 violations.
+    elapsed time = 00:01:52, memory = 4021.93 (MB).
+    Completing 100% with 401 violations.
+    elapsed time = 00:03:29, memory = 4021.93 (MB).
+[INFO DRT-0199]   Number of violations = 401.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          2      0      0      0      0
+Metal Spacing        0     41     32      0      0
+Short                0    288     32      2      4
+[INFO DRT-0267] cpu time = 00:05:43, elapsed time = 00:03:29, memory = 4021.93 (MB), peak = 4374.29 (MB)
+Total wire length = 4524729 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1423110 um.
+Total wire length on LAYER met2 = 1728063 um.
+Total wire length on LAYER met3 = 792768 um.
+Total wire length on LAYER met4 = 578649 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644430.
+Up-via summary (total 644430):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241565
+           met1    316411
+           met2     66004
+           met3     20224
+           met4       226
+-------------------------
+               644430
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 12th optimization iteration.
+    Completing 10% with 401 violations.
+    elapsed time = 00:00:00, memory = 4017.93 (MB).
+    Completing 20% with 401 violations.
+    elapsed time = 00:00:00, memory = 4017.93 (MB).
+    Completing 30% with 346 violations.
+    elapsed time = 00:01:11, memory = 4029.36 (MB).
+    Completing 40% with 346 violations.
+    elapsed time = 00:01:11, memory = 4029.36 (MB).
+    Completing 50% with 346 violations.
+    elapsed time = 00:01:11, memory = 4029.36 (MB).
+    Completing 60% with 329 violations.
+    elapsed time = 00:03:15, memory = 4029.36 (MB).
+    Completing 70% with 329 violations.
+    elapsed time = 00:03:15, memory = 4029.36 (MB).
+    Completing 80% with 328 violations.
+    elapsed time = 00:03:23, memory = 4029.36 (MB).
+    Completing 90% with 328 violations.
+    elapsed time = 00:03:23, memory = 4029.36 (MB).
+    Completing 100% with 328 violations.
+    elapsed time = 00:03:32, memory = 4038.88 (MB).
+[INFO DRT-0199]   Number of violations = 328.
+Viol/Layer        met1   met2
+Metal Spacing       55     39
+Short              204     30
+[INFO DRT-0267] cpu time = 00:05:32, elapsed time = 00:03:32, memory = 4038.88 (MB), peak = 4449.36 (MB)
+Total wire length = 4524675 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1423000 um.
+Total wire length on LAYER met2 = 1728041 um.
+Total wire length on LAYER met3 = 792837 um.
+Total wire length on LAYER met4 = 578658 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644382.
+Up-via summary (total 644382):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241568
+           met1    316383
+           met2     65975
+           met3     20230
+           met4       226
+-------------------------
+               644382
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 13th optimization iteration.
+    Completing 10% with 328 violations.
+    elapsed time = 00:00:00, memory = 4034.88 (MB).
+    Completing 20% with 328 violations.
+    elapsed time = 00:00:00, memory = 4034.88 (MB).
+    Completing 30% with 328 violations.
+    elapsed time = 00:00:01, memory = 4034.88 (MB).
+    Completing 40% with 328 violations.
+    elapsed time = 00:00:01, memory = 4034.88 (MB).
+    Completing 50% with 328 violations.
+    elapsed time = 00:00:31, memory = 4038.51 (MB).
+    Completing 60% with 328 violations.
+    elapsed time = 00:00:31, memory = 4038.51 (MB).
+    Completing 70% with 328 violations.
+    elapsed time = 00:00:31, memory = 4038.51 (MB).
+    Completing 80% with 236 violations.
+    elapsed time = 00:02:15, memory = 4025.93 (MB).
+    Completing 90% with 236 violations.
+    elapsed time = 00:02:15, memory = 4025.93 (MB).
+    Completing 100% with 235 violations.
+    elapsed time = 00:03:43, memory = 4045.37 (MB).
+[INFO DRT-0199]   Number of violations = 235.
+Viol/Layer        met1   met2
+Metal Spacing       36     17
+Short              150     32
+[INFO DRT-0267] cpu time = 00:05:10, elapsed time = 00:03:43, memory = 4045.37 (MB), peak = 5053.05 (MB)
+Total wire length = 4524731 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1423058 um.
+Total wire length on LAYER met2 = 1728067 um.
+Total wire length on LAYER met3 = 792814 um.
+Total wire length on LAYER met4 = 578653 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644439.
+Up-via summary (total 644439):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241569
+           met1    316442
+           met2     65972
+           met3     20230
+           met4       226
+-------------------------
+               644439
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 14th optimization iteration.
+    Completing 10% with 235 violations.
+    elapsed time = 00:00:00, memory = 4041.37 (MB).
+    Completing 20% with 235 violations.
+    elapsed time = 00:00:00, memory = 4041.37 (MB).
+    Completing 30% with 235 violations.
+    elapsed time = 00:03:02, memory = 4022.66 (MB).
+    Completing 40% with 235 violations.
+    elapsed time = 00:03:02, memory = 4022.66 (MB).
+    Completing 50% with 235 violations.
+    elapsed time = 00:03:02, memory = 4022.66 (MB).
+    Completing 60% with 230 violations.
+    elapsed time = 00:04:00, memory = 4023.51 (MB).
+    Completing 70% with 230 violations.
+    elapsed time = 00:04:00, memory = 4023.51 (MB).
+    Completing 80% with 230 violations.
+    elapsed time = 00:04:03, memory = 4023.51 (MB).
+    Completing 90% with 230 violations.
+    elapsed time = 00:04:03, memory = 4023.51 (MB).
+    Completing 100% with 229 violations.
+    elapsed time = 00:04:41, memory = 4024.38 (MB).
+[INFO DRT-0199]   Number of violations = 229.
+Viol/Layer        met1   met2
+Metal Spacing       39     14
+Short              153     23
+[INFO DRT-0267] cpu time = 00:07:25, elapsed time = 00:04:41, memory = 4024.38 (MB), peak = 5472.77 (MB)
+Total wire length = 4524706 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1423013 um.
+Total wire length on LAYER met2 = 1728046 um.
+Total wire length on LAYER met3 = 792777 um.
+Total wire length on LAYER met4 = 578729 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644404.
+Up-via summary (total 644404):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241569
+           met1    316412
+           met2     65967
+           met3     20230
+           met4       226
+-------------------------
+               644404
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 15th optimization iteration.
+    Completing 10% with 229 violations.
+    elapsed time = 00:00:00, memory = 4022.38 (MB).
+    Completing 20% with 229 violations.
+    elapsed time = 00:00:00, memory = 4022.38 (MB).
+    Completing 30% with 225 violations.
+    elapsed time = 00:00:48, memory = 4026.25 (MB).
+    Completing 40% with 225 violations.
+    elapsed time = 00:00:48, memory = 4026.25 (MB).
+    Completing 50% with 225 violations.
+    elapsed time = 00:02:48, memory = 4023.60 (MB).
+    Completing 60% with 224 violations.
+    elapsed time = 00:02:48, memory = 4023.65 (MB).
+    Completing 70% with 224 violations.
+    elapsed time = 00:02:48, memory = 4023.65 (MB).
+    Completing 80% with 224 violations.
+    elapsed time = 00:03:43, memory = 4161.66 (MB).
+    Completing 90% with 224 violations.
+    elapsed time = 00:03:43, memory = 4161.66 (MB).
+    Completing 100% with 224 violations.
+    elapsed time = 00:06:21, memory = 4043.45 (MB).
+[INFO DRT-0199]   Number of violations = 224.
+Viol/Layer        met1   met2
+Metal Spacing       34     14
+Short              153     23
+[INFO DRT-0267] cpu time = 00:08:01, elapsed time = 00:06:21, memory = 4043.46 (MB), peak = 6516.65 (MB)
+Total wire length = 4524697 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1423027 um.
+Total wire length on LAYER met2 = 1728045 um.
+Total wire length on LAYER met3 = 792757 um.
+Total wire length on LAYER met4 = 578727 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644402.
+Up-via summary (total 644402):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241569
+           met1    316417
+           met2     65961
+           met3     20229
+           met4       226
+-------------------------
+               644402
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 16th optimization iteration.
+    Completing 10% with 224 violations.
+    elapsed time = 00:00:00, memory = 4043.46 (MB).
+    Completing 20% with 224 violations.
+    elapsed time = 00:00:00, memory = 4043.46 (MB).
+    Completing 30% with 224 violations.
+    elapsed time = 00:00:04, memory = 4043.46 (MB).
+    Completing 40% with 224 violations.
+    elapsed time = 00:00:04, memory = 4043.46 (MB).
+    Completing 50% with 224 violations.
+    elapsed time = 00:00:04, memory = 4043.46 (MB).
+    Completing 60% with 224 violations.
+    elapsed time = 00:00:05, memory = 4043.46 (MB).
+    Completing 70% with 224 violations.
+    elapsed time = 00:00:05, memory = 4043.46 (MB).
+    Completing 80% with 224 violations.
+    elapsed time = 00:04:49, memory = 4026.20 (MB).
+    Completing 90% with 224 violations.
+    elapsed time = 00:04:49, memory = 4026.20 (MB).
+    Completing 100% with 183 violations.
+    elapsed time = 00:07:00, memory = 4026.20 (MB).
+[INFO DRT-0199]   Number of violations = 183.
+Viol/Layer        met1   met2
+Metal Spacing       20     10
+Short              134     19
+[INFO DRT-0267] cpu time = 00:10:17, elapsed time = 00:07:01, memory = 4026.20 (MB), peak = 6516.65 (MB)
+Total wire length = 4524651 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422984 um.
+Total wire length on LAYER met2 = 1728048 um.
+Total wire length on LAYER met3 = 792716 um.
+Total wire length on LAYER met4 = 578763 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644387.
+Up-via summary (total 644387):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316409
+           met2     65955
+           met3     20227
+           met4       226
+-------------------------
+               644387
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 17th optimization iteration.
+    Completing 10% with 183 violations.
+    elapsed time = 00:00:00, memory = 4026.20 (MB).
+    Completing 20% with 183 violations.
+    elapsed time = 00:00:00, memory = 4026.20 (MB).
+    Completing 30% with 183 violations.
+    elapsed time = 00:00:24, memory = 4039.88 (MB).
+    Completing 40% with 183 violations.
+    elapsed time = 00:00:24, memory = 4039.88 (MB).
+    Completing 50% with 183 violations.
+    elapsed time = 00:00:48, memory = 4042.20 (MB).
+    Completing 60% with 183 violations.
+    elapsed time = 00:00:48, memory = 4042.20 (MB).
+    Completing 70% with 183 violations.
+    elapsed time = 00:00:48, memory = 4042.20 (MB).
+    Completing 80% with 183 violations.
+    elapsed time = 00:01:30, memory = 4034.94 (MB).
+    Completing 90% with 183 violations.
+    elapsed time = 00:01:30, memory = 4034.94 (MB).
+    Completing 100% with 183 violations.
+    elapsed time = 00:02:00, memory = 4038.48 (MB).
+[INFO DRT-0199]   Number of violations = 183.
+Viol/Layer        met1   met2
+Metal Spacing       20     10
+Short              134     19
+[INFO DRT-0267] cpu time = 00:04:46, elapsed time = 00:02:00, memory = 4038.48 (MB), peak = 6516.65 (MB)
+Total wire length = 4524651 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422984 um.
+Total wire length on LAYER met2 = 1728048 um.
+Total wire length on LAYER met3 = 792716 um.
+Total wire length on LAYER met4 = 578763 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644387.
+Up-via summary (total 644387):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316409
+           met2     65955
+           met3     20227
+           met4       226
+-------------------------
+               644387
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 18th optimization iteration.
+    Completing 10% with 183 violations.
+    elapsed time = 00:00:00, memory = 4038.48 (MB).
+    Completing 20% with 183 violations.
+    elapsed time = 00:00:00, memory = 4038.48 (MB).
+    Completing 30% with 171 violations.
+    elapsed time = 00:00:41, memory = 4026.20 (MB).
+    Completing 40% with 171 violations.
+    elapsed time = 00:00:41, memory = 4026.20 (MB).
+    Completing 50% with 171 violations.
+    elapsed time = 00:00:51, memory = 4026.20 (MB).
+    Completing 60% with 168 violations.
+    elapsed time = 00:00:51, memory = 4026.20 (MB).
+    Completing 70% with 168 violations.
+    elapsed time = 00:00:51, memory = 4026.20 (MB).
+    Completing 80% with 114 violations.
+    elapsed time = 00:02:50, memory = 3855.43 (MB).
+    Completing 90% with 114 violations.
+    elapsed time = 00:02:50, memory = 3855.61 (MB).
+    Completing 100% with 114 violations.
+    elapsed time = 00:02:57, memory = 4135.89 (MB).
+[INFO DRT-0199]   Number of violations = 114.
+Viol/Layer        met1   met2
+Metal Spacing       16      8
+Short               63     27
+[INFO DRT-0267] cpu time = 00:04:43, elapsed time = 00:02:57, memory = 4137.49 (MB), peak = 6894.22 (MB)
+Total wire length = 4524839 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422755 um.
+Total wire length on LAYER met2 = 1727816 um.
+Total wire length on LAYER met3 = 793146 um.
+Total wire length on LAYER met4 = 578981 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644364.
+Up-via summary (total 644364):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241572
+           met1    316354
+           met2     65971
+           met3     20241
+           met4       226
+-------------------------
+               644364
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 19th optimization iteration.
+    Completing 10% with 114 violations.
+    elapsed time = 00:00:00, memory = 4138.78 (MB).
+    Completing 20% with 114 violations.
+    elapsed time = 00:00:00, memory = 4138.78 (MB).
+    Completing 30% with 114 violations.
+    elapsed time = 00:00:18, memory = 3976.91 (MB).
+    Completing 40% with 114 violations.
+    elapsed time = 00:00:18, memory = 3976.91 (MB).
+    Completing 50% with 114 violations.
+    elapsed time = 00:00:18, memory = 3976.91 (MB).
+    Completing 60% with 114 violations.
+    elapsed time = 00:00:18, memory = 3976.91 (MB).
+    Completing 70% with 114 violations.
+    elapsed time = 00:00:18, memory = 3976.91 (MB).
+    Completing 80% with 105 violations.
+    elapsed time = 00:02:04, memory = 3859.39 (MB).
+    Completing 90% with 105 violations.
+    elapsed time = 00:02:04, memory = 3859.39 (MB).
+    Completing 100% with 105 violations.
+    elapsed time = 00:02:11, memory = 3877.48 (MB).
+[INFO DRT-0199]   Number of violations = 105.
+Viol/Layer        met1   met2
+Metal Spacing       11     21
+Short               64      9
+[INFO DRT-0267] cpu time = 00:02:59, elapsed time = 00:02:11, memory = 3877.50 (MB), peak = 6894.22 (MB)
+Total wire length = 4524858 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422973 um.
+Total wire length on LAYER met2 = 1727794 um.
+Total wire length on LAYER met3 = 793021 um.
+Total wire length on LAYER met4 = 578930 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644375.
+Up-via summary (total 644375):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316379
+           met2     65962
+           met3     20237
+           met4       226
+-------------------------
+               644375
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 20th optimization iteration.
+    Completing 10% with 105 violations.
+    elapsed time = 00:00:00, memory = 3877.50 (MB).
+    Completing 20% with 105 violations.
+    elapsed time = 00:00:00, memory = 3877.50 (MB).
+    Completing 30% with 104 violations.
+    elapsed time = 00:00:03, memory = 3877.50 (MB).
+    Completing 40% with 104 violations.
+    elapsed time = 00:00:03, memory = 3877.50 (MB).
+    Completing 50% with 104 violations.
+    elapsed time = 00:00:03, memory = 3877.50 (MB).
+    Completing 60% with 104 violations.
+    elapsed time = 00:00:03, memory = 3877.50 (MB).
+    Completing 70% with 104 violations.
+    elapsed time = 00:00:03, memory = 3877.50 (MB).
+    Completing 80% with 95 violations.
+    elapsed time = 00:01:36, memory = 3859.42 (MB).
+    Completing 90% with 95 violations.
+    elapsed time = 00:01:36, memory = 3859.42 (MB).
+    Completing 100% with 93 violations.
+    elapsed time = 00:01:53, memory = 3864.17 (MB).
+[INFO DRT-0199]   Number of violations = 93.
+Viol/Layer        met1   met2   met3
+Metal Spacing       27      0      0
+Short               57      7      2
+[INFO DRT-0267] cpu time = 00:02:41, elapsed time = 00:01:53, memory = 3864.18 (MB), peak = 6894.22 (MB)
+Total wire length = 4524991 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422684 um.
+Total wire length on LAYER met2 = 1727656 um.
+Total wire length on LAYER met3 = 793408 um.
+Total wire length on LAYER met4 = 579104 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644402.
+Up-via summary (total 644402):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316379
+           met2     65973
+           met3     20253
+           met4       226
+-------------------------
+               644402
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 21st guides tiles iteration.
+    Completing 10% with 93 violations.
+    elapsed time = 00:00:00, memory = 3864.19 (MB).
+    Completing 20% with 93 violations.
+    elapsed time = 00:00:00, memory = 3864.19 (MB).
+    Completing 30% with 93 violations.
+    elapsed time = 00:00:00, memory = 3864.19 (MB).
+    Completing 40% with 93 violations.
+    elapsed time = 00:00:00, memory = 3864.19 (MB).
+    Completing 50% with 93 violations.
+    elapsed time = 00:00:10, memory = 3868.73 (MB).
+    Completing 60% with 45 violations.
+    elapsed time = 00:00:10, memory = 3868.74 (MB).
+    Completing 70% with 45 violations.
+    elapsed time = 00:00:10, memory = 3868.74 (MB).
+    Completing 80% with 45 violations.
+    elapsed time = 00:00:11, memory = 3869.84 (MB).
+    Completing 90% with 45 violations.
+    elapsed time = 00:00:11, memory = 3869.84 (MB).
+    Completing 100% with 40 violations.
+    elapsed time = 00:00:14, memory = 3873.46 (MB).
+[INFO DRT-0199]   Number of violations = 40.
+Viol/Layer        met1   met2
+Metal Spacing        5      6
+Short               27      2
+[INFO DRT-0267] cpu time = 00:00:14, elapsed time = 00:00:14, memory = 3873.46 (MB), peak = 6894.22 (MB)
+Total wire length = 4525039 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422676 um.
+Total wire length on LAYER met2 = 1727654 um.
+Total wire length on LAYER met3 = 793459 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644428.
+Up-via summary (total 644428):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316391
+           met2     65986
+           met3     20254
+           met4       226
+-------------------------
+               644428
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 22nd guides tiles iteration.
+    Completing 10% with 40 violations.
+    elapsed time = 00:00:00, memory = 3873.46 (MB).
+    Completing 20% with 40 violations.
+    elapsed time = 00:00:00, memory = 3873.46 (MB).
+    Completing 30% with 40 violations.
+    elapsed time = 00:00:00, memory = 3873.46 (MB).
+    Completing 40% with 40 violations.
+    elapsed time = 00:00:00, memory = 3873.46 (MB).
+    Completing 50% with 40 violations.
+    elapsed time = 00:00:00, memory = 3873.46 (MB).
+    Completing 60% with 40 violations.
+    elapsed time = 00:00:02, memory = 3873.46 (MB).
+    Completing 70% with 40 violations.
+    elapsed time = 00:00:02, memory = 3873.46 (MB).
+    Completing 80% with 40 violations.
+    elapsed time = 00:00:09, memory = 3868.75 (MB).
+    Completing 100% with 37 violations.
+    elapsed time = 00:00:10, memory = 3872.56 (MB).
+[INFO DRT-0199]   Number of violations = 37.
+Viol/Layer        met1
+Metal Spacing        7
+Short               30
+[INFO DRT-0267] cpu time = 00:00:10, elapsed time = 00:00:10, memory = 3872.56 (MB), peak = 6894.22 (MB)
+Total wire length = 4525043 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422680 um.
+Total wire length on LAYER met2 = 1727654 um.
+Total wire length on LAYER met3 = 793461 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644429.
+Up-via summary (total 644429):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316390
+           met2     65988
+           met3     20254
+           met4       226
+-------------------------
+               644429
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 23rd guides tiles iteration.
+    Completing 10% with 37 violations.
+    elapsed time = 00:00:00, memory = 3872.58 (MB).
+    Completing 20% with 37 violations.
+    elapsed time = 00:00:00, memory = 3872.58 (MB).
+    Completing 30% with 37 violations.
+    elapsed time = 00:00:00, memory = 3872.58 (MB).
+    Completing 40% with 37 violations.
+    elapsed time = 00:00:01, memory = 3872.58 (MB).
+    Completing 50% with 37 violations.
+    elapsed time = 00:00:02, memory = 3872.58 (MB).
+    Completing 60% with 37 violations.
+    elapsed time = 00:00:11, memory = 3873.18 (MB).
+    Completing 70% with 35 violations.
+    elapsed time = 00:00:12, memory = 3873.18 (MB).
+    Completing 80% with 35 violations.
+    elapsed time = 00:00:13, memory = 3873.18 (MB).
+    Completing 90% with 35 violations.
+    elapsed time = 00:00:15, memory = 3873.18 (MB).
+    Completing 100% with 35 violations.
+    elapsed time = 00:00:15, memory = 3873.18 (MB).
+[INFO DRT-0199]   Number of violations = 35.
+Viol/Layer        met1
+Metal Spacing        7
+Short               28
+[INFO DRT-0267] cpu time = 00:00:21, elapsed time = 00:00:16, memory = 3873.19 (MB), peak = 6894.22 (MB)
+Total wire length = 4525048 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422680 um.
+Total wire length on LAYER met2 = 1727655 um.
+Total wire length on LAYER met3 = 793465 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644433.
+Up-via summary (total 644433):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316393
+           met2     65990
+           met3     20254
+           met4       226
+-------------------------
+               644433
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 24th guides tiles iteration.
+    Completing 10% with 35 violations.
+    elapsed time = 00:00:00, memory = 3873.19 (MB).
+    Completing 20% with 35 violations.
+    elapsed time = 00:00:00, memory = 3873.19 (MB).
+    Completing 30% with 35 violations.
+    elapsed time = 00:00:00, memory = 3873.19 (MB).
+    Completing 40% with 35 violations.
+    elapsed time = 00:00:00, memory = 3873.19 (MB).
+    Completing 50% with 35 violations.
+    elapsed time = 00:00:02, memory = 3873.19 (MB).
+    Completing 60% with 33 violations.
+    elapsed time = 00:00:02, memory = 3873.19 (MB).
+    Completing 70% with 33 violations.
+    elapsed time = 00:00:02, memory = 3873.19 (MB).
+    Completing 80% with 33 violations.
+    elapsed time = 00:00:02, memory = 3873.19 (MB).
+    Completing 100% with 29 violations.
+    elapsed time = 00:00:03, memory = 3873.19 (MB).
+[INFO DRT-0199]   Number of violations = 29.
+Viol/Layer        met1
+Metal Spacing        5
+Short               24
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3873.19 (MB), peak = 6894.22 (MB)
+Total wire length = 4525052 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422677 um.
+Total wire length on LAYER met2 = 1727658 um.
+Total wire length on LAYER met3 = 793468 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644438.
+Up-via summary (total 644438):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316396
+           met2     65992
+           met3     20254
+           met4       226
+-------------------------
+               644438
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 25th optimization iteration.
+    Completing 10% with 29 violations.
+    elapsed time = 00:00:00, memory = 3873.19 (MB).
+    Completing 20% with 29 violations.
+    elapsed time = 00:00:00, memory = 3873.19 (MB).
+    Completing 30% with 29 violations.
+    elapsed time = 00:00:08, memory = 3873.19 (MB).
+    Completing 40% with 29 violations.
+    elapsed time = 00:00:08, memory = 3873.19 (MB).
+    Completing 50% with 29 violations.
+    elapsed time = 00:00:08, memory = 3873.19 (MB).
+    Completing 60% with 29 violations.
+    elapsed time = 00:00:08, memory = 3873.19 (MB).
+    Completing 70% with 29 violations.
+    elapsed time = 00:00:08, memory = 3873.19 (MB).
+    Completing 80% with 29 violations.
+    elapsed time = 00:00:23, memory = 3874.06 (MB).
+    Completing 90% with 29 violations.
+    elapsed time = 00:00:23, memory = 3874.06 (MB).
+    Completing 100% with 29 violations.
+    elapsed time = 00:00:34, memory = 3876.02 (MB).
+[INFO DRT-0199]   Number of violations = 29.
+Viol/Layer        met1
+Metal Spacing        5
+Short               24
+[INFO DRT-0267] cpu time = 00:00:48, elapsed time = 00:00:34, memory = 3876.02 (MB), peak = 6894.22 (MB)
+Total wire length = 4525052 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422677 um.
+Total wire length on LAYER met2 = 1727658 um.
+Total wire length on LAYER met3 = 793468 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644438.
+Up-via summary (total 644438):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316396
+           met2     65992
+           met3     20254
+           met4       226
+-------------------------
+               644438
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 26th guides tiles iteration.
+    Completing 10% with 29 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 20% with 29 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 40% with 29 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 50% with 29 violations.
+    elapsed time = 00:00:01, memory = 3876.02 (MB).
+    Completing 70% with 18 violations.
+    elapsed time = 00:00:01, memory = 3876.02 (MB).
+    Completing 80% with 18 violations.
+    elapsed time = 00:00:01, memory = 3876.02 (MB).
+    Completing 100% with 18 violations.
+    elapsed time = 00:00:01, memory = 3876.02 (MB).
+[INFO DRT-0199]   Number of violations = 18.
+Viol/Layer        met1
+Metal Spacing        2
+Short               16
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3876.02 (MB), peak = 6894.22 (MB)
+Total wire length = 4525053 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422663 um.
+Total wire length on LAYER met2 = 1727663 um.
+Total wire length on LAYER met3 = 793477 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644434.
+Up-via summary (total 644434):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316390
+           met2     65996
+           met3     20252
+           met4       226
+-------------------------
+               644434
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 27th guides tiles iteration.
+    Completing 10% with 18 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 20% with 18 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 40% with 18 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 50% with 18 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 70% with 18 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 80% with 18 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+    Completing 100% with 18 violations.
+    elapsed time = 00:00:00, memory = 3876.02 (MB).
+[INFO DRT-0199]   Number of violations = 18.
+Viol/Layer        met1
+Metal Spacing        2
+Short               16
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 3876.02 (MB), peak = 6894.22 (MB)
+Total wire length = 4525053 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422664 um.
+Total wire length on LAYER met2 = 1727663 um.
+Total wire length on LAYER met3 = 793477 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644434.
+Up-via summary (total 644434):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316390
+           met2     65996
+           met3     20252
+           met4       226
+-------------------------
+               644434
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 28th stubborn tiles iteration.
+    Completing 10% with 18 violations.
+    elapsed time = 00:00:20, memory = 3907.16 (MB).
+    Completing 20% with 18 violations.
+    elapsed time = 00:00:42, memory = 3901.44 (MB).
+    Completing 30% with 18 violations.
+    elapsed time = 00:01:05, memory = 3904.14 (MB).
+    Completing 40% with 18 violations.
+    elapsed time = 00:01:22, memory = 3911.37 (MB).
+    Completing 50% with 18 violations.
+    elapsed time = 00:01:41, memory = 3904.04 (MB).
+    Completing 60% with 18 violations.
+    elapsed time = 00:02:09, memory = 3927.77 (MB).
+    Completing 70% with 10 violations.
+    elapsed time = 00:02:22, memory = 3880.46 (MB).
+    Completing 80% with 10 violations.
+    elapsed time = 00:02:30, memory = 3903.18 (MB).
+    Completing 90% with 10 violations.
+    elapsed time = 00:02:52, memory = 3916.70 (MB).
+    Completing 100% with 10 violations.
+    elapsed time = 00:03:13, memory = 3864.96 (MB).
+[INFO DRT-0199]   Number of violations = 10.
+Viol/Layer        met1
+Short               10
+[INFO DRT-0267] cpu time = 00:11:57, elapsed time = 00:03:13, memory = 3864.96 (MB), peak = 6894.22 (MB)
+Total wire length = 4525052 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422663 um.
+Total wire length on LAYER met2 = 1727663 um.
+Total wire length on LAYER met3 = 793477 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644434.
+Up-via summary (total 644434):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316390
+           met2     65996
+           met3     20252
+           met4       226
+-------------------------
+               644434
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 29th guides tiles iteration.
+    Completing 10% with 10 violations.
+    elapsed time = 00:00:00, memory = 3864.96 (MB).
+    Completing 20% with 10 violations.
+    elapsed time = 00:00:00, memory = 3864.96 (MB).
+    Completing 40% with 10 violations.
+    elapsed time = 00:00:00, memory = 3864.96 (MB).
+    Completing 50% with 10 violations.
+    elapsed time = 00:00:00, memory = 3864.96 (MB).
+    Completing 70% with 10 violations.
+    elapsed time = 00:00:00, memory = 3864.96 (MB).
+    Completing 80% with 10 violations.
+    elapsed time = 00:00:01, memory = 3866.52 (MB).
+    Completing 100% with 10 violations.
+    elapsed time = 00:00:01, memory = 3866.52 (MB).
+[INFO DRT-0199]   Number of violations = 10.
+Viol/Layer        met1
+Short               10
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3866.52 (MB), peak = 6894.22 (MB)
+Total wire length = 4525056 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422667 um.
+Total wire length on LAYER met2 = 1727663 um.
+Total wire length on LAYER met3 = 793477 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644434.
+Up-via summary (total 644434):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316390
+           met2     65996
+           met3     20252
+           met4       226
+-------------------------
+               644434
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 30th guides tiles iteration.
+    Completing 10% with 10 violations.
+    elapsed time = 00:00:00, memory = 3866.52 (MB).
+    Completing 20% with 10 violations.
+    elapsed time = 00:00:00, memory = 3866.52 (MB).
+    Completing 40% with 10 violations.
+    elapsed time = 00:00:02, memory = 3866.52 (MB).
+    Completing 50% with 10 violations.
+    elapsed time = 00:00:02, memory = 3866.52 (MB).
+    Completing 70% with 10 violations.
+    elapsed time = 00:00:02, memory = 3866.52 (MB).
+    Completing 80% with 10 violations.
+    elapsed time = 00:00:05, memory = 3866.52 (MB).
+    Completing 100% with 10 violations.
+    elapsed time = 00:00:06, memory = 3866.52 (MB).
+[INFO DRT-0199]   Number of violations = 10.
+Viol/Layer        met1
+Short               10
+[INFO DRT-0267] cpu time = 00:00:09, elapsed time = 00:00:06, memory = 3866.52 (MB), peak = 6894.22 (MB)
+Total wire length = 4525056 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422667 um.
+Total wire length on LAYER met2 = 1727663 um.
+Total wire length on LAYER met3 = 793477 um.
+Total wire length on LAYER met4 = 579109 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644434.
+Up-via summary (total 644434):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241570
+           met1    316390
+           met2     65996
+           met3     20252
+           met4       226
+-------------------------
+               644434
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 31st guides tiles iteration.
+    Completing 10% with 10 violations.
+    elapsed time = 00:00:00, memory = 3866.52 (MB).
+    Completing 20% with 10 violations.
+    elapsed time = 00:00:00, memory = 3866.52 (MB).
+    Completing 40% with 10 violations.
+    elapsed time = 00:00:00, memory = 3866.52 (MB).
+    Completing 50% with 10 violations.
+    elapsed time = 00:00:00, memory = 3866.52 (MB).
+    Completing 70% with 8 violations.
+    elapsed time = 00:00:00, memory = 3866.52 (MB).
+    Completing 80% with 8 violations.
+    elapsed time = 00:00:03, memory = 3870.89 (MB).
+    Completing 100% with 8 violations.
+    elapsed time = 00:00:03, memory = 3870.90 (MB).
+[INFO DRT-0199]   Number of violations = 8.
+Viol/Layer        met1
+Short                8
+[INFO DRT-0267] cpu time = 00:00:04, elapsed time = 00:00:03, memory = 3870.90 (MB), peak = 6894.22 (MB)
+Total wire length = 4525061 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422661 um.
+Total wire length on LAYER met2 = 1727668 um.
+Total wire length on LAYER met3 = 793481 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316397
+           met2     66000
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 32nd guides tiles iteration.
+    Completing 20% with 8 violations.
+    elapsed time = 00:00:00, memory = 3870.90 (MB).
+    Completing 40% with 8 violations.
+    elapsed time = 00:00:00, memory = 3872.84 (MB).
+    Completing 60% with 8 violations.
+    elapsed time = 00:00:02, memory = 3872.90 (MB).
+    Completing 80% with 8 violations.
+    elapsed time = 00:00:02, memory = 3872.90 (MB).
+    Completing 100% with 8 violations.
+    elapsed time = 00:00:05, memory = 3872.90 (MB).
+[INFO DRT-0199]   Number of violations = 8.
+Viol/Layer        met1
+Short                8
+[INFO DRT-0267] cpu time = 00:00:06, elapsed time = 00:00:05, memory = 3872.90 (MB), peak = 6894.22 (MB)
+Total wire length = 4525061 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422661 um.
+Total wire length on LAYER met2 = 1727668 um.
+Total wire length on LAYER met3 = 793481 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316397
+           met2     66000
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 33rd optimization iteration.
+    Completing 10% with 8 violations.
+    elapsed time = 00:00:00, memory = 3872.90 (MB).
+    Completing 20% with 8 violations.
+    elapsed time = 00:00:00, memory = 3872.90 (MB).
+    Completing 30% with 8 violations.
+    elapsed time = 00:00:00, memory = 3872.90 (MB).
+    Completing 40% with 8 violations.
+    elapsed time = 00:00:00, memory = 3872.90 (MB).
+    Completing 50% with 8 violations.
+    elapsed time = 00:00:02, memory = 3872.90 (MB).
+    Completing 60% with 8 violations.
+    elapsed time = 00:00:02, memory = 3872.90 (MB).
+    Completing 70% with 8 violations.
+    elapsed time = 00:00:02, memory = 3872.90 (MB).
+    Completing 80% with 8 violations.
+    elapsed time = 00:00:06, memory = 3872.90 (MB).
+    Completing 90% with 8 violations.
+    elapsed time = 00:00:06, memory = 3872.90 (MB).
+    Completing 100% with 8 violations.
+    elapsed time = 00:00:09, memory = 3872.90 (MB).
+[INFO DRT-0199]   Number of violations = 8.
+Viol/Layer        met1
+Short                8
+[INFO DRT-0267] cpu time = 00:00:13, elapsed time = 00:00:09, memory = 3872.90 (MB), peak = 6894.22 (MB)
+Total wire length = 4525061 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422661 um.
+Total wire length on LAYER met2 = 1727668 um.
+Total wire length on LAYER met3 = 793481 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316397
+           met2     66000
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 34th guides tiles iteration.
+    Completing 20% with 8 violations.
+    elapsed time = 00:00:00, memory = 3872.90 (MB).
+    Completing 40% with 8 violations.
+    elapsed time = 00:00:00, memory = 3872.90 (MB).
+    Completing 60% with 8 violations.
+    elapsed time = 00:00:01, memory = 3872.90 (MB).
+    Completing 80% with 8 violations.
+    elapsed time = 00:00:01, memory = 3872.90 (MB).
+    Completing 100% with 8 violations.
+    elapsed time = 00:00:01, memory = 3872.90 (MB).
+[INFO DRT-0199]   Number of violations = 8.
+Viol/Layer        met1
+Short                8
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:01, memory = 3872.90 (MB), peak = 6894.22 (MB)
+Total wire length = 4525061 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422661 um.
+Total wire length on LAYER met2 = 1727668 um.
+Total wire length on LAYER met3 = 793481 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316397
+           met2     66000
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 35th stubborn tiles iteration.
+    Completing 10% with 8 violations.
+    elapsed time = 00:00:24, memory = 3914.02 (MB).
+    Completing 20% with 8 violations.
+    elapsed time = 00:00:48, memory = 3917.19 (MB).
+    Completing 30% with 8 violations.
+    elapsed time = 00:01:10, memory = 3913.62 (MB).
+    Completing 40% with 8 violations.
+    elapsed time = 00:01:54, memory = 3914.74 (MB).
+    Completing 50% with 8 violations.
+    elapsed time = 00:02:09, memory = 3922.49 (MB).
+    Completing 60% with 8 violations.
+    elapsed time = 00:02:42, memory = 3907.11 (MB).
+    Completing 70% with 8 violations.
+    elapsed time = 00:03:18, memory = 3906.69 (MB).
+    Completing 80% with 8 violations.
+    elapsed time = 00:03:33, memory = 3910.85 (MB).
+    Completing 90% with 8 violations.
+    elapsed time = 00:04:05, memory = 3909.83 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:04:51, memory = 3865.39 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 00:16:49, elapsed time = 00:04:51, memory = 3865.39 (MB), peak = 6894.22 (MB)
+Total wire length = 4525067 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422659 um.
+Total wire length on LAYER met2 = 1727670 um.
+Total wire length on LAYER met3 = 793488 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316396
+           met2     66001
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 36th guides tiles iteration.
+    Completing 20% with 7 violations.
+    elapsed time = 00:00:00, memory = 3865.39 (MB).
+    Completing 40% with 7 violations.
+    elapsed time = 00:00:00, memory = 3865.83 (MB).
+    Completing 60% with 7 violations.
+    elapsed time = 00:00:01, memory = 3871.85 (MB).
+    Completing 80% with 7 violations.
+    elapsed time = 00:00:01, memory = 3871.85 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:00:01, memory = 3871.85 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3871.85 (MB), peak = 6894.22 (MB)
+Total wire length = 4525067 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422659 um.
+Total wire length on LAYER met2 = 1727670 um.
+Total wire length on LAYER met3 = 793488 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316396
+           met2     66001
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 37th guides tiles iteration.
+    Completing 20% with 7 violations.
+    elapsed time = 00:00:00, memory = 3871.85 (MB).
+    Completing 40% with 7 violations.
+    elapsed time = 00:00:02, memory = 3871.85 (MB).
+    Completing 60% with 7 violations.
+    elapsed time = 00:00:03, memory = 3871.85 (MB).
+    Completing 80% with 7 violations.
+    elapsed time = 00:00:03, memory = 3871.85 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:00:04, memory = 3871.86 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 00:00:07, elapsed time = 00:00:04, memory = 3871.86 (MB), peak = 6894.22 (MB)
+Total wire length = 4525067 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422659 um.
+Total wire length on LAYER met2 = 1727670 um.
+Total wire length on LAYER met3 = 793488 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316396
+           met2     66001
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 38th guides tiles iteration.
+    Completing 20% with 7 violations.
+    elapsed time = 00:00:00, memory = 3871.86 (MB).
+    Completing 40% with 7 violations.
+    elapsed time = 00:00:00, memory = 3871.86 (MB).
+    Completing 60% with 7 violations.
+    elapsed time = 00:00:01, memory = 3871.86 (MB).
+    Completing 80% with 7 violations.
+    elapsed time = 00:00:01, memory = 3871.87 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:00:01, memory = 3871.87 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3871.87 (MB), peak = 6894.22 (MB)
+Total wire length = 4525067 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422659 um.
+Total wire length on LAYER met2 = 1727670 um.
+Total wire length on LAYER met3 = 793488 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316396
+           met2     66001
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 39th stubborn tiles iteration.
+    Completing 10% with 7 violations.
+    elapsed time = 00:00:20, memory = 3914.43 (MB).
+    Completing 20% with 7 violations.
+    elapsed time = 00:00:48, memory = 3921.06 (MB).
+    Completing 30% with 7 violations.
+    elapsed time = 00:01:07, memory = 3919.80 (MB).
+    Completing 40% with 7 violations.
+    elapsed time = 00:01:49, memory = 3912.27 (MB).
+    Completing 50% with 7 violations.
+    elapsed time = 00:02:14, memory = 3920.66 (MB).
+    Completing 60% with 7 violations.
+    elapsed time = 00:02:48, memory = 3912.67 (MB).
+    Completing 70% with 7 violations.
+    elapsed time = 00:03:16, memory = 3919.00 (MB).
+    Completing 80% with 7 violations.
+    elapsed time = 00:03:36, memory = 3913.37 (MB).
+    Completing 90% with 7 violations.
+    elapsed time = 00:04:32, memory = 3919.81 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:04:56, memory = 3866.00 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 00:18:28, elapsed time = 00:04:56, memory = 3866.00 (MB), peak = 6894.22 (MB)
+Total wire length = 4525067 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422659 um.
+Total wire length on LAYER met2 = 1727670 um.
+Total wire length on LAYER met3 = 793488 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316396
+           met2     66001
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 40th guides tiles iteration.
+    Completing 20% with 7 violations.
+    elapsed time = 00:00:00, memory = 3867.88 (MB).
+    Completing 40% with 7 violations.
+    elapsed time = 00:00:01, memory = 3873.75 (MB).
+    Completing 60% with 7 violations.
+    elapsed time = 00:00:02, memory = 3874.11 (MB).
+    Completing 80% with 7 violations.
+    elapsed time = 00:00:02, memory = 3874.11 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:00:02, memory = 3874.11 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 00:00:04, elapsed time = 00:00:02, memory = 3874.11 (MB), peak = 6894.22 (MB)
+Total wire length = 4525067 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422659 um.
+Total wire length on LAYER met2 = 1727670 um.
+Total wire length on LAYER met3 = 793488 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316396
+           met2     66001
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 41st optimization iteration.
+    Completing 10% with 7 violations.
+    elapsed time = 00:00:00, memory = 3874.11 (MB).
+    Completing 20% with 7 violations.
+    elapsed time = 00:00:00, memory = 3874.11 (MB).
+    Completing 30% with 7 violations.
+    elapsed time = 00:00:05, memory = 3874.11 (MB).
+    Completing 40% with 7 violations.
+    elapsed time = 00:00:05, memory = 3874.11 (MB).
+    Completing 50% with 7 violations.
+    elapsed time = 00:00:10, memory = 3874.11 (MB).
+    Completing 60% with 7 violations.
+    elapsed time = 00:00:10, memory = 3874.11 (MB).
+    Completing 70% with 7 violations.
+    elapsed time = 00:00:10, memory = 3874.11 (MB).
+    Completing 80% with 7 violations.
+    elapsed time = 00:00:15, memory = 3874.11 (MB).
+    Completing 90% with 7 violations.
+    elapsed time = 00:00:15, memory = 3874.11 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:00:15, memory = 3874.11 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 00:00:19, elapsed time = 00:00:15, memory = 3874.11 (MB), peak = 6894.22 (MB)
+Total wire length = 4525067 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422659 um.
+Total wire length on LAYER met2 = 1727670 um.
+Total wire length on LAYER met3 = 793488 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316396
+           met2     66001
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 42nd guides tiles iteration.
+    Completing 20% with 7 violations.
+    elapsed time = 00:00:00, memory = 3874.11 (MB).
+    Completing 40% with 7 violations.
+    elapsed time = 00:00:03, memory = 3874.11 (MB).
+    Completing 60% with 7 violations.
+    elapsed time = 00:00:05, memory = 3874.55 (MB).
+    Completing 80% with 7 violations.
+    elapsed time = 00:00:05, memory = 3874.55 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:00:06, memory = 3874.55 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 00:00:09, elapsed time = 00:00:06, memory = 3874.55 (MB), peak = 6894.22 (MB)
+Total wire length = 4525067 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422659 um.
+Total wire length on LAYER met2 = 1727670 um.
+Total wire length on LAYER met3 = 793488 um.
+Total wire length on LAYER met4 = 579111 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644446.
+Up-via summary (total 644446):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316396
+           met2     66001
+           met3     20252
+           met4       226
+-------------------------
+               644446
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 43rd stubborn tiles iteration.
+    Completing 10% with 7 violations.
+    elapsed time = 00:02:24, memory = 3913.52 (MB).
+    Completing 20% with 7 violations.
+    elapsed time = 00:04:52, memory = 3912.57 (MB).
+    Completing 30% with 7 violations.
+    elapsed time = 00:05:31, memory = 3921.46 (MB).
+    Completing 40% with 7 violations.
+    elapsed time = 00:08:14, memory = 3919.66 (MB).
+    Completing 50% with 7 violations.
+    elapsed time = 00:11:41, memory = 3919.36 (MB).
+    Completing 60% with 7 violations.
+    elapsed time = 00:13:58, memory = 3916.79 (MB).
+    Completing 70% with 7 violations.
+    elapsed time = 00:16:01, memory = 3906.68 (MB).
+    Completing 80% with 7 violations.
+    elapsed time = 00:17:56, memory = 3914.32 (MB).
+    Completing 90% with 7 violations.
+    elapsed time = 00:20:41, memory = 3909.76 (MB).
+    Completing 100% with 7 violations.
+    elapsed time = 00:25:03, memory = 3865.64 (MB).
+[INFO DRT-0199]   Number of violations = 7.
+Viol/Layer        met1
+Short                7
+[INFO DRT-0267] cpu time = 01:28:23, elapsed time = 00:25:03, memory = 3865.64 (MB), peak = 6894.22 (MB)
+Total wire length = 4525135 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422673 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793496 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644468.
+Up-via summary (total 644468):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66003
+           met3     20256
+           met4       226
+-------------------------
+               644468
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 44th guides tiles iteration.
+    Completing 20% with 7 violations.
+    elapsed time = 00:00:00, memory = 3865.64 (MB).
+    Completing 50% with 7 violations.
+    elapsed time = 00:00:01, memory = 3865.82 (MB).
+    Completing 70% with 7 violations.
+    elapsed time = 00:00:32, memory = 3872.60 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:00:35, memory = 3872.60 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:00:37, elapsed time = 00:00:35, memory = 3872.60 (MB), peak = 6894.22 (MB)
+Total wire length = 4525140 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422672 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 45th guides tiles iteration.
+    Completing 30% with 5 violations.
+    elapsed time = 00:00:00, memory = 3872.60 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:05, memory = 3872.60 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:00:06, memory = 3872.60 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:00:06, elapsed time = 00:00:06, memory = 3872.60 (MB), peak = 6894.22 (MB)
+Total wire length = 4525140 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422672 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 46th stubborn tiles iteration.
+    Completing 10% with 5 violations.
+    elapsed time = 00:01:57, memory = 3915.53 (MB).
+    Completing 20% with 5 violations.
+    elapsed time = 00:02:47, memory = 3914.00 (MB).
+    Completing 30% with 5 violations.
+    elapsed time = 00:04:55, memory = 3917.89 (MB).
+    Completing 40% with 5 violations.
+    elapsed time = 00:05:26, memory = 3918.36 (MB).
+    Completing 50% with 5 violations.
+    elapsed time = 00:07:43, memory = 3912.09 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:08:26, memory = 3916.86 (MB).
+    Completing 70% with 5 violations.
+    elapsed time = 00:11:07, memory = 3916.77 (MB).
+    Completing 80% with 5 violations.
+    elapsed time = 00:13:41, memory = 3917.59 (MB).
+    Completing 90% with 5 violations.
+    elapsed time = 00:14:10, memory = 3920.84 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:15:55, memory = 3875.44 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 01:00:46, elapsed time = 00:15:55, memory = 3875.44 (MB), peak = 6894.22 (MB)
+Total wire length = 4525140 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422672 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0200] Skipping iteration 47
+[INFO DRT-0180] Post processing.
+[INFO DRT-0200] Skipping iteration 48
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 49th optimization iteration.
+    Completing 10% with 5 violations.
+    elapsed time = 00:00:00, memory = 3875.50 (MB).
+    Completing 20% with 5 violations.
+    elapsed time = 00:00:00, memory = 3875.50 (MB).
+    Completing 30% with 5 violations.
+    elapsed time = 00:00:05, memory = 3875.50 (MB).
+    Completing 40% with 5 violations.
+    elapsed time = 00:00:05, memory = 3875.50 (MB).
+    Completing 50% with 5 violations.
+    elapsed time = 00:00:05, memory = 3875.50 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:11, memory = 3875.50 (MB).
+    Completing 70% with 5 violations.
+    elapsed time = 00:00:11, memory = 3875.50 (MB).
+    Completing 80% with 5 violations.
+    elapsed time = 00:00:11, memory = 3875.50 (MB).
+    Completing 90% with 5 violations.
+    elapsed time = 00:00:11, memory = 3875.50 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:00:15, memory = 3875.50 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:00:15, elapsed time = 00:00:15, memory = 3875.56 (MB), peak = 6894.22 (MB)
+Total wire length = 4525140 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422672 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 50th guides tiles iteration.
+    Completing 30% with 5 violations.
+    elapsed time = 00:00:00, memory = 3875.56 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:03, memory = 3875.56 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:00:05, memory = 3875.56 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:00:05, elapsed time = 00:00:05, memory = 3875.56 (MB), peak = 6894.22 (MB)
+Total wire length = 4525140 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422672 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 51st guides tiles iteration.
+    Completing 30% with 5 violations.
+    elapsed time = 00:00:02, memory = 3875.56 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:02:26, memory = 3875.56 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:02:34, memory = 3875.56 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:02:37, elapsed time = 00:02:34, memory = 3875.56 (MB), peak = 6894.22 (MB)
+Total wire length = 4525140 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422672 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 52nd guides tiles iteration.
+    Completing 30% with 5 violations.
+    elapsed time = 00:00:00, memory = 3875.56 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:03, memory = 3875.56 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:00:05, memory = 3875.56 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:00:05, elapsed time = 00:00:05, memory = 3875.56 (MB), peak = 6894.22 (MB)
+Total wire length = 4525140 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422672 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 53rd stubborn tiles iteration.
+    Completing 10% with 5 violations.
+    elapsed time = 00:11:44, memory = 3919.65 (MB).
+    Completing 20% with 5 violations.
+    elapsed time = 00:16:40, memory = 3920.41 (MB).
+    Completing 30% with 5 violations.
+    elapsed time = 00:23:58, memory = 3910.11 (MB).
+    Completing 40% with 5 violations.
+    elapsed time = 00:27:48, memory = 3922.28 (MB).
+    Completing 50% with 5 violations.
+    elapsed time = 00:40:44, memory = 3922.75 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:47:19, memory = 3919.77 (MB).
+    Completing 70% with 5 violations.
+    elapsed time = 00:54:57, memory = 3918.26 (MB).
+    Completing 80% with 5 violations.
+    elapsed time = 00:57:26, memory = 3920.45 (MB).
+    Completing 90% with 5 violations.
+    elapsed time = 01:04:30, memory = 3924.04 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 01:15:47, memory = 3866.23 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 04:38:56, elapsed time = 01:15:47, memory = 3866.23 (MB), peak = 6894.22 (MB)
+Total wire length = 4525141 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422674 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0200] Skipping iteration 54
+[INFO DRT-0180] Post processing.
+[INFO DRT-0200] Skipping iteration 55
+[INFO DRT-0180] Post processing.
+[INFO DRT-0200] Skipping iteration 56
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 57th optimization iteration.
+    Completing 10% with 5 violations.
+    elapsed time = 00:00:00, memory = 3866.24 (MB).
+    Completing 20% with 5 violations.
+    elapsed time = 00:00:00, memory = 3866.24 (MB).
+    Completing 30% with 5 violations.
+    elapsed time = 00:00:00, memory = 3866.24 (MB).
+    Completing 40% with 5 violations.
+    elapsed time = 00:00:00, memory = 3866.25 (MB).
+    Completing 50% with 5 violations.
+    elapsed time = 00:00:05, memory = 3866.25 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:05, memory = 3866.25 (MB).
+    Completing 70% with 5 violations.
+    elapsed time = 00:00:05, memory = 3866.25 (MB).
+    Completing 80% with 5 violations.
+    elapsed time = 00:00:10, memory = 3866.25 (MB).
+    Completing 90% with 5 violations.
+    elapsed time = 00:00:10, memory = 3866.25 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:00:10, memory = 3866.25 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:00:10, elapsed time = 00:00:10, memory = 3866.25 (MB), peak = 6894.22 (MB)
+Total wire length = 4525141 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422674 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 58th guides tiles iteration.
+    Completing 30% with 5 violations.
+    elapsed time = 00:00:06, memory = 3872.89 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:06:19, memory = 3873.43 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:06:35, memory = 3873.43 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:06:42, elapsed time = 00:06:35, memory = 3873.43 (MB), peak = 6894.22 (MB)
+Total wire length = 4525141 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422674 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 59th guides tiles iteration.
+    Completing 30% with 5 violations.
+    elapsed time = 00:00:00, memory = 3873.43 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:29, memory = 3873.43 (MB).
+    Completing 100% with 5 violations.
+    elapsed time = 00:00:31, memory = 3873.43 (MB).
+[INFO DRT-0199]   Number of violations = 5.
+Viol/Layer        met1
+Short                5
+[INFO DRT-0267] cpu time = 00:00:31, elapsed time = 00:00:31, memory = 3873.43 (MB), peak = 6894.22 (MB)
+Total wire length = 4525141 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 1422674 um.
+Total wire length on LAYER met2 = 1727688 um.
+Total wire length on LAYER met3 = 793502 um.
+Total wire length on LAYER met4 = 579138 um.
+Total wire length on LAYER met5 = 2138 um.
+Total number of vias = 644470.
+Up-via summary (total 644470):
+
+-------------------------
+ FR_MASTERSLICE         0
+            li1    241571
+           met1    316412
+           met2     66005
+           met3     20256
+           met4       226
+-------------------------
+               644470
+
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0195] Start 60th stubborn tiles iteration.
+    Completing 10% with 5 violations.
+    elapsed time = 00:33:58, memory = 3920.94 (MB).
+    Completing 20% with 5 violations.
+    elapsed time = 00:42:22, memory = 3923.52 (MB).
+    Completing 30% with 5 violations.
+    elapsed time = 00:58:14, memory = 3910.17 (MB).
+    Completing 40% with 5 violations.
+    elapsed time = 01:14:24, memory = 3911.84 (MB).

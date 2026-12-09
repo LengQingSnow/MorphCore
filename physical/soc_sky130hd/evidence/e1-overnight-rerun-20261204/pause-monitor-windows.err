@@ -1,0 +1,6 @@
+Set-Content: E:\Workspace\OpenROAD\2_MorphCore\physical\soc_sky130hd\evidence\e1-overnight-rerun-20261204\drivers\e1-overnight-freeze.ps1:35
+Line |
+  35 |                  Set-Content -LiteralPath $temp -Encoding utf8
+     |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | The process cannot access the file
+     | 'E:\Workspace\OpenROAD\2_MorphCore\physical\soc_sky130hd\evidence\e1-overnight-rerun-20261204\pause-receipt.txt.tmp' because it is being used by another process.

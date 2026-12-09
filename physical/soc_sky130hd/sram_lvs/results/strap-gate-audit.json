@@ -1,0 +1,4561 @@
+{
+  "gds_top": "sram22_256x32m4w8",
+  "coordinates_dbu_um": 0.001,
+  "gate_samples": 569,
+  "all_four_masks_covering_gate": 569,
+  "error_samples": [],
+  "all_samples": [
+    {
+      "x_dbu": 93147,
+      "y_dbu": 102962,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 86687,
+      "y_dbu": 102962,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 93147,
+      "y_dbu": 110862,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 86687,
+      "y_dbu": 110862,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 93147,
+      "y_dbu": 118762,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 86687,
+      "y_dbu": 118762,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 93147,
+      "y_dbu": 126662,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 86687,
+      "y_dbu": 126662,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 149057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 156957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 164857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 172757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 180657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 188557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 196457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 204357,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 212257,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 220157,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 228057,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 235957,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 243857,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 251757,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 259657,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 267557,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 405637,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 399537,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 393437,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 387337,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 381237,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 375137,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 369037,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 362937,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 356837,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 350737,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 344637,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 338537,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 332437,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 326337,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 320237,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 314137,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 308037,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 301937,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 295837,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 289737,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 283637,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 277537,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 271437,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 265337,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 259237,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 253137,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 247037,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 240937,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 234837,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 228737,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 222637,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 216537,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    },
+    {
+      "x_dbu": 210437,
+      "y_dbu": 275457,
+      "diff": 4,
+      "poly": 4,
+      "coreid": 4,
+      "nsdm": 4
+    }
+  ]
+}
