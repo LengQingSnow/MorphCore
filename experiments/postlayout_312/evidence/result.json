@@ -1,0 +1,44 @@
+{
+  "scope": "final routed SoC UART boot and 2x3 by 3x5 GEMM",
+  "clock_period_ns": 12.5,
+  "process": "SKY130HD TT, 25 C, 1.8 V",
+  "cases": {
+    "gate_functional_icarus": "PASS",
+    "gate_timed_modelsim_typ": "PASS",
+    "sram_direct_sdf_probe": "PASS"
+  },
+  "boot_ns_until_final_uart_sample": {
+    "functional": 787668.75,
+    "timed": 787673.116
+  },
+  "clock_interconnect_ps": 34,
+  "first_clock_buffer_arc_ps": 184,
+  "sram_bank0_clk_to_dout0_ps": {
+    "rise": 3347,
+    "fall": 3373
+  },
+  "sdf_record_counts": {
+    "INTERCONNECT": 173972,
+    "IOPATH": 174822,
+    "HOLD": 24522,
+    "SETUP": 24522,
+    "WIDTH": 19127,
+    "REMOVAL": 2340,
+    "RECOVERY": 2340,
+    "PERIOD": 13
+  },
+  "sdf_warnings_by_code": {
+    "3438": 9
+  },
+  "runtime_timing_violation_diagnostics": 0,
+  "uart_sha256_normalized_lf": "d0d31e8a30de5b5adecaec1d913cc5bec7217c354cf110c11053199eea379156",
+  "inputs_sha256": {
+    "6_final.v": "27e78609e94cfdca3c660ca4bd50067c5c14aa3d5f95ff8831464736fd8c9775",
+    "6_final.tt.sdf": "e93378ee0392c6ef531652b4b09e44801b6fd6645c4d2be26bc9a4c22d317ad2",
+    "primitives.v": "7d4b1441d06b0f2b9662befa675a0484d77149e04eb42a5f1fa2d4cfded7b2ce",
+    "sky130_fd_sc_hd.v": "fbf3b406a2ee7b47e4d28ab3f2ebf80e2a755a316fe8fb1f4b1873f71b563f3b",
+    "sky130-modelsim.v": "1046acfa7035ed715d57fc5a4880c1c51e5311fdfe6cb92f53744dee8eb78125",
+    "sram22_256x32m4w8.v": "75d925b9ad4977e8b20cbe612e77b2020ba20b217bd3db5b33c9f0c53b2ec972",
+    "sram22-specify.v": "95b40140cf73c659add9c3e734ce1948995347016b2fe829c2cef8c50db55992"
+  }
+}

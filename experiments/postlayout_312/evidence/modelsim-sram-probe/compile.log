@@ -1,0 +1,11 @@
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+Start time: 18:06:42 on Dec 09,2026
+vlog -sv -work work <project>/output/postlayout-312/windows-inputs/sram22-specify.v <scripts>\tb_sram_probe.sv
+-- Compiling module sram22_256x32m4w8
+-- Compiling module sram_probe_dut
+-- Compiling module tb_sram_probe
+
+Top level modules:
+	tb_sram_probe
+End time: 18:06:42 on Dec 09,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

@@ -1,0 +1,27 @@
+Reading pref.tcl
+
+# 2020.4
+
+# vsim -c -t 1ps -onfinish stop -sdftyp "/tb_sram_probe/dut=<project>/output/postlayout-312/windows-inputs/sram-bank0-probe.sdf" -do "vcd file macro-probe.vcd; vcd add -r /tb_sram_probe/*; run -all; quit -code 0" work.tb_sram_probe
+# Start time: 18:06:43 on Dec 09,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.tb_sram_probe(fast)
+# Loading work.sram22_256x32m4w8(fast)
+# Loading instances from <project>/output/postlayout-312/windows-inputs/sram-bank0-probe.sdf
+# Loading timing data from <project>/output/postlayout-312/windows-inputs/sram-bank0-probe.sdf
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_sram_probe File: <scripts>/tb_sram_probe.sv
+# vcd file macro-probe.vcd
+#  vcd add -r /tb_sram_probe/*
+#  run -all
+# SRAM_BANK0_CLK_TO_DOUT0 value=1 delay_ps=3347
+# SRAM_BANK0_CLK_TO_DOUT0 value=0 delay_ps=3373
+# SRAM_SDF_PROBE_PASS
+# ** Note: $finish    : <scripts>/tb_sram_probe.sv(52)
+#    Time: 75 ns  Iteration: 1  Instance: /tb_sram_probe
+# Break at <scripts>/tb_sram_probe.sv line 52
+# Stopped at <scripts>/tb_sram_probe.sv line 52
+#  quit -code 0
+# End time: 18:06:44 on Dec 09,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

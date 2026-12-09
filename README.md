@@ -39,6 +39,10 @@ These are post-layout results using extracted SPEF. The final archive contains t
 
 [15 acceptance gates](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/acceptance-gates.json) · [Last DRC-clean ODB](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/routed-drc0.odb.gz) · [Final ODB](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.odb.gz) · [Final GDS](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.gds.gz) · [SHA-256 manifest](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/uncompressed.sha256)
 
+### Post-layout gate-level simulation
+
+The final routed gate netlist at **80 MHz (12.5 ns)** passed both **functional gate simulation in Icarus Verilog** and **SDF-annotated simulation in ModelSim** at TT, 25 °C and 1.8 V. GPIO readback, all ten signed GEMM results, and UART `BOOT OK` matched the frozen RTL boot case. Clock-wire, clock-buffer and SRAM output probes confirmed that annotated delays were active. This post-layout run covers boot and GEMM. The MNIST regression above is from RTL simulation. [Reproduction guide, SDF and logs](experiments/postlayout_312/README.md) · [Results](experiments/postlayout_312/evidence/result.json)
+
 ## What each agent did
 
 | Agent | Role in MorphCore | Example |
@@ -326,6 +330,10 @@ MorphCore 是一颗基于 **Ibex RV32IMC** 的 SoC，集成 INT4、INT8、INT16 
 时序使用最终走线提取的 SPEF。归档包含最后一轮 DRC 清零的路由检查点、交付 ODB、GDS、SDC 和验收记录。
 
 [15 项验收](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/acceptance-gates.json) · [清零轮 ODB](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/routed-drc0.odb.gz) · [最终 ODB](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.odb.gz) · [最终 GDS](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.gds.gz) · [SHA-256 校验表](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/uncompressed.sha256)
+
+#### 布局布线后仿真
+
+用最终布线网表在 **80 MHz（12.5 ns）** 下分别跑了 **Icarus 门级功能后仿真**和 **ModelSim 带 SDF 延迟的后仿真**。GPIO 回读、10 个有符号 GEMM 结果和 UART 的 `BOOT OK` 均与前仿真一致。带延迟仿真使用 TT、25 °C、1.8 V 条件，通过时钟走线、时钟缓冲和 SRAM 输出的探针确认了回标。后仿真覆盖启动与 GEMM，上面的 MNIST 回归来自 RTL 仿真。 [复跑方法、SDF 和日志](experiments/postlayout_312/README.md) · [结果摘要](experiments/postlayout_312/evidence/result.json)
 
 ### 三个 Agent 的分工
 
