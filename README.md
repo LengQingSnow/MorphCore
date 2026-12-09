@@ -1,10 +1,16 @@
-# MorphCore SoC
+# MorphCore SoC · RISC-V 三精度神经网络处理器
 
-English first · [中文说明](#中文)
+English first · [Chinese below / 中文在后](#中文)
+
+[Engineering diagrams](#engineering-figures) · [Layout and heat maps](#openroad-layout-and-heat-maps) · [开源工具与资料](#open-source-tools-and-references--开源工具与资料)
 
 An RV32IMC SoC with a reconfigurable INT4/INT8/INT16 processing element, a 4×4 matrix accelerator, and an end-to-end SKY130HD physical implementation.
 
-![MorphCore SoC system architecture](images/MorphCore_Chat_SVG_Bilingual/EN/10-soc-architecture.svg)
+**Figure 10 · SoC architecture**
+
+![SoC architecture](images/MorphCore_Chat_SVG_Bilingual/EN/10-soc-architecture.svg)
+
+Follow the host through UART into the SoC. Ibex instruction fetch, Ibex data access and DMA are the three bus masters. The shared SRAM controller serves system, activation and weight banks. The NPU also has a dedicated memory path, a 4×4 INT8 matrix path, a precision-dot block and a local 1 KiB scratchpad. Dashed interrupt links carry completion events back toward the CPU.
 
 ## What is implemented
 
@@ -58,174 +64,223 @@ Open the Studio from [`studio/Start-Studio.cmd`](studio/Start-Studio.cmd) on the
 
 ## Engineering figures
 
-All 25 English diagrams are available below. The [Chinese edition](#中文) contains the matching 25 SVGs.
+Start with the system overview above, then follow the sections below from blocks and data flow to verification and physical design. The [Chinese edition](#中文) shows the same figures with Chinese labels and explanations.
 
-<details>
-<summary>System and compute architecture · 09–16</summary>
+### System and compute architecture · 09–16
 
-**Project roadmap**
+#### Figure 09 · Project roadmap
 
 ![Project roadmap](images/MorphCore_Chat_SVG_Bilingual/EN/09-stage-roadmap.svg)
 
-**SoC architecture**
+Read the four columns from left to right. Arithmetic blocks and the MAC array precede SRAM, DMA and CPU integration. MNIST then exercises the integrated system before the 80 MHz physical implementation and acceptance checks.
 
-![SoC architecture](images/MorphCore_Chat_SVG_Bilingual/EN/10-soc-architecture.svg)
-
-**System bus and MMIO map**
+#### Figure 11 · System bus and MMIO map
 
 ![System bus and MMIO map](images/MorphCore_Chat_SVG_Bilingual/EN/11-bus-and-mmio.svg)
 
-**4-bit compute brick**
+Round-robin arbitration chooses one of the three requesters and records its owner. Address decoding selects the destination, and the response mux returns the result to the recorded requester. The ROM starts at 0x00000000, NPU registers at 0x40000000, and the NPU output window at 0x52000000.
+
+#### Figure 12 · 4-bit compute brick
 
 ![4-bit compute brick](images/MorphCore_Chat_SVG_Bilingual/EN/12-compute-brick.svg)
 
-**Processing element datapath**
+Interpret each nibble as unsigned first, then subtract 16 from its value when its sign-control bit and MSB are both set. Expanding the product gives the correction terms under the unsigned multiplier. The 9-bit signed output accommodates both −120 for signed −8 × unsigned 15 and +225 for unsigned 15 × 15.
+
+#### Figure 13A · Processing element datapath
 
 ![Processing element datapath](images/MorphCore_Chat_SVG_Bilingual/EN/13a-pe-datapath.svg)
 
-**INT4, INT8 and INT16 modes**
+The mode selects the operand slices and independent sign controls sent to four shared bricks. Their partial products are sign-extended, shifted to their proper weights and added. Multi-cycle results are accumulated before out_valid marks the 32-bit output.
+
+#### Figure 13B · INT4, INT8 and INT16 modes
 
 ![INT4, INT8 and INT16 modes](images/MorphCore_Chat_SVG_Bilingual/EN/13b-pe-precision-modes.svg)
 
-**4×4 MAC array and tiling**
+Read each row as a different use of the same four bricks. INT4 computes four lane products in parallel for reduction into a dot product. INT8 builds one product from four nibble products. INT16 has sixteen nibble pairs, so the same bricks process four batches.
+
+#### Figure 14 · 4×4 MAC array and tiling
 
 ![4×4 MAC array and tiling](images/MorphCore_Chat_SVG_Bilingual/EN/14-mac-array-and-tiles.svg)
 
-**SRAM banks and read timing**
+For a given k, broadcast A[i,k] across row i and B[k,j] down column j. Their intersection updates C[i,j]. The array produces a tile of sixteen 36-bit values, and the task path accumulates across K tiles at 48 bits.
+
+#### Figure 15 · SRAM banks and read timing
 
 ![SRAM banks and read timing](images/MorphCore_Chat_SVG_Bilingual/EN/15-sram-banks-and-read-timing.svg)
 
-**NPU internal interconnect**
+Banks 0–3 hold system data, 4–7 hold activations and 8–11 hold weights. Each group exposes 4 KiB. The NPU also has a local 1 KiB bank for bias and results. The shared controller arbitrates CPU/DMA and NPU reads, selects a bank and multiplexes its response. Figure 27b shows that sequence cycle by cycle.
+
+#### Figure 16 · NPU internal interconnect
 
 ![NPU internal interconnect](images/MorphCore_Chat_SVG_Bilingual/EN/16-npu-internal-connections.svg)
 
-</details>
+The NPU decodes command registers, precision-dot registers at +0x100 and counters at +0x200. The main scheduler reads activations and weights, dispatches the 4×4 MAC array, then sends results through post-processing to local SRAM. Pooling has a direct writeback path, and the host-visible result path reads the packed words back.
 
-<details>
-<summary>Data flow, inference and verification · 17–21</summary>
+### Data flow, inference and verification · 17–21
 
-**CNN, GEMM and post-processing**
+#### Figure 17A · CNN, GEMM and post-processing
 
 ![CNN, GEMM and post-processing](images/MorphCore_Chat_SVG_Bilingual/EN/17a-cnn-gemm-and-postprocessing.svg)
 
-**Integer quantization example**
+GEMM/GEMV consumes matrix tiles, and convolution generates equivalent MAC work from 1×1 or 3×3 windows. Accumulated values can receive bias, ReLU, rescaling and saturation before packing. The packing legend shows how many INT4, INT8 or INT16 values fit in a 32-bit word. The diagram also shows the 2×2 max/average pooling route.
+
+#### Figure 17B · Integer quantization example
 
 ![Integer quantization example](images/MorphCore_Chat_SVG_Bilingual/EN/17b-quantization-example.svg)
 
-**DMA, peripherals and interrupts**
+The accumulator holds 101. Adding bias gives 106, which remains 106 after ReLU. Multiplying by 3/8 gives 39.75, and rounding gives 40. It already lies in the signed INT8 range, so saturation leaves it unchanged.
+
+#### Figure 18 · DMA, peripherals and interrupts
 
 ![DMA, peripherals and interrupts](images/MorphCore_Chat_SVG_Bilingual/EN/18-dma-peripherals-and-irq.svg)
 
-**Boot-to-GEMM execution sequence**
+Firmware programs source, destination and word count, then starts the DMA. Each 32-bit word goes through read request/response and write request/response before the addresses advance. The DONE event goes to the interrupt controller, allowing the CPU to observe completion.
+
+#### Figure 19 · Boot-to-GEMM execution sequence
 
 ![Boot-to-GEMM execution sequence](images/MorphCore_Chat_SVG_Bilingual/EN/19-boot-to-gemm-sequence.svg)
 
-**MNIST inference and reference comparison**
+Read the time sequence from top to bottom. Ibex fetches instructions from boot ROM, starts DMA to populate activation and weight SRAM, and submits GEMM once data is ready. After the NPU completion interrupt, firmware reads the result from the output window.
+
+#### Figure 20 · MNIST inference and reference comparison
 
 ![MNIST inference and reference comparison](images/MorphCore_Chat_SVG_Bilingual/EN/20-mnist-inference.svg)
 
-**Verification and agent workflow**
+The 28×28 input becomes 784 features. A 784-to-32 dense layer and a 32-to-10 layer produce ten class scores, and argmax chooses the digit. This is 25,408 effective MACs per image. In the illustrated mixed mode, the first layer uses the INT8 array and the second uses INT4 dot products.
+
+#### Figure 21 · Verification and agent workflow
 
 ![Verification and agent workflow](images/MorphCore_Chat_SVG_Bilingual/EN/21-verification-and-agent-workflow.svg)
 
-</details>
+Match each hardware level with its check. The brick test exhausts 1,024 input and sign-mode combinations, array tests validate tiling, and NPU tests compare SRAM readback with a Python reference. Firmware and ISA tests exercise SoC integration. STA, DRC, LVS and CEC cover the implemented layout and netlist.
 
-<details>
-<summary>PPA, physical design and waveforms · 22–28</summary>
+### PPA, physical design and waveforms · 22–28
 
-**Single-PE area comparison**
+#### Figure 22A · Single-PE area comparison
 
 ![Single-PE area comparison](images/MorphCore_Chat_SVG_Bilingual/EN/22a-single-pe-area.svg)
 
-**Single-PE WNS comparison**
+At the same SKY130HD 10 ns comparison target, the original PE uses 17,628.2 µm² of standard-cell area. Eval 5 uses 11,187 µm² and eval 6 uses 8,654.55 µm². Eval 6 cuts area by 50.91% at single-PE scope.
+
+#### Figure 22B · Single-PE WNS comparison
 
 ![Single-PE WNS comparison](images/MorphCore_Chat_SVG_Bilingual/EN/22b-single-pe-wns.svg)
 
-**SoC PPA comparison**
+WNS is the smallest setup slack. The original single PE misses the 10 ns target by 0.327 ns. Eval 5 and eval 6 meet it with 0.208 ns and 0.131 ns to spare, respectively. Read this chart alongside the area chart to see what eval 6 trades for the smaller footprint.
+
+#### Figure 22C · SoC PPA comparison
 
 ![SoC PPA comparison](images/MorphCore_Chat_SVG_Bilingual/EN/22c-soc-ppa-comparison.svg)
 
-**OpenROAD RTL-to-GDS flow**
+The whole-SoC A/B runs the same frame in 14,936,920 cycles for both variants. Eval 6 reduces mapped standard-cell area by 1.15%, while estimated average power rises from 33.3335 to 35.2031 mW. With equal runtime in this experiment, estimated frame energy rises by the same 5.61%.
+
+#### Figure 23 · OpenROAD RTL-to-GDS flow
 
 ![OpenROAD RTL-to-GDS flow](images/MorphCore_Chat_SVG_Bilingual/EN/23-openroad-rtl-to-gds.svg)
 
-**Physical closure checkpoints**
+Yosys produces the gate-level netlist. The physical flow places macros and cells, builds the power grid and clock tree, and turns global route guides into actual wires and vias. Extraction generates SPEF for STA, while DRC, LVS and CEC check geometry, connectivity and equivalence before final GDSII/ODB delivery.
+
+#### Figure 24 · Physical closure checkpoints
 
 ![Physical closure checkpoints](images/MorphCore_Chat_SVG_Bilingual/EN/24-physical-closure-checkpoints.svg)
 
-**Final acceptance checks**
+The curve records antenna-affected net counts through five native post-route repair passes. Some checkpoints rise as routing changes, showing why each repaired layout is measured again. After pass five, 6 antenna nets, 12 slew violations and 1 max-capacitance violation remained. The two targeted ECO passes brought all three counts and router DRC to zero.
+
+#### Figure 25 · Final acceptance checks
 
 ![Final acceptance checks](images/MorphCore_Chat_SVG_Bilingual/EN/25-final-acceptance.svg)
 
-**NPU START and busy state**
+The final layout at 80 MHz passed all 15 recorded gates. Setup and hold WNS are +1.573018 ns and +0.114935 ns with both TNS values zero. Timing uses extracted SPEF. The other checks cover router and independent DRC, antennas, electrical limits, hierarchical LVS, CEC and supply connectivity.
+
+#### Figure 26 · NPU START and busy state
 
 ![NPU START and busy state](images/MorphCore_Chat_SVG_Bilingual/EN/26-npu-start-state.svg)
 
-**PE INT16 waveform**
+In IDLE, a valid START latches the descriptor and enters BUSY. A repeated START in BUSY is rejected while the original task keeps running. Firmware can read STATUS during work, and completion or failure is recorded for software to read back.
+
+#### Figure 27A · PE INT16 waveform
 
 ![PE INT16 waveform](images/MorphCore_Chat_SVG_Bilingual/EN/27a-pe-int16-waveform.svg)
 
-**SRAM read waveform**
+At E0, in_valid and in_ready accept the input. The four batches run across the next four clock intervals, with busy holding off a new input while the partial sums accumulate. The final result becomes valid at E4.
+
+#### Figure 27B · SRAM read waveform
 
 ![SRAM read waveform](images/MorphCore_Chat_SVG_Bilingual/EN/27b-sram-read-waveform.svg)
 
-**Ibex firmware boot design**
+Watch sys_req, sys_gnt, macro CE and sys_valid in order. The controller grants a request, enables the selected SRAM macro to read, and only then marks the returning data valid. sys_gnt acknowledges acceptance, while sys_valid tells the requester when to consume the data.
+
+#### Figure 28 · Ibex firmware boot design
 
 ![Ibex firmware boot design](images/MorphCore_Chat_SVG_Bilingual/EN/28-ibex-firmware-boot-design.svg)
 
-</details>
+On the host, the RISC-V toolchain compiles C and startup assembly into an ELF, then objcopy and packing create the ROM image. On the chip, Ibex fetches instructions from the ROM at 0x00000000. Its data and interrupt ports connect firmware to SRAM, the accelerator and the peripherals.
 
 ## OpenROAD layout and heat maps
 
 The floorplan, power grid, wire close-ups, GUI, placement density, and pin density come from the final 80 MHz layout. The routing congestion view comes from the E1 global-routing checkpoint.
 
-<details>
-<summary>Layout and routing close-ups · 01–05 / 版图和走线细节</summary>
+### Layout and routing close-ups · 01–05
 
-**Floorplan / 平面布局**
+#### Figure 01 · Floorplan
 
-![Floorplan / 平面布局](images/01-floorplan.png)
+![Floorplan](images/01-floorplan.png)
 
-**Power grid / 电源网络**
+This view from the final ODB shows thirteen large SRAM footprints around the standard-cell region. Use the blank macro interiors and the corridors between them to orient yourself before zooming in to compare routing.
 
-![Power grid / 电源网络](images/02-power-grid.png)
+#### Figure 02 · Power grid
 
-**SRAM pin routing / SRAM 引脚走线**
+![Power grid](images/02-power-grid.png)
 
-![SRAM pin routing / SRAM 引脚走线](images/03-sram-pin-routing.png)
+The power-grid view exposes the repeated straps and their physical relationship to macro footprints and the core. OpenROAD Display Control assigns colors to layers. To identify VDD or VSS for a specific shape, inspect its net name in the database.
 
-**Standard-cell routing / 标准单元走线**
+#### Figure 03 · SRAM pin routing
 
-![Standard-cell routing / 标准单元走线](images/04-standard-cell-routing.png)
+![SRAM pin routing](images/03-sram-pin-routing.png)
 
-**OpenROAD GUI / OpenROAD 全屏视图**
+The close-up tracks signal wires from the edge of an SRAM macro into standard-cell routing. Follow the bends and layer changes to see how pins leave the macro edge before spreading into the core.
 
-![OpenROAD GUI / OpenROAD 全屏视图](images/05-openroad-gui.png)
+#### Figure 04 · Standard-cell routing
 
-</details>
+![Standard-cell routing](images/04-standard-cell-routing.png)
 
-<details>
-<summary>Density and congestion heat maps · 06–08 / 密度与拥塞热图</summary>
+This zoom into the logic region shows dense horizontal and vertical segments on multiple metal layers. A crossing in the projected view can be two separate layers. Use layer toggles and net selection to trace a single connection.
 
-**Placement density / 布局密度**
+#### Figure 05 · OpenROAD GUI
 
-![Placement density / 布局密度](images/06-placement-density.png)
+![OpenROAD GUI](images/05-openroad-gui.png)
 
-**Pin density / 引脚密度**
+Display Control on the left selects visible layers and heat maps. The center is the layout canvas and the Scripting panel below runs Tcl commands. Use Display Control to switch between the same full-chip view and individual wiring or density overlays.
 
-![Pin density / 引脚密度](images/07-pin-density.png)
+### Density and congestion heat maps · 06–08
 
-**E1 global-routing congestion / E1 全局布线拥塞**
+#### Figure 06 · Placement density
 
-![E1 global-routing congestion / E1 全局布线拥塞](images/08-e1-routing-congestion.png)
+![Placement density](images/06-placement-density.png)
 
-</details>
+Each colored bin summarizes placement occupancy at that location in the final ODB. The large rectangular blocks are SRAM macros. Compare the colors within the standard-cell region to see where logic is concentrated and where the central opening leaves more space.
+
+#### Figure 07 · Pin density
+
+![Pin density](images/07-pin-density.png)
+
+This overlay summarizes the concentration of pins. Compare it with placement density to see where wiring must reach many terminals in a small area. The view helps locate candidate pin-access hotspots for inspection in the routing close-up.
+
+#### Figure 08 · E1 global-routing congestion
+
+![E1 global-routing congestion](images/08-e1-routing-congestion.png)
+
+This is the E1 global-routing checkpoint, where the heat map compares estimated demand with available routing capacity. The warm cluster near the center identifies where the global router faced more competition for tracks. The final detailed-routing violation count comes from the separate acceptance evidence.
 
 ## 中文
 
 MorphCore 是一颗基于 **Ibex RV32IMC** 的 SoC，集成 INT4、INT8、INT16 可重构 PE 和 **4×4 矩阵乘加阵列**，使用 SKY130HD 完成从 RTL 到 GDS 的物理实现。
 
-![MorphCore SoC 整机连接总图](images/MorphCore_Chat_SVG_Bilingual/ZH/10-soc-architecture.svg)
+**图 10 · SoC 整机架构**
+
+![SoC 整机架构](images/MorphCore_Chat_SVG_Bilingual/ZH/10-soc-architecture.svg)
+
+从顶部的 MorphCore Studio 顺着 UART 往下看。Ibex 取指口、数据口和 DMA 是三个总线主设备，经仲裁后访问 ROM、共享 SRAM 和外设。NPU 有自己的访存路径，内部包括 4×4 INT8 矩阵通路、独立精度点积单元和 1 KiB 暂存 SRAM。图中的中断连线把完成事件送回 CPU。
 
 ### 系统包含什么
 
@@ -270,122 +325,211 @@ MorphCore 是一颗基于 **Ibex RV32IMC** 的 SoC，集成 INT4、INT8、INT16 
 
 ### 中文工程图
 
-<details>
-<summary>系统和计算架构 · 09–16</summary>
+#### 系统和计算架构 · 09–16
 
-**项目阶段路线**
+##### 图 09 · 项目阶段路线
 
 ![项目阶段路线](images/MorphCore_Chat_SVG_Bilingual/ZH/09-stage-roadmap.svg)
 
-**SoC 整机架构**
+按从左到右的顺序看。先做算术小块、PE 和 MAC 阵列，再接入 SRAM、DMA、NPU 和 CPU。整机跑通 MNIST 后，最后看 80 MHz 版图与验收证据。
 
-![SoC 整机架构](images/MorphCore_Chat_SVG_Bilingual/ZH/10-soc-architecture.svg)
-
-**系统总线与 MMIO 地址**
+##### 图 11 · 系统总线与 MMIO 地址
 
 ![系统总线与 MMIO 地址](images/MorphCore_Chat_SVG_Bilingual/ZH/11-bus-and-mmio.svg)
 
-**4 位乘法小块**
+三个主设备同时请求时，总线用轮询选一个，并记住这笔事务是谁发起的。地址译码负责选择目标，返回选择器再把结果送给原请求者。注意区分 0x40000000 的 NPU 寄存器窗口和 0x52000000 的结果读回窗口。
+
+##### 图 12 · 4 位乘法小块
 
 ![4 位乘法小块](images/MorphCore_Chat_SVG_Bilingual/ZH/12-compute-brick.svg)
 
-**PE 数据通路**
+先把两个半字节按无符号送给 4×4 乘法器。某一侧开启有符号模式且最高位为 1，就从那一侧的数值减去 16。把两侧相乘展开，就是图里的三项修正。9 位有符号输出可以同时装下 −8 × 15 的 −120 和 15 × 15 的 +225。
+
+##### 图 13A · PE 数据通路
 
 ![PE 数据通路](images/MorphCore_Chat_SVG_Bilingual/ZH/13a-pe-datapath.svg)
 
-**INT4、INT8 与 INT16 精度模式**
+MODE 决定从两个 16 位操作数各取哪几个半字节、哪些半字节要按有符号解释。四个 Brick 的结果先做符号扩展，再按权重移位和相加。多周期模式还要把各拍的部分和累积起来，等 out_valid 拉起才取 32 位结果。
+
+##### 图 13B · INT4、INT8 与 INT16 精度模式
 
 ![INT4、INT8 与 INT16 精度模式](images/MorphCore_Chat_SVG_Bilingual/ZH/13b-pe-precision-modes.svg)
 
-**4×4 MAC 阵列与分块**
+三行对应同一组四个 Brick 的三种用法。INT4 并行算四路小乘积，再求和得到点积。INT8 将四个半字节乘积拼成一个完整乘积。INT16 一共要处理十六对半字节，因此分四批计算。
+
+##### 图 14 · 4×4 MAC 阵列与分块
 
 ![4×4 MAC 阵列与分块](images/MorphCore_Chat_SVG_Bilingual/ZH/14-mac-array-and-tiles.svg)
 
-**SRAM 分组与读时序**
+固定一个 k 时，把 A[i,k] 沿第 i 行广播，把 B[k,j] 沿第 j 列广播。两者在 MAC(i,j) 相乘并累加到 C[i,j]。阵列一次输出 16 个 36 位结果，任务层跨多个 K 分块时用 48 位继续累加。
+
+##### 图 15 · SRAM 分组与读时序
 
 ![SRAM 分组与读时序](images/MorphCore_Chat_SVG_Bilingual/ZH/15-sram-banks-and-read-timing.svg)
 
-**NPU 内部连接**
+B0–B3 放系统数据，B4–B7 放激活，B8–B11 放权重，每组 4 KiB。第 13 颗宏在 NPU 内部，用于偏置与结果暂存。共享控制器先仲裁 CPU/DMA 和 NPU 的访存，再选银行、取回数据。想逐拍看读操作，可以接着看图 27b。
+
+##### 图 16 · NPU 内部连接
 
 ![NPU 内部连接](images/MorphCore_Chat_SVG_Bilingual/ZH/16-npu-internal-connections.svg)
 
-</details>
+从顶部的 MMIO 入口分三路看。命令寄存器负责提交任务，+0x100 的精度点积和 +0x200 的计数器各有独立窗口。主调度器读激活与权重，交给 4×4 阵列，处理完再写回本地 SRAM。池化还有直接写回的路径。
 
-<details>
-<summary>数据流、推理和验证 · 17–21</summary>
+#### 数据流、推理和验证 · 17–21
 
-**CNN、GEMM 与后处理**
+##### 图 17A · CNN、GEMM 与后处理
 
 ![CNN、GEMM 与后处理](images/MorphCore_Chat_SVG_Bilingual/ZH/17a-cnn-gemm-and-postprocessing.svg)
 
-**整数量化示例**
+矩阵乘走分块，卷积按 1×1 或 3×3 的窗口组织乘加。累加完成后，结果按配置加偏置、过 ReLU、重新量化并做饱和截断。图底给出一个 32 位字能装 8 个 INT4、4 个 INT8 或 2 个 INT16 值。旁边是 2×2 最大值和平均值池化的路径。
+
+##### 图 17B · 整数量化示例
 
 ![整数量化示例](images/MorphCore_Chat_SVG_Bilingual/ZH/17b-quantization-example.svg)
 
-**DMA、外设与中断**
+从累加器的 101 开始，加 5 得 106。106 为正，过 ReLU 后保持原值。乘 3/8 得 39.75，舍入得到 40。40 在有符号 INT8 的范围里，所以饱和截断后仍是 40。
+
+##### 图 18 · DMA、外设与中断
 
 ![DMA、外设与中断](images/MorphCore_Chat_SVG_Bilingual/ZH/18-dma-peripherals-and-irq.svg)
 
-**从启动到 GEMM 的执行顺序**
+CPU 写源地址、目的地址和字数，再发 START。DMA 每次搬一个 32 位字，先等读响应，再等写响应，完成后更新地址和计数。全部搬完才产生 DONE，通过中断控制器通知 CPU。
+
+##### 图 19 · 从启动到 GEMM 的执行顺序
 
 ![从启动到 GEMM 的执行顺序](images/MorphCore_Chat_SVG_Bilingual/ZH/19-boot-to-gemm-sequence.svg)
 
-**MNIST 推理与黄金模型对照**
+从上往下沿时间看。Ibex 先从 ROM 取指，固件再开启 DMA，把激活和权重搬进对应 SRAM。等 DMA 完成后再启动 GEMM。收到 NPU 完成中断，CPU 才从结果窗口读回输出。
+
+##### 图 20 · MNIST 推理与黄金模型对照
 
 ![MNIST 推理与黄金模型对照](images/MorphCore_Chat_SVG_Bilingual/ZH/20-mnist-inference.svg)
 
-**验证与 Agent 工作流**
+28×28 的图像展平成 784 个输入。第一层输出 32 个特征并做 ReLU，第二层得到 10 个类别分数，取最高分的数字。两层合计每张图 25,408 次有效 MAC。图中的混合精度示例是第一层用 INT8 主阵列，第二层用 INT4 点积。
+
+##### 图 21 · 验证与 Agent 工作流
 
 ![验证与 Agent 工作流](images/MorphCore_Chat_SVG_Bilingual/ZH/21-verification-and-agent-workflow.svg)
 
-</details>
+对照每一层的验证方法看。Brick 穷举 1,024 组输入和符号配置，阵列测试检查分块，NPU 测试把 SRAM 读回与 Python 黄金模型对照，ISA 和固件测试再检查整机接口。时序、DRC、LVS 和 CEC 分别给出物理实现与网表的验收证据。
 
-<details>
-<summary>PPA、物理设计和波形 · 22–28</summary>
+#### PPA、物理设计和波形 · 22–28
 
-**单 PE 面积对照**
+##### 图 22A · 单 PE 面积对照
 
 ![单 PE 面积对照](images/MorphCore_Chat_SVG_Bilingual/ZH/22a-single-pe-area.svg)
 
-**单 PE WNS 对照**
+三根柱子都取自 SKY130HD、10 ns 条件下的单 PE finish 报告。原版面积是 17,628.2 µm²，eval5 是 11,187 µm²，eval6 是 8,654.55 µm²。节省 50.91% 的范围是单 PE。
+
+##### 图 22B · 单 PE WNS 对照
 
 ![单 PE WNS 对照](images/MorphCore_Chat_SVG_Bilingual/ZH/22b-single-pe-wns.svg)
 
-**整机 PPA 对照**
+WNS 是最差 setup 裕量。原版在 10 ns 目标下还差 0.327 ns，eval5 有 0.208 ns 余量，eval6 有 0.131 ns。结合面积图一起看，eval6 在这个对照中面积更小，时序余量也比 eval5 少。
+
+##### 图 22C · 整机 PPA 对照
 
 ![整机 PPA 对照](images/MorphCore_Chat_SVG_Bilingual/ZH/22c-soc-ppa-comparison.svg)
 
-**OpenROAD 的 RTL 到 GDS 流程**
+两版整机跑同一帧都花了 14,936,920 个周期。换成 eval6 后映射面积少了 1.15%，估算平均功耗从 33.3335 mW 升到 35.2031 mW。耗时相同，所以估算单帧能量也多了 5.61%。
+
+##### 图 23 · OpenROAD 的 RTL 到 GDS 流程
 
 ![OpenROAD 的 RTL 到 GDS 流程](images/MorphCore_Chat_SVG_Bilingual/ZH/23-openroad-rtl-to-gds.svg)
 
-**后端收敛的检查点**
+先用 Yosys 得到门级网表，再定宏位置和电源网、摆标准单元、建时钟树。全局布线给出走线区域，详细布线才产生实际的金属与过孔。最后提取 SPEF 做 STA，并通过 DRC、LVS 和 CEC 检查几何、连通和逻辑等价。
+
+##### 图 24 · 后端收敛的检查点
 
 ![后端收敛的检查点](images/MorphCore_Chat_SVG_Bilingual/ZH/24-physical-closure-checkpoints.svg)
 
-**最终验收项**
+曲线记录布线后五趟原生修复的天线违规网数。中间有反弹，因为重布线会改变全片的走线拓扑，需要每趟重测。第五趟后还剩 6 根天线违规网、12 条 slew、1 条最大电容违例。两趟定点 ECO 完成后，三项和路由器 DRC 都归零。
+
+##### 图 25 · 最终验收项
 
 ![最终验收项](images/MorphCore_Chat_SVG_Bilingual/ZH/25-final-acceptance.svg)
 
-**NPU START 与忙状态**
+最终 80 MHz 版图通过 15 项验收。读取实际走线提取出的 SPEF 后，setup 和 hold 最差裕量分别为 +1.573018 ns、+0.114935 ns，两项 TNS 均为 0。旁边的检查项覆盖两类 DRC、天线及电气违例、层级 LVS、CEC 和电源地连通。
+
+##### 图 26 · NPU START 与忙状态
 
 ![NPU START 与忙状态](images/MorphCore_Chat_SVG_Bilingual/ZH/26-npu-start-state.svg)
 
-**PE INT16 波形**
+空闲时写入合法的 START，NPU 才锁存本次任务的参数并进入 BUSY。忙时再写 START 会被拒绝，原任务继续。CPU 可以读 STATUS 判断进度，等本次任务结束再查询完成或错误状态。
+
+##### 图 27A · PE INT16 波形
 
 ![PE INT16 波形](images/MorphCore_Chat_SVG_Bilingual/ZH/27a-pe-int16-waveform.svg)
 
-**SRAM 读波形**
+E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下来的四个拍间分别算 Batch 0 到 Batch 3，busy 期间继续累加并挡住新输入。E4 出现有效输出，可以取走结果。
+
+##### 图 27B · SRAM 读波形
 
 ![SRAM 读波形](images/MorphCore_Chat_SVG_Bilingual/ZH/27b-sram-read-waveform.svg)
 
-**Ibex 固件启动设计**
+依次看 sys_req、sys_gnt、宏 CE 和 sys_valid。控制器先批准请求，再使能相应 SRAM 宏，等数据返回后才拉起 sys_valid。sys_gnt 表示请求已经接收，sys_valid 才表示数据现在可以读走。
+
+##### 图 28 · Ibex 固件启动设计
 
 ![Ibex 固件启动设计](images/MorphCore_Chat_SVG_Bilingual/ZH/28-ibex-firmware-boot-design.svg)
 
-</details>
+先在电脑上用 RISC-V 工具链把 C 和 start.S 编译链接成 ELF，再提取并打包成 Boot ROM 的字数据。芯片启动时，Ibex 从 0x00000000 取指，之后固件通过数据口访问 SRAM、DMA 和 NPU，再通过中断跟外设协作。
 
-八张 OpenROAD 实截图和热力图见 [版图图库](#openroad-layout-and-heat-maps)，图注见 [images 索引](images/README.md)。
+### OpenROAD 版图与热力图
+
+前七张来自最终 80 MHz 交付版图。第八张来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
+
+#### 版图和走线细节 · 01–05
+
+##### 图 01 · 平面布局
+
+![平面布局](images/01-floorplan.png)
+
+这张来自最终 ODB 的全片图可以数出 13 个 SRAM 宏的轮廓，中间是标准单元区。先认清宏之间和宏与核心区之间的通道，再对照后面的细节图看线是从哪里引出来的。
+
+##### 图 02 · 电源网络
+
+![电源网络](images/02-power-grid.png)
+
+规则排列的金属条构成供电网。对照上一张图，可以看宏区和标准单元区如何被供电结构覆盖。颜色按 OpenROAD 的显示图层设置，具体某条线属于 VDD 还是 VSS，要点选后在数据库里看网络名。
+
+##### 图 03 · SRAM 引脚走线
+
+![SRAM 引脚走线](images/03-sram-pin-routing.png)
+
+从 SRAM 宏边缘往标准单元区追，可以看到信号怎样拐弯、换层，再分散到内部。宏脚周围的可用通道有限，这张图展示了实际版图里引脚走线是怎样接出去的。
+
+##### 图 04 · 标准单元走线
+
+![标准单元走线](images/04-standard-cell-routing.png)
+
+放大逻辑区后，可以看到不同金属层的横向、纵向线段叠在一起。屏幕上的交叉点可能来自两个不同金属层。想看一根网怎么走，可以先关掉部分显示层，再点选网线。
+
+##### 图 05 · OpenROAD 全屏视图
+
+![OpenROAD 全屏视图](images/05-openroad-gui.png)
+
+左侧 Display Control 控制金属层和热力图，中间是可缩放的版图窗口，底部 Scripting 可以输入 Tcl。布局密度和引脚密度可以在左栏切换，布线拥塞则打开相应的全局布线检查点查看。
+
+#### 密度与拥塞热力图 · 06–08
+
+##### 图 06 · 布局密度
+
+![布局密度](images/06-placement-density.png)
+
+每个色块表示最终 ODB 对应网格内的布局占用。先认出四周形状规整的 SRAM 宏，再比较中间标准单元区域的颜色，能看出哪里单元排得密、哪里留了更多空间。
+
+##### 图 07 · 引脚密度
+
+![引脚密度](images/07-pin-density.png)
+
+这张统计每个网格内的引脚集中程度。和上一张对照，能找出哪些地方需要在较小范围内接入较多引脚。要判断某处是不是引脚难接，再放大去看真实走线和过孔。
+
+##### 图 08 · E1 全局布线拥塞
+
+![E1 全局布线拥塞](images/08-e1-routing-congestion.png)
+
+这是 E1 全局布线检查点的图，颜色表示估算的走线需求相对于可用轨道容量的分布。中部偏暖的区域说明有更多网竞争有限轨道。最终详细布线是否还有违例，查图 25 对应的验收报告。
 
 ## Open-source tools and references · 开源工具与资料
 
