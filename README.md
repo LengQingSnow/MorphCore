@@ -595,6 +595,12 @@ MorphCore 已经有完成布局布线的 SKY130HD 核心 GDS，在典型工艺�
 2. **把反复修改和复测算进项目时间。** 有些问题在功能仿真里就能发现，有些要等到布局布线后，才会在时序或物理检查里出现。遇到违例，先看报告定位问题，再改 RTL、约束或物理实现，重跑受影响的步骤。MorphCore 的收敛靠的是一轮轮修、一轮轮验证。这个过程需要耐心，也需要在进展停滞时回头检查方案。
 3. **每一轮都要能比较，也要能回退。** 保留一份验收通过的检查点，并记录当时的网表、约束、运行参数和报告。比较两次改动时，用同一个频率、工艺角和布线阶段。这样才能看清这次究竟改善了什么，又付出了什么代价。如果时序变好了，布局、供电或布线却出了问题，也能回到上一版继续。
 
+## License · 许可证
+
+Original MorphCore code and documentation are available under the [MIT License](LICENSE). Third-party components and materials, including Ibex and the SRAM macros, retain their respective licenses.
+
+MorphCore 的原创代码和文档采用 [MIT 许可证](LICENSE)。Ibex、SRAM 宏等第三方组件和资料继续遵循各自的许可证。
+
 ## Open-source tools and references · 开源工具与资料
 
 | Area / 类别 | Upstream tools and references / 上游项目与资料 | Use in MorphCore / 用途 |
