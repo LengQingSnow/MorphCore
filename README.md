@@ -294,6 +294,16 @@ This overlay summarizes the concentration of pins. Compare it with placement den
 
 This is the E1 global-routing checkpoint, where the heat map compares estimated demand with available routing capacity. The warm cluster near the center identifies where the global router faced more competition for tracks. The final detailed-routing violation count comes from the separate acceptance evidence.
 
+## Tapeout readiness
+
+MorphCore has a routed SKY130HD core GDS, with timing verified at 80 MHz at the typical corner. To prepare a submission, we still need to finish the top-level pad integration and verify the assembled chip. In our latest local 50 MHz experiment, the global-routing candidate still had **−2.30 ns setup slack and −3.93 ns hold slack** at the slow corner, along with slew and capacitance violations. The remaining work is to resolve those violations, extract parasitics from the routed top level, and rerun multi-corner timing, DRC, LVS and power connectivity checks on the layout that would be submitted.
+
+## Lessons from the project
+
+1. **Leave timing margin in each block.** Budget for the rest of the SoC from the start. Inter-block wiring, the shared bus, and the clock tree affect timing once the blocks come together. Slow process corners can make some paths longer, and pad integration changes I/O delays and loads. A block that just meets timing on its own leaves little room for those changes.
+2. **Budget time for redesign and retesting.** Functional simulation catches some issues early. Timing and physical checks after placement and routing reveal others. Use the reports to locate the problem, update the RTL, constraints, or physical implementation, then rerun the affected stages. MorphCore converged through repeated fixes and checks. Progress took patience and a willingness to revisit the approach when improvements stalled.
+3. **Keep each iteration comparable and reversible.** Save a verified checkpoint with its netlist, constraints, run settings, and reports. Compare changes at the same frequency, process corner, and routing stage so the benefit and its cost are visible. If timing improves but placement, power connectivity, or routing regresses, return to the previous checkpoint and continue from there.
+
 ## 中文
 
 MorphCore 是一颗基于 **Ibex RV32IMC** 的 SoC，集成 INT4、INT8、INT16 可重构 PE 和 **4×4 矩阵乘加阵列**，使用 SKY130HD 完成从 RTL 到 GDS 的物理实现。
@@ -574,6 +584,16 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 ![E1 全局布线拥塞](images/08-e1-routing-congestion.png)
 
 这是 E1 全局布线检查点的图，颜色表示估算的走线需求相对于可用轨道容量的分布。中部偏暖的区域说明有更多网竞争有限轨道。最终详细布线是否还有违例，查图 25 对应的验收报告。
+
+### 距离流片还有多远
+
+MorphCore 已经有完成布局布线的 SKY130HD 核心 GDS，在典型工艺角通过了 80 MHz 时序检查。要把设计交给流片平台，还需要完成顶层 PAD 集成，并对接好外围的整片版图做验证。最近一次本地 50 MHz 实验中，全局布线候选在慢角的最差 Setup 裕量为 **−2.30 ns**，最差 Hold 裕量为 **−3.93 ns**，还有 Slew 和最大电容违例。后续要解决这些问题，从顶层详细走线提取寄生参数，再用最终提交的版图复查多工艺角时序、DRC、LVS 和供电连通性。
+
+### 项目经验
+
+1. **别急着把单个模块的时序裕量用光。** 在设计和布局布线阶段，就要给关键路径留出余量。模块接到 SoC 以后，跨模块连线、总线和时钟树都会影响时序。慢工艺角会增加部分路径的延迟，接入 PAD 后还要重新评估 I/O 路径的延迟和负载。单个模块刚好擦线通过，留给整机集成的调整空间就很小。越早把这些因素算进时序预算，后面越有余地。
+2. **把反复修改和复测算进项目时间。** 有些问题在功能仿真里就能发现，有些要等到布局布线后，才会在时序或物理检查里出现。遇到违例，先看报告定位问题，再改 RTL、约束或物理实现，重跑受影响的步骤。MorphCore 的收敛靠的是一轮轮修、一轮轮验证。这个过程需要耐心，也需要在进展停滞时回头检查方案。
+3. **每一轮都要能比较，也要能回退。** 保留一份验收通过的检查点，并记录当时的网表、约束、运行参数和报告。比较两次改动时，用同一个频率、工艺角和布线阶段。这样才能看清这次究竟改善了什么，又付出了什么代价。如果时序变好了，布局、供电或布线却出了问题，也能回到上一版继续。
 
 ## Open-source tools and references · 开源工具与资料
 
