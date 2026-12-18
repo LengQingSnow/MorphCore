@@ -1,0 +1,207 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+UNITS
+    DATABASE MICRONS 1000 ;
+END UNITS
+
+MACRO morphcore_soc
+  FOREIGN morphcore_soc 0 0 ;
+  CLASS BLOCK ;
+  SIZE 1720 BY 1920 ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met5 ;
+        RECT  36.46 1886.88 38.06 1888.48 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met5 ;
+        RECT  22.89 1900.48 24.49 1902.08 ;
+    END
+  END VSS
+  PIN clk_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 273.55 1720 273.85 ;
+    END
+  END clk_i
+  PIN gpio_i[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 890.99 1720 891.29 ;
+    END
+  END gpio_i[0]
+  PIN gpio_i[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 904.59 1720 904.89 ;
+    END
+  END gpio_i[1]
+  PIN gpio_i[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  0 976.67 0.8 976.97 ;
+    END
+  END gpio_i[2]
+  PIN gpio_i[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 869.23 1720 869.53 ;
+    END
+  END gpio_i[3]
+  PIN gpio_i[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  888.88 0 889.02 0.485 ;
+    END
+  END gpio_i[4]
+  PIN gpio_i[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 903.23 1720 903.53 ;
+    END
+  END gpio_i[5]
+  PIN gpio_i[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 910.03 1720 910.33 ;
+    END
+  END gpio_i[6]
+  PIN gpio_i[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 877.39 1720 877.69 ;
+    END
+  END gpio_i[7]
+  PIN gpio_o[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 916.83 1720 917.13 ;
+    END
+  END gpio_o[0]
+  PIN gpio_o[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 948.11 1720 948.41 ;
+    END
+  END gpio_o[1]
+  PIN gpio_o[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 949.47 1720 949.77 ;
+    END
+  END gpio_o[2]
+  PIN gpio_o[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 919.55 1720 919.85 ;
+    END
+  END gpio_o[3]
+  PIN gpio_o[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 929.07 1720 929.37 ;
+    END
+  END gpio_o[4]
+  PIN gpio_o[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 930.43 1720 930.73 ;
+    END
+  END gpio_o[5]
+  PIN gpio_o[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 918.19 1720 918.49 ;
+    END
+  END gpio_o[6]
+  PIN gpio_o[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 935.87 1720 936.17 ;
+    END
+  END gpio_o[7]
+  PIN rst_ni
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  1719.2 545.55 1720 545.85 ;
+    END
+  END rst_ni
+  PIN uart_rx_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met3 ;
+        RECT  0 877.39 0.8 877.69 ;
+    END
+  END uart_rx_i
+  PIN uart_tx_o
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER met2 ;
+        RECT  887.96 0 888.1 0.485 ;
+    END
+  END uart_tx_o
+  OBS
+    LAYER nwell ;
+     RECT  0 0 1720 1909.68 ;
+    LAYER pwell ;
+     RECT  0 0 1720 1909.68 ;
+    LAYER li1 ;
+     RECT  0 0 1720 1909.68 ;
+    LAYER met1 ;
+     RECT  0 0 1720 1909.68 ;
+    LAYER met2 ;
+     RECT  0 0 1720 1909.68 ;
+    LAYER met3 ;
+     RECT  0 0 1720 1909.68 ;
+    LAYER met4 ;
+     RECT  0 0 1720 1909.68 ;
+    LAYER met5 ;
+     RECT  0 0 1720 1909.68 ;
+  END
+END morphcore_soc
+END LIBRARY

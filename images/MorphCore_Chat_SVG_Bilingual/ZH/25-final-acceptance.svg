@@ -1,63 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
-<rect x="0" y="0" width="560" height="330" fill="#FAF9F5" rx="6"/>
-<rect x="13" y="13" width="534" height="69" fill="#3D3929" rx="6"/>
-<text x="28" y="37" font-size="11" fill="#D5D2C7" text-anchor="start">MORPHCORE SoC / 最终物理实现</text>
-<text x="28" y="66" font-size="25" fill="#FAF9F5" text-anchor="start" font-weight="bold">80 MHz</text>
-<text x="178" y="66" font-size="14" fill="#D5D2C7" text-anchor="start">12.5 ns</text>
-<text x="530" y="43" font-size="23" fill="#FAF9F5" text-anchor="end" font-weight="bold">15 / 15</text>
-<text x="530" y="64" font-size="11" fill="#D5D2C7" text-anchor="end">验收项目通过</text>
-<rect x="13" y="96" width="260" height="63" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
-<text x="26" y="115" font-size="12" fill="#3D3929" text-anchor="start" font-weight="bold">建立时间 WNS</text>
-<text x="26" y="141" font-size="22" font-weight="bold" fill="#3D3929">+1.573018<tspan font-size="11"> ns</tspan></text>
-<text x="260" y="149" font-size="10" fill="#73726C" text-anchor="end">TNS = 0</text>
-<rect x="287" y="96" width="260" height="63" fill="#E5E8E0" stroke="#A0AA98" rx="5"/>
-<text x="300" y="115" font-size="12" fill="#3D3929" text-anchor="start" font-weight="bold">保持时间 WNS</text>
-<text x="300" y="141" font-size="22" font-weight="bold" fill="#3D3929">+0.114935<tspan font-size="11"> ns</tspan></text>
-<text x="534" y="149" font-size="10" fill="#73726C" text-anchor="end">TNS = 0</text>
-<rect x="13" y="176" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="23" y="191" font-size="11" fill="#3D3929" text-anchor="start">路由器 DRC</text>
-<text x="173" y="207" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
-<circle cx="30" cy="204" r="5" fill="#64977D"/>
-<path d="M27 204 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<rect x="193" y="176" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="203" y="191" font-size="11" fill="#3D3929" text-anchor="start">独立 DRC</text>
-<text x="353" y="207" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
-<circle cx="210" cy="204" r="5" fill="#64977D"/>
-<path d="M207 204 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<rect x="373" y="176" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="383" y="191" font-size="11" fill="#3D3929" text-anchor="start">天线</text>
-<text x="533" y="207" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
-<circle cx="390" cy="204" r="5" fill="#64977D"/>
-<path d="M387 204 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<rect x="13" y="223" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="23" y="238" font-size="11" fill="#3D3929" text-anchor="start">最大转换时间</text>
-<text x="173" y="254" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
-<circle cx="30" cy="251" r="5" fill="#64977D"/>
-<path d="M27 251 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<rect x="193" y="223" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="203" y="238" font-size="11" fill="#3D3929" text-anchor="start">最大电容</text>
-<text x="353" y="254" font-size="19" fill="#64977D" text-anchor="end" font-weight="bold">0</text>
-<circle cx="210" cy="251" r="5" fill="#64977D"/>
-<path d="M207 251 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<rect x="373" y="223" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="383" y="238" font-size="11" fill="#3D3929" text-anchor="start">LVS</text>
-<text x="533" y="254" font-size="12" fill="#64977D" text-anchor="end" font-weight="bold">通过</text>
-<circle cx="390" cy="251" r="5" fill="#64977D"/>
-<path d="M387 251 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<rect x="13" y="270" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="23" y="285" font-size="11" fill="#3D3929" text-anchor="start">CEC</text>
-<text x="173" y="301" font-size="12" fill="#64977D" text-anchor="end" font-weight="bold">通过</text>
-<circle cx="30" cy="298" r="5" fill="#64977D"/>
-<path d="M27 298 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<rect x="193" y="270" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="203" y="285" font-size="11" fill="#3D3929" text-anchor="start">VDD / VSS</text>
-<text x="353" y="301" font-size="12" fill="#64977D" text-anchor="end" font-weight="bold">通过</text>
-<circle cx="210" cy="298" r="5" fill="#64977D"/>
-<path d="M207 298 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<rect x="373" y="270" width="174" height="41" fill="#FAF9F5" stroke="#C8C4B8" rx="4"/>
-<text x="383" y="285" font-size="11" fill="#3D3929" text-anchor="start">连通性</text>
-<text x="533" y="301" font-size="12" fill="#64977D" text-anchor="end" font-weight="bold">通过</text>
-<circle cx="390" cy="298" r="5" fill="#64977D"/>
-<path d="M387 298 l2 2 4 -4" stroke="#FFFFFF" stroke-width="1.1" fill="none"/>
-<text x="280" y="325" font-size="10" fill="#73726C" text-anchor="middle">SKY130HD · 4×4 阵列 · 13 颗 SRAM 宏 · 提取 SPEF</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="733" viewBox="0 0 1120 733" role="img" aria-labelledby="t d" lang="zh-CN">
+<title id="t">50 MHz 版本的验证结果</title><desc id="d">同一份 OpenFrame 用户区 GDS。时序取两种进程配置下各项最小裕量。</desc>
+<rect x="0" y="0" width="1120" height="733" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    25</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">本地交付记录</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">50 MHz 版本的验证结果</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">同一份 OpenFrame 用户区 GDS。时序取两种进程配置下各项最小裕量。</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<rect x="46" y="184" width="325" height="4" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="219" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">时钟周期</text>
+<text x="46" y="276" fill="#416380" font-size="45" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">20.00 ns</text>
+<text x="46" y="309" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">50 MHz</text>
+<rect x="396" y="184" width="325" height="4" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="396" y="219" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">最小建立裕量</text>
+<text x="396" y="276" fill="#AE4C2A" font-size="45" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">+0.124 ns</text>
+<text x="396" y="309" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">SS  ·  100 °C  ·  1.60 V</text>
+<rect x="746" y="184" width="325" height="4" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="746" y="219" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">最小保持裕量</text>
+<text x="746" y="276" fill="#356B55" font-size="45" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">+0.110 ns</text>
+<text x="746" y="309" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">FF  ·  −40 °C  ·  1.95 V</text>
+<path d="M46 345L1074 345" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="383" fill="#AE4C2A" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">01</text>
+<text x="105" y="383" fill="#3D3929" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="267">核心详细布线</text>
+<text x="390" y="383" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="681">第 6 轮结束，DRT 标记为 0。填充后天线与供电检查通过。</text>
+<path d="M46 409L1074 409" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="447" fill="#AE4C2A" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">02</text>
+<text x="105" y="447" fill="#3D3929" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="267">时序与电气</text>
+<text x="390" y="447" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="681">三个工艺角的 Setup、Hold 的 TNS 均为 0，转换时间和最大电容检查通过。</text>
+<path d="M46 473L1074 473" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="511" fill="#AE4C2A" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">03</text>
+<text x="105" y="511" fill="#3D3929" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="267">带外围数字仿真</text>
+<text x="390" y="511" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="681">4 组测试通过。延迟仿真使用核心 TT SDF，涵盖启动、串口和矩阵计算。</text>
+<path d="M46 537L1074 537" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="575" fill="#AE4C2A" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">04</text>
+<text x="105" y="575" fill="#3D3929" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="267">用户区版图与网表</text>
+<text x="390" y="575" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="681">独立 KLayout 分层比对匹配，展开后共 2,066,988 个器件。</text>
+<path d="M46 601L1074 601" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="639" fill="#AE4C2A" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">05</text>
+<text x="105" y="639" fill="#3D3929" font-size="22" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="267">平台默认预检</text>
+<text x="390" y="639" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="681">前 11 项通过。第 12 项 Magic 提取中断，默认流程没有给出最终结论。</text>
+<g id="caption">
+<path d="M46 674L1074 674" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="708" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">交付范围是用户区。平台提供外围焊盘环。图 40 列出默认预检与三项补充检查。</text>
+</g>
 </svg>

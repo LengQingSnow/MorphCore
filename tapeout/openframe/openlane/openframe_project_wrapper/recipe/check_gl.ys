@@ -1,0 +1,6 @@
+read_verilog -lib /t/integration/morphcore_soc.blackbox.v /t/upstream/openframe_user_project/verilog/gl/vccd1_connection.v /t/upstream/openframe_user_project/verilog/gl/vssd1_connection.v hd_blackbox.v
+read_verilog -sv openframe_project_wrapper.v
+hierarchy -check -top openframe_project_wrapper
+proc
+check -assert
+write_json odb_export.json

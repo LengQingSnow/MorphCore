@@ -6,6 +6,10 @@ English first · [Chinese below / 中文在后](#中文)
 
 An RV32IMC SoC with a reconfigurable INT4/INT8/INT16 processing element, a 4×4 matrix accelerator, and an end-to-end SKY130HD physical implementation.
 
+**[Download the 50 MHz OpenFrame handoff (ZIP, 197 MB)](https://github.com/LengQingSnow/MorphCore/releases/download/openframe-50mhz-20261218/MorphCore_OpenFrame_SKY130A_50MHz_KLayout_20261218.zip)** · [SHA-256](https://github.com/LengQingSnow/MorphCore/releases/download/openframe-50mhz-20261218/MorphCore_OpenFrame_SKY130A_50MHz_KLayout_20261218.zip.sha256) · [Source and reports](tapeout/openframe/) · [Release notes](https://github.com/LengQingSnow/MorphCore/releases/tag/openframe-50mhz-20261218)
+
+The routed user area meets setup and hold at TT, SS and FF. Independent KLayout LVS passed. The [default platform precheck](#tapeout-readiness) stopped during Magic extraction.
+
 **Figure 10 · SoC architecture**
 
 ![SoC architecture](images/MorphCore_Chat_SVG_Bilingual/EN/10-soc-architecture.svg)
@@ -25,21 +29,33 @@ Follow the host through UART into the SoC. Ibex instruction fetch, Ibex data acc
 
 The UART boot test completes a 2×3 by 3×5 GEMM, returns ten results, and records 30 effective MACs. The frozen CPU configuration passed 48 ISA programs. The inference regression checked three fixed images in four precision modes, with **504 intermediate or score values and 12 classes** matching the integer reference. [System test guide](experiments/soc_system/README.md) · [ISA and inference evidence](docs/stage3/3.12-acceptance.md)
 
-| Final SKY130HD result | Value |
+### OpenFrame user area · 50 MHz
+
+The 20 ns timing model includes GPIO input drivers, routed wrapper wires, the reset buffer and the extracted core. Each corner uses the same nominal interconnect RC. The table gives the [single-corner runs](tapeout/openframe/reports/timing/isolated/index.json). [Figure 36B](images/MorphCore_Chat_SVG_Bilingual/EN/36b-corner-slack.svg) also shows the combined run.
+
+| Core corner | Setup WNS | Hold WNS | Setup / hold TNS |
+| --- | ---: | ---: | ---: |
+| TT · 25 °C · 1.80 V | +5.538 ns | +0.180 ns | 0 / 0 ns |
+| SS · 100 °C · 1.60 V | +0.124 ns | +0.356 ns | 0 / 0 ns |
+| FF · −40 °C · 1.95 V | +6.334 ns | +0.112 ns | 0 / 0 ns |
+
+### Earlier core checkpoint · 80 MHz
+
+| Stage 3.12 · SKY130HD core at TT | Value |
 | --- | ---: |
 | Clock constraint | **80 MHz · 12.5 ns** |
 | Setup WNS / TNS | **+1.573018 ns / 0 ns** |
 | Hold WNS / TNS | **+0.114935 ns / 0 ns** |
-| Router DRC / independent whole-chip DRC | **0 / 0** |
+| Core router DRC / independent core DRC | **0 / 0** |
 | Antenna nets / max slew / max capacitance violations | **0 / 0 / 0** |
 | Hierarchical LVS opens / shorts | **0 / 0** |
 | Routed CEC and supply connectivity | **Pass** |
 
-These are post-layout results using extracted SPEF. The final archive contains the last DRC-clean routing checkpoint, the final ODB and GDS, the timing constraints, and the acceptance records.
+The 80 MHz core results use extracted SPEF. The following archive links refer to that core checkpoint.
 
 [15 acceptance gates](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/acceptance-gates.json) · [Last DRC-clean ODB](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/routed-drc0.odb.gz) · [Final ODB](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.odb.gz) · [Final GDS](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.gds.gz) · [SHA-256 manifest](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/uncompressed.sha256)
 
-### Post-layout gate-level simulation
+### Core gate-level simulation at 80 MHz
 
 The final routed gate netlist at **80 MHz (12.5 ns)** passed both **functional gate simulation in Icarus Verilog** and **SDF-annotated simulation in ModelSim** at TT, 25 °C and 1.8 V. GPIO readback, all ten signed GEMM results, and UART `BOOT OK` matched the frozen RTL boot case. Clock-wire, clock-buffer and SRAM output probes confirmed that annotated delays were active. This post-layout run covers boot and GEMM. The MNIST regression above is from RTL simulation. [Reproduction guide, SDF and logs](experiments/postlayout_312/README.md) · [Results](experiments/postlayout_312/evidence/result.json)
 
@@ -62,7 +78,8 @@ Our RTLScout integration uses **OpenCode** as its model runner. SiliconCrew uses
 | [`verification/`](verification/) and [`experiments/`](experiments/) | Testbenches, build scripts, and recorded results |
 | [`physical/soc_sky130hd/`](physical/soc_sky130hd/) | ORFS configuration, constraints, Tcl/Python checks, and final layout evidence |
 | [`models/mnist/`](models/mnist/) and [`studio/`](studio/) | Network weights, integer reference, UART sample frames, and browser demo |
-| [`images/`](images/) | Bilingual architecture drawings and OpenROAD captures |
+| [`tapeout/openframe/`](tapeout/openframe/) | User wrapper RTL, I/O mapping, firmware, verification, physical integration and check results |
+| [`images/`](images/README.md) | Bilingual diagrams, OpenROAD views and the merged OpenFrame layout |
 
 Open the Studio from [`studio/Start-Studio.cmd`](studio/Start-Studio.cmd) on the configured Windows/WSL setup. Choose a saved demo to replay existing results, or use the prepared simulation environment to submit a new image. [Studio instructions](studio/README.md) · [Pinned environment](environment.lock) · [Stage records](docs/stage3/PROGRESS.md)
 
@@ -76,7 +93,7 @@ Start with the system overview above, then follow the sections below from blocks
 
 ![Project roadmap](images/MorphCore_Chat_SVG_Bilingual/EN/09-stage-roadmap.svg)
 
-Read the four columns from left to right. Arithmetic blocks and the MAC array precede SRAM, DMA and CPU integration. MNIST then exercises the integrated system before the 80 MHz physical implementation and acceptance checks.
+Follow the four rows from compute blocks through integration and inference to physical implementation. The last row leads to the 50 MHz OpenFrame user design.
 
 #### Figure 11 · System bus and MMIO map
 
@@ -184,17 +201,17 @@ The whole-SoC A/B runs the same frame in 14,936,920 cycles for both variants. Ev
 
 Yosys produces the gate-level netlist. The physical flow places macros and cells, builds the power grid and clock tree, and turns global route guides into actual wires and vias. Extraction generates SPEF for STA, while DRC, LVS and CEC check geometry, connectivity and equivalence before final GDSII/ODB delivery.
 
-#### Figure 24 · Physical closure checkpoints
+#### Figure 24 · Antenna repair on the 80 MHz core
 
 ![Physical closure checkpoints](images/MorphCore_Chat_SVG_Bilingual/EN/24-physical-closure-checkpoints.svg)
 
 The curve records antenna-affected net counts through five native post-route repair passes. Some checkpoints rise as routing changes, showing why each repaired layout is measured again. After pass five, 6 antenna nets, 12 slew violations and 1 max-capacitance violation remained. The two targeted ECO passes brought all three counts and router DRC to zero.
 
-#### Figure 25 · Final acceptance checks
+#### Figure 25 · OpenFrame verification at 50 MHz
 
-![Final acceptance checks](images/MorphCore_Chat_SVG_Bilingual/EN/25-final-acceptance.svg)
+![OpenFrame verification summary](images/MorphCore_Chat_SVG_Bilingual/EN/25-final-acceptance.svg)
 
-The final layout at 80 MHz passed all 15 recorded gates. Setup and hold WNS are +1.573018 ns and +0.114935 ns with both TNS values zero. Timing uses extracted SPEF. The other checks cover router and independent DRC, antennas, electrical limits, hierarchical LVS, CEC and supply connectivity.
+The 50 MHz user design adds the wrapper routes to the timing model. The [earlier 80 MHz result](images/MorphCore_Chat_SVG_Bilingual/EN/25a-core-80mhz.svg) covers the core at the typical corner.
 
 #### Figure 26 · NPU START and busy state
 
@@ -222,7 +239,7 @@ On the host, the RISC-V toolchain compiles C and startup assembly into an ELF, t
 
 ## OpenROAD layout and heat maps
 
-The floorplan, module overlay, power grid, wire close-ups, GUI, clock tree, placement density, and pin density come from the final 80 MHz layout. The routing congestion view comes from the E1 global-routing checkpoint.
+Figures 01–07 use the routed 50 MHz core. Figure 08 preserves the earlier E1 global-routing estimate.
 
 ### Layout and routing close-ups · 01–05
 
@@ -260,19 +277,19 @@ This zoom into the logic region shows dense horizontal and vertical segments on 
 
 ![OpenROAD GUI](images/05-openroad-gui.png)
 
-Display Control on the left selects visible layers and heat maps. The center is the layout canvas and the Scripting panel below runs Tcl commands. Use Display Control to switch between the same full-chip view and individual wiring or density overlays.
+The right-hand timing panel highlights the worst typical-corner setup path on the layout. Compare the [slow-corner setup](images/05d-ss-timing-gui.png) and [fast-corner hold](images/05e-ff-hold-gui.png) views.
 
 #### Figure 05A · Final core clock tree
 
 ![Final core clock tree](images/05a-clock-tree.png)
 
-OpenROAD Clock Tree Viewer export for core_clock in the final routed 80 MHz design, using the archived ODB, SDC and extracted SPEF. Follow the root at the top through the buffer branches to the clock sinks at the bottom. The vertical axis measures clock arrival latency in nanoseconds. The horizontal spacing is used to lay out the tree branches.
+Follow the 50 MHz core clock from the root through the buffers to the sinks. The vertical scale measures arrival time in ns. The horizontal axis separates branches.
 
-#### Figure 05C · Clock routing on the full-chip layout
+#### Figure 05C · Routed core clock network
 
-![Clock routing on the full-chip layout](images/05c-clock-routing-layout.png)
+![Clock routes on the core layout](images/05c-clock-routing-layout.png)
 
-OpenROAD layout-canvas export of the final 80 MHz core clock network. The colored lines show routed clock branches and the gray outlines show SRAM macro locations. This image uses the same 1765 × 1919 framing as Figure 01, so corresponding regions can be compared directly.
+The colored branches show physical clock routes around the SRAMs. The view uses the same framing as Figure 01 for direct comparison.
 
 ### Density and congestion heat maps · 06–08
 
@@ -292,11 +309,80 @@ This overlay summarizes the concentration of pins. Compare it with placement den
 
 ![E1 global-routing congestion](images/08-e1-routing-congestion.png)
 
-This is the E1 global-routing checkpoint, where the heat map compares estimated demand with available routing capacity. The warm cluster near the center identifies where the global router faced more competition for tracks. The final detailed-routing violation count comes from the separate acceptance evidence.
+The E1 heat map shows estimated demand relative to track capacity before detailed routing. For the actual 50 MHz routes, see the [five-layer maps](images/MorphCore_Chat_SVG_Bilingual/EN/35a-metal-trace-density.svg).
+
+### OpenFrame integration and verification
+
+#### Figure 08A · Merged user-area layout
+
+![Merged user-area layout](images/08a-openframe-gds.png)
+
+Find the thirteen SRAMs near the lower right to locate the core from Figure 01. The grid around it distributes power across the user area. The carrier supplies the external pad ring.
+
+<details>
+<summary>Figures 08B–08E · Explore the wrapper routes, supply grid and local buffers</summary>
+
+**Figure 08B · Wrapper signal routes**
+
+![Signal centerlines in the OpenFrame wrapper](images/08b-frame-signals.png)
+
+Follow blue input routes and green output routes between the GPIOs and the core. Orange marks clock and reset, and gray marks loopbacks. The lines trace DEF centerlines with enlarged widths for readability.
+
+**Figure 08C · Wrapper power grid**
+
+![OpenROAD view of wrapper power distribution](images/08c-frame-power.png)
+
+The core appears as one macro in this view. Compare the grid with Figure 08A to see where the supply stripes meet the core. The [physical contact report](tapeout/openframe/reports/integration/connectivity.json) checks those connections in the merged layout.
+
+**Figure 08D · Reset buffer**
+
+![Reset buffer in the integrated GDS](images/08d-frame-reset.png)
+
+This close-up shows the reset buffer on the way into the core. The [timing model](tapeout/openframe/docs/timing.md) accounts for the buffer and its routing.
+
+**Figure 08E · SRAM clock driver**
+
+![Local driver serving an SRAM clock pin](images/08e-sram-leaf.png)
+
+The SRAM clock pin presents a large load. A local driver uses one inverter followed by two in parallel to preserve polarity. The [cell notes](tapeout/openframe/support/morph_leaf_x32/) cover characterization and layout checks.
+
+</details>
+
+#### Figure 30 · GPIO assignment
+
+![GPIO assignment](images/MorphCore_Chat_SVG_Bilingual/EN/30-gpio-map.svg)
+
+GPIO 0 carries the clock. UART uses GPIO 37 for RX and 40 for TX. Two input bits land on GPIOs 36 and 39, so follow the bit labels when wiring the bus.
+
+#### Figure 34B · Final routing pass
+
+![Final routing pass](images/MorphCore_Chat_SVG_Bilingual/EN/34b-routing-closeout.svg)
+
+The team returned to the saved placement, added 23 antenna diodes along existing wires and upsized two drivers. The last iteration cleared a met1 spacing violation between an SRAM clock route and VDD.
+
+#### Figure 36B · Timing at 50 MHz across three corners
+
+![Timing at 50 MHz across three corners](images/MorphCore_Chat_SVG_Bilingual/EN/36b-corner-slack.svg)
+
+The same combined SPEF was checked with all three corners together and again in separate processes. Taking the smaller margin in each case leaves 124.1 ps for setup at SS and 109.5 ps for hold at FF.
+
+#### Figure 37 · Boot test with the frame connected
+
+![Boot test with the frame connected](images/MorphCore_Chat_SVG_Bilingual/EN/37-frame-boot.svg)
+
+All four simulations checked GPIO, ten matrix results and the first UART packet. The timing run applied typical-corner SDF to the core.
+
+#### Figure 38 · Independent KLayout LVS
+
+![Independent KLayout LVS](images/MorphCore_Chat_SVG_Bilingual/EN/38-independent-lvs.svg)
+
+KLayout compared the merged GDS with the reference netlist through the design hierarchy. The match covers the core, thirteen SRAMs and wrapper circuitry, totaling 2,066,988 devices.
+
+The [figure gallery](images/README.md) includes wrapper routes, five metal layers, timing screenshots and the handoff rebuild.
 
 ## Tapeout readiness
 
-MorphCore has a routed SKY130HD core GDS, with timing verified at 80 MHz at the typical corner. To prepare a submission, we still need to finish the top-level pad integration and verify the assembled chip. In our latest local 50 MHz experiment, the global-routing candidate still had **−2.30 ns setup slack and −3.93 ns hold slack** at the slow corner, along with slew and capacitance violations. The remaining work is to resolve those violations, extract parasitics from the routed top level, and rerun multi-corner timing, DRC, LVS and power connectivity checks on the layout that would be submitted.
+The [OpenFrame user GDS](https://github.com/LengQingSnow/MorphCore/releases/tag/openframe-50mhz-20261218) passed [independent KLayout LVS](tapeout/openframe/independent_lvs/). The default precheck completed 11 of 14 steps before Magic extraction stopped. Separate GPIO and ROM checks also passed. [Figure 39](images/MorphCore_Chat_SVG_Bilingual/EN/39-precheck-status.svg) shows which checks ran separately. The [default run](tapeout/openframe/docs/precheck.md) has no final verdict. The package remains a draft for review and has not been submitted for fabrication.
 
 ## Lessons from the project
 
@@ -307,6 +393,10 @@ MorphCore has a routed SKY130HD core GDS, with timing verified at 80 MHz at the 
 ## 中文
 
 MorphCore 是一颗基于 **Ibex RV32IMC** 的 SoC，集成 INT4、INT8、INT16 可重构 PE 和 **4×4 矩阵乘加阵列**，使用 SKY130HD 完成从 RTL 到 GDS 的物理实现。
+
+**[下载 50 MHz OpenFrame 流片交付包（ZIP，197 MB）](https://github.com/LengQingSnow/MorphCore/releases/download/openframe-50mhz-20261218/MorphCore_OpenFrame_SKY130A_50MHz_KLayout_20261218.zip)** · [校验文件](https://github.com/LengQingSnow/MorphCore/releases/download/openframe-50mhz-20261218/MorphCore_OpenFrame_SKY130A_50MHz_KLayout_20261218.zip.sha256) · [源码与报告](tapeout/openframe/#中文) · [发布说明](https://github.com/LengQingSnow/MorphCore/releases/tag/openframe-50mhz-20261218)
+
+用户区在典型角、慢角和快角都通过了建立与保持时间检查，独立 KLayout LVS 也已通过。[平台默认预检](#距离流片还有多远)在 Magic 提取时中断。
 
 **图 10 · SoC 整机架构**
 
@@ -327,21 +417,33 @@ MorphCore 是一颗基于 **Ibex RV32IMC** 的 SoC，集成 INT4、INT8、INT16 
 
 启动用例执行 2×3 乘 3×5 的 GEMM，返回 10 项结果并核对 30 次有效 MAC。冻结的 CPU 配置通过 48 个指令测试。整机推理用三张固定图片跑四种精度，**504 个中间值或分数、12 个类别**均与整数黄金模型吻合。 [整机测试说明](experiments/soc_system/README.md) · [指令和推理证据](docs/stage3/3.12-acceptance.md)
 
-| 最终 SKY130HD 结果 | 读数 |
+#### OpenFrame 用户区 · 50 MHz
+
+20 ns 的时序模型计入了 GPIO 输入驱动、外围走线、复位缓冲和核心寄生参数。三个工艺角沿用同一套标称互连 RC。下表列出[按角独立运行的结果](tapeout/openframe/reports/timing/isolated/index.json)，[图 36B](images/MorphCore_Chat_SVG_Bilingual/ZH/36b-corner-slack.svg)对照了三角联合分析。
+
+| 核心工艺角 | 建立裕量 | 保持裕量 | 建立 / 保持 TNS |
+| --- | ---: | ---: | ---: |
+| TT · 25 °C · 1.80 V | +5.538 ns | +0.180 ns | 0 / 0 ns |
+| SS · 100 °C · 1.60 V | +0.124 ns | +0.356 ns | 0 / 0 ns |
+| FF · −40 °C · 1.95 V | +6.334 ns | +0.112 ns | 0 / 0 ns |
+
+#### 早期核心版本 · 80 MHz
+
+| 3.12 阶段 · SKY130HD 核心典型角（TT） | 读数 |
 | --- | ---: |
 | 时钟约束 | **80 MHz · 12.5 ns** |
 | Setup WNS / TNS | **+1.573018 ns / 0 ns** |
 | Hold WNS / TNS | **+0.114935 ns / 0 ns** |
-| 路由器 DRC / 独立全片 DRC | **0 / 0** |
+| 核心布线 DRC / 独立核心 DRC | **0 / 0** |
 | 天线网 / 最大转换时间 / 最大电容违例 | **0 / 0 / 0** |
 | 层级 LVS 开路 / 短路 | **0 / 0** |
 | 逻辑等价 CEC、VDD/VSS 连通 | **通过** |
 
-时序使用最终走线提取的 SPEF。归档包含最后一轮 DRC 清零的路由检查点、交付 ODB、GDS、SDC 和验收记录。
+这组 80 MHz 核心时序使用实际走线提取的 SPEF。下面的归档链接对应这一版核心。
 
 [15 项验收](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/acceptance-gates.json) · [清零轮 ODB](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/routed-drc0.odb.gz) · [最终 ODB](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.odb.gz) · [最终 GDS](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/6_final.gds.gz) · [SHA-256 校验表](physical/soc_sky130hd/evidence/e1_round53_80mhz/closure-final-312-20261209/uncompressed.sha256)
 
-#### 布局布线后仿真
+#### 80 MHz 核心门级后仿真
 
 用最终布线网表在 **80 MHz（12.5 ns）** 下分别跑了 **Icarus 门级功能后仿真**和 **ModelSim 带 SDF 延迟的后仿真**。GPIO 回读、10 个有符号 GEMM 结果和 UART 的 `BOOT OK` 均与前仿真一致。带延迟仿真使用 TT、25 °C、1.8 V 条件，通过时钟走线、时钟缓冲和 SRAM 输出的探针确认了回标。后仿真覆盖启动与 GEMM，上面的 MNIST 回归来自 RTL 仿真。 [复跑方法、SDF 和日志](experiments/postlayout_312/README.md) · [结果摘要](experiments/postlayout_312/evidence/result.json)
 
@@ -357,7 +459,7 @@ MorphCore 是一颗基于 **Ibex RV32IMC** 的 SoC，集成 INT4、INT8、INT16 
 
 ### 如何浏览项目
 
-从 [规格](SPEC.md) 和 [图册](images/README.md) 了解系统，再到 [RTL](rtl/)、[固件](firmware/)、[实验与验证](experiments/)、[物理工程](physical/soc_sky130hd/) 回查。想体验演示，可以在配置好的 Windows/WSL 环境下启动 [MorphCore Studio](studio/README.md)，查看已保存的推理，或者提交一张自己的数字。 [阶段进展](docs/stage3/PROGRESS.md) · [环境版本](environment.lock)
+从 [规格](SPEC.md) 和 [图册](images/README.md) 了解系统，再到 [RTL](rtl/)、[固件](firmware/)、[实验与验证](experiments/)、[核心物理工程](physical/soc_sky130hd/) 和 [OpenFrame 用户区](tapeout/openframe/#中文) 回查。想体验演示，可以在配置好的 Windows/WSL 环境下启动 [MorphCore Studio](studio/README.md)，查看已保存的推理，或者提交一张自己的数字。 [阶段进展](docs/stage3/PROGRESS.md) · [环境版本](environment.lock)
 
 ### 中文工程图
 
@@ -367,7 +469,7 @@ MorphCore 是一颗基于 **Ibex RV32IMC** 的 SoC，集成 INT4、INT8、INT16 
 
 ![项目阶段路线](images/MorphCore_Chat_SVG_Bilingual/ZH/09-stage-roadmap.svg)
 
-按从左到右的顺序看。先做算术小块、PE 和 MAC 阵列，再接入 SRAM、DMA、NPU 和 CPU。整机跑通 MNIST 后，最后看 80 MHz 版图与验收证据。
+沿四行从上往下看。先搭好算术单元和矩阵阵列，再接入存储、DMA 和 CPU。用 MNIST 检查整机运行后，进入物理实现和 50 MHz 的 OpenFrame 集成。
 
 ##### 图 11 · 系统总线与 MMIO 地址
 
@@ -475,17 +577,17 @@ WNS 是最差 setup 裕量。原版在 10 ns 目标下还差 0.327 ns，eval5 �
 
 先用 Yosys 得到门级网表，再定宏位置和电源网、摆标准单元、建时钟树。全局布线给出走线区域，详细布线才产生实际的金属与过孔。最后提取 SPEF 做 STA，并通过 DRC、LVS 和 CEC 检查几何、连通和逻辑等价。
 
-##### 图 24 · 后端收敛的检查点
+##### 图 24 · 80 MHz 核心的天线修复过程
 
 ![后端收敛的检查点](images/MorphCore_Chat_SVG_Bilingual/ZH/24-physical-closure-checkpoints.svg)
 
 曲线记录布线后五趟原生修复的天线违规网数。中间有反弹，因为重布线会改变全片的走线拓扑，需要每趟重测。第五趟后还剩 6 根天线违规网、12 条 slew、1 条最大电容违例。两趟定点 ECO 完成后，三项和路由器 DRC 都归零。
 
-##### 图 25 · 最终验收项
+##### 图 25 · OpenFrame 用户区的 50 MHz 验证结果
 
-![最终验收项](images/MorphCore_Chat_SVG_Bilingual/ZH/25-final-acceptance.svg)
+![OpenFrame 用户区验证结果](images/MorphCore_Chat_SVG_Bilingual/ZH/25-final-acceptance.svg)
 
-最终 80 MHz 版图通过 15 项验收。读取实际走线提取出的 SPEF 后，setup 和 hold 最差裕量分别为 +1.573018 ns、+0.114935 ns，两项 TNS 均为 0。旁边的检查项覆盖两类 DRC、天线及电气违例、层级 LVS、CEC 和电源地连通。
+50 MHz 版把用户区外围走线也算进时序。之前的 [80 MHz 验收图](images/MorphCore_Chat_SVG_Bilingual/ZH/25a-core-80mhz.svg)记录的是典型角下的核心结果。
 
 ##### 图 26 · NPU START 与忙状态
 
@@ -513,7 +615,7 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 
 ### OpenROAD 版图与热力图
 
-图 01 到图 07（含 01A、05A 和 05C）来自最终 80 MHz 交付版图。图 08 来自 E1 全局布线检查点，可以回看详细布线前的拥塞分布。
+图 01 到图 07 来自 50 MHz 版本的核心版图。图 08 保留了早期 E1 全局布线阶段的拥塞估计。
 
 #### 版图和走线细节 · 01–05
 
@@ -551,19 +653,19 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 
 ![OpenROAD 全屏视图](images/05-openroad-gui.png)
 
-左侧 Display Control 控制金属层和热力图，中间是可缩放的版图窗口，底部 Scripting 可以输入 Tcl。布局密度和引脚密度可以在左栏切换，布线拥塞则打开相应的全局布线检查点查看。
+右侧时序报告选中了典型角下最紧的建立路径，左边的版图同步高亮了这条路径。还可以对照[慢角 Setup 截图](images/05d-ss-timing-gui.png)和[快角 Hold 截图](images/05e-ff-hold-gui.png)。
 
 ##### 图 05A · 最终 core_clock 时钟树
 
 ![最终 core_clock 时钟树](images/05a-clock-tree.png)
 
-这是 OpenROAD Clock Tree Viewer 从最终 80 MHz 版导出的 core_clock 时钟树，加载了归档的 ODB、SDC 和提取后的 SPEF。从顶部的根节点往下看，时钟经过多级缓冲后分到末端。纵轴是时钟到达延迟，单位为 ns；横向间距用于排开树的分支。
+从顶端往下看，50 MHz 核心的时钟经过多级缓冲分到末端。纵轴是时钟到达时间，单位为 ns。横向间距用来排开各条分支。
 
-##### 图 05C · 全片版图上的时钟走线
+##### 图 05C · 核心版图上的时钟走线
 
-![全片版图上的时钟走线](images/05c-clock-routing-layout.png)
+![核心版图上的时钟走线](images/05c-clock-routing-layout.png)
 
-这是 OpenROAD 直接从版图画布导出的最终 80 MHz 时钟走线。彩色线条显示时钟网的实际走向，灰色轮廓标出 SRAM 宏的位置。画面与图 01 同为 1765 × 1919，可直接对照同一位置。
+彩色线条是实际时钟走线，灰色轮廓是 SRAM。画面范围与图 01 相同，可以直接对照。
 
 #### 密度与拥塞热力图 · 06–08
 
@@ -583,11 +685,80 @@ E0 处 in_valid 和 in_ready 同时有效，表示这组输入被接收。接下
 
 ![E1 全局布线拥塞](images/08-e1-routing-congestion.png)
 
-这是 E1 全局布线检查点的图，颜色表示估算的走线需求相对于可用轨道容量的分布。中部偏暖的区域说明有更多网竞争有限轨道。最终详细布线是否还有违例，查图 25 对应的验收报告。
+E1 热力图显示详细布线前的走线需求和可用轨道容量。要看 50 MHz 版的实际走线分布，打开[五层金属分布图](images/MorphCore_Chat_SVG_Bilingual/ZH/35a-metal-trace-density.svg)。
+
+#### OpenFrame 用户区与验证
+
+##### 图 08A · 合并后的用户区版图
+
+![合并后的用户区版图](images/08a-openframe-gds.png)
+
+在图中偏右下方找到围成一圈的 13 颗 SRAM，就能认出图 01 里的核心。外面的网格负责给用户区供电。外围焊盘环由 OpenFrame 平台提供。
+
+<details>
+<summary>图 08B–08E · 展开查看外围走线、供电、复位和 SRAM 时钟驱动</summary>
+
+**图 08B · 外围信号走线**
+
+![OpenFrame 外围信号走线中心线](images/08b-frame-signals.png)
+
+顺着蓝线能从 GPIO 找到核心输入，绿线则从核心连向输出。橙色表示时钟和复位，灰色表示回环。图里按 DEF 坐标画出走线中心线，线宽做了放大。
+
+**图 08C · 外围供电网格**
+
+![OpenROAD 中的外围供电网格](images/08c-frame-power.png)
+
+这张图把核心整体显示成一个宏。对照图 08A，可以看出外围供电条带在哪里接入核心。[物理连通性报告](tapeout/openframe/reports/integration/connectivity.json)记录了合并版图后实际检查的接触点。
+
+**图 08D · 复位缓冲器**
+
+![合并版图中的复位缓冲器](images/08d-frame-reset.png)
+
+复位信号进入核心前会经过这个缓冲器。[时序模型](tapeout/openframe/docs/timing.md)把它和相连走线的延迟一起算了进去。
+
+**图 08E · SRAM 时钟驱动**
+
+![SRAM 时钟引脚旁的局部驱动](images/08e-sram-leaf.png)
+
+SRAM 时钟引脚的负载较大。这里先用一个反相器，再接两个并联的反相器，增强驱动能力并保持时钟极性。[单元说明](tapeout/openframe/support/morph_leaf_x32/)记录了延迟测量和版图检查的方法。
+
+</details>
+
+##### 图 30 · GPIO 分配
+
+![GPIO 分配](images/MorphCore_Chat_SVG_Bilingual/ZH/30-gpio-map.svg)
+
+GPIO 0 接时钟，37 和 40 分别负责串口接收和发送。8 位输入中有两位接到了 GPIO 36 和 39，接线时要按图中的位号对应。
+
+##### 图 34B · 最后一次详细布线
+
+![最后一次详细布线](images/MorphCore_Chat_SVG_Bilingual/ZH/34b-routing-closeout.svg)
+
+回到保存的布局后，在已有走线附近补了 23 个天线二极管，并把两处驱动升档。最后一轮清掉了 SRAM 时钟线与 VDD 之间的 met1 间距违例。
+
+##### 图 36B · 50 MHz 三工艺角时序
+
+![50 MHz 三工艺角时序](images/MorphCore_Chat_SVG_Bilingual/ZH/36b-corner-slack.svg)
+
+同一份组合 SPEF 分别做三角联合分析和单角复查。取两种结果中较小的值，最紧的 Setup 在慢角，还剩 124.1 ps。最紧的 Hold 在快角，还剩 109.5 ps。
+
+##### 图 37 · 接入外围后的启动自检
+
+![接入外围后的启动自检](images/MorphCore_Chat_SVG_Bilingual/ZH/37-frame-boot.svg)
+
+四种仿真都核对了 GPIO、10 个矩阵结果和 UART 的第一包数据。带延迟仿真回标的是核心在典型角的 SDF。
+
+##### 图 38 · 独立 KLayout LVS
+
+![独立 KLayout LVS](images/MorphCore_Chat_SVG_Bilingual/ZH/38-independent-lvs.svg)
+
+KLayout 读取合并后的 GDS，逐层对照参考网表。比对覆盖核心、13 颗 SRAM 和用户区外围，展开后共 2,066,988 个器件。
+
+更多图片见[项目图册](images/README.md)，包括外围走线、五层金属分布、时序截图和交付包复核。
 
 ### 距离流片还有多远
 
-MorphCore 已经有完成布局布线的 SKY130HD 核心 GDS，在典型工艺角通过了 80 MHz 时序检查。要把设计交给流片平台，还需要完成顶层 PAD 集成，并对接好外围的整片版图做验证。最近一次本地 50 MHz 实验中，全局布线候选在慢角的最差 Setup 裕量为 **−2.30 ns**，最差 Hold 裕量为 **−3.93 ns**，还有 Slew 和最大电容违例。后续要解决这些问题，从顶层详细走线提取寄生参数，再用最终提交的版图复查多工艺角时序、DRC、LVS 和供电连通性。
+OpenFrame 用户区 GDS 已通过[独立 KLayout LVS](tapeout/openframe/independent_lvs/)。平台默认预检的前 11 项通过，第 12 项在 Magic 提取时中断。GPIO 和 ROM 也分别检查通过。哪些项目是单独跑的，可以看[图 39](images/MorphCore_Chat_SVG_Bilingual/ZH/39-precheck-status.svg)。目前[默认预检](tapeout/openframe/docs/precheck.md)还没有完整结论。交付包保留 Draft 状态，尚未向平台提交流片。
 
 ### 项目经验
 
@@ -605,20 +776,27 @@ MorphCore 的原创代码和文档采用 [MIT 许可证](LICENSE)。Ibex、SRAM 
 
 | Area / 类别 | Upstream tools and references / 上游项目与资料 | Use in MorphCore / 用途 |
 | --- | --- | --- |
-| Process and cells / 工艺与单元库 | [SkyWater SKY130 PDK and SKY130HD](https://skywater-pdk.readthedocs.io/en/main/contents.html) · [Open_PDKs](https://github.com/RTimothyEdwards/open_pdks) · [Volare](https://github.com/efabless/volare) | Technology rules, high-density standard cells, and the local process setup / 工艺规则、高密库和本地工艺环境 |
+| Process and cells / 工艺与单元库 | [SKY130 PDK and SKY130HD](https://skywater-pdk.readthedocs.io/en/main/contents.html) · [Open_PDKs](https://github.com/RTimothyEdwards/open_pdks) · [Volare](https://github.com/efabless/volare) · [Ciel](https://github.com/fossi-foundation/ciel) | Process rules, cell libraries and pinned SKY130A files / 工艺规则、标准单元库与固定版本的 SKY130A 工艺文件 |
+| User area and I/O / 用户区和引脚 | [OpenFrame](https://github.com/chipfoundry/openframe_user_project) · [Caravel Lite](https://github.com/chipfoundry/caravel-lite) · [CF_gpio_config](https://github.com/chipfoundry/CF_gpio_config) | Wrapper geometry, carrier simulation models and [44 GPIO assignments](tapeout/openframe/verilog/dv/gpio_modes.csv) / 用户区边界、载板仿真模型与 44 路 GPIO 的配置 |
 | CPU and test programs / CPU 核与测试 | [RISC-V ISA specification](https://riscv.org/specifications/ratified/) · [lowRISC Ibex](https://github.com/lowRISC/ibex) · [riscv-tests](https://github.com/riscv-software-src/riscv-tests) | Open ISA, integrated RTL core, and directed ISA tests / 指令规范、处理器核和指令回归 |
-| Memory IP / SRAM 宏 | [SRAM22](https://github.com/ucb-substrate/sram22) · [SRAM22 SKY130 macros](https://github.com/ucb-substrate/sram22_sky130_macros) | Used the released `sram22_256x32m4w8` macro and its Verilog, LEF, Liberty, GDS, and circuit reference views / 使用发布的 1 KiB 硬宏及各视图 |
+| Memory IP / SRAM 宏 | [SRAM22](https://github.com/ucb-substrate/sram22) · [SKY130 macros](https://github.com/ucb-substrate/sram22_sky130_macros) | Thirteen 1 KiB instances. The [project revision](tapeout/openframe/support/sram22/) adjusts a process marker while retaining the original timing model / 13 颗 1 KiB SRAM 共用修订后的标记层版图，沿用原时序模型 |
+| Circuit simulation / 电路仿真 | [ngspice](https://ngspice.sourceforge.io/) · [Magic](https://github.com/RTimothyEdwards/magic) · [Netgen](https://github.com/RTimothyEdwards/netgen) | [SRAM clock and reset drivers](tapeout/openframe/support/morph_leaf_x32/), parasitic extraction, device checks and 216 characterization points / SRAM 时钟与复位驱动的寄生提取、器件比对和 216 个仿真表征点 |
 | RTL and firmware builds / RTL 与固件构建 | [sv2v](https://github.com/zachjs/sv2v) · [Yosys](https://github.com/YosysHQ/yosys) · [ABC](https://github.com/berkeley-abc/abc) · [RISC-V GNU Toolchain](https://github.com/riscv-collab/riscv-gnu-toolchain) · [GNU Binutils](https://www.gnu.org/software/binutils/) | SV conversion, synthesis, mapping, and bare-metal firmware packing / RTL 转换、综合映射和固件打包 |
 | Simulation / 仿真 | [Icarus Verilog](https://github.com/steveicarus/iverilog) · [Verilator](https://verilator.org/) · [cocotb](https://github.com/cocotb/cocotb) · [FuseSoC](https://github.com/olofk/fusesoc) · [Edalize](https://github.com/olofk/edalize) | Module tests, Python-driven Brick reference checks, and Ibex/SoC simulation builds / 模块自检、Brick 的 Python 对照和整机仿真构建 |
-| Physical implementation / 物理实现 | [OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) · [ORFS](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts) · [OpenSTA](https://github.com/The-OpenROAD-Project/OpenSTA) · [OpenRCX](https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/src/rcx) · [TritonRoute](https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/src/drt) | Placement, CTS, routing, extracted RC, and timing / 布局、时钟树、布线、寄生与时序 |
-| Independent checks / 独立验证 | [KLayout](https://www.klayout.de/) · [efabless SKY130 rules](https://github.com/efabless/sky130_klayout_pdk) · [MPW Precheck](https://github.com/efabless/mpw_precheck) · [Magic](https://github.com/RTimothyEdwards/magic) · [Netgen](https://github.com/RTimothyEdwards/netgen) · [EQY](https://github.com/YosysHQ/eqy) · [ABC CEC](https://github.com/berkeley-abc/abc) | Independent DRC and LVS, the transistor-level SRAM comparison, and logic equivalence / 独立 DRC/LVS、SRAM 单宏晶体管级对照和逻辑等价 |
+| Physical implementation / 物理实现 | [OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) · [ORFS](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts) · [TritonRoute](https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/src/drt) | Placement, clock tree, power grid, routing and local repairs / 布局、时钟树、供电网格、布线与局部修复 |
+| Timing / 静态时序 | [OpenRCX](https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/src/rcx) · [OpenSTA](https://github.com/The-OpenROAD-Project/OpenSTA) | Extracted parasitics and [TT, SS, FF checks](tapeout/openframe/docs/timing.md) on joined core and wrapper routes / 提取寄生参数，拼接核心与外围走线，核对三个工艺角的时序 |
+| Physical verification / 物理验证 | [KLayout](https://www.klayout.de/) · [SKY130 rules](https://github.com/efabless/sky130_klayout_pdk) · [MPW Precheck](https://github.com/efabless/mpw_precheck) | Geometry checks and [independent hierarchical LVS](tapeout/openframe/independent_lvs/) on the OpenFrame user layout / 几何检查，以及使用项目提取规则进行的 OpenFrame 用户区独立分层 LVS |
+| Platform precheck / 平台预检 | [cf-precheck 1.4.0](https://pypi.org/project/cf-precheck/1.4.0/) · [CVC](https://github.com/d-m-bailey/cvc) | [Default checks 1–11](tapeout/openframe/reports/precheck/completed-rows.txt), separate ROM and GPIO output-enable checks / 默认流程前 11 项、单独的 ROM 镜像和 GPIO 输出使能检查 |
+| Logic equivalence / 逻辑等价 | [EQY](https://github.com/YosysHQ/eqy) · [ABC CEC](https://github.com/berkeley-abc/abc) | [Core equivalence](tapeout/openframe/reports/cec/result.json) after physical changes / 检查物理修复前后的核心逻辑是否等价 |
 | Agent frameworks / Agent 框架 | [SiliconCrew](https://github.com/naman-ranka/siliconcrew) · [RTLScout](https://github.com/huawei-csl/rtlscout) · [ORFS-Agent](https://github.com/ABKGroup/ORFS-Agent) · [OpenCode](https://opencode.ai/docs/) | Module work, PE candidate search, physical settings, and model-run integration / 模块开发、PE 搜索、物理参数与模型联调 |
 | RTLScout dependency / RTLScout 依赖 | [Spire HDL](https://github.com/huawei-csl/spire-hdl) | Python-embedded hardware language installed with RTLScout. The selected MorphCore PE workflow uses Verilog/SystemVerilog. / 随 RTLScout 安装的 Python 硬件描述语言。MorphCore 采用的 PE 流程使用 Verilog/SystemVerilog。 |
 | Data and reference / 数据与黄金模型 | [MNIST](https://keras.io/api/datasets/mnist/) · [Python](https://www.python.org/) · [NumPy](https://numpy.org/) | MNIST images, project-trained model, integer quantization and reference comparisons / 数据、项目训练权重、量化和整数对照 |
 | Runtime plumbing / 运行环境 | [Ubuntu](https://ubuntu.com/) · [Moby / Docker Engine](https://github.com/moby/moby) · [GNU Make](https://www.gnu.org/software/make/) · [Tcl](https://www.tcl.tk/) · [Node.js](https://nodejs.org/) · [Playwright](https://playwright.dev/) · [Git](https://git-scm.com/) | Containerized and scripted builds, Studio browser integration checks, and revision tracking / 容器、流程脚本、浏览器联调与版本管理 |
 
-Reference material / 参考资料 · [OpenROAD Flow Scripts user guide](https://openroad-flow-scripts.readthedocs.io/en/latest/) · [OpenROAD documentation](https://openroad.readthedocs.io/en/latest/) · [Ibex reference manual](https://ibex-core.readthedocs.io/en/latest/) · [SKY130 layer and design rules](https://skywater-pdk.readthedocs.io/en/main/rules.html) · [RTLScout paper](https://arxiv.org/abs/2606.06530).
+Reference material / 参考资料 · [OpenROAD Flow Scripts user guide](https://openroad-flow-scripts.readthedocs.io/en/latest/) · [OpenROAD documentation](https://openroad.readthedocs.io/en/latest/) · [Ibex reference manual](https://ibex-core.readthedocs.io/en/latest/) · [SKY130 layer and design rules](https://skywater-pdk.readthedocs.io/en/main/rules.html) · [RTLScout paper](https://arxiv.org/abs/2606.06530) · [OpenFrame integration](https://github.com/chipfoundry/openframe_user_project) · [SKY130A release manifest](https://chipfoundry.github.io/ciel-releases/sky130/3e0e31dcce8519a7dbb82590346db16d91b7244f/manifest.json).
 
-For pinned revisions, see [`environment.lock`](environment.lock), the [Ibex build notes](experiments/ibex_bringup/README.md), and [SRAM view provenance](physical/soc_sky130hd/evidence/README.md). 模型会话使用 OpenAI 服务，工具、验证脚本和数据来源见上表。
+For pinned revisions, see the [OpenFrame third-party notices](tapeout/openframe/licenses/THIRD_PARTY_NOTICES.md), [`environment.lock`](environment.lock), the [Ibex build notes](experiments/ibex_bringup/README.md), and [SRAM view provenance](physical/soc_sky130hd/evidence/README.md).
+
+**Other tools / 其他工具** · ModelSim ran the OpenFrame digital simulations and TT core SDF replay. The agent sessions used OpenAI services. / OpenFrame 数字仿真和核心 TT SDF 回标使用 ModelSim，Agent 会话使用 OpenAI 服务。
 
 Thank you to the maintainers and contributors of the projects above for openly sharing the tools, hardware designs, and documentation that helped us build and verify MorphCore. / 感谢上述开源项目的维护者和贡献者，把工具、硬件设计和技术资料开放给社区，帮助我们完成了 MorphCore 的设计与验证。

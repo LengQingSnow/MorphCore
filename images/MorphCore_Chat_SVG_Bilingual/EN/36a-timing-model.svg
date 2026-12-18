@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="774" viewBox="0 0 1120 774" role="img" aria-labelledby="t d" lang="en">
+<title id="t">Where does the 20 ns timing check start?</title><desc id="d">Input data and clock both pass a GPIO receiver. Reset uses a level shifter and its own routed buffer.</desc>
+<rect x="0" y="0" width="1120" height="774" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    36A</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">STATIC TIMING   /   50 MHz</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">Where does the 20 ns timing check start?</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">Input data and clock both pass a GPIO receiver. Reset uses a level shifter and its own routed buffer.</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<text x="46" y="235" fill="#416380" font-size="20" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="156">GPIO 0</text>
+<rect x="236" y="197" width="206" height="62" rx="5" fill="#E2E9F0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="339" y="234" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="188">Clock receiver</text>
+<rect x="508" y="197" width="214" height="62" rx="5" fill="#F2E2D8" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="615" y="234" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="196">clk_i</text>
+<rect x="788" y="197" width="284" height="62" rx="5" fill="#E5E8E0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="930" y="234" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="266">Propagated clock tree</text>
+<path d="M444 228L497 228" stroke="#416380" stroke-width="2.5" fill="none"/>
+<path d="M505 228L494 233L494 223Z" stroke="none" stroke-width="0" fill="#416380" />
+<path d="M724 228L777 228" stroke="#416380" stroke-width="2.5" fill="none"/>
+<path d="M785 228L774 233L774 223Z" stroke="none" stroke-width="0" fill="#416380" />
+<text x="46" y="322" fill="#416380" font-size="20" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="156">Input GPIO</text>
+<rect x="236" y="284" width="206" height="62" rx="5" fill="#E2E9F0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="339" y="321" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="188">Data receiver</text>
+<rect x="508" y="284" width="214" height="62" rx="5" fill="#F2E2D8" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="615" y="321" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="196">Input route</text>
+<rect x="788" y="284" width="284" height="62" rx="5" fill="#E5E8E0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="930" y="321" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="266">Input register</text>
+<path d="M444 315L497 315" stroke="#416380" stroke-width="2.5" fill="none"/>
+<path d="M505 315L494 320L494 310Z" stroke="none" stroke-width="0" fill="#416380" />
+<path d="M724 315L777 315" stroke="#416380" stroke-width="2.5" fill="none"/>
+<path d="M785 315L774 320L774 310Z" stroke="none" stroke-width="0" fill="#416380" />
+<text x="46" y="409" fill="#416380" font-size="20" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="156">Reset</text>
+<rect x="236" y="371" width="206" height="62" rx="5" fill="#E2E9F0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="339" y="408" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="188">Level shifter</text>
+<rect x="508" y="371" width="214" height="62" rx="5" fill="#F2E2D8" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="615" y="408" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="196">u_resetbuf</text>
+<rect x="788" y="371" width="284" height="62" rx="5" fill="#E5E8E0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="930" y="408" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="266">rst_ni</text>
+<path d="M444 402L497 402" stroke="#416380" stroke-width="2.5" fill="none"/>
+<path d="M505 402L494 407L494 397Z" stroke="none" stroke-width="0" fill="#416380" />
+<path d="M724 402L777 402" stroke="#416380" stroke-width="2.5" fill="none"/>
+<path d="M785 402L774 407L774 397Z" stroke="none" stroke-width="0" fill="#416380" />
+<text x="46" y="496" fill="#356B55" font-size="20" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="156">Output load</text>
+<rect x="236" y="458" width="206" height="62" rx="5" fill="#E2E9F0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="339" y="495" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="188">0.0375 pF</text>
+<rect x="508" y="458" width="214" height="62" rx="5" fill="#F2E2D8" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="615" y="495" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="196">Output route</text>
+<rect x="788" y="458" width="284" height="62" rx="5" fill="#E5E8E0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="930" y="495" fill="#3D3929" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="266">Core driver</text>
+<path d="M505 489L452 489" stroke="#356B55" stroke-width="2.5" fill="none"/>
+<path d="M444 489L455 484L455 494Z" stroke="none" stroke-width="0" fill="#356B55" />
+<path d="M785 489L732 489" stroke="#356B55" stroke-width="2.5" fill="none"/>
+<path d="M724 489L735 484L735 494Z" stroke="none" stroke-width="0" fill="#356B55" />
+<path d="M46 560L1074 560" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="611" fill="#AE4C2A" font-size="31" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">0 – 2 ns</text>
+<text x="46" y="648" fill="#3D3929" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="319">Input and output delay</text>
+<text x="46" y="681" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="319">Min to max</text>
+<text x="394" y="611" fill="#AE4C2A" font-size="31" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">0.20 ns</text>
+<text x="394" y="648" fill="#3D3929" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="319">Driver input transition</text>
+<text x="394" y="681" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="319">Clock, data and reset</text>
+<text x="742" y="611" fill="#AE4C2A" font-size="31" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">20</text>
+<text x="742" y="648" fill="#3D3929" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="319">Stitched core signal ports</text>
+<text x="742" y="681" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="319">Nominal RC in the joined SPEF</text>
+<g id="caption">
+<path d="M46 715L1074 715" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="749" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">Device libraries vary by corner while interconnect RC stays nominal. Output loading ends at the user-area boundary.</text>
+</g>
+</svg>

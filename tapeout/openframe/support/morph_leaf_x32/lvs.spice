@@ -1,0 +1,9 @@
+* NGSPICE file created from morph_leaf_x32.ext - technology: sky130A
+
+.subckt morph_leaf_x32 VNB VPB A X VGND VPWR
+X0 X a_118_297# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15 M=48
+X1 X a_118_297# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15 M=32
+X2 a_118_297# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15 M=6
+X3 VGND A a_118_297# VNB sky130_fd_pr__nfet_01v8 ad=0.1659 pd=1.63 as=0.0588 ps=0.7 w=0.42 l=0.15 M=4
+.ends
+

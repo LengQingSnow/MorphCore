@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="702" viewBox="0 0 1120 702" role="img" aria-labelledby="t d" lang="en">
+<title id="t">From reset to the first UART packet</title><desc id="d">Four digital simulations ran the same boot self-test at 50 MHz.</desc>
+<rect x="0" y="0" width="1120" height="702" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    37</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">VERIFICATION   /   OpenFrame</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">From reset to the first UART packet</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">Four digital simulations ran the same boot self-test at 50 MHz.</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<rect x="46" y="197" width="181" height="87" rx="5" fill="#E2E9F0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="136.5" y="236.5" fill="#3D3929" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="163">Release reset</text>
+<text x="136.5" y="263.5" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="165">GPIO in  0x3C</text>
+<path d="M230 241L246 241" stroke="#3D3929" stroke-width="2.5" fill="none"/>
+<path d="M254 241L243 246L243 236Z" stroke="none" stroke-width="0" fill="#3D3929" />
+<rect x="257" y="197" width="181" height="87" rx="5" fill="#E2E9F0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="347.5" y="236.5" fill="#3D3929" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="163">DMA</text>
+<text x="347.5" y="263.5" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="165">12 B + 24 B</text>
+<path d="M441 241L457 241" stroke="#3D3929" stroke-width="2.5" fill="none"/>
+<path d="M465 241L454 246L454 236Z" stroke="none" stroke-width="0" fill="#3D3929" />
+<rect x="468" y="197" width="181" height="87" rx="5" fill="#F2E2D8" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="558.5" y="236.5" fill="#3D3929" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="163">GEMM</text>
+<text x="558.5" y="263.5" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="165">2 × 3   ·   3 × 5</text>
+<path d="M652 241L668 241" stroke="#3D3929" stroke-width="2.5" fill="none"/>
+<path d="M676 241L665 246L665 236Z" stroke="none" stroke-width="0" fill="#3D3929" />
+<rect x="679" y="197" width="181" height="87" rx="5" fill="#E5E8E0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="769.5" y="236.5" fill="#3D3929" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="163">UART</text>
+<text x="769.5" y="263.5" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="165">BOOT OK</text>
+<path d="M863 241L879 241" stroke="#3D3929" stroke-width="2.5" fill="none"/>
+<path d="M887 241L876 246L876 236Z" stroke="none" stroke-width="0" fill="#3D3929" />
+<rect x="890" y="197" width="181" height="87" rx="5" fill="#E5E8E0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="980.5" y="236.5" fill="#3D3929" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="163">First packet</text>
+<text x="980.5" y="263.5" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="165">32 B  ·  0xE1</text>
+<text x="46" y="351" fill="#3D3929" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Simulation</text>
+<text x="835" y="351" fill="#6C695E" font-size="18" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Clock cycles</text>
+<text x="1074" y="351" fill="#6C695E" font-size="18" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Result</text>
+<path d="M46 371L1074 371" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="410" fill="#3D3929" font-size="21" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">RTL</text>
+<text x="835" y="410" fill="#3D3929" font-size="22" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">81,476</text>
+<text x="1074" y="410" fill="#356B55" font-size="21" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Pass</text>
+<path d="M46 432L1074 432" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="471" fill="#3D3929" font-size="21" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Gate-level simulation with power pins</text>
+<text x="835" y="471" fill="#3D3929" font-size="22" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">81,105</text>
+<text x="1074" y="471" fill="#356B55" font-size="21" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Pass</text>
+<path d="M46 493L1074 493" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="532" fill="#3D3929" font-size="21" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Signal-only netlist cross-check</text>
+<text x="835" y="532" fill="#3D3929" font-size="22" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">81,105</text>
+<text x="1074" y="532" fill="#356B55" font-size="21" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Pass</text>
+<path d="M46 554L1074 554" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="593" fill="#3D3929" font-size="21" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">TT SDF annotated on the core</text>
+<text x="835" y="593" fill="#3D3929" font-size="22" font-weight="700" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">81,105</text>
+<text x="1074" y="593" fill="#356B55" font-size="21" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Pass</text>
+<g id="caption">
+<path d="M46 643L1074 643" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="677" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">All runs checked ten signed matrix results and the first 32-byte packet. Full image inference has a separate RTL regression.</text>
+</g>
+</svg>

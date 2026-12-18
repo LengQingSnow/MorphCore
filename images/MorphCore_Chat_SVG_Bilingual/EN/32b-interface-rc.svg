@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="995" viewBox="0 0 1120 995" role="img" aria-labelledby="t d" lang="en">
+<title id="t">Resistance and capacitance of 21 interface routes</title><desc id="d">Routes are sorted by length. Resistance and capacitance refer to the wrapper segments alone.</desc>
+<rect x="0" y="0" width="1120" height="995" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    32B</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">INTEGRATION   /   INTERCONNECT</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">Resistance and capacitance of 21 interface routes</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">Routes are sorted by length. Resistance and capacitance refer to the wrapper segments alone.</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<text x="46" y="201" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Net</text>
+<text x="571" y="201" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Relative length</text>
+<text x="743" y="201" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">µm</text>
+<text x="893" y="201" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Ω</text>
+<text x="1074" y="201" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">pF</text>
+<rect x="41" y="222" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="245" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">rst_buf_n</text>
+<rect x="237" y="232" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="232" width="328.233" height="11" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="245" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">3,930.930</text>
+<text x="893" y="245" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">725.670</text>
+<text x="1074" y="245" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.393504</text>
+<text x="46" y="277.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[16]</text>
+<rect x="237" y="264.6" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="264.6" width="289.956" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="277.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">3,472.530</text>
+<text x="893" y="277.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">768.832</text>
+<text x="1074" y="277.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.333998</text>
+<rect x="41" y="287.2" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="310.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[15]</text>
+<rect x="237" y="297.2" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="297.2" width="250.267" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="310.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">2,997.210</text>
+<text x="893" y="310.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">676.796</text>
+<text x="1074" y="310.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.279901</text>
+<text x="46" y="342.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[14]</text>
+<rect x="237" y="329.8" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="329.8" width="244.12" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="342.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">2,923.595</text>
+<text x="893" y="342.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">528.396</text>
+<text x="1074" y="342.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.276052</text>
+<rect x="41" y="352.4" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="375.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[13]</text>
+<rect x="237" y="362.4" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="362.4" width="206.993" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="375.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">2,478.955</text>
+<text x="893" y="375.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">455.895</text>
+<text x="1074" y="375.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.235175</text>
+<text x="46" y="408" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[37]</text>
+<rect x="237" y="395" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="395" width="192.489" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="408" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">2,305.255</text>
+<text x="893" y="408" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">383.680</text>
+<text x="1074" y="408" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.240067</text>
+<rect x="41" y="417.6" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="440.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[36]</text>
+<rect x="237" y="427.6" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="427.6" width="182.743" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="440.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">2,188.535</text>
+<text x="893" y="440.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">364.272</text>
+<text x="1074" y="440.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.233815</text>
+<text x="46" y="473.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[12]</text>
+<rect x="237" y="460.2" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="460.2" width="170.547" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="473.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">2,042.475</text>
+<text x="893" y="473.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">393.360</text>
+<text x="1074" y="473.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.195940</text>
+<rect x="41" y="482.8" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="505.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[39]</text>
+<rect x="237" y="492.8" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="492.8" width="151.967" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="505.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,819.960</text>
+<text x="893" y="505.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">436.167</text>
+<text x="1074" y="505.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.227138</text>
+<text x="46" y="538.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[11]</text>
+<rect x="237" y="525.4" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="525.4" width="149.261" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="538.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,787.555</text>
+<text x="893" y="538.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">319.404</text>
+<text x="1074" y="538.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.173150</text>
+<rect x="41" y="548" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="571" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[10]</text>
+<rect x="237" y="558" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="558" width="130.587" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="571" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,563.915</text>
+<text x="893" y="571" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">283.652</text>
+<text x="1074" y="571" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.153082</text>
+<text x="46" y="603.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[40]</text>
+<rect x="237" y="590.6" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="590.6" width="124.416" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="603.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,490.015</text>
+<text x="893" y="603.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">496.774</text>
+<text x="1074" y="603.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.148878</text>
+<rect x="41" y="613.2" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="636.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_out[9]</text>
+<rect x="237" y="623.2" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="623.2" width="114.328" height="11" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="636.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,369.195</text>
+<text x="893" y="636.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">284.275</text>
+<text x="1074" y="636.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.134195</text>
+<text x="46" y="668.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[2]</text>
+<rect x="237" y="655.8" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="655.8" width="107.959" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="668.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,292.925</text>
+<text x="893" y="668.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">364.767</text>
+<text x="1074" y="668.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.125522</text>
+<rect x="41" y="678.4" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="701.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[8]</text>
+<rect x="237" y="688.4" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="688.4" width="94.224" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="701.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,128.435</text>
+<text x="893" y="701.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">286.056</text>
+<text x="1074" y="701.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.111126</text>
+<text x="46" y="734" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[0]</text>
+<rect x="237" y="721" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="721" width="94.061" height="11" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="734" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,126.485</text>
+<text x="893" y="734" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">187.465</text>
+<text x="1074" y="734" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.108668</text>
+<rect x="41" y="743.6" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="766.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[3]</text>
+<rect x="237" y="753.6" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="753.6" width="90.224" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="766.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">1,080.525</text>
+<text x="893" y="766.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">343.799</text>
+<text x="1074" y="766.6" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.107064</text>
+<text x="46" y="799.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[7]</text>
+<rect x="237" y="786.2" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="786.2" width="72.628" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="799.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">869.795</text>
+<text x="893" y="799.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">208.612</text>
+<text x="1074" y="799.2" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.086823</text>
+<rect x="41" y="808.8" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="831.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[5]</text>
+<rect x="237" y="818.8" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="818.8" width="49.696" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="831.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">595.165</text>
+<text x="893" y="831.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">225.784</text>
+<text x="1074" y="831.8" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.060682</text>
+<text x="46" y="864.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">gpio_in[6]</text>
+<rect x="237" y="851.4" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="851.4" width="33.664" height="11" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="864.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">403.165</text>
+<text x="893" y="864.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">229.730</text>
+<text x="1074" y="864.4" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.042704</text>
+<rect x="41" y="874" width="1038" height="31" rx="0" fill="#F0EEE8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="46" y="897" fill="#3D3929" font-size="18" font-weight="500" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">resetb_l</text>
+<rect x="237" y="884" width="334" height="11" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="237" y="884" width="4.629" height="11" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="743" y="897" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">55.435</text>
+<text x="893" y="897" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">79.633</text>
+<text x="1074" y="897" fill="#3D3929" font-size="18" font-weight="500" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">0.005008</text>
+<g id="caption">
+<path d="M46 936L1074 936" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="970" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">Blue marks inputs, green outputs and orange clock or reset. The reset buffer divides one route into two segments.</text>
+</g>
+</svg>

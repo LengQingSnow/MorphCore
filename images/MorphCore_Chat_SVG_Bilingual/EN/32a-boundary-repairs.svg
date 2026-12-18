@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="731" viewBox="0 0 1120 731" role="img" aria-labelledby="t d" lang="en">
+<title id="t">Two fixes at the core boundary</title><desc id="d">GPIO 3 needed a lower antenna ratio. GPIO 40 needed metal overlap. Dimensions are annotated on schematics.</desc>
+<rect x="0" y="0" width="1120" height="731" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    32A</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">INTEGRATION   /   USER AREA</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">Two fixes at the core boundary</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">GPIO 3 needed a lower antenna ratio. GPIO 40 needed metal overlap. Dimensions are annotated on schematics.</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<path d="M554 185L554 637" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="207" fill="#3D3929" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">GPIO 3  ·  Input bit 1</text>
+<text x="589" y="207" fill="#3D3929" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">GPIO 40  ·  UART TX</text>
+<text x="46" y="243" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">met3  /  hold14702/A</text>
+<text x="589" y="243" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">met2  /  uart_tx_o</text>
+<text x="46" y="293" fill="#AE4C2A" font-size="18" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Before</text>
+<text x="515" y="293" fill="#AE4C2A" font-size="23" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">PAR  402.60</text>
+<path d="M51 347L161 347" stroke="#416380" stroke-width="11" fill="none"/>
+<path d="M357 347L510 347" stroke="#416380" stroke-width="11" fill="none"/>
+<path d="M161 347L357 347" stroke="#AE4C2A" stroke-width="11" fill="none"/>
+<rect x="154" y="340" width="14" height="14" rx="0" fill="#3D3929" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="350" y="340" width="14" height="14" rx="0" fill="#3D3929" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="259" y="331" fill="#AE4C2A" font-size="16" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">met4</text>
+<rect x="603" y="304" width="182" height="59" rx="0" fill="#E2E9F0" stroke="#416380" stroke-width="1" fill-opacity="1"/>
+<rect x="804" y="316" width="245" height="35" rx="0" fill="#F2E2D8" stroke="#AE4C2A" stroke-width="1" fill-opacity="1"/>
+<text x="589" y="293" fill="#AE4C2A" font-size="20" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">30 nm gap</text>
+<path d="M794.5 299L794.5 371" stroke="#AE4C2A" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<text x="46" y="422" fill="#356B55" font-size="18" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">After</text>
+<text x="515" y="422" fill="#356B55" font-size="23" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">PAR  394.98</text>
+<path d="M51 476L161 476" stroke="#416380" stroke-width="11" fill="none"/>
+<path d="M299 476L510 476" stroke="#416380" stroke-width="11" fill="none"/>
+<path d="M161 476L299 476" stroke="#356B55" stroke-width="11" fill="none"/>
+<rect x="154" y="469" width="14" height="14" rx="0" fill="#3D3929" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="292" y="469" width="14" height="14" rx="0" fill="#3D3929" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="230" y="460" fill="#356B55" font-size="16" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">met4</text>
+<rect x="603" y="433" width="182" height="59" rx="0" fill="#E2E9F0" stroke="#416380" stroke-width="1" fill-opacity="1"/>
+<rect x="736" y="445" width="313" height="35" rx="0" fill="#F2E2D8" stroke="#AE4C2A" stroke-width="1" fill-opacity="1"/>
+<rect x="736" y="445" width="49" height="35" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="589" y="422" fill="#356B55" font-size="20" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">140 × 145 nm overlap</text>
+<rect x="46" y="514" width="14" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="70" y="527" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">met3</text>
+<rect x="180" y="514" width="14" height="14" rx="0" fill="#3D3929" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="204" y="527" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">via</text>
+<rect x="589" y="514" width="14" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="613" y="527" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Core pin</text>
+<rect x="755" y="514" width="14" height="14" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="779" y="527" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Route</text>
+<rect x="908" y="514" width="14" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="932" y="527" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Overlap</text>
+<path d="M46 552L520 552" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<path d="M589 552L1074 552" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="595" fill="#3D3929" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="474">Shift the met4 jumper end by 0.60 µm</text>
+<text x="46" y="627" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="478">PAR fell from 402.60 to 394.98, below the limit of 400.</text>
+<text x="589" y="595" fill="#3D3929" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="474">Extend the met2 end by 175 nm</text>
+<text x="589" y="627" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="478">The merged GDS shows 20,300 nm² of overlap.</text>
+<g id="caption">
+<path d="M46 672L1074 672" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="706" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">The joined antenna check covers 11 receiver routes plus resetb_l, with no diffusion credit from the outer pads.</text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+macro_port,wrapper_port,direction,pad_mode,layer,x_min_um,y_min_um,x_max_um,y_max_um
+clk_i,gpio_in[0],INPUT_1V8,input,met3,1719.2,273.55,1720.0,273.85
+uart_rx_i,gpio_in[37],INPUT_1V8,pull-up input,met3,0.0,877.39,0.8,877.69
+gpio_i[0],gpio_in[2],INPUT_1V8,input,met3,1719.2,890.99,1720.0,891.29
+gpio_i[1],gpio_in[3],INPUT_1V8,input,met3,1719.2,904.59,1720.0,904.89
+gpio_i[2],gpio_in[36],INPUT_1V8,input,met3,0.0,976.67,0.8,976.97
+gpio_i[3],gpio_in[5],INPUT_1V8,input,met3,1719.2,869.23,1720.0,869.53
+gpio_i[4],gpio_in[39],INPUT_1V8,input,met2,888.88,0.0,889.02,0.485
+gpio_i[5],gpio_in[6],INPUT_1V8,input,met3,1719.2,903.23,1720.0,903.53
+gpio_i[6],gpio_in[7],INPUT_1V8,input,met3,1719.2,910.03,1720.0,910.33
+gpio_i[7],gpio_in[8],INPUT_1V8,input,met3,1719.2,877.39,1720.0,877.69
+uart_tx_o,gpio_out[40],OUTPUT_1V8,output,met2,887.96,0.0,888.1,0.485
+gpio_o[0],gpio_out[9],OUTPUT_1V8,output,met3,1719.2,916.83,1720.0,917.13
+gpio_o[1],gpio_out[10],OUTPUT_1V8,output,met3,1719.2,948.11,1720.0,948.41
+gpio_o[2],gpio_out[11],OUTPUT_1V8,output,met3,1719.2,949.47,1720.0,949.77
+gpio_o[3],gpio_out[12],OUTPUT_1V8,output,met3,1719.2,919.55,1720.0,919.85
+gpio_o[4],gpio_out[13],OUTPUT_1V8,output,met3,1719.2,929.07,1720.0,929.37
+gpio_o[5],gpio_out[14],OUTPUT_1V8,output,met3,1719.2,930.43,1720.0,930.73
+gpio_o[6],gpio_out[15],OUTPUT_1V8,output,met3,1719.2,918.19,1720.0,918.49
+gpio_o[7],gpio_out[16],OUTPUT_1V8,output,met3,1719.2,935.87,1720.0,936.17
+rst_ni,resetb_l,INPUT_1V8,,met3,1719.2,545.55,1720.0,545.85
+VDD,vccd1,POWER_1V8,,met5,36.46,1886.88,38.06,1888.48
+VSS,vssd1,GROUND,,met5,22.89,1900.48,24.49,1902.08

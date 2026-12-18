@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="t d" lang="en">
+<title id="t">What changed after the local repair?</title><desc id="d">The comparison starts at the repaired routing input and ends at the filled core DEF.</desc>
+<rect x="0" y="0" width="1120" height="664" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    34C</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">PHYSICAL DESIGN   /   CLOSURE</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">What changed after the local repair?</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">The comparison starts at the repaired routing input and ends at the filled core DEF.</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<rect x="46" y="195" width="300" height="110" rx="5" fill="#E2E9F0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="196" y="246" fill="#3D3929" font-size="34" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="282">94,247</text>
+<text x="196" y="273" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="284">Existing instances</text>
+<text x="392" y="265" fill="#6C695E" font-size="34" font-weight="500" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">+</text>
+<rect x="438" y="195" width="271" height="110" rx="5" fill="#E5E8E0" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="573.5" y="246" fill="#3D3929" font-size="34" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="253">152,436</text>
+<text x="573.5" y="273" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="255">New fillers</text>
+<text x="753" y="265" fill="#6C695E" font-size="34" font-weight="500" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">=</text>
+<rect x="798" y="195" width="276" height="110" rx="5" fill="#F2E2D8" stroke="#CBC7BC" stroke-width="1.3" fill-opacity="1"/>
+<text x="936" y="246" fill="#3D3929" font-size="34" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="258">246,683</text>
+<text x="936" y="273" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="260">Final instances</text>
+<path d="M46 356L1074 356" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="404" fill="#3D3929" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Existing instances</text>
+<text x="601" y="404" fill="#356B55" font-size="25" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">0 / 94,247</text>
+<text x="666" y="404" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">changed type or placement</text>
+<path d="M46 433L1074 433" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="481" fill="#3D3929" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Signal connectivity</text>
+<text x="601" y="481" fill="#356B55" font-size="25" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">0 / 70,676</text>
+<text x="666" y="481" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">changed terminal sets</text>
+<path d="M46 510L1074 510" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="558" fill="#3D3929" font-size="21" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Route records</text>
+<text x="601" y="558" fill="#AE4C2A" font-size="25" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">51 / 70,676</text>
+<text x="666" y="558" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">differ in sorted DEF records</text>
+<g id="caption">
+<path d="M46 605L1074 605" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="639" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">Splitting one segment can change a DEF record. The count of 51 includes such differences and cannot measure length.</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "cell_devices": 103602,
+  "cell_types": 246,
+  "gds_sha256": "594cb073c0ff710840fa4d86d14716a8d6f52ab72c244af36ca2071ed83efc45",
+  "matched": true,
+  "negative_control_rejected": true,
+  "parent_stats": {
+    "morphcore_soc": {
+      "cell_devices": 2066944,
+      "external": 22,
+      "instances": 246683,
+      "nets_including_nc": 71069,
+      "opens_in_both": 391,
+      "passive_power_bridges": 0,
+      "terminals": 1191691
+    },
+    "openframe_project_wrapper": {
+      "cell_devices": 44,
+      "external": 887,
+      "instances": 6,
+      "nets_including_nc": 325,
+      "opens_in_both": 0,
+      "passive_power_bridges": 2,
+      "terminals": 40
+    }
+  },
+  "top": "openframe_project_wrapper",
+  "total_expanded_devices": 2066988
+}

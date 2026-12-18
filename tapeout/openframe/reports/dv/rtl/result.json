@@ -1,0 +1,123 @@
+{
+  "pass_all": true,
+  "core_mode": "rtl",
+  "full_frame": true,
+  "period_ps": 20000,
+  "harness": "rtl",
+  "powered_core": false,
+  "peak_job_MiB": 836.7,
+  "frequency_mhz": 50.0,
+  "uart_baud": 1562500.0,
+  "timing": "functional",
+  "functional_udp_delay_ps": null,
+  "core": "<project>/verilog/rtl/morphcore_soc.v",
+  "wrapper": "<project>/verilog/rtl/openframe_project_wrapper.v",
+  "inputs_sha256": {
+    "<project>/verilog/rtl/morphcore_soc.v": "b097cef1059dd70f1dbe7197ef28c24a38700e9ed97b3c16117c52d010c4b3d2",
+    "<project>/verilog/rtl/openframe_project_wrapper.v": "0d856d10aad74a920cf27252b7ed5cd14c2e93e47a24eb8ddea2cbacca4c794a",
+    "<dv>/reference-uart.txt": "d0d31e8a30de5b5adecaec1d913cc5bec7217c354cf110c11053199eea379156",
+    "<dv>/run.py": "bfa94a8b8e07f0559b77b827a28c35d3ffab1580b0d1037169154e56fa2f29ee",
+    "<dv>/pin-map.csv": "d6a2dc2400d51eb660bda31cb07088f22f420ec0ad984a0929c0d8aec94820e5",
+    "<dv>/tb_openframe.sv": "87b688b8d66d1f489265a8ef6022b610fe0c236f0b2c708dbad751a759284333",
+    "<project>/verilog/rtl/sram22_256x32m4w8.v": "9723ff3c9f42cf09e0d9dbbe19dd96b626a634679d151f7276842ecaf630a228",
+    "<dv>/frame_adapter.svh": "9c9cdd1cae30f7ff51efa53d97890b52f490dd47fe210d899769e6b2c6659f3d",
+    "<dv>/frame_manifest.json": "388371b02f24395c421b44266b78b0345ca23b3e6e112b177067f40e4e144839",
+    "<dv>/models/pdk/sky130_fd_sc_hd/primitives.v": "7d4b1441d06b0f2b9662befa675a0484d77149e04eb42a5f1fa2d4cfded7b2ce",
+    "<dv>/models/pdk/sky130_fd_sc_hd/sky130_fd_sc_hd.v": "35114bb17c86fba3e2c7eaac0542a5a0c73fa72934033fdceea2a861a47dd954",
+    "<dv>/models/pdk/sky130_fd_sc_hvl/primitives.v": "f120818ffd70ee0ce9a3ee3e34e5d04160b19e83f6ba0738797edd009644ef6c",
+    "<dv>/models/pdk/sky130_fd_sc_hvl/sky130_fd_sc_hvl.v": "4f6304ff620fe4de3b4ed60137ea0462ae400b69b3bf76d2c5527389daf34c36",
+    "<dv>/models/pdk/sky130_fd_io/sky130_fd_io.v": "9bfbdf51570ec54f9ec0bdc0f2159fdb85e9f92d43e58107b57ba693eee12b76",
+    "<dv>/models/pdk/sky130_fd_io/sky130_ef_io.v": "0a702f44e859294fb1c1a7bf818a9a147f743308f1f1e9685c56a81c294bba89",
+    "<dv>/models/caravel/rtl/pads.v": "1eedfa4303d857456bc09cedaee9d77a90010d161a0bc5ce69d9477d79754478",
+    "<dv>/models/caravel/rtl/user_id_programming.v": "1c0de2afa32728ac0fa2f0052ac115f7d400bfd96961b6bfabc304616978990f",
+    "<dv>/models/caravel/rtl/constant_block.v": "7fa62ed9ccfe3021e3bd5a79bfd5a97ac491364058e107bc9c92bae3526baa47",
+    "<dv>/models/caravel/rtl/xres_buf.v": "f9d5e261eda08ab0578e9be0e4f05d3571e4eede07dd5ed83c64de7de17d132e",
+    "<dv>/models/caravel/rtl/chip_io_openframe.v": "849fd1effdfb5829798777e8fe85ebcccf6f2e1f1915e56f634a2ae0e005aa4c",
+    "<dv>/models/caravel/rtl/caravel_openframe.v": "ae0cda7282c911301301b5a2072e811bce7204b3292c70dc5c594877eb6bd2af",
+    "<dv>/models/caravel/rtl/simple_por.v": "64ba750e7287301bcf4197542f9bcaa47191b0bf2cbbed938ccf101c2ac1dab8",
+    "<project>/ip/CF_gpio_config/rtl/CF_gpio_config.v": "70a5d12c167b9aebd82120b530c4b3d13a3012f41b040f7f0ed1108c92392b91",
+    "<project>/verilog/rtl/vccd1_connection.v": "dc0a581175b87afedbb97af89aef5059067292ccc013e3ca836d4486e8c0887f",
+    "<project>/verilog/rtl/vssd1_connection.v": "6ab5e8490b291e686ec3b57db58fda6496ae3e75a7c2eb59866da6e248f1f1b5"
+  },
+  "temporary_models": {
+    "f_sky130_fd_sc_hd_primitives.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hd/primitives.v",
+      "compiled_sha256": "03c795d9bba39ad32819977fedb3d8855cbf74cfcae0884d13f1687a07aac30c"
+    },
+    "f_sky130_fd_sc_hd_sky130_fd_sc_hd.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hd/sky130_fd_sc_hd.v",
+      "compiled_sha256": "0831f9afcd928bb932fb15fce21de3a8e3e77266182aacbb2259aef9c98d2129"
+    },
+    "f_sky130_fd_sc_hvl_primitives.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hvl/primitives.v",
+      "compiled_sha256": "bcc8473eda20269cfc43551224c3d9b13052920439744420e6bb08d9a49809f3"
+    },
+    "f_sky130_fd_sc_hvl_sky130_fd_sc_hvl.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hvl/sky130_fd_sc_hvl.v",
+      "compiled_sha256": "c08251f44ed853b425897186930a064df60aeba2c527409b82e3577e06103ae2"
+    },
+    "f_sky130_fd_io_sky130_fd_io.v": {
+      "source": "<dv>/models/pdk/sky130_fd_io/sky130_fd_io.v",
+      "compiled_sha256": "c6f0a6e81cc1ba0b1b6e394680b9dd1f33084036224637f1c6d55e5e7a32ee35"
+    },
+    "f_sky130_fd_io_sky130_ef_io.v": {
+      "source": "<dv>/models/pdk/sky130_fd_io/sky130_ef_io.v",
+      "compiled_sha256": "34535d6d2d87f68576d8715d8129e9d8e79c8b163056d872acc58649c9fe7da9"
+    },
+    "f_user_id_programming.v": {
+      "source": "<dv>/models/caravel/rtl/user_id_programming.v",
+      "compiled_sha256": "bab25faca3a22a663f5fdd8d6dab0c2aaeeabb98188a68fa6bc98eabcf388986"
+    },
+    "f_constant_block.v": {
+      "source": "<dv>/models/caravel/rtl/constant_block.v",
+      "compiled_sha256": "6fea55741364bfb019a1df449dd750895ead0b87d7afd3b8902f1f3fcc26b689"
+    },
+    "f_xres_buf.v": {
+      "source": "<dv>/models/caravel/rtl/xres_buf.v",
+      "compiled_sha256": "585e7deef2a51e0e58f145163eac78f5bac113b8822a0780b9c062cec358cb94"
+    },
+    "f_chip_io_openframe.v": {
+      "source": "<dv>/models/caravel/rtl/chip_io_openframe.v",
+      "compiled_sha256": "5c0a8a8e33ba65b0b466daee129dd9d2ee51be0bdd92211871c3362849444ec3"
+    },
+    "f_caravel_openframe.v": {
+      "source": "<dv>/models/caravel/rtl/caravel_openframe.v",
+      "compiled_sha256": "03be4c8b271b28314ddd74aa43ac1513b8517263cc3547caa0c22787d9fd4011"
+    },
+    "por.v": {
+      "source": "<dv>/models/caravel/rtl/simple_por.v",
+      "compiled_sha256": "f09f66b878e4d0c3e80d10a5eb228e2fe4f664d0efd23d5c8cb8cdd64939e458"
+    }
+  },
+  "outputs_sha256": {
+    "compile.log": "75849807f572955b5b47f09c4d2e8e43f0327960c6496d49034d20134de72875",
+    "sim.log": "a1d95cbe92b87e923b20d2edad868b4acb10f4019b43d1972b8824cd8c979d03",
+    "uart.log": "d0d31e8a30de5b5adecaec1d913cc5bec7217c354cf110c11053199eea379156"
+  },
+  "cycles": 81476,
+  "gemm_signed": [
+    9,
+    5,
+    4,
+    7,
+    12,
+    3,
+    -2,
+    35,
+    -10,
+    -24
+  ],
+  "tx_bytes": 119,
+  "uart_rx_block": 32,
+  "credits": 2,
+  "dma_transfers": 2,
+  "dma_bytes": 36,
+  "warnings": {
+    "vopt-2685": 2,
+    "vopt-2718": 2
+  },
+  "unconnected_ports": {
+    "vssio": 1,
+    "vddio": 1
+  }
+}

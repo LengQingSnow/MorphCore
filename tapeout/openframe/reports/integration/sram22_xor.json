@@ -1,0 +1,507 @@
+{
+  "master": "sram22_256x32m4w8",
+  "instances": 13,
+  "locations": [
+    "r90 *1 1006640,1455000",
+    "r90 *1 1006640,40000",
+    "r90 *1 1341640,1455000",
+    "r90 *1 1341640,40000",
+    "r90 *1 1676640,1455000",
+    "r90 *1 1676640,40000",
+    "r90 *1 1676640,740000",
+    "r90 *1 336640,1455000",
+    "r90 *1 336640,40000",
+    "r90 *1 336640,515000",
+    "r90 *1 336640,975000",
+    "r90 *1 671640,1455000",
+    "r90 *1 671640,40000"
+  ],
+  "reference_sha256": "3ad947af9b8fc9e64207531c7fd03d3335b1f247c1bf26055a0b7974d38d0f81",
+  "original_wrapper_sha256": "d8dbc65b09a91e80cb35b5e943a837811a415cd5ecd0079e1cbceed5ea5ddd32",
+  "normalized_wrapper_sha256": "594cb073c0ff710840fa4d86d14716a8d6f52ab72c244af36ca2071ed83efc45",
+  "mask_pairs": 40,
+  "top_labels": 1480,
+  "mask_xor_nm2": 0,
+  "layers": [
+    {
+      "layer": [
+        22,
+        21
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        22,
+        22
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        33,
+        43
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        64,
+        5
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        64,
+        16
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        64,
+        18
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        64,
+        20
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        64,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        64,
+        59
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        65,
+        20
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        65,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        66,
+        5
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        66,
+        16
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        66,
+        20
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        66,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        66,
+        83
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        67,
+        5
+      ],
+      "reference_text": 4,
+      "actual_text": 4,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        67,
+        16
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        67,
+        20
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        67,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        68,
+        5
+      ],
+      "reference_text": 84,
+      "actual_text": 84,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        68,
+        16
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        68,
+        20
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        68,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        69,
+        5
+      ],
+      "reference_text": 1392,
+      "actual_text": 1392,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        69,
+        16
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        69,
+        20
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        78,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        81,
+        2
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        81,
+        4
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        83,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        92,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        93,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        94,
+        20
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        95,
+        20
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        115,
+        43
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        122,
+        16
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        125,
+        44
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        235,
+        4
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    },
+    {
+      "layer": [
+        236,
+        0
+      ],
+      "reference_text": 0,
+      "actual_text": 0,
+      "missing_text": 0,
+      "extra_text": 0,
+      "xor_area_nm2": 0,
+      "xor_polygons": 0
+    }
+  ]
+}

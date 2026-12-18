@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="884" viewBox="0 0 1120 884" role="img" aria-labelledby="t d" lang="zh-CN">
+<title id="t">关键路径中，每级逻辑花了多久？</title><desc id="d">每根柱表示一个门的输入到输出延迟。按信号经过的顺序排列，单位为 ps。</desc>
+<rect x="0" y="0" width="1120" height="884" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    36E</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">静态时序   /   50 MHz</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">关键路径中，每级逻辑花了多久？</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">每根柱表示一个门的输入到输出延迟。按信号经过的顺序排列，单位为 ps。</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<text x="46" y="198" fill="#3D3929" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">SS  /  Setup    ·    46 级</text>
+<text x="1074" y="198" fill="#AE4C2A" font-size="19" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">本行最高 1199.57 ps</text>
+<rect x="55.092" y="311.464" width="15.903" height="31.536" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="63.043" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">1</text>
+<rect x="77.179" y="317.545" width="15.903" height="25.455" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="99.266" y="297.759" width="15.903" height="45.241" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="121.353" y="318.156" width="15.903" height="24.844" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="143.44" y="324.923" width="15.903" height="18.077" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="151.391" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">5</text>
+<rect x="165.527" y="317.989" width="15.903" height="25.011" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="187.614" y="275.677" width="15.903" height="67.323" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="209.701" y="313.945" width="15.903" height="29.055" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="231.788" y="310.512" width="15.903" height="32.488" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="253.875" y="282.428" width="15.903" height="60.572" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="261.826" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">10</text>
+<rect x="275.962" y="298.66" width="15.903" height="44.34" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="298.049" y="319.25" width="15.903" height="23.75" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="320.136" y="331.005" width="15.903" height="11.995" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="342.223" y="297.194" width="15.903" height="45.806" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="364.31" y="310.91" width="15.903" height="32.09" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="372.261" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">15</text>
+<rect x="386.397" y="327.566" width="15.903" height="15.434" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="408.483" y="314.07" width="15.903" height="28.93" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="430.57" y="318.421" width="15.903" height="24.579" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="452.657" y="300.351" width="15.903" height="42.649" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="474.744" y="305.313" width="15.903" height="37.687" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="482.696" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">20</text>
+<rect x="496.831" y="320.359" width="15.903" height="22.641" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="518.918" y="315.881" width="15.903" height="27.119" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="541.005" y="306.356" width="15.903" height="36.644" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="563.092" y="257.817" width="15.903" height="85.183" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="585.179" y="289.481" width="15.903" height="53.519" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="593.13" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">25</text>
+<rect x="607.266" y="312.079" width="15.903" height="30.921" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="629.353" y="283.549" width="15.903" height="59.451" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="651.44" y="304.839" width="15.903" height="38.161" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="673.527" y="299.888" width="15.903" height="43.112" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="695.614" y="316.183" width="15.903" height="26.817" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="703.565" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">30</text>
+<rect x="717.701" y="314.867" width="15.903" height="28.133" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="739.788" y="321.047" width="15.903" height="21.953" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="761.875" y="306.985" width="15.903" height="36.015" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="783.962" y="322.552" width="15.903" height="20.448" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="806.049" y="313.75" width="15.903" height="29.25" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="814" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">35</text>
+<rect x="828.136" y="321.53" width="15.903" height="21.47" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="850.223" y="317.971" width="15.903" height="25.029" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="872.31" y="310.982" width="15.903" height="32.018" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="894.397" y="239" width="15.903" height="104" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="916.483" y="251.091" width="15.903" height="91.909" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="924.435" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">40</text>
+<rect x="938.57" y="301.638" width="15.903" height="41.362" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="960.657" y="315.126" width="15.903" height="27.874" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="982.744" y="335.605" width="15.903" height="7.395" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="1004.831" y="310.839" width="15.903" height="32.161" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<rect x="1026.918" y="313.965" width="15.903" height="29.035" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="1034.87" y="367" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">45</text>
+<rect x="1049.005" y="336.301" width="15.903" height="6.699" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<path d="M52 343L1069 343" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="47" y="416" fill="#3D3929" font-size="17" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="330">#39    _077272_/X</text>
+<text x="47" y="453" fill="#AE4C2A" font-size="18" font-weight="600" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="330">or4_4   ·   1199.567 ps</text>
+<text x="394" y="416" fill="#3D3929" font-size="17" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="330">#40    _077371_/X</text>
+<text x="394" y="453" fill="#6C695E" font-size="18" font-weight="600" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="330">or4_4   ·   1060.105 ps</text>
+<text x="741" y="416" fill="#3D3929" font-size="17" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="330">#24    _061989_/X</text>
+<text x="741" y="453" fill="#6C695E" font-size="18" font-weight="600" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="330">or3b_1   ·   982.525 ps</text>
+<path d="M46 496L1074 496" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="532" fill="#3D3929" font-size="23" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">FF  /  Hold    ·    4 级</text>
+<text x="1074" y="532" fill="#AE4C2A" font-size="19" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">本行最高 112.08 ps</text>
+<rect x="71" y="573" width="39" height="104" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="90.5" y="701" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">1</text>
+<rect x="148" y="615.582" width="39" height="61.418" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="167.5" y="701" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">2</text>
+<rect x="225" y="628.472" width="39" height="48.528" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="244.5" y="701" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">3</text>
+<rect x="302" y="599.506" width="39" height="77.494" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="321.5" y="701" fill="#6C695E" font-size="15" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">4</text>
+<path d="M52 677L1069 677" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="47" y="750" fill="#3D3929" font-size="17" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="330">#1    _067385_/X</text>
+<text x="47" y="787" fill="#AE4C2A" font-size="18" font-weight="600" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="330">mux2_2   ·   112.080 ps</text>
+<text x="394" y="750" fill="#3D3929" font-size="17" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="330">#4    _093938_/X</text>
+<text x="394" y="787" fill="#6C695E" font-size="18" font-weight="600" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="330">a31o_2   ·   83.515 ps</text>
+<text x="741" y="750" fill="#3D3929" font-size="17" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="330">#2    _093935_/Y</text>
+<text x="741" y="787" fill="#6C695E" font-size="18" font-weight="600" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="330">o21ai_0   ·   66.190 ps</text>
+<g id="caption">
+<path d="M46 825L1074 825" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="859" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">两行各自按峰值定标。每行下方列出延迟最大的三个门，编号对应上方柱图。</text>
+</g>
+</svg>

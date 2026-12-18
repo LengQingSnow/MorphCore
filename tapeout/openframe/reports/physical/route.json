@@ -1,0 +1,108 @@
+{
+  "source": "d8",
+  "source_odb_sha256": "04c5297b8c2e2b4f6d9c103844dd1567b39985d923d7f6810d2294cdc19bab27",
+  "final_odb_sha256": "b92a004cb9e8eb6f463a6ea02d423abc55d9e02fd9d0e2171ab3e504debfb1ca",
+  "final_gds_sha256": "17cc3aae1c51fc27ed709abc0fc7c727eb25398b106cbce882b1e863d32c969c",
+  "route_report_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_log_sha256": "c51f0bd5e6edcb9884ee12281ad7cb0750041c3629871c0bc84807db0571ae0f",
+  "export_log_sha256": "becaa95fada703b9bb1bd800f35870672ca0e4175da3b71313ca379525c01f22",
+  "iterations": [
+    {
+      "iteration": 0,
+      "complete": true,
+      "percent": 100,
+      "drc": 73,
+      "elapsed": "00:00:56",
+      "mem_MB": 3135.9
+    },
+    {
+      "iteration": 1,
+      "complete": true,
+      "percent": 100,
+      "drc": 75,
+      "elapsed": "00:00:56",
+      "mem_MB": 3226.23
+    },
+    {
+      "iteration": 2,
+      "complete": true,
+      "percent": 100,
+      "drc": 75,
+      "elapsed": "00:00:01",
+      "mem_MB": 2965.64
+    },
+    {
+      "iteration": 3,
+      "complete": true,
+      "percent": 100,
+      "drc": 7,
+      "elapsed": "00:00:02",
+      "mem_MB": 2447.71
+    },
+    {
+      "iteration": 4,
+      "complete": true,
+      "percent": 100,
+      "drc": 1,
+      "elapsed": "00:00:00",
+      "mem_MB": 2357.71
+    },
+    {
+      "iteration": 5,
+      "complete": true,
+      "percent": 100,
+      "drc": 1,
+      "elapsed": "00:00:00",
+      "mem_MB": 2319.71
+    },
+    {
+      "iteration": 6,
+      "complete": true,
+      "percent": 100,
+      "drc": 0,
+      "elapsed": "00:00:20",
+      "mem_MB": 2336.07
+    }
+  ],
+  "routing": [
+    "STAGE 1797440639 d8 drt",
+    "[INFO DRT-0157] Number of guides:     572641",
+    "[INFO DRT-0199]   Number of violations = 73.",
+    "[INFO DRT-0199]   Number of violations = 75.",
+    "[INFO DRT-0199]   Number of violations = 75.",
+    "[INFO DRT-0199]   Number of violations = 7.",
+    "[INFO DRT-0199]   Number of violations = 1.",
+    "[INFO DRT-0199]   Number of violations = 1.",
+    "[INFO DRT-0199]   Number of violations = 0.",
+    "DRT_RESULT d8 drc=0 connected=1",
+    "STAGE 1797440967 d8 rcx",
+    "[INFO RCX-0045] Extract 70676 nets, 411778 rsegs, 411778 caps, 1040455 ccs",
+    "[INFO RCX-0443] 70676 nets finished",
+    "B2_SS d8-rcx setup_wns=0.11277912256629391 setup_tns=0.0 hold_wns=0.3447202620925773 hold_tns=0.0",
+    "[INFO ANT-0002] Found 0 net violations.",
+    "[INFO ANT-0001] Found 0 pin violations.",
+    "ANT_COUNT 0",
+    "STAGE 1797441028 d8 done"
+  ],
+  "export": [
+    "STAGE 1797441406 6_final fill",
+    "[INFO ANT-0002] Found 0 net violations.",
+    "[INFO ANT-0001] Found 0 pin violations.",
+    "FINAL_ANT 0",
+    "STAGE 1797441454 6_final rcx",
+    "[INFO RCX-0045] Extract 70676 nets, 411778 rsegs, 411778 caps, 1040455 ccs",
+    "[INFO RCX-0443] 70676 nets finished",
+    "Design area 2278256 um^2 71% utilization.",
+    "POWER_GRID VDD 1",
+    "POWER_GRID VSS 1",
+    "FINAL_CONNECTED 1",
+    "STAGE 1797441598 6_final done"
+  ],
+  "drc": 0,
+  "antenna_after_fill": 0,
+  "power_grid": {
+    "VDD": 1,
+    "VSS": 1
+  },
+  "connected": true
+}

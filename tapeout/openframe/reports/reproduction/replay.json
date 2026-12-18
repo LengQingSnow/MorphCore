@@ -1,0 +1,87 @@
+{
+  "assembly": {
+    "assembly_inputs": 11,
+    "byte_identical": 21,
+    "difference": {
+      "field": "*DATE",
+      "name": "openframe_project_wrapper.spef",
+      "non_date_sha256": "4ef964af228b7028c17d62b4aa8ecf2a9cf775149e0b4dac996b0831d9b21438",
+      "original": "*DATE \"17:26:14 Wednesday December 16, 2026\"",
+      "original_sha256": "890bcb2be9a606e10c863c64f8302dc28978eb36edf60e609a6f0306f451925f",
+      "rebuild": "*DATE \"07:40:43 Friday December 18, 2026\"",
+      "rebuild_sha256": "24d81a7499c971501f901f1e37d5ab0eb340bf07545c05b8bd14bdb4746ea380"
+    },
+    "gds_sha256": "594cb073c0ff710840fa4d86d14716a8d6f52ab72c244af36ca2071ed83efc45",
+    "outputs": 22
+  },
+  "gpio_sha256": "6c7b0fffc56a0aeba729b7b6213b4d9ac770d4952518a1499ec57e6749de906a",
+  "l2n_sha256": "d92ee398f441c09431e7516453b8fb3c4e9daf604cbe188d0ee5853c8f328160",
+  "matched_records": {
+    "chip/hierarchical-match.json": {
+      "sha256": "17a316afbdfe2a87080c3e33ad1c786f8a099e0be45abfeeba4ce3925e85c5db"
+    },
+    "compare/leaf-compare.json": {
+      "sha256": "ecdcf5ca1671512c08a8c74a588c7313208f96afa1a9d9069941f2ec689dd317"
+    },
+    "compare/sram-witness.json.gz": {
+      "original": "72580a733b113eac6bcc224c4c2b7a1e83686deedcb2287a8c7a108c89c14776",
+      "payload_sha256": "ddfffacfde54e6fd75c6aa03cf7fb08786cec8e87e566720422dbf7404eff30b",
+      "rebuild": "474a20db23836a541c42c00f64ce05cf09a914386f1fee203c9796454e774bc5"
+    },
+    "devices/geometry-devices.tsv.gz": {
+      "original": "c84a4fe4e33a40aff6963d3ec82a9cd589655f0618cef3c9e62d6d577ed8688d",
+      "payload_sha256": "f7eb0e5c1f71f49f199d642d15ca2ade4ca78cf793ffafada42dfbdee19a439c",
+      "rebuild": "6ec3a7b31230a99b0dc5c93d77cf2f1c4ba2662983c8a83de63bb3d344afb98c"
+    },
+    "devices/geometry-summary.json": {
+      "sha256": "091b576bf89cb2d7148d5229b42cb26713c62f11a34606993afec4f90821eab7"
+    },
+    "intents/morphcore_soc.expected.gz": {
+      "original": "421500a3987878e8f0793459372c15b8ce03235f67378f45cade352d12a7e7c7",
+      "payload_sha256": "897a77f8dff8f48679430a37684f79dd2f9fe6f7eb58ca644eeeebd090c7f1a6",
+      "rebuild": "421500a3987878e8f0793459372c15b8ce03235f67378f45cade352d12a7e7c7"
+    },
+    "intents/openframe_project_wrapper.expected.gz": {
+      "original": "4b644eec9698dfeba132f04c5c5b64292b6f7f195e27b23fd0ab00110f87fd81",
+      "payload_sha256": "661327d6520c525dccec4e550075b408ac27ebd719e930187fdb2f66b8542736",
+      "rebuild": "4b644eec9698dfeba132f04c5c5b64292b6f7f195e27b23fd0ab00110f87fd81"
+    },
+    "layout/cells.tsv.gz": {
+      "original": "8159cc65ec8865e197e4342e65c9503e1034c5d46b018ba7997bd2db46f2625f",
+      "payload_sha256": "a14bc2ac10f927c9fedcda0606fe9407b97794c5c2c0bab127c5e0c26c950e83",
+      "rebuild": "848afdecfd3f3d6ad1b5bc47734880545ce57da19382f25152ffd01dd8bedacc"
+    },
+    "layout/hierarchy.json": {
+      "sha256": "0f4e1017247baaec9d2c0180b382f9661edd4a2165eabf805b3938af5c9819c5"
+    },
+    "layout/mos.tsv.gz": {
+      "original": "fd0946273540e269016e7b78117f07eb654288bfe403a89106a8fa3f8b076e97",
+      "payload_sha256": "c0026642d4c02d618eaf81b5cf672742a6487a798fa77ba057948d2fef95b7d7",
+      "rebuild": "b006afb4c02d4216ce47598ede71b2a204d763fcc1d907d2016c738662ef4890"
+    },
+    "layout/nodes.tsv.gz": {
+      "original": "05b132a3c320439a5888eda31bdfdb76315ae9a399a6c322d9b980cd1f73205c",
+      "payload_sha256": "f06249c21384d5b41d3aaa34eaa6b1212363e68dfe44aae7cec6abd7b897e541",
+      "rebuild": "fedc088a0da603ec6fa98436de3caba344eef54fa35e88fd8841f802fe1125ae"
+    },
+    "probes/bridges.json": {
+      "sha256": "fe488d6b3ef690137e9aac1a3316c02ea3f37a33cd3ccbb8afdd5135358785cc"
+    },
+    "probes/bulk.json": {
+      "sha256": "72406e3571cae9245628cd901d21cbe321bea21ecf77937ec18d36fdceabf006"
+    },
+    "probes/core-contacts.json": {
+      "sha256": "c65d90d1092d5ab511d3db0d8210a0f4f42e10afb5b0c89464738d98980fe9f1"
+    },
+    "probes/landings.json": {
+      "sha256": "29ef02b598e8886e2a3d6576da22ccc8b961a366866ef8a4fab75f404d22ac6a"
+    },
+    "spice/openframe_project_wrapper.gds.spice.gz": {
+      "original": "6784685fa304130264cd546519b25183c0c042101ab9ec951abd27d45229678c",
+      "payload_sha256": "b7c8fdf20eb604cb00125efe761e84d3ff4e2f24b1a30dbd7e62a0a4ac6cf7ea",
+      "rebuild": "6784685fa304130264cd546519b25183c0c042101ab9ec951abd27d45229678c"
+    }
+  },
+  "scope": "Rebuilt the wrapper from the packaged routed core. Replayed KLayout from the archived L2N database, without a new GDS extraction.",
+  "terminal_partition_unchanged": true
+}

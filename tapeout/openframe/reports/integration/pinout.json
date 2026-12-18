@@ -1,0 +1,54 @@
+{
+  "golden_sha256": "457e43e2c72f92efb391b4082159e70c35a107f3de5fc0e98d6b835bb43866d8",
+  "wrapper_def_sha256": "d452b97828becd8f21de331eca4060910f09735a0cb6223f76fe39215e45f3aa",
+  "die_nm": [
+    0,
+    0,
+    3166630,
+    4766630
+  ],
+  "golden_records": 917,
+  "wrapper_records": 887,
+  "distinct_terminals": 887,
+  "distinct_rectangles": 913,
+  "duplicate_golden_shapes": [
+    [
+      "gpio_in[38]",
+      "met2",
+      725950,
+      -2000,
+      726230,
+      280
+    ],
+    [
+      "gpio_slow_sel[38]",
+      "met2",
+      735150,
+      -2000,
+      735430,
+      280
+    ],
+    [
+      "gpio_dm1[38]",
+      "met2",
+      744350,
+      -2000,
+      744630,
+      280
+    ],
+    [
+      "gpio_dm0[38]",
+      "met2",
+      753550,
+      -2000,
+      753830,
+      280
+    ]
+  ],
+  "missing_rectangles": 0,
+  "unexpected_rectangles": 0,
+  "position_match": true,
+  "rtl_port_groups": 39,
+  "rtl_ports_in_order": true,
+  "rtl_sha256": "0d856d10aad74a920cf27252b7ed5cd14c2e93e47a24eb8ddea2cbacca4c794a"
+}

@@ -1,0 +1,4697 @@
+{
+ "auxiliary_islands": 22,
+ "bulk_assumption": "Shared SKY130 p-substrate on l9. Taps and connected rails checked separately.",
+ "by_circuit": {
+  "morphcore_soc": {
+   "checked_device_masters": 246,
+   "checked_well_markers": 155185,
+   "expected": {
+    "assigns": 0,
+    "external": 22,
+    "gl_sha256": "77ec72d04b6a0743b977f473fd783c834dd35afc6e7c15ca4fa4203aeb725899",
+    "instances": 246683,
+    "master_count": 246,
+    "masters": {
+     "morph_leaf_x32": 26,
+     "sky130_fd_sc_hd__a2111o_1": 7,
+     "sky130_fd_sc_hd__a2111o_4": 1,
+     "sky130_fd_sc_hd__a2111oi_0": 79,
+     "sky130_fd_sc_hd__a2111oi_1": 21,
+     "sky130_fd_sc_hd__a2111oi_2": 19,
+     "sky130_fd_sc_hd__a2111oi_4": 8,
+     "sky130_fd_sc_hd__a211o_1": 77,
+     "sky130_fd_sc_hd__a211o_2": 2,
+     "sky130_fd_sc_hd__a211o_4": 1,
+     "sky130_fd_sc_hd__a211oi_1": 495,
+     "sky130_fd_sc_hd__a211oi_2": 21,
+     "sky130_fd_sc_hd__a211oi_4": 11,
+     "sky130_fd_sc_hd__a21bo_2": 18,
+     "sky130_fd_sc_hd__a21boi_0": 139,
+     "sky130_fd_sc_hd__a21boi_1": 15,
+     "sky130_fd_sc_hd__a21boi_2": 12,
+     "sky130_fd_sc_hd__a21boi_4": 14,
+     "sky130_fd_sc_hd__a21o_1": 265,
+     "sky130_fd_sc_hd__a21o_2": 1,
+     "sky130_fd_sc_hd__a21o_4": 2,
+     "sky130_fd_sc_hd__a21oi_1": 5373,
+     "sky130_fd_sc_hd__a21oi_2": 95,
+     "sky130_fd_sc_hd__a21oi_4": 36,
+     "sky130_fd_sc_hd__a221o_1": 114,
+     "sky130_fd_sc_hd__a221o_2": 2,
+     "sky130_fd_sc_hd__a221oi_1": 349,
+     "sky130_fd_sc_hd__a221oi_2": 52,
+     "sky130_fd_sc_hd__a221oi_4": 17,
+     "sky130_fd_sc_hd__a222oi_1": 217,
+     "sky130_fd_sc_hd__a22o_1": 339,
+     "sky130_fd_sc_hd__a22o_2": 5,
+     "sky130_fd_sc_hd__a22o_4": 2,
+     "sky130_fd_sc_hd__a22oi_1": 762,
+     "sky130_fd_sc_hd__a22oi_2": 8,
+     "sky130_fd_sc_hd__a2bb2o_1": 2,
+     "sky130_fd_sc_hd__a2bb2oi_1": 28,
+     "sky130_fd_sc_hd__a2bb2oi_2": 1,
+     "sky130_fd_sc_hd__a2bb2oi_4": 1,
+     "sky130_fd_sc_hd__a311o_1": 22,
+     "sky130_fd_sc_hd__a311oi_1": 82,
+     "sky130_fd_sc_hd__a311oi_2": 13,
+     "sky130_fd_sc_hd__a311oi_4": 2,
+     "sky130_fd_sc_hd__a31o_2": 65,
+     "sky130_fd_sc_hd__a31o_4": 1,
+     "sky130_fd_sc_hd__a31oi_1": 583,
+     "sky130_fd_sc_hd__a31oi_2": 80,
+     "sky130_fd_sc_hd__a31oi_4": 19,
+     "sky130_fd_sc_hd__a32o_1": 101,
+     "sky130_fd_sc_hd__a32oi_1": 207,
+     "sky130_fd_sc_hd__a32oi_2": 2,
+     "sky130_fd_sc_hd__a41o_1": 8,
+     "sky130_fd_sc_hd__a41oi_1": 34,
+     "sky130_fd_sc_hd__a41oi_2": 18,
+     "sky130_fd_sc_hd__a41oi_4": 2,
+     "sky130_fd_sc_hd__and2_0": 22,
+     "sky130_fd_sc_hd__and2_1": 712,
+     "sky130_fd_sc_hd__and2_2": 18,
+     "sky130_fd_sc_hd__and2_4": 9,
+     "sky130_fd_sc_hd__and3_1": 593,
+     "sky130_fd_sc_hd__and3_2": 12,
+     "sky130_fd_sc_hd__and3_4": 6,
+     "sky130_fd_sc_hd__and3b_1": 26,
+     "sky130_fd_sc_hd__and3b_2": 2,
+     "sky130_fd_sc_hd__and4_1": 57,
+     "sky130_fd_sc_hd__and4b_1": 4,
+     "sky130_fd_sc_hd__and4bb_1": 2,
+     "sky130_fd_sc_hd__and4bb_2": 1,
+     "sky130_fd_sc_hd__buf_1": 93,
+     "sky130_fd_sc_hd__buf_12": 811,
+     "sky130_fd_sc_hd__buf_16": 207,
+     "sky130_fd_sc_hd__buf_2": 29,
+     "sky130_fd_sc_hd__buf_4": 5334,
+     "sky130_fd_sc_hd__buf_6": 1356,
+     "sky130_fd_sc_hd__buf_8": 399,
+     "sky130_fd_sc_hd__bufbuf_16": 1,
+     "sky130_fd_sc_hd__bufinv_16": 4,
+     "sky130_fd_sc_hd__bufinv_8": 4,
+     "sky130_fd_sc_hd__clkbuf_1": 794,
+     "sky130_fd_sc_hd__clkbuf_16": 589,
+     "sky130_fd_sc_hd__clkbuf_2": 327,
+     "sky130_fd_sc_hd__clkbuf_4": 23,
+     "sky130_fd_sc_hd__clkbuf_8": 18,
+     "sky130_fd_sc_hd__clkdlybuf4s15_2": 1,
+     "sky130_fd_sc_hd__clkdlybuf4s18_1": 1,
+     "sky130_fd_sc_hd__clkdlybuf4s18_2": 2,
+     "sky130_fd_sc_hd__clkdlybuf4s25_1": 1,
+     "sky130_fd_sc_hd__clkdlybuf4s50_1": 7,
+     "sky130_fd_sc_hd__clkdlybuf4s50_2": 2,
+     "sky130_fd_sc_hd__clkinv_1": 25,
+     "sky130_fd_sc_hd__clkinv_16": 23,
+     "sky130_fd_sc_hd__clkinv_2": 7,
+     "sky130_fd_sc_hd__clkinv_4": 21,
+     "sky130_fd_sc_hd__clkinv_8": 15,
+     "sky130_fd_sc_hd__clkinvlp_4": 2,
+     "sky130_fd_sc_hd__conb_1": 10,
+     "sky130_fd_sc_hd__dfrtp_1": 2287,
+     "sky130_fd_sc_hd__dfrtp_2": 27,
+     "sky130_fd_sc_hd__dfstp_2": 26,
+     "sky130_fd_sc_hd__dfxtp_1": 2735,
+     "sky130_fd_sc_hd__dfxtp_2": 28,
+     "sky130_fd_sc_hd__dfxtp_4": 8,
+     "sky130_fd_sc_hd__diode_2": 2739,
+     "sky130_fd_sc_hd__dlxtn_1": 1,
+     "sky130_fd_sc_hd__dlygate4sd3_1": 100,
+     "sky130_fd_sc_hd__edfxtp_1": 3269,
+     "sky130_fd_sc_hd__fill_1": 31458,
+     "sky130_fd_sc_hd__fill_2": 30146,
+     "sky130_fd_sc_hd__fill_4": 25227,
+     "sky130_fd_sc_hd__fill_8": 65605,
+     "sky130_fd_sc_hd__inv_1": 1070,
+     "sky130_fd_sc_hd__inv_12": 15,
+     "sky130_fd_sc_hd__inv_16": 24,
+     "sky130_fd_sc_hd__inv_2": 22,
+     "sky130_fd_sc_hd__inv_4": 5,
+     "sky130_fd_sc_hd__inv_6": 19,
+     "sky130_fd_sc_hd__inv_8": 19,
+     "sky130_fd_sc_hd__maj3_1": 1484,
+     "sky130_fd_sc_hd__maj3_2": 41,
+     "sky130_fd_sc_hd__maj3_4": 17,
+     "sky130_fd_sc_hd__mux2_1": 2,
+     "sky130_fd_sc_hd__mux2_2": 407,
+     "sky130_fd_sc_hd__mux2_4": 6,
+     "sky130_fd_sc_hd__mux2i_1": 726,
+     "sky130_fd_sc_hd__mux2i_2": 15,
+     "sky130_fd_sc_hd__mux2i_4": 3,
+     "sky130_fd_sc_hd__mux4_2": 254,
+     "sky130_fd_sc_hd__nand2_1": 9998,
+     "sky130_fd_sc_hd__nand2_2": 148,
+     "sky130_fd_sc_hd__nand2_4": 53,
+     "sky130_fd_sc_hd__nand2_8": 4,
+     "sky130_fd_sc_hd__nand2b_1": 365,
+     "sky130_fd_sc_hd__nand2b_2": 4,
+     "sky130_fd_sc_hd__nand2b_4": 3,
+     "sky130_fd_sc_hd__nand3_1": 2587,
+     "sky130_fd_sc_hd__nand3_2": 20,
+     "sky130_fd_sc_hd__nand3_4": 4,
+     "sky130_fd_sc_hd__nand3b_1": 129,
+     "sky130_fd_sc_hd__nand3b_2": 1,
+     "sky130_fd_sc_hd__nand3b_4": 1,
+     "sky130_fd_sc_hd__nand4_1": 624,
+     "sky130_fd_sc_hd__nand4_2": 10,
+     "sky130_fd_sc_hd__nand4_4": 6,
+     "sky130_fd_sc_hd__nand4b_1": 22,
+     "sky130_fd_sc_hd__nand4b_4": 2,
+     "sky130_fd_sc_hd__nand4bb_1": 1,
+     "sky130_fd_sc_hd__nor2_1": 5683,
+     "sky130_fd_sc_hd__nor2_2": 152,
+     "sky130_fd_sc_hd__nor2_4": 88,
+     "sky130_fd_sc_hd__nor2_8": 20,
+     "sky130_fd_sc_hd__nor2b_1": 298,
+     "sky130_fd_sc_hd__nor2b_2": 8,
+     "sky130_fd_sc_hd__nor2b_4": 8,
+     "sky130_fd_sc_hd__nor3_1": 860,
+     "sky130_fd_sc_hd__nor3_2": 62,
+     "sky130_fd_sc_hd__nor3_4": 13,
+     "sky130_fd_sc_hd__nor3b_1": 74,
+     "sky130_fd_sc_hd__nor3b_2": 6,
+     "sky130_fd_sc_hd__nor3b_4": 3,
+     "sky130_fd_sc_hd__nor4_1": 326,
+     "sky130_fd_sc_hd__nor4_2": 41,
+     "sky130_fd_sc_hd__nor4_4": 18,
+     "sky130_fd_sc_hd__nor4b_1": 13,
+     "sky130_fd_sc_hd__nor4b_2": 1,
+     "sky130_fd_sc_hd__nor4bb_1": 11,
+     "sky130_fd_sc_hd__nor4bb_2": 5,
+     "sky130_fd_sc_hd__nor4bb_4": 1,
+     "sky130_fd_sc_hd__o2111a_1": 8,
+     "sky130_fd_sc_hd__o2111a_2": 2,
+     "sky130_fd_sc_hd__o2111ai_1": 101,
+     "sky130_fd_sc_hd__o2111ai_2": 11,
+     "sky130_fd_sc_hd__o211a_1": 56,
+     "sky130_fd_sc_hd__o211a_4": 1,
+     "sky130_fd_sc_hd__o211ai_1": 332,
+     "sky130_fd_sc_hd__o211ai_2": 18,
+     "sky130_fd_sc_hd__o211ai_4": 3,
+     "sky130_fd_sc_hd__o21a_1": 287,
+     "sky130_fd_sc_hd__o21a_2": 1,
+     "sky130_fd_sc_hd__o21a_4": 1,
+     "sky130_fd_sc_hd__o21ai_0": 4872,
+     "sky130_fd_sc_hd__o21ai_1": 186,
+     "sky130_fd_sc_hd__o21ai_2": 52,
+     "sky130_fd_sc_hd__o21ai_4": 22,
+     "sky130_fd_sc_hd__o21ba_1": 1,
+     "sky130_fd_sc_hd__o21ba_2": 4,
+     "sky130_fd_sc_hd__o21bai_1": 74,
+     "sky130_fd_sc_hd__o21bai_2": 1,
+     "sky130_fd_sc_hd__o21bai_4": 2,
+     "sky130_fd_sc_hd__o221a_2": 58,
+     "sky130_fd_sc_hd__o221a_4": 4,
+     "sky130_fd_sc_hd__o221ai_1": 267,
+     "sky130_fd_sc_hd__o221ai_2": 15,
+     "sky130_fd_sc_hd__o22a_1": 66,
+     "sky130_fd_sc_hd__o22ai_1": 471,
+     "sky130_fd_sc_hd__o22ai_2": 16,
+     "sky130_fd_sc_hd__o22ai_4": 2,
+     "sky130_fd_sc_hd__o2bb2a_1": 1,
+     "sky130_fd_sc_hd__o2bb2ai_1": 21,
+     "sky130_fd_sc_hd__o2bb2ai_2": 5,
+     "sky130_fd_sc_hd__o311a_1": 22,
+     "sky130_fd_sc_hd__o311a_4": 1,
+     "sky130_fd_sc_hd__o311ai_0": 75,
+     "sky130_fd_sc_hd__o311ai_1": 25,
+     "sky130_fd_sc_hd__o311ai_2": 7,
+     "sky130_fd_sc_hd__o311ai_4": 5,
+     "sky130_fd_sc_hd__o31a_1": 48,
+     "sky130_fd_sc_hd__o31a_2": 1,
+     "sky130_fd_sc_hd__o31a_4": 1,
+     "sky130_fd_sc_hd__o31ai_1": 248,
+     "sky130_fd_sc_hd__o31ai_2": 18,
+     "sky130_fd_sc_hd__o31ai_4": 6,
+     "sky130_fd_sc_hd__o32a_1": 39,
+     "sky130_fd_sc_hd__o32a_2": 1,
+     "sky130_fd_sc_hd__o32a_4": 1,
+     "sky130_fd_sc_hd__o32ai_1": 117,
+     "sky130_fd_sc_hd__o32ai_2": 3,
+     "sky130_fd_sc_hd__o41ai_1": 47,
+     "sky130_fd_sc_hd__o41ai_2": 2,
+     "sky130_fd_sc_hd__o41ai_4": 3,
+     "sky130_fd_sc_hd__or2_0": 2,
+     "sky130_fd_sc_hd__or2_1": 6,
+     "sky130_fd_sc_hd__or2_2": 225,
+     "sky130_fd_sc_hd__or2_4": 3,
+     "sky130_fd_sc_hd__or3_1": 238,
+     "sky130_fd_sc_hd__or3_2": 4,
+     "sky130_fd_sc_hd__or3_4": 14,
+     "sky130_fd_sc_hd__or3b_1": 1,
+     "sky130_fd_sc_hd__or3b_2": 8,
+     "sky130_fd_sc_hd__or3b_4": 3,
+     "sky130_fd_sc_hd__or4_1": 63,
+     "sky130_fd_sc_hd__or4_4": 9,
+     "sky130_fd_sc_hd__or4b_1": 1,
+     "sky130_fd_sc_hd__or4b_2": 2,
+     "sky130_fd_sc_hd__or4b_4": 2,
+     "sky130_fd_sc_hd__or4bb_1": 2,
+     "sky130_fd_sc_hd__tapvpwrvgnd_1": 20865,
+     "sky130_fd_sc_hd__xnor2_1": 4278,
+     "sky130_fd_sc_hd__xnor2_2": 97,
+     "sky130_fd_sc_hd__xnor2_4": 39,
+     "sky130_fd_sc_hd__xnor3_1": 62,
+     "sky130_fd_sc_hd__xnor3_2": 1,
+     "sky130_fd_sc_hd__xor2_1": 2118,
+     "sky130_fd_sc_hd__xor2_2": 34,
+     "sky130_fd_sc_hd__xor2_4": 7,
+     "sky130_fd_sc_hd__xor3_1": 51,
+     "sram22_256x32m4w8": 13
+    },
+    "odb_sha256": "b92a004cb9e8eb6f463a6ea02d423abc55d9e02fd9d0e2171ab3e504debfb1ca",
+    "passed": true,
+    "terminals": 1191691,
+    "top": "morphcore_soc",
+    "tsv_sha256": "421500a3987878e8f0793459372c15b8ce03235f67378f45cade352d12a7e7c7",
+    "unconnected": 391
+   },
+   "power_bridges": {},
+   "sram_ports": {
+    "memory.g_bank\\[0\\].u_mem": {
+     "addr[0]": [
+      "ECO_SRAM_NET_ss3_31666",
+      3935
+     ],
+     "addr[1]": [
+      "ECO_SRAM_NET_1796695648_0187",
+      3873
+     ],
+     "addr[2]": [
+      "ECO_SRAM_NET_ss3_71670",
+      3835
+     ],
+     "addr[3]": [
+      "ECO_SRAM_NET_1796771921_0279",
+      3783
+     ],
+     "addr[4]": [
+      "ECO_SRAM_NET_1796771921_1280",
+      3675
+     ],
+     "addr[5]": [
+      "ECO_SRAM_NET_ss3_01663",
+      3656
+     ],
+     "addr[6]": [
+      "ECO_SRAM_NET_ss4_01933",
+      3629
+     ],
+     "addr[7]": [
+      "ECO_SRAM_NET_ss3_21665",
+      3537
+     ],
+     "ce": [
+      "net139",
+      4056
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_0_OUT14301",
+      4121
+     ],
+     "din[0]": [
+      "net25",
+      3764
+     ],
+     "din[10]": [
+      "net1085",
+      4389
+     ],
+     "din[11]": [
+      "ECO_SRAM_NET_1796731200_0234",
+      5106
+     ],
+     "din[12]": [
+      "net1047",
+      4475
+     ],
+     "din[13]": [
+      "net1028",
+      4527
+     ],
+     "din[14]": [
+      "net14746",
+      4623
+     ],
+     "din[15]": [
+      "net14747",
+      4707
+     ],
+     "din[16]": [
+      "net559",
+      5469
+     ],
+     "din[17]": [
+      "net14742",
+      5520
+     ],
+     "din[18]": [
+      "net474",
+      5647
+     ],
+     "din[19]": [
+      "net363",
+      5703
+     ],
+     "din[1]": [
+      "net14748",
+      3841
+     ],
+     "din[20]": [
+      "net877",
+      4968
+     ],
+     "din[21]": [
+      "net858",
+      5109
+     ],
+     "din[22]": [
+      "net839",
+      5139
+     ],
+     "din[23]": [
+      "net820",
+      5215
+     ],
+     "din[24]": [
+      "net801",
+      5277
+     ],
+     "din[25]": [
+      "net782",
+      5473
+     ],
+     "din[26]": [
+      "net763",
+      5596
+     ],
+     "din[27]": [
+      "SRAM_DATA_NET_014810",
+      6322
+     ],
+     "din[28]": [
+      "net725",
+      5595
+     ],
+     "din[29]": [
+      "net14763",
+      6433
+     ],
+     "din[2]": [
+      "net14751",
+      3939
+     ],
+     "din[30]": [
+      "ECO_SRAM_NET_ss3_51668",
+      6545
+     ],
+     "din[31]": [
+      "ECO_SRAM_NET_ss3_81671",
+      6602
+     ],
+     "din[3]": [
+      "ECO_SRAM_NET_ss3_91672",
+      4563
+     ],
+     "din[4]": [
+      "net14753",
+      4356
+     ],
+     "din[5]": [
+      "ECO_SRAM_NET_a5_01949",
+      4659
+     ],
+     "din[6]": [
+      "net14754",
+      4163
+     ],
+     "din[7]": [
+      "net14755",
+      4105
+     ],
+     "din[8]": [
+      "net529",
+      4263
+     ],
+     "din[9]": [
+      "net510",
+      4273
+     ],
+     "dout[0]": [
+      "memory.outputs[0][0]",
+      4384
+     ],
+     "dout[10]": [
+      "memory.outputs[0][10]",
+      4967
+     ],
+     "dout[11]": [
+      "memory.outputs[0][11]",
+      5107
+     ],
+     "dout[12]": [
+      "memory.outputs[0][12]",
+      5207
+     ],
+     "dout[13]": [
+      "memory.outputs[0][13]",
+      4993
+     ],
+     "dout[14]": [
+      "memory.outputs[0][14]",
+      5355
+     ],
+     "dout[15]": [
+      "memory.outputs[0][15]",
+      5410
+     ],
+     "dout[16]": [
+      "memory.outputs[0][16]",
+      5141
+     ],
+     "dout[17]": [
+      "memory.outputs[0][17]",
+      5275
+     ],
+     "dout[18]": [
+      "memory.outputs[0][18]",
+      5648
+     ],
+     "dout[19]": [
+      "memory.outputs[0][19]",
+      5704
+     ],
+     "dout[1]": [
+      "memory.outputs[0][1]",
+      4412
+     ],
+     "dout[20]": [
+      "memory.outputs[0][20]",
+      5766
+     ],
+     "dout[21]": [
+      "memory.outputs[0][21]",
+      5824
+     ],
+     "dout[22]": [
+      "memory.outputs[0][22]",
+      5933
+     ],
+     "dout[23]": [
+      "memory.outputs[0][23]",
+      6018
+     ],
+     "dout[24]": [
+      "memory.outputs[0][24]",
+      6074
+     ],
+     "dout[25]": [
+      "memory.outputs[0][25]",
+      6132
+     ],
+     "dout[26]": [
+      "memory.outputs[0][26]",
+      6247
+     ],
+     "dout[27]": [
+      "memory.outputs[0][27]",
+      6321
+     ],
+     "dout[28]": [
+      "memory.outputs[0][28]",
+      6378
+     ],
+     "dout[29]": [
+      "memory.outputs[0][29]",
+      6432
+     ],
+     "dout[2]": [
+      "memory.outputs[0][2]",
+      4526
+     ],
+     "dout[30]": [
+      "memory.outputs[0][30]",
+      6546
+     ],
+     "dout[31]": [
+      "memory.outputs[0][31]",
+      6601
+     ],
+     "dout[3]": [
+      "memory.outputs[0][3]",
+      4300
+     ],
+     "dout[4]": [
+      "memory.outputs[0][4]",
+      4613
+     ],
+     "dout[5]": [
+      "memory.outputs[0][5]",
+      4660
+     ],
+     "dout[6]": [
+      "memory.outputs[0][6]",
+      4748
+     ],
+     "dout[7]": [
+      "memory.outputs[0][7]",
+      4543
+     ],
+     "dout[8]": [
+      "memory.outputs[0][8]",
+      4923
+     ],
+     "dout[9]": [
+      "memory.outputs[0][9]",
+      4987
+     ],
+     "rstb": [
+      "net1367",
+      4169
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "ECO_SRAM_NET_ss3_11664",
+      4075
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_ss3_41667",
+      4385
+     ],
+     "wmask[1]": [
+      "ECO_SRAM_NET_ss3_61669",
+      4857
+     ],
+     "wmask[2]": [
+      "net2369",
+      4736
+     ],
+     "wmask[3]": [
+      "net483",
+      5477
+     ]
+    },
+    "memory.g_bank\\[10\\].u_mem": {
+     "addr[0]": [
+      "ECO_SRAM_NET_ss3_251688",
+      70221
+     ],
+     "addr[1]": [
+      "net14773",
+      70041
+     ],
+     "addr[2]": [
+      "ECO_SRAM_NET_1796731200_1235",
+      70191
+     ],
+     "addr[3]": [
+      "ECO_SRAM_NET_ss3_211684",
+      70154
+     ],
+     "addr[4]": [
+      "ECO_SRAM_NET_ss3_141677",
+      70164
+     ],
+     "addr[5]": [
+      "ECO_SRAM_NET_ss3_121675",
+      70147
+     ],
+     "addr[6]": [
+      "net5681",
+      69900
+     ],
+     "addr[7]": [
+      "ECO_SRAM_NET_ss3_131676",
+      70135
+     ],
+     "ce": [
+      "net6504",
+      60180
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_1_OUT14302",
+      70278
+     ],
+     "din[0]": [
+      "net13364",
+      69862
+     ],
+     "din[10]": [
+      "ECO_SRAM_NET_ss3_241687",
+      70477
+     ],
+     "din[11]": [
+      "ECO_SRAM_NET_ss3_261689",
+      70505
+     ],
+     "din[12]": [
+      "ECO_SRAM_NET_ss3_201683",
+      70512
+     ],
+     "din[13]": [
+      "net1018",
+      69919
+     ],
+     "din[14]": [
+      "ECO_SRAM_NET_ss3_271690",
+      70538
+     ],
+     "din[15]": [
+      "net13367",
+      67512
+     ],
+     "din[16]": [
+      "net959",
+      70038
+     ],
+     "din[17]": [
+      "ECO_SRAM_NET_1796731200_2236",
+      70574
+     ],
+     "din[18]": [
+      "net922",
+      70177
+     ],
+     "din[19]": [
+      "net903",
+      70327
+     ],
+     "din[1]": [
+      "net13385",
+      65052
+     ],
+     "din[20]": [
+      "net867",
+      70362
+     ],
+     "din[21]": [
+      "net848",
+      70451
+     ],
+     "din[22]": [
+      "SRAM_DATA_OUT_014728",
+      70624
+     ],
+     "din[23]": [
+      "net810",
+      70510
+     ],
+     "din[24]": [
+      "net791",
+      70527
+     ],
+     "din[25]": [
+      "net772",
+      70547
+     ],
+     "din[26]": [
+      "net753",
+      70559
+     ],
+     "din[27]": [
+      "net13368",
+      62889
+     ],
+     "din[28]": [
+      "net715",
+      70584
+     ],
+     "din[29]": [
+      "net13369",
+      70303
+     ],
+     "din[2]": [
+      "net13346",
+      51643
+     ],
+     "din[30]": [
+      "SRAM_DATA_OUT_114729",
+      70670
+     ],
+     "din[31]": [
+      "net13370",
+      70601
+     ],
+     "din[3]": [
+      "ECO_SRAM_NET_ss3_191682",
+      70389
+     ],
+     "din[4]": [
+      "ECO_SRAM_NET_ss3_161679",
+      70406
+     ],
+     "din[5]": [
+      "ECO_SRAM_NET_ss3_181681",
+      70418
+     ],
+     "din[6]": [
+      "ECO_SRAM_NET_ss3_171680",
+      70417
+     ],
+     "din[7]": [
+      "net13347",
+      53777
+     ],
+     "din[8]": [
+      "ECO_SRAM_NET_ss3_231686",
+      70462
+     ],
+     "din[9]": [
+      "ECO_SRAM_NET_ss3_221685",
+      70474
+     ],
+     "dout[0]": [
+      "memory.outputs[10][0]",
+      70343
+     ],
+     "dout[10]": [
+      "memory.outputs[10][10]",
+      70401
+     ],
+     "dout[11]": [
+      "memory.outputs[10][11]",
+      70359
+     ],
+     "dout[12]": [
+      "memory.outputs[10][12]",
+      70450
+     ],
+     "dout[13]": [
+      "memory.outputs[10][13]",
+      70465
+     ],
+     "dout[14]": [
+      "memory.outputs[10][14]",
+      70539
+     ],
+     "dout[15]": [
+      "memory.outputs[10][15]",
+      70491
+     ],
+     "dout[16]": [
+      "memory.outputs[10][16]",
+      70434
+     ],
+     "dout[17]": [
+      "memory.outputs[10][17]",
+      70575
+     ],
+     "dout[18]": [
+      "memory.outputs[10][18]",
+      70478
+     ],
+     "dout[19]": [
+      "memory.outputs[10][19]",
+      70517
+     ],
+     "dout[1]": [
+      "memory.outputs[10][1]",
+      70222
+     ],
+     "dout[20]": [
+      "memory.outputs[10][20]",
+      70523
+     ],
+     "dout[21]": [
+      "memory.outputs[10][21]",
+      70583
+     ],
+     "dout[22]": [
+      "memory.outputs[10][22]",
+      70516
+     ],
+     "dout[23]": [
+      "memory.outputs[10][23]",
+      70492
+     ],
+     "dout[24]": [
+      "memory.outputs[10][24]",
+      70540
+     ],
+     "dout[25]": [
+      "memory.outputs[10][25]",
+      70490
+     ],
+     "dout[26]": [
+      "memory.outputs[10][26]",
+      70656
+     ],
+     "dout[27]": [
+      "memory.outputs[10][27]",
+      70632
+     ],
+     "dout[28]": [
+      "memory.outputs[10][28]",
+      70638
+     ],
+     "dout[29]": [
+      "memory.outputs[10][29]",
+      70660
+     ],
+     "dout[2]": [
+      "memory.outputs[10][2]",
+      70281
+     ],
+     "dout[30]": [
+      "memory.outputs[10][30]",
+      70622
+     ],
+     "dout[31]": [
+      "memory.outputs[10][31]",
+      70650
+     ],
+     "dout[3]": [
+      "memory.outputs[10][3]",
+      70388
+     ],
+     "dout[4]": [
+      "memory.outputs[10][4]",
+      70397
+     ],
+     "dout[5]": [
+      "memory.outputs[10][5]",
+      70357
+     ],
+     "dout[6]": [
+      "memory.outputs[10][6]",
+      70358
+     ],
+     "dout[7]": [
+      "memory.outputs[10][7]",
+      70440
+     ],
+     "dout[8]": [
+      "memory.outputs[10][8]",
+      70398
+     ],
+     "dout[9]": [
+      "memory.outputs[10][9]",
+      70407
+     ],
+     "rstb": [
+      "net1395",
+      70279
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "net13431",
+      70072
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_ss3_111674",
+      70331
+     ],
+     "wmask[1]": [
+      "ECO_SRAM_NET_ss3_151678",
+      70441
+     ],
+     "wmask[2]": [
+      "net2360",
+      70412
+     ],
+     "wmask[3]": [
+      "ECO_SRAM_NET_ss3_101673",
+      70642
+     ]
+    },
+    "memory.g_bank\\[11\\].u_mem": {
+     "addr[0]": [
+      "net12584",
+      47306
+     ],
+     "addr[1]": [
+      "net12580",
+      46067
+     ],
+     "addr[2]": [
+      "net5726",
+      48931
+     ],
+     "addr[3]": [
+      "net5713",
+      48401
+     ],
+     "addr[4]": [
+      "net5702",
+      45220
+     ],
+     "addr[5]": [
+      "ECO_SRAM_NET_ss3_291692",
+      48021
+     ],
+     "addr[6]": [
+      "net5680",
+      45091
+     ],
+     "addr[7]": [
+      "net5669",
+      45541
+     ],
+     "ce": [
+      "ECO_SRAM_NET_ss3_281691",
+      49758
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_2_OUT14303",
+      50162
+     ],
+     "din[0]": [
+      "net12679",
+      51634
+     ],
+     "din[10]": [
+      "net1073",
+      45473
+     ],
+     "din[11]": [
+      "net12663",
+      56156
+     ],
+     "din[12]": [
+      "net1035",
+      49777
+     ],
+     "din[13]": [
+      "ECO_SRAM_NET_ss3_321695",
+      56679
+     ],
+     "din[14]": [
+      "net12651",
+      57090
+     ],
+     "din[15]": [
+      "net12639",
+      57589
+     ],
+     "din[16]": [
+      "net969",
+      53478
+     ],
+     "din[17]": [
+      "net5828",
+      49373
+     ],
+     "din[18]": [
+      "net932",
+      54514
+     ],
+     "din[19]": [
+      "net913",
+      54603
+     ],
+     "din[1]": [
+      "net12632",
+      52094
+     ],
+     "din[20]": [
+      "net865",
+      55196
+     ],
+     "din[21]": [
+      "net846",
+      55012
+     ],
+     "din[22]": [
+      "ECO_SRAM_NET_a5_21951",
+      60378
+     ],
+     "din[23]": [
+      "ECO_SRAM_NET_ss4_21935",
+      60379
+     ],
+     "din[24]": [
+      "ECO_SRAM_NET_ss3_301693",
+      61265
+     ],
+     "din[25]": [
+      "net770",
+      57096
+     ],
+     "din[26]": [
+      "ECO_SRAM_NET_ss3_311694",
+      62149
+     ],
+     "din[27]": [
+      "net12616",
+      59973
+     ],
+     "din[28]": [
+      "net713",
+      54839
+     ],
+     "din[29]": [
+      "net12605",
+      58054
+     ],
+     "din[2]": [
+      "net5812",
+      49217
+     ],
+     "din[30]": [
+      "ECO_SRAM_NET_a5_11950",
+      63788
+     ],
+     "din[31]": [
+      "net12593",
+      56782
+     ],
+     "din[3]": [
+      "net5801",
+      47663
+     ],
+     "din[4]": [
+      "net5790",
+      46801
+     ],
+     "din[5]": [
+      "net5779",
+      47359
+     ],
+     "din[6]": [
+      "net5768",
+      47649
+     ],
+     "din[7]": [
+      "net5757",
+      50170
+     ],
+     "din[8]": [
+      "ECO_SRAM_NET_1796695648_2189",
+      54936
+     ],
+     "din[9]": [
+      "net517",
+      48133
+     ],
+     "dout[0]": [
+      "memory.outputs[11][0]",
+      50325
+     ],
+     "dout[10]": [
+      "memory.outputs[11][10]",
+      55417
+     ],
+     "dout[11]": [
+      "memory.outputs[11][11]",
+      56088
+     ],
+     "dout[12]": [
+      "memory.outputs[11][12]",
+      56458
+     ],
+     "dout[13]": [
+      "memory.outputs[11][13]",
+      56567
+     ],
+     "dout[14]": [
+      "memory.outputs[11][14]",
+      56568
+     ],
+     "dout[15]": [
+      "memory.outputs[11][15]",
+      57590
+     ],
+     "dout[16]": [
+      "memory.outputs[11][16]",
+      57593
+     ],
+     "dout[17]": [
+      "memory.outputs[11][17]",
+      57938
+     ],
+     "dout[18]": [
+      "memory.outputs[11][18]",
+      58812
+     ],
+     "dout[19]": [
+      "memory.outputs[11][19]",
+      58689
+     ],
+     "dout[1]": [
+      "memory.outputs[11][1]",
+      52095
+     ],
+     "dout[20]": [
+      "memory.outputs[11][20]",
+      59791
+     ],
+     "dout[21]": [
+      "memory.outputs[11][21]",
+      59792
+     ],
+     "dout[22]": [
+      "memory.outputs[11][22]",
+      60174
+     ],
+     "dout[23]": [
+      "memory.outputs[11][23]",
+      59037
+     ],
+     "dout[24]": [
+      "memory.outputs[11][24]",
+      61264
+     ],
+     "dout[25]": [
+      "memory.outputs[11][25]",
+      61673
+     ],
+     "dout[26]": [
+      "memory.outputs[11][26]",
+      60925
+     ],
+     "dout[27]": [
+      "memory.outputs[11][27]",
+      61266
+     ],
+     "dout[28]": [
+      "memory.outputs[11][28]",
+      62892
+     ],
+     "dout[29]": [
+      "memory.outputs[11][29]",
+      62495
+     ],
+     "dout[2]": [
+      "memory.outputs[11][2]",
+      52007
+     ],
+     "dout[30]": [
+      "memory.outputs[11][30]",
+      63977
+     ],
+     "dout[31]": [
+      "memory.outputs[11][31]",
+      63789
+     ],
+     "dout[3]": [
+      "memory.outputs[11][3]",
+      52097
+     ],
+     "dout[4]": [
+      "memory.outputs[11][4]",
+      53251
+     ],
+     "dout[5]": [
+      "memory.outputs[11][5]",
+      53143
+     ],
+     "dout[6]": [
+      "memory.outputs[11][6]",
+      53253
+     ],
+     "dout[7]": [
+      "memory.outputs[11][7]",
+      54313
+     ],
+     "dout[8]": [
+      "memory.outputs[11][8]",
+      54597
+     ],
+     "dout[9]": [
+      "memory.outputs[11][9]",
+      54608
+     ],
+     "rstb": [
+      "net1368",
+      50314
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "ECO_SRAM_NET_1796695648_1188",
+      49609
+     ],
+     "wmask[0]": [
+      "net13055",
+      51633
+     ],
+     "wmask[1]": [
+      "net13039",
+      54752
+     ],
+     "wmask[2]": [
+      "ECO_SRAM_NET_ss4_11934",
+      57937
+     ],
+     "wmask[3]": [
+      "net13032",
+      60923
+     ]
+    },
+    "memory.g_bank\\[1\\].u_mem": {
+     "addr[0]": [
+      "ECO_SRAM_NET_ss3_351698",
+      3940
+     ],
+     "addr[1]": [
+      "ECO_SRAM_NET_ss3_341697",
+      3877
+     ],
+     "addr[2]": [
+      "net5730",
+      3210
+     ],
+     "addr[3]": [
+      "net5719",
+      3172
+     ],
+     "addr[4]": [
+      "net5708",
+      3083
+     ],
+     "addr[5]": [
+      "net5697",
+      3058
+     ],
+     "addr[6]": [
+      "net5686",
+      2967
+     ],
+     "addr[7]": [
+      "net5675",
+      2915
+     ],
+     "ce": [
+      "ECO_SRAM_NET_ss3_331696",
+      4028
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_3_OUT14304",
+      4126
+     ],
+     "din[0]": [
+      "net14757",
+      3740
+     ],
+     "din[10]": [
+      "ECO_SRAM_NET_ss3_541717",
+      5044
+     ],
+     "din[11]": [
+      "net14758",
+      4426
+     ],
+     "din[12]": [
+      "ECO_SRAM_NET_ss3_511714",
+      5220
+     ],
+     "din[13]": [
+      "ECO_SRAM_NET_ss3_551718",
+      5279
+     ],
+     "din[14]": [
+      "net14759",
+      4601
+     ],
+     "din[15]": [
+      "net14760",
+      4625
+     ],
+     "din[16]": [
+      "ECO_SRAM_NET_ss3_451708",
+      5476
+     ],
+     "din[17]": [
+      "ECO_SRAM_NET_ss3_561719",
+      5527
+     ],
+     "din[18]": [
+      "ECO_SRAM_NET_ss3_481711",
+      5530
+     ],
+     "din[19]": [
+      "ECO_SRAM_NET_ss3_531716",
+      5654
+     ],
+     "din[1]": [
+      "net14761",
+      3769
+     ],
+     "din[20]": [
+      "ECO_SRAM_NET_ss3_441707",
+      5771
+     ],
+     "din[21]": [
+      "ECO_SRAM_NET_ss3_401703",
+      5886
+     ],
+     "din[22]": [
+      "ECO_SRAM_NET_ss3_501713",
+      5888
+     ],
+     "din[23]": [
+      "ECO_SRAM_NET_ss3_461709",
+      6021
+     ],
+     "din[24]": [
+      "ECO_SRAM_NET_ss3_421705",
+      6060
+     ],
+     "din[25]": [
+      "ECO_SRAM_NET_ss3_471710",
+      6136
+     ],
+     "din[26]": [
+      "ECO_SRAM_NET_ss3_521715",
+      6192
+     ],
+     "din[27]": [
+      "net14762",
+      5528
+     ],
+     "din[28]": [
+      "ECO_SRAM_NET_ss3_431706",
+      6382
+     ],
+     "din[29]": [
+      "net14770",
+      5601
+     ],
+     "din[2]": [
+      "net6849",
+      3878
+     ],
+     "din[30]": [
+      "ECO_SRAM_NET_ss3_491712",
+      6482
+     ],
+     "din[31]": [
+      "net14764",
+      5774
+     ],
+     "din[3]": [
+      "net6850",
+      3944
+     ],
+     "din[4]": [
+      "net6851",
+      4007
+     ],
+     "din[5]": [
+      "net6852",
+      4081
+     ],
+     "din[6]": [
+      "ECO_SRAM_NET_a6_01958",
+      4753
+     ],
+     "din[7]": [
+      "ECO_SRAM_NET_ss3_571720",
+      4812
+     ],
+     "din[8]": [
+      "ECO_SRAM_NET_ss3_411704",
+      4868
+     ],
+     "din[9]": [
+      "ECO_SRAM_NET_ss3_391702",
+      4995
+     ],
+     "dout[0]": [
+      "memory.outputs[1][0]",
+      4391
+     ],
+     "dout[10]": [
+      "memory.outputs[1][10]",
+      5043
+     ],
+     "dout[11]": [
+      "memory.outputs[1][11]",
+      5111
+     ],
+     "dout[12]": [
+      "memory.outputs[1][12]",
+      5221
+     ],
+     "dout[13]": [
+      "memory.outputs[1][13]",
+      5280
+     ],
+     "dout[14]": [
+      "memory.outputs[1][14]",
+      5356
+     ],
+     "dout[15]": [
+      "memory.outputs[1][15]",
+      5421
+     ],
+     "dout[16]": [
+      "memory.outputs[1][16]",
+      5475
+     ],
+     "dout[17]": [
+      "memory.outputs[1][17]",
+      5598
+     ],
+     "dout[18]": [
+      "memory.outputs[1][18]",
+      5653
+     ],
+     "dout[19]": [
+      "memory.outputs[1][19]",
+      5713
+     ],
+     "dout[1]": [
+      "memory.outputs[1][1]",
+      3829
+     ],
+     "dout[20]": [
+      "memory.outputs[1][20]",
+      5772
+     ],
+     "dout[21]": [
+      "memory.outputs[1][21]",
+      5887
+     ],
+     "dout[22]": [
+      "memory.outputs[1][22]",
+      5934
+     ],
+     "dout[23]": [
+      "memory.outputs[1][23]",
+      6020
+     ],
+     "dout[24]": [
+      "memory.outputs[1][24]",
+      6077
+     ],
+     "dout[25]": [
+      "memory.outputs[1][25]",
+      6135
+     ],
+     "dout[26]": [
+      "memory.outputs[1][26]",
+      6255
+     ],
+     "dout[27]": [
+      "memory.outputs[1][27]",
+      6326
+     ],
+     "dout[28]": [
+      "memory.outputs[1][28]",
+      6383
+     ],
+     "dout[29]": [
+      "memory.outputs[1][29]",
+      6445
+     ],
+     "dout[2]": [
+      "memory.outputs[1][2]",
+      4529
+     ],
+     "dout[30]": [
+      "memory.outputs[1][30]",
+      6550
+     ],
+     "dout[31]": [
+      "memory.outputs[1][31]",
+      6605
+     ],
+     "dout[3]": [
+      "memory.outputs[1][3]",
+      4547
+     ],
+     "dout[4]": [
+      "memory.outputs[1][4]",
+      4624
+     ],
+     "dout[5]": [
+      "memory.outputs[1][5]",
+      4666
+     ],
+     "dout[6]": [
+      "memory.outputs[1][6]",
+      4754
+     ],
+     "dout[7]": [
+      "memory.outputs[1][7]",
+      4813
+     ],
+     "dout[8]": [
+      "memory.outputs[1][8]",
+      4927
+     ],
+     "dout[9]": [
+      "memory.outputs[1][9]",
+      4994
+     ],
+     "rstb": [
+      "net1369",
+      4223
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "ECO_SRAM_NET_ss3_371700",
+      4127
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_ss3_381701",
+      4390
+     ],
+     "wmask[1]": [
+      "ECO_SRAM_NET_1796695648_3190",
+      4867
+     ],
+     "wmask[2]": [
+      "net6833",
+      4712
+     ],
+     "wmask[3]": [
+      "ECO_SRAM_NET_ss3_361699",
+      5978
+     ]
+    },
+    "memory.g_bank\\[2\\].u_mem": {
+     "addr[0]": [
+      "ECO_SRAM_NET_ss3_651728",
+      3945
+     ],
+     "addr[1]": [
+      "ECO_SRAM_NET_ss3_591722",
+      3880
+     ],
+     "addr[2]": [
+      "ECO_SRAM_NET_ss3_601723",
+      3864
+     ],
+     "addr[3]": [
+      "ECO_SRAM_NET_1796770599_0277",
+      3787
+     ],
+     "addr[4]": [
+      "net5711",
+      3117
+     ],
+     "addr[5]": [
+      "ECO_SRAM_NET_ss4_31936",
+      3660
+     ],
+     "addr[6]": [
+      "net5689",
+      3018
+     ],
+     "addr[7]": [
+      "net5678",
+      2868
+     ],
+     "ce": [
+      "net10104",
+      3494
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_4_OUT14305",
+      4128
+     ],
+     "din[0]": [
+      "net14768",
+      3702
+     ],
+     "din[10]": [
+      "net1088",
+      4416
+     ],
+     "din[11]": [
+      "net13448",
+      4431
+     ],
+     "din[12]": [
+      "net1050",
+      4574
+     ],
+     "din[13]": [
+      "net1031",
+      4628
+     ],
+     "din[14]": [
+      "ECO_SRAM_NET_ss3_641727",
+      5359
+     ],
+     "din[15]": [
+      "net13440",
+      4669
+     ],
+     "din[16]": [
+      "net6836",
+      4740
+     ],
+     "din[17]": [
+      "net5825",
+      4762
+     ],
+     "din[18]": [
+      "ECO_SRAM_NET_ss3_671730",
+      5655
+     ],
+     "din[19]": [
+      "net14774",
+      5053
+     ],
+     "din[1]": [
+      "net14769",
+      3792
+     ],
+     "din[20]": [
+      "net880",
+      5004
+     ],
+     "din[21]": [
+      "net861",
+      5119
+     ],
+     "din[22]": [
+      "net842",
+      5169
+     ],
+     "din[23]": [
+      "net823",
+      5229
+     ],
+     "din[24]": [
+      "net804",
+      5361
+     ],
+     "din[25]": [
+      "net785",
+      5428
+     ],
+     "din[26]": [
+      "net766",
+      5656
+     ],
+     "din[27]": [
+      "net13442",
+      5539
+     ],
+     "din[28]": [
+      "net728",
+      5605
+     ],
+     "din[29]": [
+      "net13450",
+      5724
+     ],
+     "din[2]": [
+      "net5820",
+      3883
+     ],
+     "din[30]": [
+      "net672",
+      5833
+     ],
+     "din[31]": [
+      "ECO_SRAM_NET_ss3_661729",
+      6611
+     ],
+     "din[3]": [
+      "net5809",
+      4010
+     ],
+     "din[4]": [
+      "net5798",
+      3988
+     ],
+     "din[5]": [
+      "net5787",
+      4071
+     ],
+     "din[6]": [
+      "net5776",
+      4183
+     ],
+     "din[7]": [
+      "net5765",
+      4235
+     ],
+     "din[8]": [
+      "net532",
+      4246
+     ],
+     "din[9]": [
+      "net513",
+      4429
+     ],
+     "dout[0]": [
+      "memory.outputs[2][0]",
+      4393
+     ],
+     "dout[10]": [
+      "memory.outputs[2][10]",
+      5047
+     ],
+     "dout[11]": [
+      "memory.outputs[2][11]",
+      5113
+     ],
+     "dout[12]": [
+      "memory.outputs[2][12]",
+      5167
+     ],
+     "dout[13]": [
+      "memory.outputs[2][13]",
+      5228
+     ],
+     "dout[14]": [
+      "memory.outputs[2][14]",
+      5117
+     ],
+     "dout[15]": [
+      "memory.outputs[2][15]",
+      5426
+     ],
+     "dout[16]": [
+      "memory.outputs[2][16]",
+      5230
+     ],
+     "dout[17]": [
+      "memory.outputs[2][17]",
+      4935
+     ],
+     "dout[18]": [
+      "memory.outputs[2][18]",
+      5461
+     ],
+     "dout[19]": [
+      "memory.outputs[2][19]",
+      5051
+     ],
+     "dout[1]": [
+      "memory.outputs[2][1]",
+      4483
+     ],
+     "dout[20]": [
+      "memory.outputs[2][20]",
+      5780
+     ],
+     "dout[21]": [
+      "memory.outputs[2][21]",
+      5892
+     ],
+     "dout[22]": [
+      "memory.outputs[2][22]",
+      5937
+     ],
+     "dout[23]": [
+      "memory.outputs[2][23]",
+      5894
+     ],
+     "dout[24]": [
+      "memory.outputs[2][24]",
+      5755
+     ],
+     "dout[25]": [
+      "memory.outputs[2][25]",
+      6139
+     ],
+     "dout[26]": [
+      "memory.outputs[2][26]",
+      5832
+     ],
+     "dout[27]": [
+      "memory.outputs[2][27]",
+      6183
+     ],
+     "dout[28]": [
+      "memory.outputs[2][28]",
+      6259
+     ],
+     "dout[29]": [
+      "memory.outputs[2][29]",
+      6449
+     ],
+     "dout[2]": [
+      "memory.outputs[2][2]",
+      4428
+     ],
+     "dout[30]": [
+      "memory.outputs[2][30]",
+      6556
+     ],
+     "dout[31]": [
+      "memory.outputs[2][31]",
+      6195
+     ],
+     "dout[3]": [
+      "memory.outputs[2][3]",
+      4568
+     ],
+     "dout[4]": [
+      "ECO_SRAM_NET_1796731200_3237",
+      4626
+     ],
+     "dout[5]": [
+      "memory.outputs[2][5]",
+      4667
+     ],
+     "dout[6]": [
+      "memory.outputs[2][6]",
+      4368
+     ],
+     "dout[7]": [
+      "memory.outputs[2][7]",
+      4797
+     ],
+     "dout[8]": [
+      "memory.outputs[2][8]",
+      4931
+     ],
+     "dout[9]": [
+      "memory.outputs[2][9]",
+      5000
+     ],
+     "rstb": [
+      "net1370",
+      4182
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "ECO_SRAM_NET_ss3_631726",
+      4160
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_ss3_611724",
+      4394
+     ],
+     "wmask[1]": [
+      "net13437",
+      4248
+     ],
+     "wmask[2]": [
+      "ECO_SRAM_NET_ss3_621725",
+      5483
+     ],
+     "wmask[3]": [
+      "ECO_SRAM_NET_ss3_581721",
+      6081
+     ]
+    },
+    "memory.g_bank\\[3\\].u_mem": {
+     "addr[0]": [
+      "ECO_SRAM_NET_ss3_871750",
+      3990
+     ],
+     "addr[1]": [
+      "net14772",
+      3279
+     ],
+     "addr[2]": [
+      "net14767",
+      3306
+     ],
+     "addr[3]": [
+      "net14745",
+      3193
+     ],
+     "addr[4]": [
+      "ECO_SRAM_NET_ss3_881751",
+      3743
+     ],
+     "addr[5]": [
+      "ECO_SRAM_NET_1796695648_5192",
+      3664
+     ],
+     "addr[6]": [
+      "net14756",
+      2975
+     ],
+     "addr[7]": [
+      "ECO_SRAM_NET_ss3_901753",
+      3543
+     ],
+     "ce": [
+      "net10103",
+      3822
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_5_OUT14306",
+      4133
+     ],
+     "din[0]": [
+      "ECO_SRAM_NET_ss3_821745",
+      4401
+     ],
+     "din[10]": [
+      "ECO_SRAM_NET_ss3_751738",
+      5056
+     ],
+     "din[11]": [
+      "net12672",
+      4432
+     ],
+     "din[12]": [
+      "ECO_SRAM_NET_ss3_741737",
+      5235
+     ],
+     "din[13]": [
+      "ECO_SRAM_NET_ss3_801743",
+      5234
+     ],
+     "din[14]": [
+      "net12660",
+      4647
+     ],
+     "din[15]": [
+      "net12648",
+      4631
+     ],
+     "din[16]": [
+      "ECO_SRAM_NET_ss3_761739",
+      5488
+     ],
+     "din[17]": [
+      "ECO_SRAM_NET_ss3_851748",
+      5543
+     ],
+     "din[18]": [
+      "ECO_SRAM_NET_ss3_831746",
+      5658
+     ],
+     "din[19]": [
+      "ECO_SRAM_NET_ss3_791742",
+      5726
+     ],
+     "din[1]": [
+      "ECO_SRAM_NET_1796695648_4191",
+      4485
+     ],
+     "din[20]": [
+      "ECO_SRAM_NET_ss3_701733",
+      5783
+     ],
+     "din[21]": [
+      "ECO_SRAM_NET_ss3_811744",
+      5896
+     ],
+     "din[22]": [
+      "ECO_SRAM_NET_ss3_731736",
+      5942
+     ],
+     "din[23]": [
+      "ECO_SRAM_NET_ss3_721735",
+      5985
+     ],
+     "din[24]": [
+      "ECO_SRAM_NET_ss3_771740",
+      6085
+     ],
+     "din[25]": [
+      "ECO_SRAM_NET_ss3_681731",
+      6141
+     ],
+     "din[26]": [
+      "ECO_SRAM_NET_ss3_691732",
+      6199
+     ],
+     "din[27]": [
+      "net12625",
+      5544
+     ],
+     "din[28]": [
+      "ECO_SRAM_NET_ss3_711734",
+      6336
+     ],
+     "din[29]": [
+      "net12614",
+      5727
+     ],
+     "din[2]": [
+      "net13432",
+      3926
+     ],
+     "din[30]": [
+      "ECO_SRAM_NET_ss3_781741",
+      6568
+     ],
+     "din[31]": [
+      "net12602",
+      5842
+     ],
+     "din[3]": [
+      "net13416",
+      4577
+     ],
+     "din[4]": [
+      "net14776",
+      4005
+     ],
+     "din[5]": [
+      "net14780",
+      4148
+     ],
+     "din[6]": [
+      "net13433",
+      4600
+     ],
+     "din[7]": [
+      "net14777",
+      4292
+     ],
+     "din[8]": [
+      "ECO_SRAM_NET_ss3_861749",
+      4877
+     ],
+     "din[9]": [
+      "ECO_SRAM_NET_ss3_841747",
+      4938
+     ],
+     "dout[0]": [
+      "memory.outputs[3][0]",
+      4400
+     ],
+     "dout[10]": [
+      "memory.outputs[3][10]",
+      5031
+     ],
+     "dout[11]": [
+      "memory.outputs[3][11]",
+      4599
+     ],
+     "dout[12]": [
+      "memory.outputs[3][12]",
+      4578
+     ],
+     "dout[13]": [
+      "memory.outputs[3][13]",
+      5011
+     ],
+     "dout[14]": [
+      "memory.outputs[3][14]",
+      5261
+     ],
+     "dout[15]": [
+      "memory.outputs[3][15]",
+      5332
+     ],
+     "dout[16]": [
+      "memory.outputs[3][16]",
+      5190
+     ],
+     "dout[17]": [
+      "memory.outputs[3][17]",
+      4765
+     ],
+     "dout[18]": [
+      "memory.outputs[3][18]",
+      5237
+     ],
+     "dout[19]": [
+      "memory.outputs[3][19]",
+      5008
+     ],
+     "dout[1]": [
+      "memory.outputs[3][1]",
+      4486
+     ],
+     "dout[20]": [
+      "memory.outputs[3][20]",
+      5784
+     ],
+     "dout[21]": [
+      "memory.outputs[3][21]",
+      5058
+     ],
+     "dout[22]": [
+      "memory.outputs[3][22]",
+      5363
+     ],
+     "dout[23]": [
+      "memory.outputs[3][23]",
+      5943
+     ],
+     "dout[24]": [
+      "memory.outputs[3][24]",
+      6029
+     ],
+     "dout[25]": [
+      "memory.outputs[3][25]",
+      6140
+     ],
+     "dout[26]": [
+      "memory.outputs[3][26]",
+      5610
+     ],
+     "dout[27]": [
+      "memory.outputs[3][27]",
+      6335
+     ],
+     "dout[28]": [
+      "ECO_SRAM_NET_ss3_891752",
+      6395
+     ],
+     "dout[29]": [
+      "memory.outputs[3][29]",
+      6454
+     ],
+     "dout[2]": [
+      "memory.outputs[3][2]",
+      3916
+     ],
+     "dout[30]": [
+      "memory.outputs[3][30]",
+      5841
+     ],
+     "dout[31]": [
+      "memory.outputs[3][31]",
+      6619
+     ],
+     "dout[3]": [
+      "memory.outputs[3][3]",
+      4576
+     ],
+     "dout[4]": [
+      "memory.outputs[3][4]",
+      3991
+     ],
+     "dout[5]": [
+      "memory.outputs[3][5]",
+      4671
+     ],
+     "dout[6]": [
+      "memory.outputs[3][6]",
+      4376
+     ],
+     "dout[7]": [
+      "memory.outputs[3][7]",
+      4824
+     ],
+     "dout[8]": [
+      "memory.outputs[3][8]",
+      4373
+     ],
+     "dout[9]": [
+      "memory.outputs[3][9]",
+      4326
+     ],
+     "rstb": [
+      "net1371",
+      4191
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "net12567",
+      3454
+     ],
+     "wmask[0]": [
+      "net168",
+      4399
+     ],
+     "wmask[1]": [
+      "net13048",
+      4262
+     ],
+     "wmask[2]": [
+      "net6846",
+      4739
+     ],
+     "wmask[3]": [
+      "net13438",
+      5292
+     ]
+    },
+    "memory.g_bank\\[4\\].u_mem": {
+     "addr[0]": [
+      "net12589",
+      3335
+     ],
+     "addr[1]": [
+      "ECO_SRAM_NET_ss3_911754",
+      3890
+     ],
+     "addr[2]": [
+      "net5731",
+      3238
+     ],
+     "addr[3]": [
+      "net5720",
+      3180
+     ],
+     "addr[4]": [
+      "net5709",
+      3127
+     ],
+     "addr[5]": [
+      "net5698",
+      2982
+     ],
+     "addr[6]": [
+      "net5687",
+      2980
+     ],
+     "addr[7]": [
+      "net5676",
+      2903
+     ],
+     "ce": [
+      "ECO_SRAM_NET_ss3_931756",
+      4041
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_6_OUT14307",
+      4134
+     ],
+     "din[0]": [
+      "net615",
+      3813
+     ],
+     "din[10]": [
+      "ECO_SRAM_NET_a5_31952",
+      5060
+     ],
+     "din[11]": [
+      "net12673",
+      4443
+     ],
+     "din[12]": [
+      "ECO_SRAM_NET_a6_11959",
+      5240
+     ],
+     "din[13]": [
+      "net1032",
+      4535
+     ],
+     "din[14]": [
+      "ECO_SRAM_NET_ss4_41937",
+      5369
+     ],
+     "din[15]": [
+      "ECO_SRAM_NET_a6_21960",
+      5435
+     ],
+     "din[16]": [
+      "net975",
+      4726
+     ],
+     "din[17]": [
+      "net5826",
+      4777
+     ],
+     "din[18]": [
+      "net938",
+      4952
+     ],
+     "din[19]": [
+      "net919",
+      4950
+     ],
+     "din[1]": [
+      "net12631",
+      3752
+     ],
+     "din[20]": [
+      "net881",
+      5061
+     ],
+     "din[21]": [
+      "net862",
+      5129
+     ],
+     "din[22]": [
+      "net843",
+      5174
+     ],
+     "din[23]": [
+      "net824",
+      5297
+     ],
+     "din[24]": [
+      "net805",
+      5338
+     ],
+     "din[25]": [
+      "net786",
+      5374
+     ],
+     "din[26]": [
+      "net767",
+      5436
+     ],
+     "din[27]": [
+      "net887",
+      5668
+     ],
+     "din[28]": [
+      "net729",
+      5555
+     ],
+     "din[29]": [
+      "net889",
+      5845
+     ],
+     "din[2]": [
+      "net5821",
+      3850
+     ],
+     "din[30]": [
+      "net673",
+      5795
+     ],
+     "din[31]": [
+      "ECO_SRAM_NET_1796731200_4238",
+      6621
+     ],
+     "din[3]": [
+      "net5810",
+      3895
+     ],
+     "din[4]": [
+      "net5799",
+      3995
+     ],
+     "din[5]": [
+      "net5788",
+      4048
+     ],
+     "din[6]": [
+      "net5777",
+      4138
+     ],
+     "din[7]": [
+      "net5766",
+      4406
+     ],
+     "din[8]": [
+      "net533",
+      4261
+     ],
+     "din[9]": [
+      "ECO_SRAM_NET_ss3_961759",
+      5015
+     ],
+     "dout[0]": [
+      "memory.outputs[4][0]",
+      3802
+     ],
+     "dout[10]": [
+      "memory.outputs[4][10]",
+      4405
+     ],
+     "dout[11]": [
+      "memory.outputs[4][11]",
+      4636
+     ],
+     "dout[12]": [
+      "memory.outputs[4][12]",
+      4502
+     ],
+     "dout[13]": [
+      "memory.outputs[4][13]",
+      4536
+     ],
+     "dout[14]": [
+      "memory.outputs[4][14]",
+      5370
+     ],
+     "dout[15]": [
+      "memory.outputs[4][15]",
+      5064
+     ],
+     "dout[16]": [
+      "memory.outputs[4][16]",
+      5020
+     ],
+     "dout[17]": [
+      "memory.outputs[4][17]",
+      5173
+     ],
+     "dout[18]": [
+      "memory.outputs[4][18]",
+      4889
+     ],
+     "dout[19]": [
+      "memory.outputs[4][19]",
+      5730
+     ],
+     "dout[1]": [
+      "memory.outputs[4][1]",
+      3803
+     ],
+     "dout[20]": [
+      "memory.outputs[4][20]",
+      5558
+     ],
+     "dout[21]": [
+      "memory.outputs[4][21]",
+      5378
+     ],
+     "dout[22]": [
+      "memory.outputs[4][22]",
+      5381
+     ],
+     "dout[23]": [
+      "memory.outputs[4][23]",
+      6035
+     ],
+     "dout[24]": [
+      "memory.outputs[4][24]",
+      6089
+     ],
+     "dout[25]": [
+      "ECO_SRAM_NET_ss3_951758",
+      6148
+     ],
+     "dout[26]": [
+      "memory.outputs[4][26]",
+      6274
+     ],
+     "dout[27]": [
+      "memory.outputs[4][27]",
+      5560
+     ],
+     "dout[28]": [
+      "memory.outputs[4][28]",
+      5616
+     ],
+     "dout[29]": [
+      "memory.outputs[4][29]",
+      6459
+     ],
+     "dout[2]": [
+      "memory.outputs[4][2]",
+      3898
+     ],
+     "dout[30]": [
+      "memory.outputs[4][30]",
+      6508
+     ],
+     "dout[31]": [
+      "memory.outputs[4][31]",
+      5847
+     ],
+     "dout[3]": [
+      "memory.outputs[4][3]",
+      3950
+     ],
+     "dout[4]": [
+      "memory.outputs[4][4]",
+      4635
+     ],
+     "dout[5]": [
+      "memory.outputs[4][5]",
+      4674
+     ],
+     "dout[6]": [
+      "memory.outputs[4][6]",
+      4139
+     ],
+     "dout[7]": [
+      "memory.outputs[4][7]",
+      4202
+     ],
+     "dout[8]": [
+      "memory.outputs[4][8]",
+      4256
+     ],
+     "dout[9]": [
+      "memory.outputs[4][9]",
+      5016
+     ],
+     "rstb": [
+      "net1402",
+      4200
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "ECO_SRAM_NET_ss3_921755",
+      4145
+     ],
+     "wmask[0]": [
+      "net13054",
+      3706
+     ],
+     "wmask[1]": [
+      "ECO_SRAM_NET_ss3_941757",
+      4883
+     ],
+     "wmask[2]": [
+      "net2372",
+      4729
+     ],
+     "wmask[3]": [
+      "net13030",
+      5674
+     ]
+    },
+    "memory.g_bank\\[5\\].u_mem": {
+     "addr[0]": [
+      "ECO_SRAM_NET_1796695648_7194",
+      37661
+     ],
+     "addr[1]": [
+      "ECO_SRAM_NET_1796695648_10197",
+      37208
+     ],
+     "addr[2]": [
+      "ECO_SRAM_NET_ss3_991762",
+      36716
+     ],
+     "addr[3]": [
+      "ECO_SRAM_NET_1796695648_8195",
+      36705
+     ],
+     "addr[4]": [
+      "net14749",
+      32811
+     ],
+     "addr[5]": [
+      "net6862",
+      32614
+     ],
+     "addr[6]": [
+      "ECO_SRAM_NET_a5_41953",
+      35827
+     ],
+     "addr[7]": [
+      "ECO_SRAM_NET_ss3_981761",
+      35368
+     ],
+     "ce": [
+      "ECO_SRAM_NET_ss3_971760",
+      37955
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_7_OUT14308",
+      38420
+     ],
+     "din[0]": [
+      "ECO_SRAM_NET_ss3_1051768",
+      39992
+     ],
+     "din[10]": [
+      "net1083",
+      41444
+     ],
+     "din[11]": [
+      "ECO_SRAM_NET_ss3_1021765",
+      43597
+     ],
+     "din[12]": [
+      "net1045",
+      42001
+     ],
+     "din[13]": [
+      "net1026",
+      41607
+     ],
+     "din[14]": [
+      "ECO_SRAM_NET_ss3_1001763",
+      44257
+     ],
+     "din[15]": [
+      "net12645",
+      33293
+     ],
+     "din[16]": [
+      "net967",
+      41263
+     ],
+     "din[17]": [
+      "ECO_SRAM_NET_1796695648_9196",
+      45129
+     ],
+     "din[18]": [
+      "net930",
+      41261
+     ],
+     "din[19]": [
+      "net911",
+      41601
+     ],
+     "din[1]": [
+      "ECO_SRAM_NET_ss3_1031766",
+      40401
+     ],
+     "din[20]": [
+      "net697",
+      46051
+     ],
+     "din[21]": [
+      "net856",
+      43605
+     ],
+     "din[22]": [
+      "net837",
+      42689
+     ],
+     "din[23]": [
+      "net818",
+      45609
+     ],
+     "din[24]": [
+      "net799",
+      44081
+     ],
+     "din[25]": [
+      "net780",
+      46210
+     ],
+     "din[26]": [
+      "net761",
+      44797
+     ],
+     "din[27]": [
+      "net12622",
+      38592
+     ],
+     "din[28]": [
+      "net723",
+      44965
+     ],
+     "din[29]": [
+      "ECO_SRAM_NET_ss3_1041767",
+      48745
+     ],
+     "din[2]": [
+      "net5818",
+      36367
+     ],
+     "din[30]": [
+      "net665",
+      46211
+     ],
+     "din[31]": [
+      "net12599",
+      44084
+     ],
+     "din[3]": [
+      "net5807",
+      36541
+     ],
+     "din[4]": [
+      "net5796",
+      34406
+     ],
+     "din[5]": [
+      "net5785",
+      37516
+     ],
+     "din[6]": [
+      "net5774",
+      36537
+     ],
+     "din[7]": [
+      "net5763",
+      34075
+     ],
+     "din[8]": [
+      "net546",
+      42509
+     ],
+     "din[9]": [
+      "net527",
+      40738
+     ],
+     "dout[0]": [
+      "ECO_SRAM_NET_ss3_1071770",
+      39993
+     ],
+     "dout[10]": [
+      "memory.outputs[5][10]",
+      39350
+     ],
+     "dout[11]": [
+      "memory.outputs[5][11]",
+      43596
+     ],
+     "dout[12]": [
+      "memory.outputs[5][12]",
+      43598
+     ],
+     "dout[13]": [
+      "memory.outputs[5][13]",
+      43445
+     ],
+     "dout[14]": [
+      "memory.outputs[5][14]",
+      42504
+     ],
+     "dout[15]": [
+      "memory.outputs[5][15]",
+      43604
+     ],
+     "dout[16]": [
+      "ECO_SRAM_NET_1796731200_5239",
+      44959
+     ],
+     "dout[17]": [
+      "memory.outputs[5][17]",
+      44799
+     ],
+     "dout[18]": [
+      "memory.outputs[5][18]",
+      43607
+     ],
+     "dout[19]": [
+      "memory.outputs[5][19]",
+      42858
+     ],
+     "dout[1]": [
+      "memory.outputs[5][1]",
+      37663
+     ],
+     "dout[20]": [
+      "memory.outputs[5][20]",
+      46208
+     ],
+     "dout[21]": [
+      "memory.outputs[5][21]",
+      46057
+     ],
+     "dout[22]": [
+      "memory.outputs[5][22]",
+      45614
+     ],
+     "dout[23]": [
+      "memory.outputs[5][23]",
+      43945
+     ],
+     "dout[24]": [
+      "memory.outputs[5][24]",
+      43600
+     ],
+     "dout[25]": [
+      "memory.outputs[5][25]",
+      44074
+     ],
+     "dout[26]": [
+      "memory.outputs[5][26]",
+      47045
+     ],
+     "dout[27]": [
+      "memory.outputs[5][27]",
+      45293
+     ],
+     "dout[28]": [
+      "memory.outputs[5][28]",
+      48281
+     ],
+     "dout[29]": [
+      "memory.outputs[5][29]",
+      48293
+     ],
+     "dout[2]": [
+      "memory.outputs[5][2]",
+      39024
+     ],
+     "dout[30]": [
+      "memory.outputs[5][30]",
+      46694
+     ],
+     "dout[31]": [
+      "memory.outputs[5][31]",
+      48935
+     ],
+     "dout[3]": [
+      "memory.outputs[5][3]",
+      38595
+     ],
+     "dout[4]": [
+      "memory.outputs[5][4]",
+      41058
+     ],
+     "dout[5]": [
+      "memory.outputs[5][5]",
+      40000
+     ],
+     "dout[6]": [
+      "memory.outputs[5][6]",
+      38424
+     ],
+     "dout[7]": [
+      "memory.outputs[5][7]",
+      42158
+     ],
+     "dout[8]": [
+      "memory.outputs[5][8]",
+      42334
+     ],
+     "dout[9]": [
+      "memory.outputs[5][9]",
+      41447
+     ],
+     "rstb": [
+      "net1403",
+      38419
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "ECO_SRAM_NET_1796695648_6193",
+      38255
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_ss3_1011764",
+      39753
+     ],
+     "wmask[1]": [
+      "ECO_SRAM_NET_ss4_51938",
+      42333
+     ],
+     "wmask[2]": [
+      "net2367",
+      44958
+     ],
+     "wmask[3]": [
+      "ECO_SRAM_NET_ss3_1061769",
+      47333
+     ]
+    },
+    "memory.g_bank\\[6\\].u_mem": {
+     "addr[0]": [
+      "net12585",
+      70036
+     ],
+     "addr[1]": [
+      "net12572",
+      69929
+     ],
+     "addr[2]": [
+      "net5727",
+      70163
+     ],
+     "addr[3]": [
+      "ECO_SRAM_NET_ss3_1091772",
+      70162
+     ],
+     "addr[4]": [
+      "net5705",
+      69879
+     ],
+     "addr[5]": [
+      "net5694",
+      69905
+     ],
+     "addr[6]": [
+      "net5683",
+      69906
+     ],
+     "addr[7]": [
+      "net5672",
+      69908
+     ],
+     "ce": [
+      "net94",
+      69874
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_8_OUT14309",
+      70299
+     ],
+     "din[0]": [
+      "ECO_SRAM_NET_1796731200_6240",
+      70340
+     ],
+     "din[10]": [
+      "ECO_SRAM_NET_ss3_1111774",
+      70488
+     ],
+     "din[11]": [
+      "ECO_SRAM_NET_1796770599_1278",
+      70508
+     ],
+     "din[12]": [
+      "ECO_SRAM_NET_ss3_1231786",
+      70515
+     ],
+     "din[13]": [
+      "ECO_SRAM_NET_1796695648_14201",
+      70536
+     ],
+     "din[14]": [
+      "ECO_SRAM_NET_1796731200_7241",
+      70545
+     ],
+     "din[15]": [
+      "ECO_SRAM_NET_1796695648_12199",
+      70553
+     ],
+     "din[16]": [
+      "ECO_SRAM_NET_ss3_1171780",
+      70567
+     ],
+     "din[17]": [
+      "net5833",
+      69198
+     ],
+     "din[18]": [
+      "ECO_SRAM_NET_ss3_1151778",
+      70600
+     ],
+     "din[19]": [
+      "ECO_SRAM_NET_ss3_1251788",
+      70599
+     ],
+     "din[1]": [
+      "ECO_SRAM_NET_ss3_1081771",
+      70361
+     ],
+     "din[20]": [
+      "ECO_SRAM_NET_ss3_1261789",
+      70615
+     ],
+     "din[21]": [
+      "ECO_SRAM_NET_ss3_1211784",
+      70619
+     ],
+     "din[22]": [
+      "ECO_SRAM_NET_ss3_1271790",
+      70630
+     ],
+     "din[23]": [
+      "ECO_SRAM_NET_ss3_1201783",
+      70637
+     ],
+     "din[24]": [
+      "ECO_SRAM_NET_1796695648_13200",
+      70647
+     ],
+     "din[25]": [
+      "ECO_SRAM_NET_ss4_61939",
+      70655
+     ],
+     "din[26]": [
+      "ECO_SRAM_NET_ss3_1141777",
+      70659
+     ],
+     "din[27]": [
+      "ECO_SRAM_NET_ss3_1181781",
+      70665
+     ],
+     "din[28]": [
+      "ECO_SRAM_NET_ss3_1241787",
+      70668
+     ],
+     "din[29]": [
+      "ECO_SRAM_NET_ss3_1131776",
+      70669
+     ],
+     "din[2]": [
+      "ECO_SRAM_NET_ss3_1121775",
+      70372
+     ],
+     "din[30]": [
+      "ECO_SRAM_NET_ss3_1221785",
+      70676
+     ],
+     "din[31]": [
+      "ECO_SRAM_NET_1796771921_2281",
+      70677
+     ],
+     "din[3]": [
+      "net5804",
+      70034
+     ],
+     "din[4]": [
+      "net5793",
+      70005
+     ],
+     "din[5]": [
+      "net5782",
+      70183
+     ],
+     "din[6]": [
+      "net5771",
+      70202
+     ],
+     "din[7]": [
+      "net5760",
+      70239
+     ],
+     "din[8]": [
+      "ECO_SRAM_NET_ss3_1191782",
+      70464
+     ],
+     "din[9]": [
+      "ECO_SRAM_NET_1796695648_11198",
+      70476
+     ],
+     "dout[0]": [
+      "memory.outputs[6][0]",
+      70353
+     ],
+     "dout[10]": [
+      "memory.outputs[6][10]",
+      70355
+     ],
+     "dout[11]": [
+      "memory.outputs[6][11]",
+      70436
+     ],
+     "dout[12]": [
+      "memory.outputs[6][12]",
+      70509
+     ],
+     "dout[13]": [
+      "memory.outputs[6][13]",
+      70396
+     ],
+     "dout[14]": [
+      "memory.outputs[6][14]",
+      70525
+     ],
+     "dout[15]": [
+      "memory.outputs[6][15]",
+      70381
+     ],
+     "dout[16]": [
+      "memory.outputs[6][16]",
+      70373
+     ],
+     "dout[17]": [
+      "memory.outputs[6][17]",
+      70447
+     ],
+     "dout[18]": [
+      "memory.outputs[6][18]",
+      70428
+     ],
+     "dout[19]": [
+      "memory.outputs[6][19]",
+      70489
+     ],
+     "dout[1]": [
+      "memory.outputs[6][1]",
+      70354
+     ],
+     "dout[20]": [
+      "memory.outputs[6][20]",
+      70602
+     ],
+     "dout[21]": [
+      "memory.outputs[6][21]",
+      70519
+     ],
+     "dout[22]": [
+      "memory.outputs[6][22]",
+      70603
+     ],
+     "dout[23]": [
+      "memory.outputs[6][23]",
+      70448
+     ],
+     "dout[24]": [
+      "memory.outputs[6][24]",
+      70649
+     ],
+     "dout[25]": [
+      "memory.outputs[6][25]",
+      70495
+     ],
+     "dout[26]": [
+      "memory.outputs[6][26]",
+      70579
+     ],
+     "dout[27]": [
+      "memory.outputs[6][27]",
+      70664
+     ],
+     "dout[28]": [
+      "memory.outputs[6][28]",
+      70554
+     ],
+     "dout[29]": [
+      "memory.outputs[6][29]",
+      70609
+     ],
+     "dout[2]": [
+      "memory.outputs[6][2]",
+      70341
+     ],
+     "dout[30]": [
+      "memory.outputs[6][30]",
+      70631
+     ],
+     "dout[31]": [
+      "memory.outputs[6][31]",
+      70578
+     ],
+     "dout[3]": [
+      "memory.outputs[6][3]",
+      70204
+     ],
+     "dout[4]": [
+      "ECO_SRAM_NET_1796695648_15202",
+      70410
+     ],
+     "dout[5]": [
+      "memory.outputs[6][5]",
+      70219
+     ],
+     "dout[6]": [
+      "memory.outputs[6][6]",
+      70301
+     ],
+     "dout[7]": [
+      "memory.outputs[6][7]",
+      70300
+     ],
+     "dout[8]": [
+      "memory.outputs[6][8]",
+      70242
+     ],
+     "dout[9]": [
+      "memory.outputs[6][9]",
+      70452
+     ],
+     "rstb": [
+      "net1410",
+      70298
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "net12561",
+      70077
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_ss3_1101773",
+      70339
+     ],
+     "wmask[1]": [
+      "net13421",
+      51093
+     ],
+     "wmask[2]": [
+      "net13409",
+      70220
+     ],
+     "wmask[3]": [
+      "ECO_SRAM_NET_ss3_1161779",
+      70648
+     ]
+    },
+    "memory.g_bank\\[7\\].u_mem": {
+     "addr[0]": [
+      "ECO_SRAM_NET_ss3_1371800",
+      70217
+     ],
+     "addr[1]": [
+      "ECO_SRAM_NET_ss3_1321795",
+      70212
+     ],
+     "addr[2]": [
+      "ECO_SRAM_NET_1796695648_17204",
+      70198
+     ],
+     "addr[3]": [
+      "ECO_SRAM_NET_ss3_1331796",
+      70175
+     ],
+     "addr[4]": [
+      "ECO_SRAM_NET_ss3_1311794",
+      70176
+     ],
+     "addr[5]": [
+      "ECO_SRAM_NET_1796731200_8242",
+      70149
+     ],
+     "addr[6]": [
+      "ECO_SRAM_NET_ss3_1281791",
+      70137
+     ],
+     "addr[7]": [
+      "ECO_SRAM_NET_1796695648_16203",
+      70122
+     ],
+     "ce": [
+      "ECO_SRAM_NET_ss3_1291792",
+      70253
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_9_OUT14310",
+      70293
+     ],
+     "din[0]": [
+      "net13424",
+      69635
+     ],
+     "din[10]": [
+      "net13354",
+      70011
+     ],
+     "din[11]": [
+      "net13425",
+      69985
+     ],
+     "din[12]": [
+      "net13355",
+      70032
+     ],
+     "din[13]": [
+      "net13356",
+      70031
+     ],
+     "din[14]": [
+      "net13426",
+      66572
+     ],
+     "din[15]": [
+      "net13427",
+      69926
+     ],
+     "din[16]": [
+      "net13330",
+      70047
+     ],
+     "din[17]": [
+      "net14750",
+      70379
+     ],
+     "din[18]": [
+      "net13331",
+      70062
+     ],
+     "din[19]": [
+      "net13348",
+      70064
+     ],
+     "din[1]": [
+      "net159",
+      69943
+     ],
+     "din[20]": [
+      "net13349",
+      70084
+     ],
+     "din[21]": [
+      "net13350",
+      70120
+     ],
+     "din[22]": [
+      "ECO_SRAM_NET_ss3_1341797",
+      70628
+     ],
+     "din[23]": [
+      "ECO_SRAM_NET_ss3_1351798",
+      70636
+     ],
+     "din[24]": [
+      "ECO_SRAM_NET_ss3_1361799",
+      70645
+     ],
+     "din[25]": [
+      "net776",
+      70529
+     ],
+     "din[26]": [
+      "net757",
+      70550
+     ],
+     "din[27]": [
+      "ECO_SRAM_NET_ss3_1381801",
+      70663
+     ],
+     "din[28]": [
+      "net719",
+      70580
+     ],
+     "din[29]": [
+      "net13430",
+      70295
+     ],
+     "din[2]": [
+      "net13394",
+      70078
+     ],
+     "din[30]": [
+      "net661",
+      70610
+     ],
+     "din[31]": [
+      "net14771",
+      70589
+     ],
+     "din[3]": [
+      "net13395",
+      70161
+     ],
+     "din[4]": [
+      "net13417",
+      70045
+     ],
+     "din[5]": [
+      "net13396",
+      70150
+     ],
+     "din[6]": [
+      "net13397",
+      70342
+     ],
+     "din[7]": [
+      "net13398",
+      70426
+     ],
+     "din[8]": [
+      "net13352",
+      70016
+     ],
+     "din[9]": [
+      "net13353",
+      70024
+     ],
+     "dout[0]": [
+      "memory.outputs[7][0]",
+      70186
+     ],
+     "dout[10]": [
+      "memory.outputs[7][10]",
+      70486
+     ],
+     "dout[11]": [
+      "memory.outputs[7][11]",
+      70378
+     ],
+     "dout[12]": [
+      "memory.outputs[7][12]",
+      70470
+     ],
+     "dout[13]": [
+      "memory.outputs[7][13]",
+      70461
+     ],
+     "dout[14]": [
+      "memory.outputs[7][14]",
+      70438
+     ],
+     "dout[15]": [
+      "memory.outputs[7][15]",
+      70558
+     ],
+     "dout[16]": [
+      "memory.outputs[7][16]",
+      70564
+     ],
+     "dout[17]": [
+      "memory.outputs[7][17]",
+      70431
+     ],
+     "dout[18]": [
+      "memory.outputs[7][18]",
+      70432
+     ],
+     "dout[19]": [
+      "memory.outputs[7][19]",
+      70597
+     ],
+     "dout[1]": [
+      "memory.outputs[7][1]",
+      70315
+     ],
+     "dout[20]": [
+      "memory.outputs[7][20]",
+      70439
+     ],
+     "dout[21]": [
+      "memory.outputs[7][21]",
+      70522
+     ],
+     "dout[22]": [
+      "memory.outputs[7][22]",
+      70537
+     ],
+     "dout[23]": [
+      "memory.outputs[7][23]",
+      70555
+     ],
+     "dout[24]": [
+      "memory.outputs[7][24]",
+      70504
+     ],
+     "dout[25]": [
+      "memory.outputs[7][25]",
+      70654
+     ],
+     "dout[26]": [
+      "memory.outputs[7][26]",
+      70587
+     ],
+     "dout[27]": [
+      "memory.outputs[7][27]",
+      70633
+     ],
+     "dout[28]": [
+      "memory.outputs[7][28]",
+      70581
+     ],
+     "dout[29]": [
+      "memory.outputs[7][29]",
+      70608
+     ],
+     "dout[2]": [
+      "memory.outputs[7][2]",
+      70371
+     ],
+     "dout[30]": [
+      "memory.outputs[7][30]",
+      70675
+     ],
+     "dout[31]": [
+      "memory.outputs[7][31]",
+      70666
+     ],
+     "dout[3]": [
+      "memory.outputs[7][3]",
+      70225
+     ],
+     "dout[4]": [
+      "memory.outputs[7][4]",
+      70227
+     ],
+     "dout[5]": [
+      "memory.outputs[7][5]",
+      70350
+     ],
+     "dout[6]": [
+      "memory.outputs[7][6]",
+      70189
+     ],
+     "dout[7]": [
+      "memory.outputs[7][7]",
+      70294
+     ],
+     "dout[8]": [
+      "memory.outputs[7][8]",
+      70254
+     ],
+     "dout[9]": [
+      "memory.outputs[7][9]",
+      70485
+     ],
+     "rstb": [
+      "net1411",
+      70292
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "ECO_SRAM_NET_ss3_1301793",
+      70263
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_1796695648_18205",
+      70338
+     ],
+     "wmask[1]": [
+      "net13422",
+      70235
+     ],
+     "wmask[2]": [
+      "ECO_SRAM_NET_1796695648_19206",
+      70565
+     ],
+     "wmask[3]": [
+      "ECO_SRAM_NET_ss4_71940",
+      70646
+     ]
+    },
+    "memory.g_bank\\[8\\].u_mem": {
+     "addr[0]": [
+      "net14775",
+      69963
+     ],
+     "addr[1]": [
+      "net13452",
+      69998
+     ],
+     "addr[2]": [
+      "ECO_SRAM_NET_1796695648_20207",
+      70194
+     ],
+     "addr[3]": [
+      "net5717",
+      69185
+     ],
+     "addr[4]": [
+      "net6861",
+      69854
+     ],
+     "addr[5]": [
+      "net5695",
+      69754
+     ],
+     "addr[6]": [
+      "net13435",
+      70069
+     ],
+     "addr[7]": [
+      "net62",
+      69964
+     ],
+     "ce": [
+      "ECO_SRAM_NET_ss3_1391802",
+      70232
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_10_OUT14311",
+      70260
+     ],
+     "din[0]": [
+      "net13402",
+      69785
+     ],
+     "din[10]": [
+      "ECO_SRAM_NET_ss3_1401803",
+      70482
+     ],
+     "din[11]": [
+      "ECO_SRAM_NET_ss3_1451808",
+      70507
+     ],
+     "din[12]": [
+      "ECO_SRAM_NET_ss4_91942",
+      70514
+     ],
+     "din[13]": [
+      "net13345",
+      56668
+     ],
+     "din[14]": [
+      "ECO_SRAM_NET_ss3_1461809",
+      70543
+     ],
+     "din[15]": [
+      "net13405",
+      67548
+     ],
+     "din[16]": [
+      "net13327",
+      55082
+     ],
+     "din[17]": [
+      "net13377",
+      70394
+     ],
+     "din[18]": [
+      "ECO_SRAM_NET_ss4_81941",
+      70596
+     ],
+     "din[19]": [
+      "ECO_SRAM_NET_ss3_1441807",
+      70595
+     ],
+     "din[1]": [
+      "net13428",
+      64692
+     ],
+     "din[20]": [
+      "net13337",
+      62137
+     ],
+     "din[21]": [
+      "ECO_SRAM_NET_ss3_1421805",
+      70618
+     ],
+     "din[22]": [
+      "SRAM_DATA_OUT_214730",
+      70627
+     ],
+     "din[23]": [
+      "net438",
+      70383
+     ],
+     "din[24]": [
+      "net402",
+      70511
+     ],
+     "din[25]": [
+      "net775",
+      70484
+     ],
+     "din[26]": [
+      "net756",
+      70549
+     ],
+     "din[27]": [
+      "net13407",
+      63412
+     ],
+     "din[28]": [
+      "net718",
+      70577
+     ],
+     "din[29]": [
+      "net13408",
+      70272
+     ],
+     "din[2]": [
+      "ECO_SRAM_NET_1796695648_21208",
+      70369
+     ],
+     "din[30]": [
+      "net403",
+      70672
+     ],
+     "din[31]": [
+      "net14765",
+      70590
+     ],
+     "din[3]": [
+      "ECO_SRAM_NET_1796695648_22209",
+      70392
+     ],
+     "din[4]": [
+      "ECO_SRAM_NET_1796695648_25212",
+      70409
+     ],
+     "din[5]": [
+      "ECO_SRAM_NET_1796695648_26213",
+      70421
+     ],
+     "din[6]": [
+      "ECO_SRAM_NET_1796695648_23210",
+      70422
+     ],
+     "din[7]": [
+      "ECO_SRAM_NET_1796695648_24211",
+      70445
+     ],
+     "din[8]": [
+      "ECO_SRAM_NET_ss3_1411804",
+      70463
+     ],
+     "din[9]": [
+      "ECO_SRAM_NET_a5_51954",
+      70475
+     ],
+     "dout[0]": [
+      "memory.outputs[8][0]",
+      70276
+     ],
+     "dout[10]": [
+      "memory.outputs[8][10]",
+      70480
+     ],
+     "dout[11]": [
+      "memory.outputs[8][11]",
+      70349
+     ],
+     "dout[12]": [
+      "memory.outputs[8][12]",
+      70348
+     ],
+     "dout[13]": [
+      "memory.outputs[8][13]",
+      70458
+     ],
+     "dout[14]": [
+      "memory.outputs[8][14]",
+      70534
+     ],
+     "dout[15]": [
+      "memory.outputs[8][15]",
+      70393
+     ],
+     "dout[16]": [
+      "memory.outputs[8][16]",
+      70562
+     ],
+     "dout[17]": [
+      "memory.outputs[8][17]",
+      70483
+     ],
+     "dout[18]": [
+      "memory.outputs[8][18]",
+      70533
+     ],
+     "dout[19]": [
+      "memory.outputs[8][19]",
+      70592
+     ],
+     "dout[1]": [
+      "memory.outputs[8][1]",
+      70172
+     ],
+     "dout[20]": [
+      "memory.outputs[8][20]",
+      70607
+     ],
+     "dout[21]": [
+      "memory.outputs[8][21]",
+      70446
+     ],
+     "dout[22]": [
+      "memory.outputs[8][22]",
+      70459
+     ],
+     "dout[23]": [
+      "memory.outputs[8][23]",
+      70616
+     ],
+     "dout[24]": [
+      "memory.outputs[8][24]",
+      70573
+     ],
+     "dout[25]": [
+      "memory.outputs[8][25]",
+      70653
+     ],
+     "dout[26]": [
+      "memory.outputs[8][26]",
+      70658
+     ],
+     "dout[27]": [
+      "memory.outputs[8][27]",
+      70662
+     ],
+     "dout[28]": [
+      "memory.outputs[8][28]",
+      70521
+     ],
+     "dout[29]": [
+      "memory.outputs[8][29]",
+      70635
+     ],
+     "dout[2]": [
+      "memory.outputs[8][2]",
+      70288
+     ],
+     "dout[30]": [
+      "memory.outputs[8][30]",
+      70591
+     ],
+     "dout[31]": [
+      "memory.outputs[8][31]",
+      70586
+     ],
+     "dout[3]": [
+      "memory.outputs[8][3]",
+      70286
+     ],
+     "dout[4]": [
+      "memory.outputs[8][4]",
+      70173
+     ],
+     "dout[5]": [
+      "memory.outputs[8][5]",
+      70323
+     ],
+     "dout[6]": [
+      "memory.outputs[8][6]",
+      70248
+     ],
+     "dout[7]": [
+      "memory.outputs[8][7]",
+      70346
+     ],
+     "dout[8]": [
+      "memory.outputs[8][8]",
+      70289
+     ],
+     "dout[9]": [
+      "memory.outputs[8][9]",
+      70287
+     ],
+     "rstb": [
+      "net1408",
+      70285
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "net12562",
+      69189
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_ss3_1481811",
+      70335
+     ],
+     "wmask[1]": [
+      "net13422",
+      70235
+     ],
+     "wmask[2]": [
+      "ECO_SRAM_NET_ss3_1431806",
+      70563
+     ],
+     "wmask[3]": [
+      "ECO_SRAM_NET_ss3_1471810",
+      70644
+     ]
+    },
+    "memory.g_bank\\[9\\].u_mem": {
+     "addr[0]": [
+      "net12582",
+      70028
+     ],
+     "addr[1]": [
+      "net14778",
+      69997
+     ],
+     "addr[2]": [
+      "ECO_SRAM_NET_1796695648_27214",
+      70192
+     ],
+     "addr[3]": [
+      "ECO_SRAM_NET_1796695648_28215",
+      70155
+     ],
+     "addr[4]": [
+      "ECO_SRAM_NET_ss3_1521815",
+      70169
+     ],
+     "addr[5]": [
+      "ECO_SRAM_NET_ss3_1501813",
+      70148
+     ],
+     "addr[6]": [
+      "net13419",
+      69863
+     ],
+     "addr[7]": [
+      "ECO_SRAM_NET_ss3_1511814",
+      70134
+     ],
+     "ce": [
+      "ECO_SRAM_NET_ss3_1491812",
+      70244
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_11_OUT14312",
+      70257
+     ],
+     "din[0]": [
+      "net13381",
+      69777
+     ],
+     "din[10]": [
+      "net13324",
+      70012
+     ],
+     "din[11]": [
+      "net13382",
+      67963
+     ],
+     "din[12]": [
+      "net13325",
+      70060
+     ],
+     "din[13]": [
+      "net13326",
+      70051
+     ],
+     "din[14]": [
+      "net13383",
+      66900
+     ],
+     "din[15]": [
+      "net13384",
+      68159
+     ],
+     "din[16]": [
+      "net13318",
+      70080
+     ],
+     "din[17]": [
+      "net13362",
+      70387
+     ],
+     "din[18]": [
+      "net13319",
+      70211
+     ],
+     "din[19]": [
+      "ECO_SRAM_NET_ss3_1531816",
+      70593
+     ],
+     "din[1]": [
+      "net13406",
+      65415
+     ],
+     "din[20]": [
+      "ECO_SRAM_NET_ss3_1541817",
+      70613
+     ],
+     "din[21]": [
+      "ECO_SRAM_NET_ss3_1561819",
+      70617
+     ],
+     "din[22]": [
+      "SRAM_DATA_OUT_314731",
+      70625
+     ],
+     "din[23]": [
+      "net811",
+      70520
+     ],
+     "din[24]": [
+      "net792",
+      70524
+     ],
+     "din[25]": [
+      "ECO_SRAM_NET_ss3_1571820",
+      70652
+     ],
+     "din[26]": [
+      "ECO_SRAM_NET_ss3_1581821",
+      70657
+     ],
+     "din[27]": [
+      "ECO_SRAM_NET_ss3_1611824",
+      70661
+     ],
+     "din[28]": [
+      "net716",
+      70582
+     ],
+     "din[29]": [
+      "net13387",
+      70277
+     ],
+     "din[2]": [
+      "ECO_SRAM_NET_1796695648_29216",
+      70367
+     ],
+     "din[30]": [
+      "SRAM_DATA_OUT_414732",
+      70671
+     ],
+     "din[31]": [
+      "net13388",
+      70585
+     ],
+     "din[3]": [
+      "ECO_SRAM_NET_1796731200_10244",
+      70390
+     ],
+     "din[4]": [
+      "ECO_SRAM_NET_1796731200_11245",
+      70408
+     ],
+     "din[5]": [
+      "ECO_SRAM_NET_ss3_1601823",
+      70420
+     ],
+     "din[6]": [
+      "ECO_SRAM_NET_1796731200_9243",
+      70419
+     ],
+     "din[7]": [
+      "ECO_SRAM_NET_1796695648_30217",
+      70443
+     ],
+     "din[8]": [
+      "net13322",
+      69994
+     ],
+     "din[9]": [
+      "net13323",
+      70007
+     ],
+     "dout[0]": [
+      "memory.outputs[9][0]",
+      70208
+     ],
+     "dout[10]": [
+      "memory.outputs[9][10]",
+      70479
+     ],
+     "dout[11]": [
+      "memory.outputs[9][11]",
+      70506
+     ],
+     "dout[12]": [
+      "memory.outputs[9][12]",
+      70513
+     ],
+     "dout[13]": [
+      "memory.outputs[9][13]",
+      70535
+     ],
+     "dout[14]": [
+      "memory.outputs[9][14]",
+      70497
+     ],
+     "dout[15]": [
+      "memory.outputs[9][15]",
+      70429
+     ],
+     "dout[16]": [
+      "memory.outputs[9][16]",
+      70454
+     ],
+     "dout[17]": [
+      "memory.outputs[9][17]",
+      70571
+     ],
+     "dout[18]": [
+      "memory.outputs[9][18]",
+      70560
+     ],
+     "dout[19]": [
+      "memory.outputs[9][19]",
+      70499
+     ],
+     "dout[1]": [
+      "memory.outputs[9][1]",
+      70330
+     ],
+     "dout[20]": [
+      "memory.outputs[9][20]",
+      70498
+     ],
+     "dout[21]": [
+      "memory.outputs[9][21]",
+      70496
+     ],
+     "dout[22]": [
+      "memory.outputs[9][22]",
+      70468
+     ],
+     "dout[23]": [
+      "memory.outputs[9][23]",
+      70528
+     ],
+     "dout[24]": [
+      "memory.outputs[9][24]",
+      70626
+     ],
+     "dout[25]": [
+      "memory.outputs[9][25]",
+      70651
+     ],
+     "dout[26]": [
+      "memory.outputs[9][26]",
+      70467
+     ],
+     "dout[27]": [
+      "memory.outputs[9][27]",
+      70530
+     ],
+     "dout[28]": [
+      "memory.outputs[9][28]",
+      70667
+     ],
+     "dout[29]": [
+      "memory.outputs[9][29]",
+      70594
+     ],
+     "dout[2]": [
+      "memory.outputs[9][2]",
+      70306
+     ],
+     "dout[30]": [
+      "memory.outputs[9][30]",
+      70673
+     ],
+     "dout[31]": [
+      "memory.outputs[9][31]",
+      70623
+     ],
+     "dout[3]": [
+      "memory.outputs[9][3]",
+      70170
+     ],
+     "dout[4]": [
+      "memory.outputs[9][4]",
+      70259
+     ],
+     "dout[5]": [
+      "memory.outputs[9][5]",
+      70363
+     ],
+     "dout[6]": [
+      "memory.outputs[9][6]",
+      70435
+     ],
+     "dout[7]": [
+      "memory.outputs[9][7]",
+      70284
+     ],
+     "dout[8]": [
+      "memory.outputs[9][8]",
+      70444
+     ],
+     "dout[9]": [
+      "memory.outputs[9][9]",
+      70453
+     ],
+     "rstb": [
+      "net1409",
+      70283
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "net12559",
+      70097
+     ],
+     "wmask[0]": [
+      "net13399",
+      61859
+     ],
+     "wmask[1]": [
+      "ECO_SRAM_NET_ss3_1591822",
+      70442
+     ],
+     "wmask[2]": [
+      "ECO_SRAM_NET_ss3_1551818",
+      70561
+     ],
+     "wmask[3]": [
+      "net13380",
+      62095
+     ]
+    },
+    "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.u_mem": {
+     "addr[0]": [
+      "ECO_SRAM_NET_ss3_1711834",
+      24210
+     ],
+     "addr[1]": [
+      "ECO_SRAM_NET_ss4_101943",
+      23968
+     ],
+     "addr[2]": [
+      "ECO_SRAM_NET_ss3_1651828",
+      23269
+     ],
+     "addr[3]": [
+      "ECO_SRAM_NET_ss3_1641827",
+      23078
+     ],
+     "addr[4]": [
+      "ECO_SRAM_NET_ss3_1621825",
+      22487
+     ],
+     "addr[5]": [
+      "ECO_SRAM_NET_ss3_1631826",
+      22048
+     ],
+     "addr[6]": [
+      "ECO_SRAM_NET_ss3_1661829",
+      21636
+     ],
+     "addr[7]": [
+      "ECO_SRAM_NET_1796695648_33220",
+      21156
+     ],
+     "ce": [
+      "ECO_SRAM_NET_ss3_1701833",
+      24560
+     ],
+     "clk": [
+      "SRAM_CLK_LEAF_12_OUT14313",
+      24972
+     ],
+     "din[0]": [
+      "ECO_SRAM_NET_ss3_1901853",
+      27109
+     ],
+     "din[10]": [
+      "ECO_SRAM_NET_ss3_1871850",
+      30602
+     ],
+     "din[11]": [
+      "ECO_SRAM_NET_ss3_1811844",
+      30929
+     ],
+     "din[12]": [
+      "ECO_SRAM_NET_ss3_1821845",
+      31285
+     ],
+     "din[13]": [
+      "net12260",
+      27978
+     ],
+     "din[14]": [
+      "ECO_SRAM_NET_ss3_1741837",
+      32040
+     ],
+     "din[15]": [
+      "net12258",
+      29039
+     ],
+     "din[16]": [
+      "ECO_SRAM_NET_ss3_1831846",
+      32702
+     ],
+     "din[17]": [
+      "net12256",
+      29787
+     ],
+     "din[18]": [
+      "ECO_SRAM_NET_ss3_1841847",
+      33527
+     ],
+     "din[19]": [
+      "ECO_SRAM_NET_ss4_131946",
+      33836
+     ],
+     "din[1]": [
+      "ECO_SRAM_NET_ss4_111944",
+      27510
+     ],
+     "din[20]": [
+      "ECO_SRAM_NET_ss3_1891852",
+      34187
+     ],
+     "din[21]": [
+      "ECO_SRAM_NET_ss4_151948",
+      34644
+     ],
+     "din[22]": [
+      "ECO_SRAM_NET_ss3_1791842",
+      35024
+     ],
+     "din[23]": [
+      "ECO_SRAM_NET_ss3_1861849",
+      35153
+     ],
+     "din[24]": [
+      "ECO_SRAM_NET_ss3_1881851",
+      35599
+     ],
+     "din[25]": [
+      "ECO_SRAM_NET_ss3_1771840",
+      35733
+     ],
+     "din[26]": [
+      "ECO_SRAM_NET_ss3_1921855",
+      36313
+     ],
+     "din[27]": [
+      "ECO_SRAM_NET_ss4_121945",
+      36635
+     ],
+     "din[28]": [
+      "ECO_SRAM_NET_ss3_1911854",
+      36956
+     ],
+     "din[29]": [
+      "ECO_SRAM_NET_ss4_141947",
+      37290
+     ],
+     "din[2]": [
+      "ECO_SRAM_NET_ss3_1761839",
+      27800
+     ],
+     "din[30]": [
+      "net997",
+      35110
+     ],
+     "din[31]": [
+      "ECO_SRAM_NET_ss3_1851848",
+      37896
+     ],
+     "din[3]": [
+      "ECO_SRAM_NET_ss3_1751838",
+      28154
+     ],
+     "din[4]": [
+      "net12238",
+      24524
+     ],
+     "din[5]": [
+      "ECO_SRAM_NET_ss3_1731836",
+      28857
+     ],
+     "din[6]": [
+      "ECO_SRAM_NET_ss3_1801843",
+      29269
+     ],
+     "din[7]": [
+      "net12235",
+      25443
+     ],
+     "din[8]": [
+      "ECO_SRAM_NET_ss3_1721835",
+      29926
+     ],
+     "din[9]": [
+      "ECO_SRAM_NET_ss3_1781841",
+      30301
+     ],
+     "dout[0]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[0]",
+      26245
+     ],
+     "dout[10]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[10]",
+      30362
+     ],
+     "dout[11]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[11]",
+      30302
+     ],
+     "dout[12]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[12]",
+      30364
+     ],
+     "dout[13]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[13]",
+      30681
+     ],
+     "dout[14]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[14]",
+      30522
+     ],
+     "dout[15]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[15]",
+      30092
+     ],
+     "dout[16]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[16]",
+      31649
+     ],
+     "dout[17]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[17]",
+      32293
+     ],
+     "dout[18]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[18]",
+      32539
+     ],
+     "dout[19]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[19]",
+      32872
+     ],
+     "dout[1]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[1]",
+      26342
+     ],
+     "dout[20]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[20]",
+      33021
+     ],
+     "dout[21]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[21]",
+      33528
+     ],
+     "dout[22]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[22]",
+      33917
+     ],
+     "dout[23]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[23]",
+      34255
+     ],
+     "dout[24]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[24]",
+      34736
+     ],
+     "dout[25]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[25]",
+      35025
+     ],
+     "dout[26]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[26]",
+      35444
+     ],
+     "dout[27]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[27]",
+      34835
+     ],
+     "dout[28]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[28]",
+      36105
+     ],
+     "dout[29]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[29]",
+      36004
+     ],
+     "dout[2]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[2]",
+      26927
+     ],
+     "dout[30]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[30]",
+      35600
+     ],
+     "dout[31]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[31]",
+      36383
+     ],
+     "dout[3]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[3]",
+      27184
+     ],
+     "dout[4]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[4]",
+      27568
+     ],
+     "dout[5]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[5]",
+      27865
+     ],
+     "dout[6]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[6]",
+      28044
+     ],
+     "dout[7]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[7]",
+      28470
+     ],
+     "dout[8]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[8]",
+      28859
+     ],
+     "dout[9]": [
+      "npu.cmd.u_engine.u_post.u_gemm.u_npu.u_npu.u_sram.sram_dout[9]",
+      29353
+     ],
+     "rstb": [
+      "net1444",
+      25503
+     ],
+     "vdd": [
+      "VDD",
+      307
+     ],
+     "vss": [
+      "VSS",
+      70678
+     ],
+     "we": [
+      "ECO_SRAM_NET_ss3_1671830",
+      24410
+     ],
+     "wmask[0]": [
+      "ECO_SRAM_NET_ss3_1681831",
+      26926
+     ],
+     "wmask[1]": [
+      "ECO_SRAM_NET_1796695648_32219",
+      29925
+     ],
+     "wmask[2]": [
+      "ECO_SRAM_NET_1796695648_31218",
+      32701
+     ],
+     "wmask[3]": [
+      "ECO_SRAM_NET_ss3_1691832",
+      35443
+     ]
+    }
+   },
+   "summary": {
+    "deliberately_open": 391,
+    "missing": 0,
+    "net_groups": 70678,
+    "opens": 0,
+    "shorts": 0,
+    "singleton_groups": 391,
+    "terminal_sha256": "94eec0ee89aafb7d8e4e41a9ad27ddd196976f0305ffb8a2af7b8c9879676c5d",
+    "wired": 1191598
+   },
+   "unconnected_counts": {
+    "sky130_fd_sc_hd__bufinv_16/Y": 4,
+    "sky130_fd_sc_hd__bufinv_8/Y": 4,
+    "sky130_fd_sc_hd__clkbuf_1/X": 239,
+    "sky130_fd_sc_hd__clkbuf_16/X": 2,
+    "sky130_fd_sc_hd__clkbuf_4/X": 3,
+    "sky130_fd_sc_hd__clkbuf_8/X": 7,
+    "sky130_fd_sc_hd__clkinv_16/Y": 10,
+    "sky130_fd_sc_hd__clkinv_2/Y": 6,
+    "sky130_fd_sc_hd__clkinv_4/Y": 8,
+    "sky130_fd_sc_hd__clkinv_8/Y": 15,
+    "sky130_fd_sc_hd__clkinvlp_4/Y": 2,
+    "sky130_fd_sc_hd__conb_1/HI": 10,
+    "sky130_fd_sc_hd__inv_12/Y": 15,
+    "sky130_fd_sc_hd__inv_16/Y": 24,
+    "sky130_fd_sc_hd__inv_4/Y": 4,
+    "sky130_fd_sc_hd__inv_6/Y": 19,
+    "sky130_fd_sc_hd__inv_8/Y": 19
+   },
+   "unique_physical_clusters": 70957,
+   "via_occurrences": 826004
+  },
+  "openframe_project_wrapper": {
+   "checked_device_masters": 246,
+   "checked_well_markers": 2,
+   "expected": {
+    "assigns": 563,
+    "external": 887,
+    "gl_sha256": "e76c02f6d01c9106414b521de81d13cedf9c8ca22b9de853c91f701c92b35367",
+    "instances": 8,
+    "master_count": 6,
+    "masters": {
+     "morphcore_soc": 1,
+     "sky130_fd_sc_hd__buf_16": 1,
+     "sky130_fd_sc_hd__fill_2": 2,
+     "sky130_fd_sc_hd__tapvpwrvgnd_1": 2,
+     "vccd1_connection": 1,
+     "vssd1_connection": 1
+    },
+    "odb_sha256": "dbd567bec07fecca26b7e480fa2ca421281bb32a655c005e40d083d1294f918f",
+    "passed": true,
+    "terminals": 40,
+    "top": "openframe_project_wrapper",
+    "tsv_sha256": "4b644eec9698dfeba132f04c5c5b64292b6f7f195e27b23fd0ab00110f87fd81",
+    "unconnected": 0
+   },
+   "power_bridges": {
+    "vccd1_connection": {
+     "bridge-1": [
+      "vccd1",
+      78,
+      3167480,
+      4339585
+     ],
+     "bridge-2": [
+      "vssd1",
+      347,
+      3167480,
+      4364705
+     ],
+     "bridge-3": [
+      "vccd1",
+      78,
+      3167480,
+      4389810
+     ]
+    },
+    "vssd1_connection": {
+     "bridge-1": [
+      "vssd1",
+      347,
+      3167480,
+      2100585
+     ],
+     "bridge-2": [
+      "vccd1",
+      78,
+      3167480,
+      2125705
+     ],
+     "bridge-3": [
+      "vssd1",
+      347,
+      3167480,
+      2150810
+     ]
+    }
+   },
+   "sram_ports": {},
+   "summary": {
+    "deliberately_open": 0,
+    "missing": 0,
+    "net_groups": 347,
+    "opens": 0,
+    "shorts": 0,
+    "singleton_groups": 236,
+    "terminal_sha256": "1702d003bbe0aced7a0765e4017577c18c482aa08378ab4e869d70b6556c64a6",
+    "wired": 1281
+   },
+   "unconnected_counts": {},
+   "unique_physical_clusters": 347,
+   "via_occurrences": 0
+  }
+ },
+ "core_contacts": 298,
+ "gds": "594cb073c0ff710840fa4d86d14716a8d6f52ab72c244af36ca2071ed83efc45",
+ "geometry_pin_checks": 1236,
+ "labels": 913,
+ "negative_controls": {
+  "crossed SRAM din[0:1]": "('open', 'morphcore_soc', 'memory.g_bank\\\\[0\\\\].u_mem/din[0]', 'net25', 3764, 3841, 'net14748')",
+  "inverted gpio_oeb[0]": "('open', 'openframe_project_wrapper', 'gpio_oeb[0]', 'gpio_loopback_one[0]', 90, 88, 'gpio_loopback_zero[0]')",
+  "open clock": "('missing physical terminal', 'morphcore_soc', 'mprj/clk_i', 'clk_i')",
+  "power short": "('open', 'morphcore_soc', 'mprj/VDD', 'VDD', 307, 70678, 'VSS')"
+ },
+ "passed": true,
+ "physical_input_sha256": {
+  "bridges.json": "fe488d6b3ef690137e9aac1a3316c02ea3f37a33cd3ccbb8afdd5135358785cc",
+  "bulk.json": "72406e3571cae9245628cd901d21cbe321bea21ecf77937ec18d36fdceabf006",
+  "cells.tsv.gz": "8159cc65ec8865e197e4342e65c9503e1034c5d46b018ba7997bd2db46f2625f",
+  "core-contacts.json": "c65d90d1092d5ab511d3db0d8210a0f4f42e10afb5b0c89464738d98980fe9f1",
+  "hierarchy.json": "0f4e1017247baaec9d2c0180b382f9661edd4a2165eabf805b3938af5c9819c5",
+  "landings.json": "29ef02b598e8886e2a3d6576da22ccc8b961a366866ef8a4fab75f404d22ac6a",
+  "nodes.tsv.gz": "05b132a3c320439a5888eda31bdfdb76315ae9a399a6c322d9b980cd1f73205c"
+ },
+ "top_logical_nets": 325
+}

@@ -1,0 +1,207 @@
+{
+  "body_taps": {
+    "contacts": 6,
+    "nwell_regions": 1,
+    "regions": 4
+  },
+  "boundary_labels": 913,
+  "cells": 353,
+  "checks": {
+    "golden_pin_xor_and_outside_die_xor": "pass"
+  },
+  "core_contacts": {
+    "met2": {
+      "count": 2,
+      "interface_area_nm2": 56700,
+      "nets": {
+        "gpio_in[39]": 1,
+        "gpio_out[40]": 1
+      }
+    },
+    "met3": {
+      "count": 18,
+      "interface_area_nm2": 1095000,
+      "nets": {
+        "gpio_in[0]": 1,
+        "gpio_in[2]": 1,
+        "gpio_in[36]": 1,
+        "gpio_in[37]": 1,
+        "gpio_in[3]": 1,
+        "gpio_in[5]": 1,
+        "gpio_in[6]": 1,
+        "gpio_in[7]": 1,
+        "gpio_in[8]": 1,
+        "gpio_out[10]": 1,
+        "gpio_out[11]": 1,
+        "gpio_out[12]": 1,
+        "gpio_out[13]": 1,
+        "gpio_out[14]": 1,
+        "gpio_out[15]": 1,
+        "gpio_out[16]": 1,
+        "gpio_out[9]": 1,
+        "rst_buf_n": 1
+      }
+    },
+    "met4": {
+      "count": 0,
+      "interface_area_nm2": 0,
+      "nets": {}
+    },
+    "met5": {
+      "count": 278,
+      "interface_area_nm2": 711680000,
+      "nets": {
+        "vccd1": 138,
+        "vssd1": 140
+      }
+    }
+  },
+  "distinct_electrical_groups": 348,
+  "extracted_clusters": 348,
+  "gds_sha256": "594cb073c0ff710840fa4d86d14716a8d6f52ab72c244af36ca2071ed83efc45",
+  "hd_pin_labels": {
+    "A": 2,
+    "VGND": 5,
+    "VNB": 3,
+    "VPB": 3,
+    "VPWR": 5,
+    "X": 2
+  },
+  "opens": {},
+  "physical_probes": 1236,
+  "shorts": {},
+  "signal_contacts": {
+    "clk_i": {
+      "layer": 70,
+      "net": "gpio_in[0]",
+      "overlap_bbox_nm": "(2969450,1223550;2969850,1223850)",
+      "overlap_nm2": 120000
+    },
+    "gpio_i[0]": {
+      "layer": 70,
+      "net": "gpio_in[2]",
+      "overlap_bbox_nm": "(2969450,1840990;2969600,1841290)",
+      "overlap_nm2": 45000
+    },
+    "gpio_i[1]": {
+      "layer": 70,
+      "net": "gpio_in[3]",
+      "overlap_bbox_nm": "(2969450,1854590;2969600,1854890)",
+      "overlap_nm2": 45000
+    },
+    "gpio_i[2]": {
+      "layer": 70,
+      "net": "gpio_in[36]",
+      "overlap_bbox_nm": "(1250050,1926670;1250550,1926970)",
+      "overlap_nm2": 150000
+    },
+    "gpio_i[3]": {
+      "layer": 70,
+      "net": "gpio_in[5]",
+      "overlap_bbox_nm": "(2969450,1819230;2969600,1819530)",
+      "overlap_nm2": 45000
+    },
+    "gpio_i[4]": {
+      "layer": 69,
+      "net": "gpio_in[39]",
+      "overlap_bbox_nm": "(2138880,950050;2139020,950310)",
+      "overlap_nm2": 36400
+    },
+    "gpio_i[5]": {
+      "layer": 70,
+      "net": "gpio_in[6]",
+      "overlap_bbox_nm": "(2969450,1853230;2969600,1853530)",
+      "overlap_nm2": 45000
+    },
+    "gpio_i[6]": {
+      "layer": 70,
+      "net": "gpio_in[7]",
+      "overlap_bbox_nm": "(2969450,1860030;2969600,1860330)",
+      "overlap_nm2": 45000
+    },
+    "gpio_i[7]": {
+      "layer": 70,
+      "net": "gpio_in[8]",
+      "overlap_bbox_nm": "(2969450,1827390;2969600,1827690)",
+      "overlap_nm2": 45000
+    },
+    "gpio_o[0]": {
+      "layer": 70,
+      "net": "gpio_out[9]",
+      "overlap_bbox_nm": "(2969450,1866830;2969600,1867130)",
+      "overlap_nm2": 45000
+    },
+    "gpio_o[1]": {
+      "layer": 70,
+      "net": "gpio_out[10]",
+      "overlap_bbox_nm": "(2969450,1898110;2969600,1898410)",
+      "overlap_nm2": 45000
+    },
+    "gpio_o[2]": {
+      "layer": 70,
+      "net": "gpio_out[11]",
+      "overlap_bbox_nm": "(2969450,1899470;2969600,1899770)",
+      "overlap_nm2": 45000
+    },
+    "gpio_o[3]": {
+      "layer": 70,
+      "net": "gpio_out[12]",
+      "overlap_bbox_nm": "(2969450,1869550;2969600,1869850)",
+      "overlap_nm2": 45000
+    },
+    "gpio_o[4]": {
+      "layer": 70,
+      "net": "gpio_out[13]",
+      "overlap_bbox_nm": "(2969450,1879070;2969600,1879370)",
+      "overlap_nm2": 45000
+    },
+    "gpio_o[5]": {
+      "layer": 70,
+      "net": "gpio_out[14]",
+      "overlap_bbox_nm": "(2969450,1880430;2969600,1880730)",
+      "overlap_nm2": 45000
+    },
+    "gpio_o[6]": {
+      "layer": 70,
+      "net": "gpio_out[15]",
+      "overlap_bbox_nm": "(2969450,1868190;2969600,1868490)",
+      "overlap_nm2": 45000
+    },
+    "gpio_o[7]": {
+      "layer": 70,
+      "net": "gpio_out[16]",
+      "overlap_bbox_nm": "(2969450,1885870;2969600,1886170)",
+      "overlap_nm2": 45000
+    },
+    "rst_ni": {
+      "layer": 70,
+      "net": "rst_buf_n",
+      "overlap_bbox_nm": "(2969450,1495550;2969600,1495850)",
+      "overlap_nm2": 45000
+    },
+    "uart_rx_i": {
+      "layer": 70,
+      "net": "gpio_in[37]",
+      "overlap_bbox_nm": "(1250050,1827390;1250550,1827690)",
+      "overlap_nm2": 150000
+    },
+    "uart_tx_o": {
+      "layer": 69,
+      "net": "gpio_out[40]",
+      "overlap_bbox_nm": "(2137960,950340;2138100,950485)",
+      "overlap_nm2": 20300
+    }
+  },
+  "supply_probes": {
+    "vccd1": 151,
+    "vssd1": 153
+  },
+  "unprobed_clusters": [],
+  "via_counts": {
+    "via0": 58,
+    "via1": 10,
+    "via2": 698,
+    "via3": 17528,
+    "via4": 284400
+  }
+}

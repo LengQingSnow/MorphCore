@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="775" viewBox="0 0 1120 775" role="img" aria-labelledby="t d" lang="en">
+<title id="t">Three corners, two library-loading checks</title><desc id="d">One SDC and one combined SPEF. Blue uses a single process for all corners. Green runs a fresh process for each corner.</desc>
+<rect x="0" y="0" width="1120" height="775" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    36B</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">STATIC TIMING   /   50 MHz</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">Three corners, two library-loading checks</text>
+<text x="46" y="135" fill="#6C695E" font-size="18.9" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">One SDC and one combined SPEF. Blue uses a single process for all corners. Green runs a fresh process for each corner.</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"></path>
+</g>
+<text x="486" y="202" fill="#3D3929" font-size="21" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Setup WNS  /  ns</text>
+<path d="M303 222L673 222" stroke="#CBC7BC" stroke-width="1" fill="none"></path>
+<text x="46" y="277" fill="#3D3929" font-size="27" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">TT</text>
+<text x="46" y="307" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">25 °C   ·   1.80 V</text>
+<rect x="303" y="260" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="303" y="260" width="200.228" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="666" y="274" fill="#416380" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+5.538210</text>
+<rect x="303" y="292" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="303" y="292" width="200.228" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="666" y="306" fill="#356B55" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+5.538210</text>
+<path d="M46 340L1074 340" stroke="#CBC7BC" stroke-width="1" fill="none"></path>
+<text x="46" y="391" fill="#3D3929" font-size="27" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">SS</text>
+<text x="46" y="421" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">100 °C   ·   1.60 V</text>
+<rect x="303" y="374" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="303" y="374" width="4.604" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="666" y="388" fill="#416380" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+0.127349</text>
+<rect x="303" y="406" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="303" y="406" width="4.486" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="666" y="420" fill="#356B55" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+0.124084</text>
+<path d="M46 454L1074 454" stroke="#CBC7BC" stroke-width="1" fill="none"></path>
+<text x="46" y="505" fill="#3D3929" font-size="27" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">FF</text>
+<text x="46" y="535" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">−40 °C   ·   1.95 V</text>
+<rect x="303" y="488" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="303" y="488" width="229.137" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="666" y="502" fill="#416380" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+6.337821</text>
+<rect x="303" y="520" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="303" y="520" width="229.014" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="666" y="534" fill="#356B55" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+6.334417</text>
+<path d="M46 568L1074 568" stroke="#CBC7BC" stroke-width="1" fill="none"></path>
+<text x="882" y="202" fill="#3D3929" font-size="21" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Hold WNS  /  ns</text>
+<path d="M699 222L1069 222" stroke="#CBC7BC" stroke-width="1" fill="none"></path>
+<rect x="699" y="260" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="699" y="260" width="111.455" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="1062" y="274" fill="#416380" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+0.180225</text>
+<rect x="699" y="292" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="699" y="292" width="111.455" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="1062" y="306" fill="#356B55" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+0.180225</text>
+<path d="M46 340L1074 340" stroke="#CBC7BC" stroke-width="1" fill="none"></path>
+<rect x="699" y="374" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="699" y="374" width="224.221" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="1062" y="388" fill="#416380" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+0.362570</text>
+<rect x="699" y="406" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="699" y="406" width="220.131" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="1062" y="420" fill="#356B55" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+0.355957</text>
+<path d="M46 454L1074 454" stroke="#CBC7BC" stroke-width="1" fill="none"></path>
+<rect x="699" y="488" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="699" y="488" width="67.744" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="1062" y="502" fill="#416380" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+0.109544</text>
+<rect x="699" y="520" width="235" height="14" rx="0" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<rect x="699" y="520" width="68.959" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="1062" y="534" fill="#356B55" font-size="20" font-weight="600" text-anchor="end" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace">+0.111507</text>
+<path d="M46 568L1074 568" stroke="#CBC7BC" stroke-width="1" fill="none"></path>
+<rect x="46" y="599" width="14" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="70" y="612" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Joint process</text>
+<rect x="299" y="599" width="14" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="323" y="612" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Isolated processes</text>
+<text x="1074" y="612" fill="#3D3929" font-size="18" font-weight="600" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">All setup and hold TNS values are zero</text>
+<rect x="46" y="642" width="1028" height="54" rx="0" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"></rect>
+<text x="560" y="677" fill="#356B55" font-size="21" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1008">Minimum setup 124.084 ps (isolated SS)    ·    Minimum hold 109.544 ps (joint FF)</text>
+<g id="caption">
+<path d="M46 716L1074 716" stroke="#CBC7BC" stroke-width="1.2" fill="none"></path>
+<text x="46" y="750" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">The columns have separate scales. Isolated runs check sensitivity to pin capacitance from the first Liberty library.</text>
+</g>
+</svg>

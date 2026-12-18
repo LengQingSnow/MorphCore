@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="763" viewBox="0 0 1120 763" role="img" aria-labelledby="t d" lang="en">
+<title id="t">How the 44 GPIOs are assigned</title><desc id="d">Read the GPIO number above each function. Input bits 2 and 4 are on GPIOs 36 and 39.</desc>
+<rect x="0" y="0" width="1120" height="763" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    30</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">INTEGRATION   /   USER AREA</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">How the 44 GPIOs are assigned</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">Read the GPIO number above each function. Input bits 2 and 4 are on GPIOs 36 and 39.</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<rect x="46" y="185" width="86" height="72" rx="3" fill="#F2E2D8" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="89" y="209" fill="#AE4C2A" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">00</text>
+<text x="89" y="240" fill="#AE4C2A" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">CLK</text>
+<rect x="140" y="185" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="183" y="209" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">01</text>
+<text x="183" y="240" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="234" y="185" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="277" y="209" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">02</text>
+<text x="277" y="240" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">I[0]</text>
+<rect x="328" y="185" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="371" y="209" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">03</text>
+<text x="371" y="240" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">I[1]</text>
+<rect x="422" y="185" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="465" y="209" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">04</text>
+<text x="465" y="240" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="516" y="185" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="559" y="209" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">05</text>
+<text x="559" y="240" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">I[3]</text>
+<rect x="610" y="185" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="653" y="209" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">06</text>
+<text x="653" y="240" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">I[5]</text>
+<rect x="704" y="185" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="747" y="209" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">07</text>
+<text x="747" y="240" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">I[6]</text>
+<rect x="798" y="185" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="841" y="209" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">08</text>
+<text x="841" y="240" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">I[7]</text>
+<rect x="892" y="185" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="935" y="209" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">09</text>
+<text x="935" y="240" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">O[0]</text>
+<rect x="986" y="185" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="1029" y="209" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">10</text>
+<text x="1029" y="240" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">O[1]</text>
+<rect x="46" y="265" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="89" y="289" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">11</text>
+<text x="89" y="320" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">O[2]</text>
+<rect x="140" y="265" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="183" y="289" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">12</text>
+<text x="183" y="320" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">O[3]</text>
+<rect x="234" y="265" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="277" y="289" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">13</text>
+<text x="277" y="320" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">O[4]</text>
+<rect x="328" y="265" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="371" y="289" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">14</text>
+<text x="371" y="320" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">O[5]</text>
+<rect x="422" y="265" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="465" y="289" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">15</text>
+<text x="465" y="320" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">O[6]</text>
+<rect x="516" y="265" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="559" y="289" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">16</text>
+<text x="559" y="320" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">O[7]</text>
+<rect x="610" y="265" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="653" y="289" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">17</text>
+<text x="653" y="320" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="704" y="265" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="747" y="289" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">18</text>
+<text x="747" y="320" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="798" y="265" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="841" y="289" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">19</text>
+<text x="841" y="320" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="892" y="265" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="935" y="289" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">20</text>
+<text x="935" y="320" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="986" y="265" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="1029" y="289" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">21</text>
+<text x="1029" y="320" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="46" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="89" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">22</text>
+<text x="89" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="140" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="183" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">23</text>
+<text x="183" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="234" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="277" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">24</text>
+<text x="277" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="328" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="371" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">25</text>
+<text x="371" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="422" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="465" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">26</text>
+<text x="465" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="516" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="559" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">27</text>
+<text x="559" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="610" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="653" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">28</text>
+<text x="653" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="704" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="747" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">29</text>
+<text x="747" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="798" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="841" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">30</text>
+<text x="841" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="892" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="935" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">31</text>
+<text x="935" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="986" y="345" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="1029" y="369" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">32</text>
+<text x="1029" y="400" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="46" y="425" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="89" y="449" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">33</text>
+<text x="89" y="480" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="140" y="425" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="183" y="449" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">34</text>
+<text x="183" y="480" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="234" y="425" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="277" y="449" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">35</text>
+<text x="277" y="480" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="328" y="425" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="371" y="449" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">36</text>
+<text x="371" y="480" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">I[2]</text>
+<rect x="422" y="425" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="465" y="449" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">37</text>
+<text x="465" y="480" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">RX</text>
+<rect x="516" y="425" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="559" y="449" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">38</text>
+<text x="559" y="480" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="610" y="425" width="86" height="72" rx="3" fill="#E2E9F0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="653" y="449" fill="#416380" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">39</text>
+<text x="653" y="480" fill="#416380" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">I[4]</text>
+<rect x="704" y="425" width="86" height="72" rx="3" fill="#E5E8E0" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="747" y="449" fill="#356B55" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">40</text>
+<text x="747" y="480" fill="#356B55" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">TX</text>
+<rect x="798" y="425" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="841" y="449" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">41</text>
+<text x="841" y="480" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="892" y="425" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="935" y="449" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">42</text>
+<text x="935" y="480" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="986" y="425" width="86" height="72" rx="3" fill="#E8E5DC" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="1029" y="449" fill="#6C695E" font-size="17" font-weight="400" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">43</text>
+<text x="1029" y="480" fill="#6C695E" font-size="22" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">—</text>
+<rect x="47" y="525" width="14" height="14" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="71" y="538" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Clock</text>
+<rect x="240" y="525" width="14" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="264" y="538" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Inputs I and RX</text>
+<rect x="512" y="525" width="14" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="536" y="538" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Outputs O and TX</text>
+<rect x="812" y="525" width="14" height="14" rx="0" fill="#6C695E" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="836" y="538" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">25 unused</text>
+<path d="M46 562L1074 562" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="46" y="600" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Inputs 0 → 7</text>
+<text x="307" y="600" fill="#3D3929" font-size="21" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="755">02    03    36    05    39    06    07    08</text>
+<text x="46" y="638" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Outputs 0 → 7</text>
+<text x="307" y="638" fill="#3D3929" font-size="21" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="755">09    10    11    12    13    14    15    16</text>
+<text x="46" y="676" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">Active-low reset</text>
+<text x="307" y="676" fill="#3D3929" font-size="21" font-weight="600" text-anchor="start" font-family="Consolas, 'Liberation Mono', 'Courier New', 'Microsoft YaHei', monospace" data-max="755">resetb_l    →    u_resetbuf    →    rst_buf_n    →    rst_ni</text>
+<g id="caption">
+<path d="M46 704L1074 704" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="738" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">GPIO 37 uses a weak pull-up for UART RX. Reset has a dedicated input outside these 44 GPIOs.</text>
+</g>
+</svg>

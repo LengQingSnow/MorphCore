@@ -1,0 +1,24 @@
+{
+  "mode": "hierarchy",
+  "scope": "diagnostics only",
+  "gds_sha256": "594cb073c0ff710840fa4d86d14716a8d6f52ab72c244af36ca2071ed83efc45",
+  "tool_version": "1.4.0",
+  "expected": [
+    "topcell_check",
+    "illegal_cellname_check",
+    "openram_sram_check",
+    "rom_image_check"
+  ],
+  "status": {
+    "topcell_check": "pass",
+    "illegal_cellname_check": "pass",
+    "openram_sram_check": "pass",
+    "rom_image_check": "pass",
+    "magic_drc": "skip"
+  },
+  "official_passed_as_requested": true,
+  "full_precheck_passed": false,
+  "review_pending": false,
+  "issues": [],
+  "review": []
+}

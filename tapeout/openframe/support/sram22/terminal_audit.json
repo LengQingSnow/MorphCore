@@ -1,0 +1,16 @@
+{
+  "sram_reference_sha256": "9083a97e93bd76b71220ffa636a3837d7f4dbd2d338004f1cf4d88ce4e12e825",
+  "extracted_sha256": "fbe3f6dfbaf9abc51c19bb0555124d32f078a8633f8df4dc29e84ce88d2542fc",
+  "matching_all_transistors_before_parallel_merge": 99565,
+  "warnings": 22514,
+  "unique_nodes": 17448,
+  "warning_histogram_equal_to_tied_source_drain_extraction": true,
+  "source_drain_tied_in_reference_and_layout_by_model_and_WL": {
+    "sky130_fd_pr__nfet_01v8 W0.8 L0.15": 1,
+    "sky130_fd_pr__special_nfet_latch W0.42 L0.15": 569,
+    "sky130_fd_pr__special_nfet_pass W0.14 L0.14": 4700,
+    "sky130_fd_pr__special_pfet_latch W0.14 L0.025": 17216,
+    "sky130_fd_pr__special_pfet_latch W0.14 L0.15": 28
+  },
+  "conclusion": "The node-by-node feedback histogram equals the count of layout devices with a common D/S node. The separately expanded reference agrees by model, width and length. Full connectivity is independently tested by Netgen."
+}

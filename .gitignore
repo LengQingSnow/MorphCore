@@ -89,3 +89,14 @@ credentials.json
 
 # Keep separately delivered teaching materials local
 /output/
+
+# Publish only the curated OpenFrame sources. Keep run directories and large handoff archives local.
+/tapeout/*
+!/tapeout/openframe/
+**/auth.json
+**/.codex/
+**/.opencode/
+**/.env.local
+**/*.pem
+**/*.p12
+**/credentials.json

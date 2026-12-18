@@ -1,0 +1,30 @@
+* NGSPICE file created from morph_leaf_x32.ext - technology: sky130A
+
+.subckt morph_leaf_x32 VNB VPB A X VGND VPWR
+X0 X a_118_297# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15 M=48
+X1 X a_118_297# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15 M=32
+X2 a_118_297# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15 M=6
+X3 VGND A a_118_297# VNB sky130_fd_pr__nfet_01v8 ad=0.1659 pd=1.63 as=0.0588 ps=0.7 w=0.42 l=0.15 M=4
+C0 a_118_297# VPB 1.60497f
+C1 a_118_297# A 0.64376f
+C2 a_118_297# VPWR 1.75378f
+C3 a_118_297# X 5.23905f
+C4 a_118_297# VGND 2.18934f
+C5 VPB A 0.19425f
+C6 VPB VPWR 0.56756f
+C7 VPB X 0.11318f
+C8 VPB VGND 0.02217f
+C9 A VPWR 0.13488f
+C10 A X 0
+C11 A VGND 0.08579f
+C12 VPWR X 5.06127f
+C13 VPWR VGND 0.09743f
+C14 X VGND 1.60817f
+C15 VGND VNB 2.81774f
+C16 X VNB 0.14717f
+C17 VPWR VNB 2.07208f
+C18 A VNB 0.42224f
+C19 VPB VNB 4.94597f
+C20 a_118_297# VNB 3.46519f
+.ends
+

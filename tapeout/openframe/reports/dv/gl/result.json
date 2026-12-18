@@ -1,0 +1,120 @@
+{
+  "pass_all": true,
+  "core_mode": "gl",
+  "full_frame": true,
+  "period_ps": 20000,
+  "harness": "gl",
+  "powered_core": true,
+  "peak_job_MiB": 2430.9,
+  "frequency_mhz": 50.0,
+  "uart_baud": 1562500.0,
+  "timing": "functional",
+  "functional_udp_delay_ps": 1,
+  "core": "<project>/verilog/gl/morphcore_soc.v",
+  "wrapper": "<project>/verilog/gl/openframe_project_wrapper.v",
+  "inputs_sha256": {
+    "<project>/verilog/gl/morphcore_soc.v": "77ec72d04b6a0743b977f473fd783c834dd35afc6e7c15ca4fa4203aeb725899",
+    "<project>/verilog/gl/openframe_project_wrapper.v": "e76c02f6d01c9106414b521de81d13cedf9c8ca22b9de853c91f701c92b35367",
+    "<dv>/reference-uart.txt": "d0d31e8a30de5b5adecaec1d913cc5bec7217c354cf110c11053199eea379156",
+    "<dv>/run.py": "bfa94a8b8e07f0559b77b827a28c35d3ffab1580b0d1037169154e56fa2f29ee",
+    "<dv>/pin-map.csv": "d6a2dc2400d51eb660bda31cb07088f22f420ec0ad984a0929c0d8aec94820e5",
+    "<dv>/tb_openframe.sv": "87b688b8d66d1f489265a8ef6022b610fe0c236f0b2c708dbad751a759284333",
+    "<project>/verilog/rtl/sram22_256x32m4w8.v": "9723ff3c9f42cf09e0d9dbbe19dd96b626a634679d151f7276842ecaf630a228",
+    "<dv>/frame_adapter.svh": "9c9cdd1cae30f7ff51efa53d97890b52f490dd47fe210d899769e6b2c6659f3d",
+    "<dv>/frame_manifest.json": "388371b02f24395c421b44266b78b0345ca23b3e6e112b177067f40e4e144839",
+    "<dv>/models/pdk/sky130_fd_sc_hd/primitives.v": "7d4b1441d06b0f2b9662befa675a0484d77149e04eb42a5f1fa2d4cfded7b2ce",
+    "<dv>/models/pdk/sky130_fd_sc_hd/sky130_fd_sc_hd.v": "35114bb17c86fba3e2c7eaac0542a5a0c73fa72934033fdceea2a861a47dd954",
+    "<dv>/models/pdk/sky130_fd_sc_hvl/primitives.v": "f120818ffd70ee0ce9a3ee3e34e5d04160b19e83f6ba0738797edd009644ef6c",
+    "<dv>/models/pdk/sky130_fd_sc_hvl/sky130_fd_sc_hvl.v": "4f6304ff620fe4de3b4ed60137ea0462ae400b69b3bf76d2c5527389daf34c36",
+    "<dv>/models/pdk/sky130_fd_io/sky130_fd_io.v": "9bfbdf51570ec54f9ec0bdc0f2159fdb85e9f92d43e58107b57ba693eee12b76",
+    "<dv>/models/pdk/sky130_fd_io/sky130_ef_io.v": "0a702f44e859294fb1c1a7bf818a9a147f743308f1f1e9685c56a81c294bba89",
+    "<dv>/models/caravel/gl/user_id_programming.v": "b4b034d8973fb8eb69c325fd4c37d073dfdec69affcfbe943584d7f00eb3d53a",
+    "<dv>/models/caravel/gl/constant_block.v": "e35b3be33ba1be9d19c2fe285f43a1e99950b0a6ddb5f9fc871b38af9be3f5e1",
+    "<dv>/models/caravel/gl/xres_buf.v": "0b548f30c4e9c8477044f9d60f60af8c5cdda625f5ddab3caee7e78c2941cd60",
+    "<dv>/models/caravel/gl/chip_io_openframe.v": "5e23a082984e9c7585dee6ba291c687653f43359a93b9e63aa99f4b2fdf3a83e",
+    "<dv>/models/caravel/gl/caravel_openframe.v": "c3d7da48e31f67cf0afc0f47d86ded59aa8c4edf2381d14cb982edc517826ae3",
+    "<dv>/models/caravel/rtl/simple_por.v": "64ba750e7287301bcf4197542f9bcaa47191b0bf2cbbed938ccf101c2ac1dab8",
+    "<project>/verilog/gl/morph_leaf_x32.v": "072cd716ef6b25cf60981cef9deb8e23fd647c0a92255622880473ddb59a4ac3",
+    "<project>/ip/CF_gpio_config/rtl/CF_gpio_config.v": "70a5d12c167b9aebd82120b530c4b3d13a3012f41b040f7f0ed1108c92392b91",
+    "<project>/verilog/gl/vccd1_connection.v": "82f358b553d44795d97e8fad1bee7df94370ae3445be51e1a8ccdd5ec24026b2",
+    "<project>/verilog/gl/vssd1_connection.v": "75b01cc4167b257453681821ae2361e28e9879f841207c44f93f93247d9214a6"
+  },
+  "temporary_models": {
+    "f_sky130_fd_sc_hd_primitives.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hd/primitives.v",
+      "compiled_sha256": "3da121945546b100fd8ac9b522f23d5637a2b9ff0199f7da0e9507f5e7ff6f20"
+    },
+    "f_sky130_fd_sc_hd_sky130_fd_sc_hd.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hd/sky130_fd_sc_hd.v",
+      "compiled_sha256": "7fcbcce61e11749059c02a5c396cb9266b7e3c495feeda246e726ca18b92c173"
+    },
+    "f_sky130_fd_sc_hvl_primitives.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hvl/primitives.v",
+      "compiled_sha256": "bcc8473eda20269cfc43551224c3d9b13052920439744420e6bb08d9a49809f3"
+    },
+    "f_sky130_fd_sc_hvl_sky130_fd_sc_hvl.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hvl/sky130_fd_sc_hvl.v",
+      "compiled_sha256": "c08251f44ed853b425897186930a064df60aeba2c527409b82e3577e06103ae2"
+    },
+    "f_sky130_fd_io_sky130_fd_io.v": {
+      "source": "<dv>/models/pdk/sky130_fd_io/sky130_fd_io.v",
+      "compiled_sha256": "c6f0a6e81cc1ba0b1b6e394680b9dd1f33084036224637f1c6d55e5e7a32ee35"
+    },
+    "f_sky130_fd_io_sky130_ef_io.v": {
+      "source": "<dv>/models/pdk/sky130_fd_io/sky130_ef_io.v",
+      "compiled_sha256": "34535d6d2d87f68576d8715d8129e9d8e79c8b163056d872acc58649c9fe7da9"
+    },
+    "f_user_id_programming.v": {
+      "source": "<dv>/models/caravel/gl/user_id_programming.v",
+      "compiled_sha256": "77a8c0121577991923ecfa0eb26ee9f4729f208b9691ed2fa57818caa4d35e0f"
+    },
+    "f_constant_block.v": {
+      "source": "<dv>/models/caravel/gl/constant_block.v",
+      "compiled_sha256": "3448c99dc1786f0ecf9b56665f01324eca369ea8d100a642028d8cd1678f4769"
+    },
+    "por.v": {
+      "source": "<dv>/models/caravel/rtl/simple_por.v",
+      "compiled_sha256": "f09f66b878e4d0c3e80d10a5eb228e2fe4f664d0efd23d5c8cb8cdd64939e458"
+    },
+    "hd.v": {
+      "source": "<dv>/models/pdk/sky130_fd_sc_hd/sky130_fd_sc_hd.v",
+      "compiled_sha256": "0831f9afcd928bb932fb15fce21de3a8e3e77266182aacbb2259aef9c98d2129"
+    }
+  },
+  "outputs_sha256": {
+    "compile.log": "16d3cfdd848693c1f4ea5bd29a5612fdb5b45967518307c9a99d0a0ee4a28e9e",
+    "sim.log": "c1dbda383fe3ae57e0c5a896e81fdce5c1399508bda703f67cd1c0351def81b9",
+    "uart.log": "d0d31e8a30de5b5adecaec1d913cc5bec7217c354cf110c11053199eea379156"
+  },
+  "cycles": 81105,
+  "gemm_signed": [
+    9,
+    5,
+    4,
+    7,
+    12,
+    3,
+    -2,
+    35,
+    -10,
+    -24
+  ],
+  "tx_bytes": 119,
+  "uart_rx_block": 32,
+  "credits": 2,
+  "dma_transfers": 2,
+  "dma_bytes": 36,
+  "warnings": {
+    "vopt-2685": 21310,
+    "vopt-2718": 42184
+  },
+  "unconnected_ports": {
+    "VNB": 20874,
+    "VPB": 20874,
+    "X": 251,
+    "Y": 130,
+    "HI": 10,
+    "PAD_A_ESD_1_H": 44,
+    "TIE_HI_ESD": 1
+  }
+}

@@ -1,0 +1,421 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8_lvt and Circuit 2 cell sky130_fd_pr__nfet_01v8_lvt are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8_lvt is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8_lvt is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8_lvt     |Circuit 2: sky130_fd_pr__nfet_01v8_lvt     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8_lvt and sky130_fd_pr__nfet_01v8_lvt are equivalent.
+
+Circuit 1 cell sky130_fd_pr__special_nfet_pass and Circuit 2 cell sky130_fd_pr__special_nfet_pass are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__special_nfet_pass is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__special_nfet_pass is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__special_nfet_pass |Circuit 2: sky130_fd_pr__special_nfet_pass 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__special_nfet_pass and sky130_fd_pr__special_nfet_pass are equivalent.
+
+Circuit 1 cell sky130_fd_pr__special_nfet_latch and Circuit 2 cell sky130_fd_pr__special_nfet_latch are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__special_nfet_latch is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__special_nfet_latch is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__special_nfet_latc |Circuit 2: sky130_fd_pr__special_nfet_latc 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__special_nfet_latch and sky130_fd_pr__special_nfet_latch are equivalent.
+
+Circuit 1 cell sky130_fd_pr__special_pfet_latch and Circuit 2 cell sky130_fd_pr__special_pfet_latch are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__special_pfet_latch is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__special_pfet_latch is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__special_pfet_latc |Circuit 2: sky130_fd_pr__special_pfet_latc 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__special_pfet_latch and sky130_fd_pr__special_pfet_latch are equivalent.
+Flattening unmatched subcell sram22_inner in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell decoder_stage in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell and2 in circuit sram22_256x32m4w8 (1)(12 instances)
+Flattening unmatched subcell nand2 in circuit sram22_256x32m4w8 (1)(12 instances)
+Flattening unmatched subcell mos_w2000_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(24 instances)
+Flattening unmatched subcell mos_w2500_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(24 instances)
+Flattening unmatched subcell folded_inv_1 in circuit sram22_256x32m4w8 (1)(12 instances)
+Flattening unmatched subcell mos_w5000_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(24 instances)
+Flattening unmatched subcell mos_w2000_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(24 instances)
+Flattening unmatched subcell decoder in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell decoder_2 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell decoder_stage_8 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell nand3 in circuit sram22_256x32m4w8 (1)(16 instances)
+Flattening unmatched subcell mos_w3000_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(48 instances)
+Flattening unmatched subcell mos_w2500_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(48 instances)
+Flattening unmatched subcell folded_inv_4 in circuit sram22_256x32m4w8 (1)(16 instances)
+Flattening unmatched subcell mos_w3800_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell mos_w1530_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell decoder_stage_5 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell and2_1 in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell nand2 in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell mos_w2000_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell mos_w2500_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell folded_inv_5 in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell mos_w2350_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell mos_w950_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell multi_finger_inv_8 in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(832 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(320 instances)
+Flattening unmatched subcell multi_finger_inv_9 in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(1664 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(640 instances)
+Flattening unmatched subcell multi_finger_inv_10 in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(3264 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(1280 instances)
+Flattening unmatched subcell multi_finger_inv_11 in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(6336 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(2560 instances)
+Flattening unmatched subcell decoder_1 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell decoder_stage_6 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell nand2_1 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell mos_w2000_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell mos_w2500_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell multi_finger_inv_12 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(28 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(12 instances)
+Flattening unmatched subcell multi_finger_inv_13 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(24 instances)
+Flattening unmatched subcell multi_finger_inv_14 in circuit sram22_256x32m4w8 (1)(20 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(140 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(60 instances)
+Flattening unmatched subcell multi_finger_inv_15 in circuit sram22_256x32m4w8 (1)(20 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(280 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(120 instances)
+Flattening unmatched subcell multi_finger_inv_16 in circuit sram22_256x32m4w8 (1)(20 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(580 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(240 instances)
+Flattening unmatched subcell control_logic_replica_v2 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_16_wrapper in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_16 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell inv_chain_12 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2_wrapper in circuit sram22_256x32m4w8 (1)(14 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2 in circuit sram22_256x32m4w8 (1)(14 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__and2_2_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__and2_2 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell edge_detector in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell inv_chain_9 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2_wrapper in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__and2_4_wrapper in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__and2_4 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__buf_16_wrapper in circuit sram22_256x32m4w8 (1)(3 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__buf_16 in circuit sram22_256x32m4w8 (1)(3 instances)
+Flattening unmatched subcell inv_chain_3 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2_wrapper in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell inv_chain_13 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2_wrapper in circuit sram22_256x32m4w8 (1)(12 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2 in circuit sram22_256x32m4w8 (1)(12 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__mux2_4_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__mux2_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell svt_inv_chain_22 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sramgen_svt_inv_2_wrapper in circuit sram22_256x32m4w8 (1)(21 instances)
+Flattening unmatched subcell sramgen_svt_inv_2 in circuit sram22_256x32m4w8 (1)(21 instances)
+Flattening unmatched subcell sramgen_svt_inv_4_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sramgen_svt_inv_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell inv_chain_16 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2_wrapper in circuit sram22_256x32m4w8 (1)(15 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2 in circuit sram22_256x32m4w8 (1)(15 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__nor2_4_wrapper in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__nor2_4 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__nand2_4_wrapper in circuit sram22_256x32m4w8 (1)(3 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__nand2_4 in circuit sram22_256x32m4w8 (1)(3 instances)
+Flattening unmatched subcell sr_latch in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__nand2_8_wrapper in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__nand2_8 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2_wrapper in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell inv_chain_2 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_2 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4_wrapper in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__inv_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell decoder_stage_1 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell folded_inv in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w1250_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w500_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell multi_finger_inv in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(14 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(6 instances)
+Flattening unmatched subcell multi_finger_inv_1 in circuit sram22_256x32m4w8 (1)(6 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(48 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(18 instances)
+Flattening unmatched subcell multi_finger_inv_2 in circuit sram22_256x32m4w8 (1)(6 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(174 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(66 instances)
+Flattening unmatched subcell decoder_stage_2 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell folded_inv in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w1250_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w500_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell multi_finger_inv_3 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(16 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(6 instances)
+Flattening unmatched subcell decoder_stage_3 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell folded_inv in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w1250_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w500_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell multi_finger_inv_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(10 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell decoder_stage_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell folded_inv in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w1250_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w500_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell multi_finger_inv_5 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(11 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell multi_finger_inv_6 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(12 instances)
+Flattening unmatched subcell multi_finger_inv_7 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(104 instances)
+Flattening unmatched subcell mos_w700_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(40 instances)
+Flattening unmatched subcell dff_array_10 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__dfrbp_2_wrapper in circuit sram22_256x32m4w8 (1)(10 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__dfrbp_2 in circuit sram22_256x32m4w8 (1)(10 instances)
+Flattening unmatched subcell sp_cell_array in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sram_sp_cell_wrapper in circuit sram22_256x32m4w8 (1)(8580 instances)
+Flattening unmatched subcell sram_sp_cell in circuit sram22_256x32m4w8 (1)(8580 instances)
+Flattening unmatched subcell sram_sp_colend_wrapper in circuit sram22_256x32m4w8 (1)(260 instances)
+Flattening unmatched subcell sram_sp_colend in circuit sram22_256x32m4w8 (1)(260 instances)
+Flattening unmatched subcell sram_sp_hstrap_wrapper in circuit sram22_256x32m4w8 (1)(2210 instances)
+Flattening unmatched subcell sram_sp_hstrap in circuit sram22_256x32m4w8 (1)(2210 instances)
+Flattening unmatched subcell sram_sp_horiz_wlstrap_p2_wrapper in circuit sram22_256x32m4w8 (1)(561 instances)
+Flattening unmatched subcell sram_sp_horiz_wlstrap_p2 in circuit sram22_256x32m4w8 (1)(561 instances)
+Flattening unmatched subcell replica_cell_array in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sram_sp_cell_replica_wrapper in circuit sram22_256x32m4w8 (1)(28 instances)
+Flattening unmatched subcell sram_sp_cell_replica in circuit sram22_256x32m4w8 (1)(28 instances)
+Flattening unmatched subcell sram_sp_colend_wrapper in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell sram_sp_colend in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell sram_sp_rowtapend_replica_wrapper in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell sram_sp_rowtapend_replica in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell sram_sp_hstrap_wrapper in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell sram_sp_hstrap in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell col_peripherals in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell dff_array_4 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell sky130_fd_sc_hs__dfrbp_2_wrapper in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__dfrbp_2 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell decoder_stage_7 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell nand2_1 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell mos_w2000_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell mos_w2500_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell folded_inv_2 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell mos_w3230_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell mos_w1300_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(8 instances)
+Flattening unmatched subcell folded_inv_3 in circuit sram22_256x32m4w8 (1)(24 instances)
+Flattening unmatched subcell mos_w2890_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(48 instances)
+Flattening unmatched subcell mos_w1160_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(48 instances)
+Flattening unmatched subcell column in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell precharge_1 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell mos_w2600_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(256 instances)
+Flattening unmatched subcell mos_w1550_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell tgate_mux in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell mos_w3650_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(256 instances)
+Flattening unmatched subcell mos_w2400_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(256 instances)
+Flattening unmatched subcell write_driver in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell tristate_inv in circuit sram22_256x32m4w8 (1)(64 instances)
+Flattening unmatched subcell mos_w2600_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell mos_w2600_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell sramgen_sp_sense_amp_wrapper in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell sramgen_sp_sense_amp in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell diff_latch in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell folded_inv_6 in circuit sram22_256x32m4w8 (1)(192 instances)
+Flattening unmatched subcell mos_w1000_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(384 instances)
+Flattening unmatched subcell mos_w600_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(384 instances)
+Flattening unmatched subcell mos_w1000_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(128 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__dfrbp_2_wrapper in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell sky130_fd_sc_hs__dfrbp_2 in circuit sram22_256x32m4w8 (1)(32 instances)
+Flattening unmatched subcell precharge in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w800_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(4 instances)
+Flattening unmatched subcell mos_w500_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell replica_column_mos in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell column_mos in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w800_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w1200_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell mos_w1700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(1 instance)
+Flattening unmatched subcell column_mos_1 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w1200_l150_m1_nf1_id0 in circuit sram22_256x32m4w8 (1)(2 instances)
+Flattening unmatched subcell mos_w1700_l150_m1_nf1_id1 in circuit sram22_256x32m4w8 (1)(2 instances)
+
+Class physical_macro_flat (0):  Merged 25473 parallel devices.
+Class sram22_256x32m4w8 (1):  Merged 25473 parallel devices.
+Subcircuit summary:
+Circuit 1: physical_macro_flat             |Circuit 2: sram22_256x32m4w8               
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__special_nfet_latch (17785->1 |sky130_fd_pr__special_nfet_latch (17785->1 
+sky130_fd_pr__special_pfet_latch (34432->3 |sky130_fd_pr__special_pfet_latch (34432->3 
+sky130_fd_pr__special_nfet_pass (21916->17 |sky130_fd_pr__special_nfet_pass (21916->17 
+sky130_fd_pr__nfet_01v8 (7206->1432)       |sky130_fd_pr__nfet_01v8 (7206->1432)       
+sky130_fd_pr__pfet_01v8 (16909->2687)      |sky130_fd_pr__pfet_01v8 (16909->2687)      
+sky130_fd_pr__nfet_01v8_lvt (1317->901)    |sky130_fd_pr__nfet_01v8_lvt (1317->901)    
+Number of devices: 74092                   |Number of devices: 74092                   
+Number of nets: 19572                      |Number of nets: 19572                      
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 1619 symmetries.
+
+Subcircuit pins:
+Circuit 1: physical_macro_flat             |Circuit 2: sram22_256x32m4w8               
+-------------------------------------------|-------------------------------------------
+rstb                                       |rstb                                       
+clk                                        |clk                                        
+addr[2]                                    |addr[2]                                    
+addr[5]                                    |addr[5]                                    
+addr[3]                                    |addr[3]                                    
+addr[6]                                    |addr[6]                                    
+addr[4]                                    |addr[4]                                    
+addr[7]                                    |addr[7]                                    
+din[0]                                     |din[0]                                     
+din[1]                                     |din[1]                                     
+din[2]                                     |din[2]                                     
+din[3]                                     |din[3]                                     
+din[4]                                     |din[4]                                     
+din[5]                                     |din[5]                                     
+din[6]                                     |din[6]                                     
+din[7]                                     |din[7]                                     
+din[8]                                     |din[8]                                     
+din[9]                                     |din[9]                                     
+din[10]                                    |din[10]                                    
+din[11]                                    |din[11]                                    
+din[12]                                    |din[12]                                    
+din[13]                                    |din[13]                                    
+din[14]                                    |din[14]                                    
+din[15]                                    |din[15]                                    
+din[16]                                    |din[16]                                    
+din[17]                                    |din[17]                                    
+din[18]                                    |din[18]                                    
+din[19]                                    |din[19]                                    
+din[20]                                    |din[20]                                    
+din[21]                                    |din[21]                                    
+din[22]                                    |din[22]                                    
+din[23]                                    |din[23]                                    
+din[24]                                    |din[24]                                    
+din[25]                                    |din[25]                                    
+din[26]                                    |din[26]                                    
+din[27]                                    |din[27]                                    
+din[28]                                    |din[28]                                    
+din[29]                                    |din[29]                                    
+din[30]                                    |din[30]                                    
+din[31]                                    |din[31]                                    
+we                                         |we                                         
+ce                                         |ce                                         
+wmask[0]                                   |wmask[0]                                   
+wmask[1]                                   |wmask[1]                                   
+wmask[2]                                   |wmask[2]                                   
+wmask[3]                                   |wmask[3]                                   
+addr[0]                                    |addr[0]                                    
+addr[1]                                    |addr[1]                                    
+dout[0]                                    |dout[0]                                    
+dout[1]                                    |dout[1]                                    
+dout[2]                                    |dout[2]                                    
+dout[3]                                    |dout[3]                                    
+dout[4]                                    |dout[4]                                    
+dout[5]                                    |dout[5]                                    
+dout[6]                                    |dout[6]                                    
+dout[7]                                    |dout[7]                                    
+dout[8]                                    |dout[8]                                    
+dout[9]                                    |dout[9]                                    
+dout[10]                                   |dout[10]                                   
+dout[11]                                   |dout[11]                                   
+dout[12]                                   |dout[12]                                   
+dout[13]                                   |dout[13]                                   
+dout[14]                                   |dout[14]                                   
+dout[15]                                   |dout[15]                                   
+dout[16]                                   |dout[16]                                   
+dout[17]                                   |dout[17]                                   
+dout[18]                                   |dout[18]                                   
+dout[19]                                   |dout[19]                                   
+dout[20]                                   |dout[20]                                   
+dout[21]                                   |dout[21]                                   
+dout[22]                                   |dout[22]                                   
+dout[23]                                   |dout[23]                                   
+dout[24]                                   |dout[24]                                   
+dout[25]                                   |dout[25]                                   
+dout[26]                                   |dout[26]                                   
+dout[27]                                   |dout[27]                                   
+dout[28]                                   |dout[28]                                   
+dout[29]                                   |dout[29]                                   
+dout[30]                                   |dout[30]                                   
+dout[31]                                   |dout[31]                                   
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes physical_macro_flat and sram22_256x32m4w8 are equivalent.
+
+Final result: Circuits match uniquely.
+.

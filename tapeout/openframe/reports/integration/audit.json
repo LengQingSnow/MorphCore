@@ -1,0 +1,31 @@
+{
+  "joint_antenna_scope": "all 11 receiver routes plus resetb_l including the target cells, antenna diodes and CTS NDR, no pad-frame diffusion",
+  "joint_antenna_nets": 12,
+  "joint_antenna_violations": 0,
+  "projected_antenna_violations": 0,
+  "projected_antenna_scope": "core terminal gate/diffusion areas projected to the wrapper, no pad diffusion, no internal core metal",
+  "met4_jumpers": 10,
+  "wrapper_gds_sha256": "594cb073c0ff710840fa4d86d14716a8d6f52ab72c244af36ca2071ed83efc45",
+  "core_gds_sha256": "17cc3aae1c51fc27ed709abc0fc7c727eb25398b106cbce882b1e863d32c969c",
+  "rtl_odb_partition_match": true,
+  "partition_nets": 325,
+  "io_ports": 887,
+  "rc_trees_checked": 109,
+  "nonterminal_signal_ends": 0,
+  "M4_M5_supply_endpoints": {
+    "landing": 1048,
+    "taper": 556,
+    "core": 278
+  },
+  "wire_only_resetb_l_pF": 0.00500774,
+  "wire_only_rst_buf_n_pF": 0.393504,
+  "shell_drc_FEOL_BEOL_OFFGRID": 0,
+  "shell_drc_scope": "wrapper and HD row and both supply bridges, without the core",
+  "physical_probes": 1236,
+  "electrical_groups": 348,
+  "unmapped_clusters": 0,
+  "opens": 0,
+  "shorts": 0,
+  "sram_master_layer_pairs": 40,
+  "sram_master_xor_nm2": 0
+}

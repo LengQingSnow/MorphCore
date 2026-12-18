@@ -1,0 +1,9 @@
+read_verilog -lib /t/integration/morphcore_soc.blackbox.v /t/upstream/openframe_user_project/verilog/gl/vccd1_connection.v /t/upstream/openframe_user_project/verilog/gl/vssd1_connection.v hd_blackbox.v
+read_verilog -sv -DUSE_POWER_PINS -DPnR -DOPENFRAME_IO_PADS=44 /t/upstream/openframe_user_project/ip/CF_gpio_config/rtl/CF_gpio_config.v /t/handoff_20261215/dv/project_files/verilog/rtl/openframe_project_wrapper.v
+hierarchy -check -top openframe_project_wrapper
+proc
+flatten
+clean -purge
+check -assert
+write_json elaborated.json
+write_verilog -noattr -noexpr -nodec -simple-lhs elaborated.v

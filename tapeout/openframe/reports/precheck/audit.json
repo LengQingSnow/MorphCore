@@ -1,0 +1,48 @@
+{
+  "tool_version": "1.4.0",
+  "mode": "default",
+  "gds_sha256": "594cb073c0ff710840fa4d86d14716a8d6f52ab72c244af36ca2071ed83efc45",
+  "scope": "Historical cf-precheck default invocation stopped during Magic extraction. KLayout independent LVS and separate tests are reported separately.",
+  "source": "console.log (PASS rows only), per-check logs and XML reports",
+  "expected": [
+    "topcell_check",
+    "xor",
+    "klayout_feol",
+    "klayout_beol",
+    "klayout_offgrid",
+    "klayout_met_min_ca_density",
+    "klayout_pin_label_purposes_overlapping_drawing",
+    "klayout_zeroarea",
+    "spike_check",
+    "illegal_cellname_check",
+    "openram_sram_check",
+    "lvs",
+    "oeb",
+    "rom_image_check"
+  ],
+  "official_passed_as_requested": false,
+  "full_precheck_passed": false,
+  "status": {
+    "topcell_check": "pass",
+    "xor": "pass",
+    "klayout_feol": "pass",
+    "klayout_beol": "pass",
+    "klayout_offgrid": "pass",
+    "klayout_met_min_ca_density": "pass",
+    "klayout_pin_label_purposes_overlapping_drawing": "pass",
+    "klayout_zeroarea": "pass",
+    "spike_check": "pass",
+    "illegal_cellname_check": "pass",
+    "openram_sram_check": "pass",
+    "lvs": "incomplete",
+    "oeb": "not run",
+    "rom_image_check": "not run"
+  },
+  "issues": [
+    "No completed default precheck verdict."
+  ],
+  "review_pending": true,
+  "review": [
+    "Do not use this summary as a platform approval."
+  ]
+}

@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="806" viewBox="0 0 1120 806" role="img" aria-labelledby="t d" lang="zh-CN">
+<title id="t">核心在 OpenFrame 用户区里的位置</title><desc id="d">按 DEF 坐标等比绘制。彩线来自 21 段实际接口布线，灰色矩形是 13 颗 SRAM。</desc>
+<rect x="0" y="0" width="1120" height="806" rx="0" fill="#FAF9F5" stroke="none" stroke-width="1" fill-opacity="1"/>
+<g id="header">
+<text x="46" y="42" fill="#AE4C2A" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">MORPHCORE    /    29</text>
+<text x="1074" y="42" fill="#6C695E" font-size="17" font-weight="700" text-anchor="end" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">顶层集成   /   用户区</text>
+<text x="44" y="98" fill="#3D3929" font-size="39" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1030">核心在 OpenFrame 用户区里的位置</text>
+<text x="46" y="135" fill="#6C695E" font-size="19" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1028">按 DEF 坐标等比绘制。彩线来自 21 段实际接口布线，灰色矩形是 13 颗 SRAM。</text>
+<path d="M46 157L1074 157" stroke="#3D3929" stroke-width="1.4" fill="none"/>
+</g>
+<rect x="74" y="184" width="354.76" height="534" rx="0" fill="#FFFFFF" stroke="#3D3929" stroke-width="1.4" fill-opacity="1"/>
+<rect x="214.038" y="396.477" width="192.693" height="215.095" rx="0" fill="#E5E8E0" stroke="#356B55" stroke-width="1.5" fill-opacity="1"/>
+<rect x="219.08" y="559.717" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="219.08" y="401.196" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="219.08" y="454.97" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="256.61" y="559.717" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="294.14" y="559.717" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="331.671" y="559.717" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="369.201" y="559.717" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="369.201" y="481.297" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="369.201" y="401.196" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="331.671" y="401.196" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="294.14" y="401.196" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="256.61" y="401.196" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<rect x="219.08" y="506.503" width="32.673" height="47.375" rx="0" fill="#CBC7BC" stroke="#FAF9F5" stroke-width="0.6" fill-opacity="1"/>
+<text x="310.385" y="510.025" fill="#356B55" font-size="18" font-weight="700" text-anchor="middle" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">mprj</text>
+<path d="M428.743 685.053L409.644 685.053" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M409.644 685.053L409.644 580.91" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M409.644 580.91L406.687 580.91" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<circle cx="428.743" cy="685.053" r="2" fill="#AE4C2A" stroke="none" stroke-width="1"/>
+<path d="M428.743 634.528L410.54 634.528" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M410.54 634.528L410.54 527.551" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M410.54 527.551L410.54 511.739" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M410.54 511.739L407.157 511.739" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M407.157 511.739L406.877 511.739" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M406.877 511.739L406.687 511.739" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="634.528" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M74.017 607.256L145.7 607.256" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M145.7 607.256L145.7 502.141" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M145.7 502.141L213.366 502.141" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M213.366 502.141L213.725 502.141" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M213.725 502.141L214.083 502.141" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="74.017" cy="607.256" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M74.017 631.454L150.181 631.454" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M150.181 631.454L150.181 513.263" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M150.181 513.263L213.366 513.263" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M213.366 513.263L213.725 513.263" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M213.725 513.263L214.083 513.263" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="74.017" cy="631.454" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M216.177 717.984L216.177 714.079" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M216.177 714.079L216.177 621.655" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M216.177 621.655L311.953 621.655" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M311.953 621.655L311.953 613.029" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M311.953 613.029L312.401 613.029" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M312.401 613.029L312.738 613.029" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M312.738 613.029L313.628 613.029" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M313.628 613.029L313.628 611.546" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="216.177" cy="717.984" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M428.743 609.209L411.437 609.209" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M411.437 609.209L411.437 527.551" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M411.437 527.551L411.437 510.216" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M411.437 510.216L407.157 510.216" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M407.157 510.216L406.81 510.216" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M406.81 510.216L406.687 510.216" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="609.209" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M428.743 558.796L414.125 558.796" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M414.125 558.796L414.125 527.551" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M414.125 527.551L414.125 514.177" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M414.125 514.177L407.157 514.177" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M407.157 514.177L406.877 514.177" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M406.877 514.177L406.687 514.177" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="558.796" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M428.743 533.478L415.022 533.478" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M415.022 533.478L415.022 527.551" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M415.022 527.551L415.022 510.368" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M415.022 510.368L407.157 510.368" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M407.157 510.368L406.877 510.368" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M406.877 510.368L406.687 510.368" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="533.478" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M428.743 434.22L423.312 434.22" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M423.312 434.22L423.312 502.905" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M423.312 502.905L423.312 509.606" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M423.312 509.606L407.157 509.606" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M407.157 509.606L406.877 509.606" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M406.877 509.606L406.687 509.606" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="434.22" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M428.743 408.902L420.399 408.902" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M420.399 408.902L420.399 502.905" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M420.399 502.905L420.399 513.263" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M420.399 513.263L407.157 513.263" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M407.157 513.263L406.877 513.263" stroke="#416380" stroke-width="1.1" fill="none"/>
+<path d="M406.877 513.263L406.687 513.263" stroke="#416380" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="408.902" r="2" fill="#416380" stroke="none" stroke-width="1"/>
+<path d="M428.743 352.193L418.607 352.193" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M418.607 352.193L418.607 502.905" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M418.607 502.905L418.607 505.34" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M418.607 505.34L406.687 505.34" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="352.193" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M428.743 326.986L415.918 326.986" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M415.918 326.986L415.918 502.905" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M415.918 502.905L415.918 505.188" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M415.918 505.188L406.687 505.188" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="326.986" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M428.743 301.78L415.022 301.78" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M415.022 301.78L415.022 502.905" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M415.022 502.905L415.022 508.54" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M415.022 508.54L406.687 508.54" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="301.78" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M428.743 251.815L414.125 251.815" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M414.125 251.815L414.125 502.905" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M414.125 502.905L414.125 507.473" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M414.125 507.473L406.687 507.473" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="251.815" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M428.743 201.85L411.437 201.85" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M411.437 201.85L411.437 502.905" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M411.437 502.905L411.437 507.321" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M411.437 507.321L406.687 507.321" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="201.85" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M403.297 184.016L403.297 197.066" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M403.297 197.066L410.54 197.066" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M410.54 197.066L410.54 502.905" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M410.54 502.905L410.54 508.692" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M410.54 508.692L406.687 508.692" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="403.297" cy="184.016" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M346.273 184.016L346.273 200.427" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M346.273 200.427L409.644 200.427" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M409.644 200.427L409.644 502.905" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M409.644 502.905L409.644 506.711" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M409.644 506.711L406.687 506.711" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="346.273" cy="184.016" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M253.058 717.984L253.058 714.079" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M253.058 714.079L253.058 633.978" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M253.058 633.978L313.525 633.978" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M313.525 633.978L313.525 611.526" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="253.058" cy="717.984" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M428.743 377.511L419.503 377.511" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M419.503 377.511L419.503 502.905" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M419.503 502.905L419.503 508.844" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<path d="M419.503 508.844L406.687 508.844" stroke="#356B55" stroke-width="1.1" fill="none"/>
+<circle cx="428.743" cy="377.511" r="2" fill="#356B55" stroke="none" stroke-width="1"/>
+<path d="M135.724 717.984L135.724 711.774" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<circle cx="135.724" cy="717.984" r="2" fill="#AE4C2A" stroke="none" stroke-width="1"/>
+<path d="M136.412 711.734L136.412 715.759" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M136.412 715.759L407.067 715.759" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M407.067 715.759L407.067 581.885" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M407.067 581.885L407.067 579.644" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M407.067 579.644L407.067 550.438" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M407.067 550.438L406.967 550.438" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M406.967 550.438L406.81 550.438" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<path d="M406.81 550.438L406.687 550.438" stroke="#AE4C2A" stroke-width="1.8" fill="none"/>
+<circle cx="136.412" cy="711.734" r="2" fill="#AE4C2A" stroke="none" stroke-width="1"/>
+<circle cx="214.038" cy="611.573" r="4.2" fill="#AE4C2A" stroke="none" stroke-width="1"/>
+<path d="M467 185L467 719" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<text x="500" y="210" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">用户区边界</text>
+<text x="500" y="253" fill="#3D3929" font-size="33" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">3,166.63 × 4,766.63 µm</text>
+<text x="500" y="285" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">openframe_project_wrapper</text>
+<text x="500" y="340" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">核心尺寸</text>
+<text x="500" y="383" fill="#3D3929" font-size="33" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">1,720 × 1,920 µm</text>
+<text x="500" y="415" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">mprj  /  morphcore_soc</text>
+<text x="500" y="470" fill="#6C695E" font-size="17" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">核心左下角坐标</text>
+<text x="500" y="513" fill="#3D3929" font-size="33" font-weight="700" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">(1,250, 950) µm</text>
+<text x="500" y="545" fill="#6C695E" font-size="17" font-weight="400" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">原点位于用户区左下角</text>
+<path d="M500 586L1074 586" stroke="#CBC7BC" stroke-width="1" fill="none"/>
+<rect x="500" y="613" width="14" height="14" rx="0" fill="#416380" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="524" y="626" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">8 位数据输入和 UART RX</text>
+<rect x="500" y="648" width="14" height="14" rx="0" fill="#356B55" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="524" y="661" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">8 位数据输出和 UART TX</text>
+<rect x="500" y="683" width="14" height="14" rx="0" fill="#AE4C2A" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="524" y="696" fill="#6C695E" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">GPIO 0 时钟及两段复位线</text>
+<g id="caption">
+<path d="M46 747L1074 747" stroke="#CBC7BC" stroke-width="1.2" fill="none"/>
+<text x="46" y="781" fill="#3D3929" font-size="17" font-weight="500" text-anchor="start" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" data-max="1010">坐标从左下角量起。外围空白保留给顶层布线和供电。此图省略电网与回环线。</text>
+</g>
+</svg>

@@ -1,0 +1,40 @@
+{
+  "scenes": {
+    "TT": {
+      "setup_wns": 5.538210491408039,
+      "setup_tns": 0.0,
+      "hold_wns": 0.18022539526438797,
+      "hold_tns": 0.0,
+      "max-violators": 0,
+      "min-violators": 0,
+      "electrical": 0,
+      "extra": 0
+    },
+    "SS": {
+      "setup_wns": 0.12734880177511343,
+      "setup_tns": 0.0,
+      "hold_wns": 0.3625699842981153,
+      "hold_tns": 0.0,
+      "max-violators": 0,
+      "min-violators": 0,
+      "electrical": 0,
+      "extra": 0
+    },
+    "FF": {
+      "setup_wns": 6.337821113977831,
+      "setup_tns": 0.0,
+      "hold_wns": 0.10954371053642759,
+      "hold_tns": 0.0,
+      "max-violators": 0,
+      "min-violators": 0,
+      "electrical": 0,
+      "extra": 0
+    }
+  },
+  "annotation_header": [
+    "Found 391 unannotated drivers.",
+    "Found 0 partially unannotated drivers."
+  ],
+  "audit": "ANNOTATION_AUDIT reported=391 checked=391 partial=0 connected_unannotated=0",
+  "timing_electrical_pass": true
+}

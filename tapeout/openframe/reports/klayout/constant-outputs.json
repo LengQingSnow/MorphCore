@@ -1,0 +1,67 @@
+{
+  "checked": 10,
+  "ground": 70678,
+  "power": 307,
+  "signals": {
+    "net14290": {
+      "LO": 10351,
+      "destination": "cpu.u_ibex_core.id_stage_i.controller_i.ctrl_fsm_cs\\[0\\]$_DFF_PN1_/D",
+      "receiver": 10351,
+      "source": "cpu.u_ibex_core.id_stage_i.controller_i.ctrl_fsm_cs\\[0\\]$_DFF_PN1__14290/LO"
+    },
+    "net14291": {
+      "LO": 10419,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[33\\]$_DFFE_PP_/D",
+      "receiver": 10419,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[33\\]$_DFFE_PP__14291/LO"
+    },
+    "net14292": {
+      "LO": 10345,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[34\\]$_DFFE_PP_/D",
+      "receiver": 10345,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[34\\]$_DFFE_PP__14292/LO"
+    },
+    "net14293": {
+      "LO": 10124,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[35\\]$_DFFE_PP_/D",
+      "receiver": 10124,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[35\\]$_DFFE_PP__14293/LO"
+    },
+    "net14294": {
+      "LO": 9118,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[36\\]$_DFFE_PP_/D",
+      "receiver": 9118,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[36\\]$_DFFE_PP__14294/LO"
+    },
+    "net14295": {
+      "LO": 8906,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[37\\]$_DFFE_PP_/D",
+      "receiver": 8906,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[37\\]$_DFFE_PP__14295/LO"
+    },
+    "net14296": {
+      "LO": 8684,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[38\\]$_DFFE_PP_/D",
+      "receiver": 8684,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[38\\]$_DFFE_PP__14296/LO"
+    },
+    "net14297": {
+      "LO": 8902,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[39\\]$_DFFE_PP_/D",
+      "receiver": 8902,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[39\\]$_DFFE_PP__14297/LO"
+    },
+    "net14298": {
+      "LO": 9114,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[40\\]$_DFFE_PP_/D",
+      "receiver": 9114,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[40\\]$_DFFE_PP__14298/LO"
+    },
+    "net14299": {
+      "LO": 8461,
+      "destination": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[47\\]$_DFFE_PP_/D",
+      "receiver": 8461,
+      "source": "npu.cmd.u_engine.u_post.u_requant.magnitude_q\\[47\\]$_DFFE_PP__14299/LO"
+    }
+  }
+}

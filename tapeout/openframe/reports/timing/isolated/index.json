@@ -1,0 +1,33 @@
+{
+  "combined_spef_sha256": "6efdd5f8bdea53bcf9b90eb4cb1bd3c189eebd822791891fa5e64f82fca38cdd",
+  "frame_sdc_sha256": "41c2e3aec82cc0f5126c4dd383eee7759f9fa839d709042e746c2d999557f88e",
+  "scenes": {
+    "TT": {
+      "setup_wns": 5.538210491408039,
+      "setup_tns": 0.0,
+      "hold_wns": 0.18022539526438797,
+      "hold_tns": 0.0,
+      "leaf_pass": 26,
+      "delta_setup_ns": 0.0,
+      "delta_hold_ns": 0.0
+    },
+    "SS": {
+      "setup_wns": 0.12408385781195685,
+      "setup_tns": 0.0,
+      "hold_wns": 0.35595660759798914,
+      "hold_tns": 0.0,
+      "leaf_pass": 26,
+      "delta_setup_ns": -0.0032649439631565746,
+      "delta_hold_ns": -0.006613376700126183
+    },
+    "FF": {
+      "setup_wns": 6.334416725998837,
+      "setup_tns": 0.0,
+      "hold_wns": 0.11150747307792355,
+      "hold_tns": 0.0,
+      "leaf_pass": 26,
+      "delta_setup_ns": -0.0034043879789935616,
+      "delta_hold_ns": 0.001963762541495967
+    }
+  }
+}

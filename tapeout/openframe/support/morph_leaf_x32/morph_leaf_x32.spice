@@ -1,0 +1,6 @@
+* External terminals in HD CDL order
+.subckt morph_leaf_x32 A VGND VNB VPB VPWR X
+Xpre A VGND VNB VPB VPWR tmp sky130_fd_sc_hd__clkinv_4
+Xleft tmp VGND VNB VPB VPWR X sky130_fd_sc_hd__clkinv_16
+Xright tmp VGND VNB VPB VPWR X sky130_fd_sc_hd__clkinv_16
+.ends morph_leaf_x32
